@@ -1,0 +1,3 @@
+Cemu
+duckstation
+rpcs3
