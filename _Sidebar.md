@@ -1,3 +1,3 @@
-Cemu
-duckstation
-rpcs3
+* Cemu
+* duckstation
+* rpcs3
