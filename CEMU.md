@@ -27,7 +27,7 @@ There is outdated info on the internet that indicates you need to set proton on 
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, it may claim you are out of space. 
 
-You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml
+[You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml](https://github.com/dragoonDorise/EmuDeck/wiki/Changing-mlc01-for-Cemu)
 
 # General Tips:
 
