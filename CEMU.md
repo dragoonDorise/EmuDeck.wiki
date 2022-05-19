@@ -9,7 +9,9 @@ Once you put roms in place, you must refresh the list of games by right clicking
 
 # Special Configuration:
 Roms go in `Emulation/roms/wiiu/roms` (Please note the second roms folder). 
+
 NOTE:
+
 there is outdated info on the interet that indicates you need to set proton on the app in steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
 # Formats:
