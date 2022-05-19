@@ -36,3 +36,6 @@ Gyro requires a plugin for the deck. This can be installed via Emudeck in expert
 A second controller profile is setup for use with gyro, should you want it.
 
 Some games require use of the gamepad.
+
+# Known Issues:
+Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
