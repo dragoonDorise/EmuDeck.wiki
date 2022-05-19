@@ -7,7 +7,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
-# Configuration:
+# Special Configuration:
 Roms go in `Emulation/roms/wiiu/roms` (Please note the second roms folder). 
 NOTE:
 there is outdated info on the interet that indicates you need to set proton on the app in steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
