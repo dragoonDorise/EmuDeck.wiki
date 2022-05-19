@@ -10,9 +10,11 @@ Once you put roms in place, you must refresh the list of games by right clicking
 # Special Configuration:
 Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). 
 
+We have included a Steam Input profile for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
+
 NOTE:
 
-there is outdated info on the interet that indicates you need to set proton on the app in steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
+There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
 # Formats:
 * Loadline (rpx)
@@ -21,11 +23,16 @@ there is outdated info on the interet that indicates you need to set proton on t
 * WUX
 * WUD
 
-DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, it may claim you are out of space. You can adjust your config to use E: instead of Z: in the settings.xml
+\* Some of these formats may require keys. We cannot help you get these.
 
+DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, it may claim you are out of space. 
 
-# Tips:
+You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml
 
-Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode. requires a password.
+# General Tips:
 
-A second controller profile is setup for use with gyro.
+Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
+
+A second controller profile is setup for use with gyro, should you want it.
+
+Some games require use of the gamepad.
