@@ -8,7 +8,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
 # Special Configuration:
-Roms go in `Emulation/roms/wiiu/roms` (Please note the second roms folder). 
+Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). 
 
 NOTE:
 
