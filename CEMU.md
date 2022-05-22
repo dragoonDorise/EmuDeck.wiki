@@ -28,7 +28,7 @@ There is outdated info on the internet that indicates you need to set proton on 
 # Installing DLC and Updates
 <img src="https://user-images.githubusercontent.com/1683513/169674336-a72c5f87-e761-4ff3-9823-ad70d9678bac.png" width="200" height="100">
 
-You may encounter difficulty if the files you wish to install aren't in the same path as cemu is. Please make sure to copy the update / dlc folders to the wiiu folder if you get an error like the one below
+You may encounter difficulty if the files you wish to install aren't in the same path as cemu is. Please make sure to copy the update / dlc folders to the wiiu folder if you get an error like the one above.
 
 
 <img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
