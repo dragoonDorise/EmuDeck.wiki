@@ -1,4 +1,7 @@
 # Cemu is a Wii U emulator for windows.
+executable location: Emulation/roms/wiiu
+config file = Emulation/roms/wiiu/settings.xml
+
 # Works with:
 * Steam Rom Manager
 * EmulationStation-DE
