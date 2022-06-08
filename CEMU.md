@@ -45,6 +45,23 @@ a link to the fix is here:
 
 ## [You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml](https://github.com/dragoonDorise/EmuDeck/wiki/Changing-mlc01-for-Cemu)
 
+# Manual DLC / Update Install Method:
+
+In the event that none of the fixes work for you, you can manually position the update and DLC files in the correct spot.
+
+The base of this operation is your mlc01 folder.
+
+The folder structure for the `mlc01` is as follows: `mlc01/usr/title/`
+
+Inside the title folder you need a `0005000e` folder for updates and a `0005000c` for DLC
+
+inside those folders, you put a folder with the id of your game. US Breath of the wild for example:
+
+* Update: `mlc01/usr/title/0005000e/101c9400/` {code, content, meta } go here
+
+* DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
+
+
 # General Tips:
 
 Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
