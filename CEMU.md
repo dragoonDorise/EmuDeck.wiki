@@ -4,7 +4,7 @@ executable location: Emulation/roms/wiiu/
 config file: Emulation/roms/wiiu/settings.xml
 
 persistant storage: Emulation/roms/wiiu/mlc01/
-
+ 
 # Works with:
 * Steam Rom Manager
 * EmulationStation-DE
