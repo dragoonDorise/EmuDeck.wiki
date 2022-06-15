@@ -4,6 +4,10 @@ executable location: Emulation/roms/wiiu/
 config file: Emulation/roms/wiiu/settings.xml
 
 persistant storage: Emulation/roms/wiiu/mlc01/
+
+To launch the emulator in Desktop mode on the deck
+1. Launch the game from Steam after adding it via the Emulators Parser in Steam Rom Manager
+2. Launch the script from Emulation/rools/launchers called cemu.sh
  
 # Works with:
 * Steam Rom Manager
