@@ -5,6 +5,12 @@ config file: Emulation/roms/wiiu/settings.xml
 
 persistant storage: Emulation/roms/wiiu/mlc01/
 
+Updating this Emulator:
+
+1. Running the Emudeck installation script
+2. Running the Emudeck Tools Updater.
+3. Manual file replacement of cemu.exe
+
 To launch the emulator in Desktop mode on the deck
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 2. Launch the script from Emulation/rools/launchers called cemu.sh
