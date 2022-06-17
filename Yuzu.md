@@ -1,8 +1,8 @@
 # Yuzu is a Nintendo Switch emulator.
 
-executable location: ~/Applications/yuzu.AppImage
+executable location: `/home/deck/Applications/yuzu.AppImage`
 
-config location: ~./config/share/yuzu
+config location: `/home/deck/.config/share/yuzu/`
 
 persistant storage: Emulation/storage/yuzu
 
@@ -47,5 +47,5 @@ Installing DLC and Updates are done through the Yuzu menu.
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
 
 # Known Issues:
-Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984
-Files with special characters in the name may not launch. We have an issue open to investigate.
+* Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984
+* Files with special characters in the name may not launch. We have an issue open to investigate.
