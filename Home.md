@@ -4,7 +4,7 @@ Welcome to the EmuDeck wiki!
 General Usage:
 
 1.  Please download and run the installer from the main page at www.emudeck.com
-2.  Updates are handled by simply running it again. You can find the installer on your desktop. 
+2.  Updates are handled by simply running the install again. You can find the installer on your desktop. 
 3.  If you would like to customize your install, please run Expert mode.
 
 There will be bugs. Please report them in an issue on the GitHub page.
