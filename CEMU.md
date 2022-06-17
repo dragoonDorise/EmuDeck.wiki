@@ -6,7 +6,7 @@ config file: Emulation/roms/wiiu/settings.xml
 persistant storage: Emulation/roms/wiiu/mlc01/
 
 To launch the emulator in Desktop mode on the deck
-1. Launch the game from Steam after adding it via the Emulators Parser in Steam Rom Manager
+1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 2. Launch the script from Emulation/rools/launchers called cemu.sh
  
 # Works with:
@@ -36,6 +36,10 @@ There is outdated info on the internet that indicates you need to set proton on 
 \* Some of these formats may require keys. We cannot help you get these.
 
 # Installing DLC and Updates
+![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
+
+Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for DLC and Updates. Do not use this for actual games, as then the game will be copied to your MLC01 folder, taking up space which is already in use in your roms folder.
+
 <img src="https://user-images.githubusercontent.com/1683513/169674336-a72c5f87-e761-4ff3-9823-ad70d9678bac.png" width="200" height="100">
 
 You may encounter difficulty if the files you wish to install aren't in the same path as cemu is. Please make sure to copy the update / dlc folders to the wiiu folder if you get an error like the one above.
