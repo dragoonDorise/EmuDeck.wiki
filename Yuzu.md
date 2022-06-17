@@ -1,5 +1,7 @@
 # Yuzu is a Nintendo Switch emulator.
 
+Quickstart guide: https://yuzu-emu.org/help/quickstart/
+
 executable location: `/home/deck/Applications/yuzu.AppImage`
 
 config location: `/home/deck/.config/share/yuzu/`
