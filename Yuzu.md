@@ -48,3 +48,4 @@ Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be install
 
 # Known Issues:
 Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984
+Files with special characters in the name may not launch. We have an issue open to investigate.
