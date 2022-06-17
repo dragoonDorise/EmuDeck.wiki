@@ -6,6 +6,12 @@ config location: `/home/deck/.config/share/yuzu/`
 
 persistant storage: Emulation/storage/yuzu
 
+Updating this Emulator:
+1. Running the Emudeck installation script
+2. Running the Emudeck Tools Updater.
+3. Manual file replacement of yuzu.AppImage
+
+
 To launch the emulator in Desktop mode on the deck
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 2. Launch the script from Emulation/rools/launchers called yuzu.sh
