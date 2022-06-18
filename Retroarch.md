@@ -1,0 +1,19 @@
+# How to change Shaders in Retroarch
+Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
+![image](https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png)
+in shaders find remove, and select it.
+![image](https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png)
+hit the button that says remove content directory preset
+![image](https://user-images.githubusercontent.com/1683513/174447596-38bc3c39-d667-4c5a-8b06-8cc8c3b9505b.png)
+close retroarch, reload content. no shaders applied (yes it's hard to see, but no more lcd squares)
+![image](https://user-images.githubusercontent.com/1683513/174447652-b4ca78d1-7b5a-4ae9-b3f9-120a5b16f3cc.png)
+
+Conversely in that same shader menu - if you want to set up a different shader you would make the changes and apply them. When satistified you go to save:
+![image](https://user-images.githubusercontent.com/1683513/174447945-3929b8d0-cb9f-45f8-9e15-18d172703cd7.png)
+the order they are listed in is the order they take precedence, from most general to most specific.
+Global = Everything.
+Core = Anything run by a specfic cores.
+Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
+Game = that specific rom.
+
+As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
