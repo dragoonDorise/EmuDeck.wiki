@@ -11,9 +11,9 @@ close retroarch, reload content. no shaders applied (yes it's hard to see, but n
 Conversely in that same shader menu - if you want to set up a different shader you would make the changes and apply them. When satistified you go to save:
 ![image](https://user-images.githubusercontent.com/1683513/174447945-3929b8d0-cb9f-45f8-9e15-18d172703cd7.png)
 the order they are listed in is the order they take precedence, from most general to most specific.
-Global = Everything.
-Core = Anything run by a specfic cores.
-Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
-Game = that specific rom.
+1. Global = Everything.
+1. Core = Anything run by a specfic cores.
+1. Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
+1. Game = that specific rom.
 
 As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
