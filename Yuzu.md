@@ -16,7 +16,7 @@ Updating this Emulator:
 
 To launch the emulator in Desktop mode on the deck
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
-2. Launch the script from Emulation/rools/launchers called yuzu.sh
+2. Launch the script from Emulation/tools/launchers called yuzu.sh
 3. Launch the Appimage in ~/Applications/yuzu.AppImage
 
 Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons(menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
