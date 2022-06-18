@@ -15,7 +15,7 @@ Updating this Emulator:
 
 
 To launch the emulator in Desktop mode on the deck
-1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
 2. Launch the script from Emulation/rools/launchers called yuzu.sh
 3. Launch the Appimage in ~/Applications/yuzu.AppImage
 
