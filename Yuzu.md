@@ -2,11 +2,9 @@
 
 Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
-executable location: `/home/deck/Applications/yuzu.AppImage`
-
-config location: `/home/deck/.config/share/yuzu/`
-
-persistant storage: Emulation/storage/yuzu
+* executable location: `/home/deck/Applications/yuzu.AppImage`
+* config location: `/home/deck/.config/share/yuzu/`
+* persistant storage: `Emulation/storage/yuzu`
 
 Updating this Emulator:
 1. Running the Emudeck installation script
