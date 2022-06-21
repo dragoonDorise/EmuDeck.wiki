@@ -4,7 +4,7 @@
 [![Video Breakdown](http://img.youtube.com/vi/AvzSHxccmIg/0.jpg)](http://www.youtube.com/watch?v=AvzSHxccmIg "Video Title")
 
 
-General Usage:
+# General Usage:
 
 1.  Please download and run the installer from the main page at www.emudeck.com
 2.  Updates are handled by simply running the install again. You can find the installer on your desktop. <img src="https://user-images.githubusercontent.com/1683513/174212754-1f407962-b214-4258-8e0b-81db9b95888a.png" width="70" height="70"> We would urge you not to skip the application of configuration for emulators using expert mode for Emudeck updates, as then you will not have the most up to date configurations.
