@@ -8,7 +8,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 Updating this Emulator:
 1. Running the Emudeck installation script
-2. Running the Emudeck Tools Updater.
+2. Running the Emudeck Tools Updater. (This currently has a bug where it will not replace the version if it exists. You must delete the file in `/home/deck/Applications/yuzu.AppImage` and then it will download the new version. Scheduled to be fixed with the next release.)
 3. Manual file replacement of yuzu.AppImage
 
 
@@ -17,9 +17,9 @@ To launch the emulator in Desktop mode on the deck
 2. Launch the script from Emulation/tools/launchers called yuzu.sh
 3. Launch the Appimage in ~/Applications/yuzu.AppImage
 
-Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons(menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
+Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
 
-If you happened to use the Appimage at a prior time, and you have data in it's data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
+If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
 
 
 
