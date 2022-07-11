@@ -12,7 +12,7 @@ Updating this Emulator:
 3. Manual file replacement of yuzu.AppImage
 
 
-To launch the emulator in Desktop mode on the deck
+Methods for launching this emulator in desktop mode:
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
 2. Launch the script from Emulation/tools/launchers called yuzu.sh
 3. Launch the Appimage in ~/Applications/yuzu.AppImage
