@@ -55,6 +55,7 @@ Combo hotkeys have been mapped for this emulator.
 
 # Installing DLC and Updates
 Installing DLC and Updates are done through the Yuzu menu.
+Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
 
 # General Tips:
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
