@@ -3,6 +3,21 @@
 ### Video Guide by Fan The Deck:  
 [![Video Breakdown](http://img.youtube.com/vi/AvzSHxccmIg/0.jpg)](http://www.youtube.com/watch?v=AvzSHxccmIg "Video Title")
 
+# What the *hell* is EmuDeck anyways?
+Emudeck is an installation script that helps you get started with emulation on the Deck. It is not an all in one solution like some other software. Instead, it strives to provide the best possible official options to you, set up and ready to go. 
+
+Install Emulators?   Done for you. Software is either installed from the available Software Store (Discover), or directly from the Emulators official repositories.
+
+Folder Structure?    Ready to roll. We've made an Emulation folder with folders for your bios files and roms.
+
+Hotkeys?    Yup. Where possible these are consistent. By the nature of there being lots of different programs here sometimes we need Steam Input Profiles to do get these going.
+
+Settings?    We've done our best to optimize every emulator for the deck. You can certainly tweak stuff, but it's recommended to do so with per-game settings.
+
+Updates?    These are available in the discover store, the Emudeck Tool Updater, or by re-running the Emudeck script.
+
+Could you do everything Emudeck does on your own? You sure could, but now you don't have to.
+
 
 # General Usage:
 
