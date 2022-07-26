@@ -61,6 +61,7 @@ Do not keep your DLC / update files in the rom folder or Steam Rom Manager will 
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
 
 # Known Issues:
+* Version 1108 of Yuzu crashes.
 * Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
 * Files with special characters in the name will not launch from steam. (é in Pokémon, especially) rename your roms if they have this character.
 * Versions of Yuzu later than 1069 seem to be having performance issues. Stick with 1069 for now.
