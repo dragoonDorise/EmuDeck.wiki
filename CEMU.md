@@ -1,5 +1,5 @@
 # Cemu is a Wii U emulator for windows.
-* executable location: `Emulation/roms/wiiu/cemu.exe`
+* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
 * config file: `Emulation/roms/wiiu/settings.xml`
 * persistent storage: `Emulation/roms/wiiu/mlc01/`
 
