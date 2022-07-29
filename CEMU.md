@@ -11,7 +11,7 @@ Updating this Emulator:
 
 To launch the emulator in Desktop mode on the deck
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
-2. Launch the script from `Emulation/rools/launchers called cemu.sh`
+2. Launch the script from `Emulation/rools/launchers` called `cemu.sh`
  
 # Works with:
 * Steam Rom Manager
