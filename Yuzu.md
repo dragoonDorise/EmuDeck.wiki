@@ -2,13 +2,13 @@
 
 Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
-* executable location: `/home/deck/Applications/yuzu.AppImage`
-* config location: `/home/deck/.config/share/yuzu/`
+* executable location: `~/Applications/yuzu.AppImage`
+* config location: `~/.config/share/yuzu/`
 * persistent storage: `Emulation/storage/yuzu`
 
 Updating this Emulator:
 1. Running the Emudeck installation script
-2. Running the Emudeck Tools Updater. (This currently has a bug where it will not replace the version if it exists. You must delete the file in `/home/deck/Applications/yuzu.AppImage` and then it will download the new version. Scheduled to be fixed with the next release.)
+2. Running the Emudeck Tools Updater. (This currently has a bug where it will not replace the version if it exists. You must delete the file in `~/Applications/yuzu.AppImage` and then it will download the new version. Scheduled to be fixed with the next release.)
 3. Manual file replacement of yuzu.AppImage
 
 
