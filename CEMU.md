@@ -37,7 +37,7 @@ There is outdated info on the internet that indicates you need to set proton on 
 * WUX
 * WUD
 
-\* Some of these formats may require keys. We cannot help you get these.
+\* Some of these formats may require keys. We cannot help you get these. You would put your keys in keys in `Emulation/roms/wiiu/keys.txt`
 
 # Installing DLC and Updates
 ![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
