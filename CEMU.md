@@ -88,3 +88,4 @@ Some games require use of the gamepad.
 
 # Known Issues:
 Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
+Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
