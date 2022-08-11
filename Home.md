@@ -10,7 +10,7 @@ Install Emulators?   Done for you. Software is either installed from the availab
 
 Folder Structure?    Ready to roll. We've made an Emulation folder with folders for your bios files and roms.
 
-Hotkeys?    Yup. Where possible these are consistent. By the nature of there being lots of different programs here sometimes we need Steam Input Profiles to do get these going.
+Hotkeys?    Yup. Where possible these are consistent. By the nature of there being lots of different programs here sometimes we need Steam Input Profiles to get these going.
 
 Settings?    We've done our best to optimize every emulator for the deck. You can certainly tweak stuff, but it's recommended to do so with per-game settings.
 
