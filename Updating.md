@@ -3,7 +3,7 @@
 ***
 
 1) Emudeck: 
-> * Rerun the original installer, or the icon on your desktop that says Emudeck (version) . This will update you to the latest version.
+> * Rerun the original installer, or the icon on your desktop that says Emudeck (version) . This will update you to the latest iteration of Emudeck, or let you customize your install.
 
 2) Emulators: 
 > * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating Emudeck will NOT update these, but it will install ones which have been uninstalled.
