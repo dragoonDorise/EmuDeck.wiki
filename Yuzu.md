@@ -6,7 +6,8 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 * config location: `~/.config/share/yuzu/`
 * persistent storage: `Emulation/storage/yuzu`
 
-#Releases
+# Releases
+
 https://github.com/yuzu-emu/yuzu-mainline/releases
 
 Updating this Emulator:
