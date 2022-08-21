@@ -6,6 +6,9 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 * config location: `~/.config/share/yuzu/`
 * persistent storage: `Emulation/storage/yuzu`
 
+#Releases
+https://github.com/yuzu-emu/yuzu-mainline/releases
+
 Updating this Emulator:
 1. Running the Emudeck installation script
 2. Running the Emudeck Tools Updater. (This currently has a bug where it will not replace the version if it exists. You must delete the file in `~/Applications/yuzu.AppImage` and then it will download the new version. Scheduled to be fixed with the next release.)
