@@ -1,6 +1,6 @@
 # PCSX2-QT is a Sony PlayStation 2 emulator.
 
-Quickstart guide: https://yuzu-emu.org/help/quickstart/
+Quickstart guide: https://pcsx2.net/guides/basic-setup/
 
 * executable location: `~/Applications/pcsx2-Qt.AppImage`
 * config location: `~/.config/share/PCSX2/`
