@@ -29,7 +29,7 @@ Important info: Prior to version 0.17.6 of Emudeck, we used the Flatpak version 
 
 # Special Configuration:
 * Roms: `Emulation/roms/ps2/`
-* Bios: `Emulation/bios/`
+* Bios: `Emulation/bios/`.  *** Important *** files go directly in this folder. Do not make another folder here, or pcsx2 won't be able to find your bios files.
 
 Combo hotkeys have been mapped for this emulator.
 
