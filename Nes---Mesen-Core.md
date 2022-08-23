@@ -1,0 +1,91 @@
+# Mesen is a RetroArch Core used to play Nintendo Games.
+* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
+* config file: `Emulation/roms/wiiu/settings.xml`
+* persistent storage: `Emulation/roms/wiiu/mlc01/`
+
+Updating this Emulator:
+
+1. Running the Emudeck installation script
+2. Running the Emudeck Tools Updater.
+3. Manual file replacement of cemu.exe
+
+To launch the emulator in Desktop mode on the deck
+1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+2. Launch the script from `Emulation/tools/launchers` called `cemu.sh`
+ 
+# Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+We have implemented this by making a custom script to launch via Valve's Proton.
+
+Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
+
+# Special Configuration:
+Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
+
+We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
+
+NOTE:
+
+There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
+
+# Formats:
+* Loadline (rpx)
+    *three folders (code, content, meta). folders should be inside a folder with the name of the game, which is inside the roms directory.
+* WUA (requires Cemu 1.27 or higher)
+* WUX
+* WUD
+
+\* Some of these formats may require keys. We cannot help you get these. You would put your keys in keys in `Emulation/roms/wiiu/keys.txt`
+
+# Installing DLC and Updates
+![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
+
+Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for DLC and Updates. Do not use this for actual games, as then the game will be copied to your MLC01 folder, taking up space which is already in use in your roms folder.
+
+<img src="https://user-images.githubusercontent.com/1683513/169674336-a72c5f87-e761-4ff3-9823-ad70d9678bac.png" width="200" height="100">
+
+You may encounter difficulty if the files you wish to install aren't in the same path as cemu is. Please make sure to copy the update / dlc folders to the wiiu folder if you get an error like the one above.
+
+
+<img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
+
+DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, cemu may claim you are out of space, even though you have plenty. 
+
+a link to the fix is here:
+
+## [You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml](https://github.com/dragoonDorise/EmuDeck/wiki/Changing-mlc01-for-Cemu)
+
+# Manual DLC / Update Install Method:
+
+In the event that none of the fixes work for you, you can manually position the update and DLC files in the correct spot.
+
+The base of this operation is your mlc01 folder.
+
+The folder structure for the `mlc01` is as follows: `mlc01/usr/title/`
+
+Inside the title folder you need a `0005000e` folder for updates and a `0005000c` for DLC
+
+inside those folders, you put a folder with the id of your game. 
+
+[TitleID Database](http://wiiubrew.org/wiki/Title_database#00050000:_eShop_and_disc_titles)
+
+US Breath of the wild for example:
+
+* Update: `mlc01/usr/title/0005000e/101c9400/` {code, content, meta } go here
+
+* DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
+
+
+# General Tips:
+
+Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
+
+A second controller profile is setup for use with gyro, should you want it.
+
+Some games require use of the gamepad.
+
+# Known Issues:
+Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
+Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
