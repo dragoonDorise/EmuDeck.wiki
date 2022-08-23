@@ -1,25 +1,9 @@
 # Mesen is a RetroArch Core used to play Nintendo Games.
-* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
-* config file: `Emulation/roms/wiiu/settings.xml`
-* persistent storage: `Emulation/roms/wiiu/mlc01/`
 
-Updating this Emulator:
-
-1. Running the Emudeck installation script
-2. Running the Emudeck Tools Updater.
-3. Manual file replacement of cemu.exe
-
-To launch the emulator in Desktop mode on the deck
-1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
-2. Launch the script from `Emulation/tools/launchers` called `cemu.sh`
- 
 # Works with:
 * Steam Rom Manager
 * EmulationStation-DE
 
-We have implemented this by making a custom script to launch via Valve's Proton.
-
-Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
 # Special Configuration:
 Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
