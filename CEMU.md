@@ -51,15 +51,12 @@ You may encounter difficulty if the files you wish to install aren't in the same
 
 <img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
 
-DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, cemu may claim you are out of space, even though you have plenty. 
+DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, cemu may claim you are out of space, even though you have plenty. This is an issue with Cemu 1.26 ( the stable build of Cemu which is installed by default). You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
-a link to the fix is here:
-
-## [You can adjust your config of the mlc01 to use your install location (E: or D:)  instead of Z: (root) in the settings.xml](https://github.com/dragoonDorise/EmuDeck/wiki/Changing-mlc01-for-Cemu)
 
 # Manual DLC / Update Install Method:
 
-In the event that none of the fixes work for you, you can manually position the update and DLC files in the correct spot.
+You can manually position the update and DLC files in the correct spot without using the Title Manager in Cemu.
 
 The base of this operation is your mlc01 folder.
 
