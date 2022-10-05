@@ -20,7 +20,7 @@ BIOS will be searched through 3 folders
 * Emulation/bios/mame/* 
 * Emulation/bios/
 
-**Note:** EmulationStation-DE will ONLY work with the bios in the arcade folder.
+**Note:** EmulationStation-DE will ONLY work with the BIOS in the arcade folder.
 
 # File Formats
 .zip .chd
