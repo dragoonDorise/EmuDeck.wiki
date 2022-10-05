@@ -73,7 +73,7 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mo
 **Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
 
 **Note:** Skip step 1-3 if you have already set a sudo password. 
-1. In desktop mode, open your applications list, open "Konsole", type in "passwd", and press enter.
+1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
 3. Exit out of Konsole. 
 4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
@@ -90,10 +90,10 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mo
 [Citra](https://citra-emu.org/), [Cemu](https://cemu.info/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
 
 **Note:** Skip step 1-3 if you have already set a sudo password. 
-1. In desktop mode, open your applications list, open "Konsole", type in "passwd", and press enter.
+1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
 3. Exit out of Konsole. 
 4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
 5. Choose expert mode, and install gyro.
 6. Restart your Steam Deck.
-7. Gyro is now installed
+7. Gyro is now installed.
