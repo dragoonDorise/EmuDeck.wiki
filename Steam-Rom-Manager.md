@@ -15,7 +15,7 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 Watch the following GIF for a visual: 
 
-https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif
+![How to Generate and Save an App List](https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif)
 
 ***
 
