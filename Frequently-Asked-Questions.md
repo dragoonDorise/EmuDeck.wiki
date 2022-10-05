@@ -137,7 +137,7 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 
 **Which emulators can use Gyro?** 
 
-[Citra](https://citra-emu.org/), [Cemu](https://cemu.info/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
+[Cemu](https://cemu.info/), [Citra](https://citra-emu.org/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
 
 **Note:** Skip step 1-3 if you have already set a sudo password. 
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
