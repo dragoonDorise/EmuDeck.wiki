@@ -6,6 +6,16 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 ***
 
+# General Tips
+
+## "Please shutdown Steam if it is running"
+
+This message is a warning to confirm that you have closed Steam. If Steam is already closed, you may proceed with generating your App List.
+
+## ROM Collections over 1,000
+
+If you have more than 1,000 ROMS, it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
+
 # How to Generate and Save an App List
 
 Generating and saving an App List is how you add your ROMS to your Steam library. 
