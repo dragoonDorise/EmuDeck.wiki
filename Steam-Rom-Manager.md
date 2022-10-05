@@ -8,6 +8,8 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 # How to Generate and Save an App List
 
+Generating and saving an App List is how you add your ROMS to your Steam library. 
+
 1. Open `Steam Rom Manager`
 2. Click `Preview`
 3. Click `Generate App list`
