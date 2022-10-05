@@ -12,7 +12,7 @@ EmulationStation-DE allows you to pick alternative emulators on a per-game basis
 
 On a game in a console list, press the `select ` button, scroll down and select `EDIT THIS GAME'S METADATA`, scroll down and select `ALTERNATIVE EMULATOR`, pick which emulator you would like to use for that game. 
 
-**Note:** This feature is also required to get PrimeHack to work through EmulationStation-DE. For Primehack, place your `Metroid Prime Trilogy ` ROM in the `gc` folder. Follow the above steps, and choose `PrimeHack [Standalone] ` for the `Metroid Prime Trilogy`.
+**Note:** This feature is also required to get PrimeHack to work through EmulationStation-DE. For Primehack, place your `Metroid Prime Trilogy` ROM in the `gc` folder. Follow the above steps, and choose `PrimeHack [Standalone] ` for `Metroid Prime Trilogy`.
 
 Watch the following GIF for a visual:
 
