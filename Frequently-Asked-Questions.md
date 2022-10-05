@@ -53,6 +53,8 @@ For a tutorial, watch Fan the Deck's Youtube video: https://www.youtube.com/watc
 
 If you do not see an emulator in the list above, it is likely installed as a Retroarch core. 
 
+Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
+
 
 ## Where do I get ROMS?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
