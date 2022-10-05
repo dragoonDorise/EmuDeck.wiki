@@ -15,6 +15,8 @@ Updating this Emulator:
 * BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for PSX BIOS)
 * Required BIOS (Example Set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
 
+**Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
+
 # General Tips
 
 ## Managing Multiple Discs
