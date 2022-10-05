@@ -94,6 +94,8 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mo
 ## How do I install Gyro?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
+
 **Which emulators can use Gyro?** 
 
 [Citra](https://citra-emu.org/), [Cemu](https://cemu.info/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
