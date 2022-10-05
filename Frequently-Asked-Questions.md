@@ -18,6 +18,15 @@
 
 [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) should be by your side when you're first setting up EmuDeck. It contains a list of included emulators, ROM formats, and the names of the expected files in `Emulation/bios`. 
 
+**List of Projects installed by EmuDeck**
+
+* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
+* [Retroarch](https://github.com/libretro/RetroArch/)
+* [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
+* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader)
+* [Power Tools](https://github.com/NGnius/PowerTools)
+* [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU)
+
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
