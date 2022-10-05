@@ -4,7 +4,7 @@
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
-     - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
+     - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
