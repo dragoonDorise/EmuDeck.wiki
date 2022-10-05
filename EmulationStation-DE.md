@@ -44,5 +44,7 @@ Repeat for each disc entry.
 
 **Note:** This method is not compatible with Steam Rom Manager. 
 
+**Note:** Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files for additional detail.
+
 
 ***
