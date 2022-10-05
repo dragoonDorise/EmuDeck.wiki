@@ -6,7 +6,7 @@ EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulation
 
 
 ***
-How to add EmulationStation-DE to your Steam Library
+### How to add EmulationStation-DE to your Steam Library
 
 Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. 
 
