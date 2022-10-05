@@ -43,6 +43,6 @@ To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, us
 | Save State              | Select + R1    |
 | Full Screen             | Select + R3    |
 
-# Formats
+# File Formats
 
 .ciso .dol .elf .gcm .gcz .iso .nkit .iso .rvz .wad .wia .wbfs
