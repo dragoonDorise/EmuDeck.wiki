@@ -13,7 +13,7 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 3. Click `Generate App list`
 4. Wait for all the images to download, click `Save App list` (It may take a few moments, check the Event Log tab to confirm that it is finished) 
 
-Watch the following GIF for a visual: 
+For a visual, watch the following GIF:
 
 ![How to Generate and Save an App List](https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif)
 
@@ -33,6 +33,7 @@ If the above does not work, you can create an exception in Steam Rom Manager. On
 **Note:** To locate the gameid for **New Search Title:**, search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The gameid would be: `35744`.
 
 For a visual, watch the following GIF:
+
 ![How to Fix a Mismatched Entry](https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif)
 
 ***
@@ -51,6 +52,7 @@ To do so, you can create an exception in Steam Rom Manager to hide each disc. On
 **Exclude Title: Make sure this is toggled on, indicated with a green color. 
 
 For a visual, watch the following GIF:
+
 ![How to hide an entry in Steam Rom Manager](https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif)
 
 
