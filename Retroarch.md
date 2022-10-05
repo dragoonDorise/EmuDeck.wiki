@@ -1,11 +1,58 @@
 # Retroarch is an open source and cross platform frontend/framework for emulators.
+
+Website: https://www.retroarch.com/
+
+Github: https://github.com/libretro/RetroArch
+
+## Configuration
+
+Updating Retroarch:
+* Use `Discover` (Shopping Bag icon) to update Retroarch
+
+Config Location: 
+* `/home/deck/.var/app/org.libretro.RetroArch`
+
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
 # Table of Contents
 
 1. [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch)
 
-     - [How to change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
+      - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
+      - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
 
-# How to change Shaders in Retroarch
+# List of Retroarch Cores Used by Emudeck
+
+| Console/System            | Retroarch Core                       |
+|---------------------------|--------------------------------------|
+| Atari 2600                | Retroarch Stella core                |
+| Atari Lynx                | Retroarch Stella core                |
+| Final Burn Neo            | Retroarch Fbn core                   |
+| Mame 2003 Plus            | Retroarch Mame 2003 Plus core        |
+| Mame 2010                 | Retroarch Mame 2010 core             |
+| mame-current              | Retroarch Mame Current core          |
+| Neo Geo Pocket & Color    | Retroarch Beetle NeoPop              |
+| Nintendo 64               | Retroarch Mupen64plus-Next           |
+| Nintendo DS               | Retroarch melonDS core               |
+| Nintendo GameBoy          | Retroarch Gambatte core              |
+| Nintendo GameBoy Advance  | Retroarch mGBA core                  |
+| Nintendo GameBoy Color    | Retroarch Gambatte core              |
+| Nintendo NES              | Retroarch Nestopia core              |
+| Sega 32X                  | Retroarch PicoDrive core             |
+| Sega CD                   | Retroarch Genesis Plus GX core       |
+| Sega Dreamcast            | Retroarch FlyCast Core               |
+| Sega Game Gear            | Retroarch Genesis Plus GX core       |
+| Sega Genesis / Mega Drive | Retroarch Genesis Plus GX core       |
+| Sega Genesis Widescreen   | Retroarch Genesis Plus GX Wide core  |
+| Sega Master System        | Retroarch Genesis Plus GX core       |
+| Sega Saturn               | Retroarch Yabause core               |
+| Sony Playstation          | Retroarch Beetle HW                  |
+| Sony Playstation Portable | Retroarch PPSSPP core                |
+| Super Nintendo            | Retroarch Snes9x Current core        |
+| Super Nintendo Widescreen | Retroarch bsnes hd beta Current core |
+| Wonderswan & Color        | Retroarch Beetle Cygne core          |
+
+# How to Change Shaders in Retroarch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
