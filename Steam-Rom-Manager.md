@@ -6,7 +6,7 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 ***
 
-### How to Generate and Save an App List
+# How to Generate and Save an App List
 
 1. Open `Steam Rom Manager`
 2. Click `Preview`
@@ -38,7 +38,7 @@ For a visual, watch the following GIF:
 
 ***
 
-### How to hide an entry in Steam Rom Manager
+# How to hide an entry in Steam Rom Manager
 
 If you have multiple discs for a game and you are using M3U files (refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create one), you may want to hide the discs in Steam Rom Manager. 
 
