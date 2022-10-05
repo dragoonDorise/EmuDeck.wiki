@@ -6,6 +6,7 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
 
 
 # Getting Started with EmuDeck
@@ -52,3 +53,13 @@ If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
 3) EmulationStation-DE or Steam Rom Manager:
 
 > * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
+
+## Why are my emulators stuttering? How do I improve emulator performance?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+There may be a number of reasons for this, but your first debugging tool should be to ensure that both the frame limiter and the refresh rate are off. Consider turning off half rate shading if you had it previously on. Half rate shading may cause visual glitches as well. 
+
+To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
+
+**Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
+
