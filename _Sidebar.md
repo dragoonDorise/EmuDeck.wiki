@@ -6,6 +6,7 @@
 * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
 * [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/CEMU)
 * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
+* [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
 * [PPSSPP (PSP)](https://github.com/dragoonDorise/EmuDeck/wiki/PPSSPP)
 * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
 * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/Pcsx2-qt)
