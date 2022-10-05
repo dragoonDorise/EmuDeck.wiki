@@ -3,6 +3,8 @@
 
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
+     - [Where do I get ROMS?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
+     - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
@@ -49,6 +51,18 @@
 
 If you do not see an emulator in the list above, it is likely installed as a Retroarch core. 
 
+
+## Where do I get ROMS?
+
+Legally, ROMS must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
+
+Read this Reddit thread for additional information: https://www.reddit.com/r/RetroArch/comments/ul15v7/where_to_get_roms_and_games_for_retroarch/
+
+## Where do I get BIOS files?
+
+EmuDeck does not come with BIOS files, you must obtain these on your own. 
+
+Legally, BIOS files or firmware must be obtained from your console. Various emulator websites have guides on how to dump BIOS files or firmware. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
 
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
