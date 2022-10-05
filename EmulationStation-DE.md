@@ -6,7 +6,7 @@ EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulation
 
 ***
 
-**How to pick a different emulator for a single game**
+**How to pick a different emulator on a per-game basis**
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
 
