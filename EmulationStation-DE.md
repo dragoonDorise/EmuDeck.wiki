@@ -17,3 +17,6 @@ On a game in a console list, press the `select ` button, scroll down and select 
 Watch the following GIF for a visual:
 
 ![Alternative Emulators in ES-DE](https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif)
+
+
+***
