@@ -5,6 +5,8 @@ Quickstart guide: https://pcsx2.net/guides/basic-setup/
 * executable location: `~/Applications/pcsx2-Qt.AppImage`
 * config location: `~/.config/share/PCSX2/`
 
+**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
 # Releases
 
 https://github.com
