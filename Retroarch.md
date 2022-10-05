@@ -1,3 +1,10 @@
+# Retroarch is an open source and cross platform frontend/framework for emulators.
+# Table of Contents
+
+1. [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#retroarch)
+
+     - [How to change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-change-shaders-in-retroarch)
+
 # How to change Shaders in Retroarch
 Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
 ![image](https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png)
