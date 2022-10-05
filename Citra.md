@@ -29,7 +29,7 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 |  Swap Screens           | R4    |
 |  Quit                   | `Long Press` R5    |
 
-# Formats
+# File Formats
 .3ds .3dsx .app .axf .cii .cxi .elf
 
 .cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
