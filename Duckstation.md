@@ -17,21 +17,19 @@ Updating this Emulator:
 
 # Hotkeys
 
-DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - DuckStation`. 
+DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - DuckStation`. The radial menu for the hotkeys below are only visible if you have the Steam Input profile active.
 
 |  Hotkey                 | Duckstation    |
 |-------------------------|----------------|
-| Quick Menu              | Steam Input Profile    |
-| Exit                    | -                      |
-| Pause/Unpause Emulation | Steam Input Profile    |
-| Fast Forward            | Steam Input Profile    |
-| Load State              | Steam Input Profile    |
-| Save State              | Steam Input Profile    |
-| Previous Slot           | Steam Input Profile    |
-| Next Slot               | Steam Input Profile    |
+| Quick Menu              | Left Trackpad Radial Menu |
+| Pause/Unpause Emulation | Left Trackpad Radial Menu |
+| Fast Forward            | Left Trackpad Radial Menu |
+| Load State              | Left Trackpad Radial Menu |
+| Save State              | Left Trackpad Radial Menu |
+| Previous Slot           | Left Trackpad Radial Menu |
+| Next Slot               | Left Trackpad Radial Menu |
+| Swap Disc               | Left Trackpad Radial Menu |
 | Full Screen             | Select + R3            |
-| Swap Disc               | Steam Input Profile    |
-| Toggle Layout           | -                      |
 
 # Formats
 .cue .chd .ecm .iso .m3u .mds .pbp
