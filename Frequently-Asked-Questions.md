@@ -21,7 +21,7 @@
 
 [The EmuDeck Emulation Database](https://docs.google.com/spreadsheets/d/1fRqvAh_wW8Ho_8i966CCSBgPJ2R_SuDFIvvKsQCv05w/edit?usp=sharing): This community database is an excellent tool to find games that run well. 
 
-[The EmuDeck Emulation Database Form](https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform): As you emulate games, make sure to submit how well they run to the EmuDeck Game Database! 
+[The EmuDeck Emulation Database Form](https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform): As you emulate games, make sure to submit how well they run to the EmuDeck Emulation Database! 
 
 **List of Projects installed by EmuDeck**
 
