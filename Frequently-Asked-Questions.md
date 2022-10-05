@@ -4,7 +4,7 @@
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
-     - [Where do I put my bios files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
+     - [Where do I put BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
 
 
 # Getting Started with EmuDeck
