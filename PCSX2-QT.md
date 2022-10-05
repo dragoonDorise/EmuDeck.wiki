@@ -18,10 +18,12 @@ Methods for launching this emulator in desktop mode:
 **Important Info:** Prior to version 0.17.6 of Emudeck, we used the Flatpak version of pcsx2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
 
 # Configuration
-* Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
+* Config Location: `/home/deck/.config/PCSX2`
 * ROM location: `Emulation/roms/ps2/`
-* BIOS location: `Emulation/bios/`.  *** Important *** files go directly in this folder. Do not make another folder here, or pcsx2 won't be able to find your bios files.
+* BIOS location: `Emulation/bios/  *** Important *** files go directly in this folder. Do not make another folder here, or PCSX2 won't be able to find your bios files.
 * Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
+
+**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## Works with:
 * Steam Rom Manager
