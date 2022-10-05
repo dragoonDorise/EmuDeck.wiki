@@ -12,7 +12,7 @@ Updating this Emulator:
 # Configuration
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
 * ROM location: `/Emulation/roms/3ds`
-* aes_keys.txt location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` (Only necessary if the 3DS ROM is encrypted)
+* `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` (Only necessary if the 3DS ROM is encrypted)
 
 # Hotkeys
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The below hotkeys can only be used if you have the Steam Input profile active.
