@@ -28,6 +28,22 @@
 * [Power Tools](https://github.com/NGnius/PowerTools)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU)
 
+**List of Emulators installed by EmuDeck**
+
+* [Cemu](https://cemu.info/)
+* [Citra](https://citra-emu.org/)
+* [Dolphin](https://dolphin-emu.org/)
+* [Duckstation](https://www.duckstation.org/)
+* [MAME](https://www.mamedev.org/)
+* [PCSX2](https://pcsx2.net/)
+* [PPSSPP](https://www.ppsspp.org/)
+* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [RPCS3](https://rpcs3.net/)
+* [Ryujinx](https://ryujinx.org/)
+* [Yuzu](https://yuzu-emu.org/)
+* [Xemu](https://xemu.app/)
+
+
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
