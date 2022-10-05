@@ -7,7 +7,7 @@ Github: https://github.com/dolphin-emu/dolphin
 Compatibility List: https://dolphin-emu.org/compat/
 
 Updating this Emulator:
-* Use `Discover` (Shopping bag icon) to update Dolphin
+* Use `Discover` (Shopping Bag icon) to update Dolphin
 
 # Configuration
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
