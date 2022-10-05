@@ -76,22 +76,30 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### SD Card
+
 If you installed EmuDeck to your SD Card (any of the following paths work): 
 1. `/run/media/SDCARDNAME/Emulation/roms` 
 2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/roms`
 
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
+### Internal SSD
+
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
 
 ## Where do I put my BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+### SD Card
 
 If you installed EmuDeck to your SD Card (any of the following paths work): 
 1. `/run/media/SDCARDNAME/Emulation/bios` 
 2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
 
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
+
+### Internal SSD
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
 
