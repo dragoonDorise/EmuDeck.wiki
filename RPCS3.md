@@ -17,6 +17,6 @@ Updating this Emulator:
 * Firmware: Install the firmware following the Quickstart Guide above
 
 # Formats
-*/PS3_GAME/USRDIR/eboot.bin
-*Install .pkg files in RPCS3
+* /PS3_GAME/USRDIR/eboot.bin
+* Install .pkg files in RPCS3
 
