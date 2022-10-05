@@ -25,10 +25,15 @@ First, check https://www.steamgriddb.com/ to see if your game has an entry. If i
 
 If the above does not work, you can create an exception in Steam Rom Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
-**Extracted Title:** Generate an app list, hover over your mismatched game, and note the text in the pop-up box. Place that title in the **Extracted Title** entry. 
-**New Display Title: ** The name you want it to show
+**Extracted Title:** Generate an app list, hover over your mismatched game, and note the text in the pop-up box. Place that title in the 
+
+**Extracted Title** entry. 
+
+**New Display Title:** The name you want it to show
+
 **New Search Title:** ${gameid:#####}  
-**New Commandline Args: ** Leave this entry blank
+
+**New Commandline Args:** Leave this entry blank
 
 **Note:** To locate the gameid for **New Search Title:**, search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The gameid would be: `35744`.
 
@@ -45,11 +50,15 @@ If you have multiple discs for a game and you are using M3U files (refer to http
 To do so, you can create an exception in Steam Rom Manager to hide each disc. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
 **Extracted Title:** Generate an app list, hover over your game that you would like to hide, and note the text in the pop-up box. Place that title in the **Extracted Title** entry. 
-**New Display Title:** Leave this entry blank
-**New Search Title:** Leave this entry blank
-**New Commandline Args: ** Leave this entry blank
 
-**Exclude Title: Make sure this is toggled on, indicated with a green color. 
+**New Display Title:** Leave this entry blank
+
+**New Search Title:** Leave this entry blank
+
+**New Commandline Args:** Leave this entry blank
+
+
+**Exclude Title:** Make sure this is toggled on, indicated with a green color. 
 
 For a visual, watch the following GIF:
 
