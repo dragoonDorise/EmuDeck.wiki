@@ -3,6 +3,7 @@
 # Releases
 
 Website: https://www.duckstation.org/
+
 Github: https://github.com/stenzek/duckstation
 
 Updating this Emulator:
