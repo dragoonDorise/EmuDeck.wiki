@@ -10,11 +10,13 @@ Updating this Emulator:
 
 1. Running the Emudeck installation script
 2. Running the Emudeck Tools Updater.
-3. Manual file replacement of cemu.exe
+3. Manual file replacement of `cemu.exe`.
 
-To launch the emulator in Desktop mode on the deck
-1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
-2. Launch the script from `Emulation/tools/launchers` called `cemu.sh`
+To launch the emulator in Desktop mode on the Steam Deck
+1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
+3. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+
 
 # Special Configuration:
 
