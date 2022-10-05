@@ -89,13 +89,18 @@ US Breath of the wild for example:
 
 # General Tips:
 
-Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
+## Gyro
+Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 A second controller profile is setup for use with gyro, should you want it.
 
+## Gamepad
+
 Some games require use of the gamepad.
+
+![gamepad](https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png)
 
 # Known Issues:
 Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
