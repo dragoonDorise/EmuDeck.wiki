@@ -21,7 +21,7 @@ Config Location:
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
       - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
 
-# List of Retroarch Cores Used by Emudeck
+# List of Retroarch Cores Used by EmuDeck
 
 | Console/System            | Retroarch Core                       |
 |---------------------------|--------------------------------------|
