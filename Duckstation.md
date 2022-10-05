@@ -12,7 +12,7 @@ Updating this Emulator:
 # Configuration
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `/Emulation/roms/psx`
-* BIOS location: `/Emulation/roms/psx` (Do not create any additional folders in this folder for PSX BIOS)
+* BIOS location: `/Emulation/bios/psx` (Do not create any additional folders in this folder for PSX BIOS)
 
 
 # Hotkeys
