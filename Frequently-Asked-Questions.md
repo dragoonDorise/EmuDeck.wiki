@@ -21,12 +21,12 @@
 
 **List of Projects installed by EmuDeck**
 
-* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
-* [Retroarch](https://github.com/libretro/RetroArch/)
-* [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
 * [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader)
+* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
 * [Power Tools](https://github.com/NGnius/PowerTools)
+* [Retroarch](https://github.com/libretro/RetroArch/)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU)
+* [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
 **List of Emulators installed by EmuDeck**
 
@@ -42,6 +42,8 @@
 * [Ryujinx](https://ryujinx.org/)
 * [Yuzu](https://yuzu-emu.org/)
 * [Xemu](https://xemu.app/)
+
+If you do not see an emulator in the list above, it is likely installed as a Retroarch core. 
 
 
 ## Where do I put my games?
