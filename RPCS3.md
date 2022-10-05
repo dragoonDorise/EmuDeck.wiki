@@ -16,7 +16,7 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/ps3`
 * Firmware: Install the firmware following the Quickstart Guide above
 
-# Formats
+# File Formats
 * /PS3_GAME/USRDIR/eboot.bin
 * Install .pkg files in RPCS3
 
