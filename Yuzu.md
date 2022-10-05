@@ -37,14 +37,14 @@ Do not keep your DLC / update files in the rom folder or Steam Rom Manager will 
 Methods for launching this emulator in desktop mode:
 1. Launch `Yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
-3. Launch the script from Emulation/tools/launchers, `yuzu.sh`
-4. Launch the Appimage in ~/Applications/yuzu.AppImage
+3. Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
+4. Launch the Appimage in `~/Applications/yuzu.AppImage`
 
 Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
 
 If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
 
-# General Tips:
+# General Tips
 
 ## Gyro
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
