@@ -95,7 +95,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
 
-**IMPORTANT:** Unless otherwise specified on the cheat sheet (linked above), do not create any additional folders in `/Emulation/bios`.
+**IMPORTANT:** Unless otherwise specified on [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml), do not create any additional folders in `/Emulation/bios`.
 
 ## How do I update EmuDeck and emulators?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
