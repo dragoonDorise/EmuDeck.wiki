@@ -6,8 +6,17 @@ EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulation
 
 
 ***
+How to add EmulationStation-DE to your Steam Library
 
-**How to pick a different emulator on a per-game basis**
+Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. 
+
+Watch the following GIF for a visual: 
+
+![Adding EmulationStation-DE to Steam](https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif)
+
+
+***
+### How to pick a different emulator on a per-game basis
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
 
