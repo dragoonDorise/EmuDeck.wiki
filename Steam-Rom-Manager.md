@@ -27,9 +27,7 @@ First, check https://www.steamgriddb.com/ to see if your game has an entry. If i
 
 If the above does not work, you can create an exception in Steam Rom Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
-**Extracted Title:** Generate an app list, hover over your mismatched game, and note the text in the pop-up box. Place that title in the 
-
-**Extracted Title** entry. 
+**Extracted Title:** Generate an app list, hover over your mismatched game, and note the text in the pop-up box. Place that title in the **Extracted Title** entry. 
 
 **New Display Title:** The name you want it to show
 
