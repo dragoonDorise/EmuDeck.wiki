@@ -19,7 +19,7 @@ For a visual, watch the following GIF:
 
 ***
 
-### How to Fix a Mismatched Entry
+# How to Fix a Mismatched Entry
 
 First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM name matches the SteamGridDB entry as closely as possible. 
 
