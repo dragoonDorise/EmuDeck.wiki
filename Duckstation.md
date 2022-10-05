@@ -7,7 +7,7 @@ Github: https://github.com/stenzek/duckstation
 Compatibility List: https://docs.google.com/spreadsheets/d/1H66MxViRjjE5f8hOl5RQmF5woS1murio2dsLn14kEqo/edit#gid=0
 
 Updating this Emulator:
-* Use `Discover` (Shopping bag icon) to update Duckstation
+* Use `Discover` (Shopping Bag icon) to update Duckstation
 
 # Configuration
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
