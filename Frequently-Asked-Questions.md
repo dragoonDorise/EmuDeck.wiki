@@ -7,6 +7,8 @@
      - [Where do I put BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
+     - [How do I install Power Tools?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools)
+     - [How do I install Gyro?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro)
 
 
 # Getting Started with EmuDeck
@@ -63,3 +65,35 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 
 **Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
 
+## How do I install Power Tools?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
+
+**Note:** Skip step 1-3 if you have already set a sudo password. 
+1. In desktop mode, open your applications list, open "Konsole", type in "passwd", and press enter.
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
+3. Exit out of Konsole. 
+4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
+5. Choose expert mode, and install power tools.
+6. Restart your Steam Deck.
+7. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
+8. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
+
+**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
+
+## How do I install Gyro?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+**Which emulators can use Gyro?** 
+
+[Citra](https://citra-emu.org/), [Cemu](https://cemu.info/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
+
+**Note:** Skip step 1-3 if you have already set a sudo password. 
+1. In desktop mode, open your applications list, open "Konsole", type in "passwd", and press enter.
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
+3. Exit out of Konsole. 
+4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
+5. Choose expert mode, and install gyro.
+6. Restart your Steam Deck.
+7. Gyro is now installed
