@@ -121,6 +121,8 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 ## How do I transfer files to my Steam Deck?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### Preface
+
 By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
 
 ### Method 1: Use Secure Copy Protocol (WinSCP, Filezilla, or the terminal)
