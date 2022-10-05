@@ -35,7 +35,7 @@ If the above does not work, you can create an exception in Steam Rom Manager. On
 
 **New Commandline Args:** Leave this entry blank
 
-**Note:** To locate the gameid for **New Search Title:**, search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The gameid would be: `35744`.
+**Note:** To locate the gameid for **New Search Title**, search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The gameid would be: `35744`.
 
 For a visual, watch the following GIF:
 
