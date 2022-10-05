@@ -11,7 +11,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 # Configuration:
 
 * executable location: `~/Applications/publish/Ryujinx`
-* config location: `~/.config/share/Ryujinx/`
+* config location: `~/.config/Ryujinx/`
 * persistent storage: `Emulation/storage/Ryujinx`
 * ROMS: `Emulation/roms/switch/`
 * Firmware: Install through Ryujinx UI
