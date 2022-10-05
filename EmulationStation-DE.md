@@ -28,5 +28,21 @@ Watch the following GIF for a visual:
 
 ![Alternative Emulators in ES-DE](https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif)
 
+# How to Manage Multiple Discs
+
+## Method 1: Create an m3u file and hide each of the disc entries in EmulationStation-DE
+
+1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
+2. In EmulationStation-DE, press select on a disc entry, press `EDIT THIS GAME'S METADATA`, scroll down, toggle on `Hidden`, press `save`, `apply`.
+Repeat for each disc entry. 
+
+## Method 2:  Directories interpreted as files
+
+1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
+2. Place all of your bin/cue or chd files with the m3u file in a folder. 
+3. Rename the folder to match the m3u file exactly. 
+
+**Note:** This method is not compatible with Steam Rom Manager. 
+
 
 ***
