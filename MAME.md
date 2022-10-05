@@ -10,10 +10,10 @@ Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update MAME
 
 # Configuration
-* Config Location: `/home/deck/.var/app/org.mamedev.MAME`
+* Config Location: `/home/deck/.mame`
 * ROM location: `/Emulation/roms/arcade`
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 BIOS will be searched through 3 folders
 * Emulation/roms/arcade/ folder
