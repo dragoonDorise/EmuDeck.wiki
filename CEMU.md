@@ -1,7 +1,10 @@
 # Cemu is a Wii U emulator for windows.
-* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
-* config file: `Emulation/roms/wiiu/settings.xml`
-* persistent storage: `Emulation/roms/wiiu/mlc01/`
+
+Website: https://cemu.info/
+
+Github: https://github.com/cemu-project/Cemu
+
+Compatibility List: https://compat.cemu.info/
 
 Updating this Emulator:
 
@@ -12,7 +15,21 @@ Updating this Emulator:
 To launch the emulator in Desktop mode on the deck
 1. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 2. Launch the script from `Emulation/tools/launchers` called `cemu.sh`
- 
+
+# Special Configuration:
+
+* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
+* config file: `Emulation/roms/wiiu/settings.xml`
+* persistent storage: `Emulation/roms/wiiu/mlc01/
+* Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
+* keys.txt location: `Emulation/roms/wiiu`
+
+We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
+
+**NOTE:**
+
+There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
+
 # Works with:
 * Steam Rom Manager
 * EmulationStation-DE
@@ -21,14 +38,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
-# Special Configuration:
-Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
 
-We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
-
-NOTE:
-
-There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
 # Formats:
 * Loadline (rpx)
