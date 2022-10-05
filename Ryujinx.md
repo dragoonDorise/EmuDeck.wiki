@@ -40,7 +40,7 @@ Methods for launching this emulator in desktop mode:
 3. Launch the script from Emulation/tools/launchers, `ryujinx.sh`
 4. Launch from ~/Applications/publish/Ryujinx
 
-# General Tips:
+# General Tips
 
 ## Gyro
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
