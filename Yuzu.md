@@ -54,6 +54,8 @@ Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDori
 ## Special Characters (', é)
 Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
 
+If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
+
 # Hotkeys
 
 Combo hotkeys have been mapped for this emulator.
