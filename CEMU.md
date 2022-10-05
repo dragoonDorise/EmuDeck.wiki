@@ -24,7 +24,7 @@ To launch the emulator in Desktop mode on the Steam Deck
 * config file: `Emulation/roms/wiiu/settings.xml`
 * persistent storage: `Emulation/roms/wiiu/mlc01/
 * Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
-* keys.txt location: `Emulation/roms/wiiu`(Only necessary if the Wii U ROM is encrypted)
+* `keys.txt` location: `Emulation/roms/wiiu`(Only necessary if the Wii U ROM is encrypted)
 
 We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
 
