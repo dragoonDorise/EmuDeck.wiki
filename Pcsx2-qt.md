@@ -47,5 +47,5 @@ Combo hotkeys have been mapped for this emulator.
 | Swap Screens            | -              |
 | Toggle Layout           | -              |
 
-# Formats:
+# File Formats
 .iso .bin .chd
