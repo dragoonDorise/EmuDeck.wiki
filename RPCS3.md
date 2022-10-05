@@ -16,6 +16,8 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/ps3`
 * Firmware: Install the firmware following the Quickstart Guide above
 
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
 # File Formats
 * /PS3_GAME/USRDIR/eboot.bin
 * Install .pkg files in RPCS3
