@@ -87,7 +87,9 @@ US Breath of the wild for example:
 
 # General Tips:
 
-Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password.
+Gyro requires a plugin for the deck. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
+
+Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 A second controller profile is setup for use with gyro, should you want it.
 
