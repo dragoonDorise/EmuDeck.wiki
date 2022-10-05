@@ -4,6 +4,8 @@ When it comes time to switch discs, various emulators have an option or a button
 
 Fortunately these m3u files are easy to create. Create a text file in the folder with your ROM. Edit the text file, and place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. Watch the GIF below for a visual aid. 
 
+**Note:** PCSX2 does not support m3u files. 
+
 ![How to Create an M3U File](https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif)
 
 ***
