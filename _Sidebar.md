@@ -2,6 +2,7 @@
 * [FAQ (Frequently Asked Questions)](https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions)
 * [Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager)
 * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
+* [Dolphin (Gamecube and Wii)[https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin]
 * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
 * [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/CEMU)
 * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
