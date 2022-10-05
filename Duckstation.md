@@ -1,15 +1,15 @@
 # Duckstation is a Sony Playstation 1 emulator. 
 
-# Releases
-
 Website: https://www.duckstation.org/
 
 Github: https://github.com/stenzek/duckstation
 
+Compatibility List: https://docs.google.com/spreadsheets/d/1H66MxViRjjE5f8hOl5RQmF5woS1murio2dsLn14kEqo/edit#gid=0
+
 Updating this Emulator:
 * Use `Discover` (Shopping bag icon) to update Duckstation
 
-# Configuration:
+# Configuration
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `/Emulation/roms/psx`
 * BIOS location: `/Emulation/roms/psx` (Do not create any additional folders in this folder for PSX BIOS)
