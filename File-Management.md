@@ -1,5 +1,7 @@
 # How to create an m3u file for ROMS with multiple discs
 
+## Method 1
+
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
 Fortunately these m3u files are easy to create. Create a text file in the folder with your ROM. Edit the text file, and place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
@@ -11,6 +13,14 @@ Fortunately these m3u files are easy to create. Create a text file in the folder
 Watch the following GIF for a visual: 
 
 ![How to Create an M3U File](https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif)
+
+## Method 2
+
+For Playstation 1 specifically, you can convert your multi-disc games to a single `.pbp` file.
+
+Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmods/comments/7nx6z3/guide_how_to_convert_psx_multiple_discs_game_in/
+
+**Caveat:** PBP is  a lossy compression of audio and video tracks
 
 ***
 
