@@ -6,5 +6,5 @@
 * [PCSX2-QT](https://github.com/dragoonDorise/EmuDeck/wiki/Pcsx2-qt)
 * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
 * [Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
-* rpcs3
+* [RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
