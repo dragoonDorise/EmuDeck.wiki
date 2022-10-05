@@ -8,6 +8,7 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [How do I install Power Tools?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools)
@@ -116,6 +117,26 @@ There may be a number of reasons for this, but your first debugging tool should 
 To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
 
 **Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
+
+## How do I transfer files to my Steam Deck?
+
+By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
+
+### Method 1: Use Secure Copy Protocol (WinSCP, Filezilla, or the terminal)
+
+Tutorials (Pick one)
+* Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
+* Watch: https://www.youtube.com/watch?v=F790rBfyAQM
+
+### Method 2: Flash drive or removable storage device
+
+Use a flash drive or a removable storage device that can be read on both Windows and Linux. You may need either a USB C adapter or a USB C Hub. 
+
+### Method 3: Use AnyDesk
+
+Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDesk on your other PC from the website: https://anydesk.com/. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
+
+
 
 ## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
 
