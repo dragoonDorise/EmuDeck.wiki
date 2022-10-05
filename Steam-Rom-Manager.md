@@ -45,7 +45,7 @@ If you have multiple discs for a game and you are using M3U files (refer to http
 To do so, you can create an exception in Steam Rom Manager to hide each disc. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
 **Extracted Title:** Generate an app list, hover over your game that you would like to hide, and note the text in the pop-up box. Place that title in the **Extracted Title** entry. 
-**New Display Title: ** Leave this entry blank
+**New Display Title:** Leave this entry blank
 **New Search Title:** Leave this entry blank
 **New Commandline Args: ** Leave this entry blank
 
