@@ -28,7 +28,7 @@
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU)
 * [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
-**List of Emulators installed by EmuDeck**
+**List of Standalone Emulators installed by EmuDeck**
 
 * [Cemu](https://cemu.info/)
 * [Citra](https://citra-emu.org/)
