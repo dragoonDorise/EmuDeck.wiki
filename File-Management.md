@@ -1,4 +1,4 @@
-**How to create an m3u file for ROMS with multiple discs**
+### How to create an m3u file for ROMS with multiple discs
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
@@ -6,19 +6,19 @@ Fortunately these m3u files are easy to create. Create a text file in the folder
 
 **Note:** PCSX2 does not support m3u files. 
 
-Watch the following GIF for a visual aid: 
+Watch the following GIF for a visual: 
 
 ![How to Create an M3U File](https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif)
 
 ***
 
-**How to swap out AppImages/Binaries for Yuzu, Ryujinx, and PCSX2 (Yuzu is being used as an example in this GIF)**
+### How to swap out AppImages/Binaries for Yuzu, Ryujinx, and PCSX2
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. For PCSX2, Yuzu, and Ryujinx specifically, you can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
 You do not have to match the original name to replace these files, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
 
-Watch the following GIF for a visual aid:
+Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
 ![Swapping out AppImages and Binaries](https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif)
 
