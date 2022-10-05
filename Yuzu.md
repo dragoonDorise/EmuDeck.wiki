@@ -17,7 +17,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 * Firmware: `Emulation/bios/yuzu/firmware/`
 * Keys: `Emulation/bios/yuzu/keys/`
 
-**Note:** `.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## Installing DLC and Updates
 Installing DLC and Updates are done through the Yuzu menu.
