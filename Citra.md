@@ -16,6 +16,8 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+**Note:** If the `sysdata` folder does not exist by default, create it. 
+
 
 # Hotkeys
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below  can only be used if you have the Steam Input profile active.
