@@ -36,5 +36,5 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Swap Disc               | Left Trackpad Radial Menu |
 | Full Screen             | Select + R3            |
 
-# Formats
+# File Formats
 .cue .chd .ecm .iso .m3u .mds .pbp
