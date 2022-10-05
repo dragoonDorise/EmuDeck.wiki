@@ -20,7 +20,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## DLC and Updates
-Create a folder for DLC and Updates.
+Create a folder for DLC and Updates. In the next update, this folder will be pre-created by EmuDeck: `Emulation/storage/Ryujinx`
 
 Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them.
 
@@ -38,7 +38,7 @@ Methods for launching this emulator in desktop mode:
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
 3. Launch the script from Emulation/tools/launchers, `ryujinx.sh`
-4. Launch from ~/Applications/publish/Ryujinx
+4. Launch from `~/Applications/publish/Ryujinx`
 
 # General Tips
 
