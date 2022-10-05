@@ -1,7 +1,7 @@
 # Retroarch is an open source and cross platform frontend/framework for emulators.
 # Table of Contents
 
-1. [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#retroarch)
+1. [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch)
 
      - [How to change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
 
