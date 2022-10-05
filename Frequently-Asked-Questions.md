@@ -4,7 +4,7 @@
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
-     - [Where do I put my bios files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-deck-development)
+     - [Where do I put my bios files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
 
 
 # Getting Started with EmuDeck
@@ -25,7 +25,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
 
-## Where do I put my BIOS files?
+## Where do I put BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 If you installed EmuDeck to your SD Card (any of the following paths work): 
