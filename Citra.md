@@ -1,0 +1,30 @@
+# Citra is a Nintendo 3DS Emulator.
+
+Website: https://citra-emu.org/
+
+Github: https://github.com/citra-emu/citra
+
+Compatibility List: https://citra-emu.org/game/
+
+Updating this Emulator:
+* Use `Discover` (Shopping bag icon) to update Citra
+
+# Configuration
+* Config Location: `/home/deck/.var/app/org.citra_emu.citra`
+* ROM location: `/Emulation/roms/3ds`
+* aes_keys.txt location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` (Only necessary if the 3DS rom is encrypted)
+
+# Hotkeys
+Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The below hotkeys can only be used if you have the Steam Input profile active.
+
+|  Hotkey                 | Citra          |
+|-------------------------|----------------|
+|  Full Screen Toggle     | L4    |
+|  Layout Toggle          | L5    |
+|  Swap Screens           | R4    |
+|  Quit                   | `Long Press` R5    |
+
+# Formats
+.3ds .3dsx .app .axf .cii .cxi .elf
+
+.cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
