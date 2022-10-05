@@ -39,7 +39,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
 
-## Where do I put BIOS files?
+## Where do I put my BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 If you installed EmuDeck to your SD Card (any of the following paths work): 
