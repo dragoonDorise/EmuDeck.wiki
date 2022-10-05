@@ -1,4 +1,4 @@
-### How to create an m3u file for ROMS with multiple discs
+# How to create an m3u file for ROMS with multiple discs
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
@@ -12,7 +12,7 @@ Watch the following GIF for a visual:
 
 ***
 
-### How to swap out AppImages/Binaries for Yuzu, Ryujinx, and PCSX2
+# How to swap out AppImages/Binaries for Yuzu, Ryujinx, and PCSX2
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. For PCSX2, Yuzu, and Ryujinx specifically, you can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
