@@ -123,6 +123,7 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
 
 ### Method 1: Use Secure Copy Protocol (WinSCP, Filezilla, or the terminal)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 Tutorials (Pick one)
 * Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
@@ -139,6 +140,7 @@ Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDe
 
 
 ## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 **Transferring from internal SSD to SD Card**
 
