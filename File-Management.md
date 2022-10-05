@@ -6,6 +6,8 @@ Fortunately these m3u files are easy to create. Create a text file in the folder
 
 **Note:** PCSX2 does not support m3u files. 
 
+**Important:** Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
+
 Watch the following GIF for a visual: 
 
 ![How to Create an M3U File](https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif)
