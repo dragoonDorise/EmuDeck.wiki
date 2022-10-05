@@ -53,12 +53,14 @@ If you do not see an emulator in the list above, it is likely installed as a Ret
 
 
 ## Where do I get ROMS?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 Legally, ROMS must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
 
 Read this Reddit thread for additional information: https://www.reddit.com/r/RetroArch/comments/ul15v7/where_to_get_roms_and_games_for_retroarch/
 
 ## Where do I get BIOS files?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 EmuDeck does not come with BIOS files, you must obtain these on your own. 
 
