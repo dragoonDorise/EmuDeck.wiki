@@ -6,6 +6,7 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?]((https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [How do I install Power Tools?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools)
      - [How do I install Gyro?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro)
@@ -73,6 +74,28 @@ There may be a number of reasons for this, but your first debugging tool should 
 To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
 
 **Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
+
+## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
+
+**Transferring from internal SSD to SD Card**
+
+_Note: If you haven't already, format your SD card in game mode._
+1. Switch to desktop mode.
+2. Open your home folder, right click your "Emulation" folder, click cut.
+3. Open your SD card, right click, press paste. 
+4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing.
+5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your SD card. This installer will not delete any of your files. 
+6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
+7. Your Emudeck setup will now officially be transferred over to your SD card. 
+
+**Transferring from SD Card to Internal SSD**
+1. Switch to desktop mode.
+2. Open your SD card, you should see the "Emulation" folder, right click your "Emulation" folder, click cut.
+3. Open your home folder, right click, press paste. 
+4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing.
+5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your internal SSD. This installer will not delete any of your files. 
+6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
+7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
 
 ## How do I install Power Tools?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
