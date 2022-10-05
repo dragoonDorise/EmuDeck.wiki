@@ -142,7 +142,7 @@ _Note: If you haven't already, format your SD card in game mode._
 ## How do I install Power Tools?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
+By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloader itself in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
 
 **Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
 
