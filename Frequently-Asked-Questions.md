@@ -5,6 +5,7 @@
 
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-bios-files)
+     - [How do I update Emudeck and emulators?]((https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
 
 
 # Getting Started with EmuDeck
@@ -37,3 +38,17 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
 
 **IMPORTANT:** Unless otherwise specified on the cheat sheet (linked above), do not create any additional folders in `/Emulation/bios`.
+
+## How do I update EmuDeck and emulators?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+1) EmuDeck: 
+> * Rerun the original installer, or the icon on your desktop that says EmuDeck (version) . This will update you to the latest iteration of EmuDeck, or let you customize your install.
+
+2) Emulators: 
+> * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
+> * The rest of the emulators can be updated with the EmuDeck Tool Updater icon on your desktop. You can choose what to update. Note this script is dumb, and will just pull the very latest available from the creator.
+
+3) EmulationStation-DE or Steam Rom Manager:
+
+> * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
