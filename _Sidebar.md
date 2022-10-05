@@ -9,5 +9,6 @@
 * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
 * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/Pcsx2-qt)
 * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
+* [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
 * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
