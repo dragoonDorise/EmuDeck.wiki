@@ -70,6 +70,8 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 
 By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
 
+**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
+
 **Note:** Skip step 1-3 if you have already set a sudo password. 
 1. In desktop mode, open your applications list, open "Konsole", type in "passwd", and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
@@ -79,8 +81,6 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, in expert mo
 6. Restart your Steam Deck.
 7. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
 8. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
-
-**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
 
 ## How do I install Gyro?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
