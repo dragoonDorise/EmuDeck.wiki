@@ -14,6 +14,11 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/psx`
 * BIOS location: `/Emulation/bios/psx` (Do not create any additional folders in this folder for PSX BIOS)
 
+# General Tips
+
+## Managing Multiple Discs
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to manage multiple discs for DuckStation. 
 
 # Hotkeys
 
@@ -33,6 +38,3 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 
 # Formats
 .cue .chd .ecm .iso .m3u .mds .pbp
-
-# Note
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create an M3U file to manage multiple discs for DuckStation. 
