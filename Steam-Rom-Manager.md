@@ -12,7 +12,7 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 This message is a warning to confirm that you have closed Steam. If Steam is already closed, you may proceed with generating your App List.
 
-## ROM Collections over 1,000
+## ROM Collections over 1,000 Games
 
 If you have more than 1,000 ROMS, it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
 
