@@ -39,7 +39,7 @@ If the above does not work, you can create an exception in Steam Rom Manager. On
 
 For a visual, watch the following GIF:
 
-![How to Fix a Mismatched Entry](https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif)
+![How to Fix a Mismatched Entry](https://github.com/rawdatafeel/Emudeck-GIFS/blob/f38567032581cf61034389e5cd9fe1523c5631b6/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif)
 
 ***
 
