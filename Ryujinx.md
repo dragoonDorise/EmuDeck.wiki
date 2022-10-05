@@ -52,21 +52,5 @@ Files with special characters in the name will not launch from steam, (é in Pok
 
 If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
 
-# Hotkeys
-
-Combo hotkeys have been mapped for this emulator.
-
-|  Hotkey                 | Ryujinx        |
-|-------------------------|----------------|
-| Menu                    | -              |
-| Exit                    | Select + Start |
-| Pause/Unpause Emulation | Select + A     |
-| Fast Forward            | Select + R2    |
-| Load State              | -              |
-| Save State              | -              |
-| Full Screen             | -              |
-| Swap Screens            | -              |
-| Toggle Layout           | -              |
-
 # Formats:
 .kp .nca .nro .nso .nsp .xci
