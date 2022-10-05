@@ -14,7 +14,7 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/3ds`
 * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` (Only necessary if the 3DS ROM is encrypted)
 
-**Note:** `.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 
 # Hotkeys
