@@ -7,7 +7,7 @@ Github: https://github.com/mamedev/mame
 Arcade Database: http://adb.arcadeitalia.net/default.php
 
 Updating this Emulator:
-* Use `Discover` (Shopping bag icon) to update MAME
+* Use `Discover` (Shopping Bag icon) to update MAME
 
 # Configuration
 * Config Location: `/home/deck/.var/app/org.mamedev.MAME`
