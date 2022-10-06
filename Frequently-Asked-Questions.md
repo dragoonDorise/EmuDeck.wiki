@@ -185,6 +185,16 @@ _Note: If you haven't already, format your SD card in game mode._
 ## How do I install Power Tools?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### Preface
+
+Deckyloader is a plugin manager, used in `Game Mode`. `Power Tools` is a plugin for Deckyloader that allows you to use additional power settings in the QAM (`...` button).
+
+Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
+
+Powertools Website: https://github.com/NGnius/PowerTools
+
+### Installing Deckyloader and Power Tools
+
 By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloader itself in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
 
 **Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4.
@@ -202,11 +212,16 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloa
 ## How do I install SteamDeckGyroDSU?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### Preface
 SteamDeckGyroDSU is a tool that allows some emulators to use Steam Deck's motion control/gyro. 
+
+SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 
 **Which emulators can use SteamDeckGyroDSU?** 
 
 [Cemu](https://cemu.info/), [Citra](https://citra-emu.org/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
+
+### Installing SteamDeckGyroDSU
 
 By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
 
