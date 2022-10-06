@@ -19,9 +19,15 @@ Updating this Emulator:
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
 ## File Formats
-.3ds .3dsx .app .axf .cii .cxi .elf
+* .3ds 
+* .3dsx 
+* .app 
+* .axf 
+* .cii 
+* .cxi 
+* .elf
 
-.cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
+**IMPORTANT:** .cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
 
 # General Tips
 
