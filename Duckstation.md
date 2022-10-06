@@ -26,6 +26,8 @@ Updating this Emulator:
 * As long as you name your BIOS files in this format: `scph####.bin`(####'s are a placeholder), Retroarch's Beetle HW PSX core will work alongside Duckstation. 
 * Be sure to rename your BIOS files and note the lowercase `scph`, lowercase `bin` in the example above.
 
+**Note:** By default, EmulationStation-DE uses Retroarch's Beetle HW PSX core. Both Retroarch's Beetle HW PSX core and Duckstation should work if you have set everything up properly. To switch between the two in EmulationStation-DE, you can use the `alternative emulators` feature in the `start menu`.
+
 ## File Formats
 * .cue 
 * .chd 
