@@ -47,3 +47,12 @@ To understand how MAME works, look up the difference between merged and split RO
 
 **Note:** Use the Bezel Project to locate bezels for your MAME ROMS: https://github.com/thebezelproject/BezelProject-Windows
 
+
+# Hotkeys
+
+Combo hotkeys have been mapped for this emulator.
+
+|  Hotkey                 | MAME           |
+|-------------------------|----------------|
+| Fast Forward            | Select + R2    |
+
