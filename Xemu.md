@@ -31,8 +31,8 @@ Updating this Emulator:
  
 ### Method 2: Konsole (Steam Deck)
 
-1. In your Xbox roms folder, right click, open Terminal here.
-2. Use this command convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`
+1. In your Xbox roms folder (`Emulation/roms/xbox`), right click, select `Open Terminal`.
+2. Enter this command to convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`, press `Enter`
 
 # File Formats
 .iso (xiso formatted)
