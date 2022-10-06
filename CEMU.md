@@ -32,15 +32,7 @@ We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) f
 
 There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
-## Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
-We have implemented this by making a custom script to launch via Valve's Proton.
-
-Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
-
-# Formats:
+## File Formats
 * Loadline (rpx)
     *three folders (code, content, meta). folders should be inside a folder with the name of the game, which is inside the roms directory.
 * WUA (requires Cemu 1.27 or higher)
@@ -48,6 +40,14 @@ Once you put roms in place, you must refresh the list of games by right clicking
 * WUD
 
 \* Some of these formats may require keys. We cannot help you get these. You would put your keys in keys in `Emulation/roms/wiiu/keys.txt`
+
+## Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+We have implemented this by making a custom script to launch via Valve's Proton.
+
+Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
 # Installing DLC and Updates
 
