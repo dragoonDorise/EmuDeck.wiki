@@ -43,7 +43,7 @@ For a visual, watch the following GIF:
 
 
 # Hotkeys
-Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below  can only be used if you have the Steam Input profile active.
+Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 |  Hotkey                 | Citra          |
 |-------------------------|----------------|
