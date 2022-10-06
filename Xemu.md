@@ -49,8 +49,7 @@ Link: https://github.com/XboxDev/extract-xiso
 7. Navigate to the directory containing the .EXE and your .ISO
 8. Run `extract-xiso -r game-redump.iso` 
 
-
-Additional Instructions: https://xemu.app/docs/disc-images/
+Xemu's Tutorial: https://xemu.app/docs/disc-images/
 
 ### Method 3: Konsole (Steam Deck)
 
