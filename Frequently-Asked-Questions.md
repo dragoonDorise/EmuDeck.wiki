@@ -12,7 +12,7 @@
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [How do I install Power Tools?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools)
-     - [How do I install Gyro?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro)
+     - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
 
 
 # Getting Started with EmuDeck
@@ -199,14 +199,16 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloa
 7. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
 8. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
 
-## How do I install Gyro?
+## How do I install SteamDeckGyroDSU?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
+SteamDeckGyroDSU is a tool that allows some emulators to use Steam Deck's motion control/gyro. 
 
-**Which emulators can use Gyro?** 
+**Which emulators can use SteamDeckGyroDSU?** 
 
 [Cemu](https://cemu.info/), [Citra](https://citra-emu.org/), [Dolphin](https://dolphin-emu.org/), [Ryujinx](https://ryujinx.org/), [Yuzu](https://yuzu-emu.org/) 
+
+By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
 
 **Note:** Skip step 1-3 if you have already set a sudo password. 
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
@@ -215,4 +217,4 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
 5. Choose expert mode, and install gyro.
 6. Restart your Steam Deck.
-7. Gyro is now installed.
+7. SteamDeckGyroDSU is now installed.
