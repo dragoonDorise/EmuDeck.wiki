@@ -38,7 +38,7 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 
 ## Steam Deck Controls
 
-When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to "lizard mode". You can use `L2` to right click, `R2` to left click, and the right trackpad to move the mouse.
+When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to "lizard mode". You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
 
 Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C Hub) or remote into your Steam Deck.
 
