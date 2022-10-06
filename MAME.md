@@ -19,6 +19,8 @@ Updating this Emulator:
 
 **Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+## BIOS files
+
 BIOS will be searched through 3 folders
 * Emulation/roms/arcade/ folder
 * Emulation/bios/mame/* 
