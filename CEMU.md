@@ -32,15 +32,13 @@ We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) f
 
 There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
-# Works with:
+## Works with:
 * Steam Rom Manager
 * EmulationStation-DE
 
 We have implemented this by making a custom script to launch via Valve's Proton.
 
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
-
-
 
 # Formats:
 * Loadline (rpx)
@@ -52,21 +50,30 @@ Once you put roms in place, you must refresh the list of games by right clicking
 \* Some of these formats may require keys. We cannot help you get these. You would put your keys in keys in `Emulation/roms/wiiu/keys.txt`
 
 # Installing DLC and Updates
+
+## Preface
+
+DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
+
+Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
+
+This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
+
+You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
+
+## Installing DLC/Updates Through Cemu
+
 ![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
 
-Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for DLC and Updates. Do not use this for actual games, as then the game will be copied to your MLC01 folder, taking up space which is already in use in your roms folder.
+Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for DLC and Updates. **Note:** Do not use this for actual games. Installing the game will copy it to your MLC01 folder, taking up space which is already in use in your roms folder.
 
 <img src="https://user-images.githubusercontent.com/1683513/169674336-a72c5f87-e761-4ff3-9823-ad70d9678bac.png" width="200" height="100">
 
-You may encounter difficulty if the files you wish to install aren't in the same path as cemu is. Please make sure to copy the update / dlc folders to the wiiu folder if you get an error like the one above.
-
+You may encounter difficulty if the files you wish to install aren't in the same path as Cemu is. Please make sure to temporarily copy the update / DLC folders to the wiiu folder if you get an error like the one above.
 
 <img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
 
-DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder. Because of the way proton launches this, cemu may claim you are out of space, even though you have plenty. This is an issue with Cemu 1.26 ( the stable build of Cemu which is installed by default). You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
-
-
-# Manual DLC / Update Install Method:
+## Manual DLC / Update Install Method
 
 You can manually position the update and DLC files in the correct spot without using the Title Manager in Cemu.
 
@@ -87,7 +94,7 @@ US Breath of the wild for example:
 * DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
 
 
-# General Tips:
+# General Tips
 
 ## Gyro
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
@@ -100,7 +107,7 @@ A second controller profile is setup for use with gyro, should you want it.
 
 Some games require use of the gamepad.
 
-![gamepad](https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png)
+<img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
 
 # Known Issues:
 Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
