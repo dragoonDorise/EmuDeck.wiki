@@ -19,6 +19,9 @@ Updating this Emulator:
 
 **Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
 
+## File Formats
+.cue .chd .ecm .iso .m3u .mds .pbp
+
 # General Tips
 
 ## Managing Multiple Discs
@@ -41,5 +44,3 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Swap Disc               | Left Trackpad Radial Menu |
 | Full Screen             | Select + R3            |
 
-# File Formats
-.cue .chd .ecm .iso .m3u .mds .pbp
