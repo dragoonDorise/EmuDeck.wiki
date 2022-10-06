@@ -141,13 +141,14 @@ When you run EmuDeck in expert mode, it asks if you would like to install Deckyl
 
 To create a sudo password, follow these steps:
 
+1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
+3. Exit out of Konsole. 
+
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools for more information on Deckyloader and PowerTools.
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for more information on SteamDeckGyroDSU. 
 
-1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
-3. Exit out of Konsole. 
 
 ## Why are my emulators stuttering? How do I improve emulator performance?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
