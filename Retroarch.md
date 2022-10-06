@@ -24,34 +24,34 @@ Config Location:
 # List of Retroarch Cores Used by EmuDeck
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-| Console/System            | Retroarch Core                       |
-|---------------------------|--------------------------------------|
-| Atari 2600                | Retroarch Stella core                |
-| Atari Lynx                | Retroarch Stella core                |
-| Final Burn Neo            | Retroarch Fbn core                   |
-| Mame 2003 Plus            | Retroarch Mame 2003 Plus core        |
-| Mame 2010                 | Retroarch Mame 2010 core             |
-| mame-current              | Retroarch Mame Current core          |
-| Neo Geo Pocket & Color    | Retroarch Beetle NeoPop              |
-| Nintendo 64               | Retroarch Mupen64plus-Next           |
-| Nintendo DS               | Retroarch melonDS core               |
-| Nintendo GameBoy          | Retroarch Gambatte core              |
-| Nintendo GameBoy Advance  | Retroarch mGBA core                  |
-| Nintendo GameBoy Color    | Retroarch Gambatte core              |
-| Nintendo NES              | Retroarch Nestopia core              |
-| Sega 32X                  | Retroarch PicoDrive core             |
-| Sega CD                   | Retroarch Genesis Plus GX core       |
-| Sega Dreamcast            | Retroarch FlyCast Core               |
-| Sega Game Gear            | Retroarch Genesis Plus GX core       |
-| Sega Genesis / Mega Drive | Retroarch Genesis Plus GX core       |
-| Sega Genesis Widescreen   | Retroarch Genesis Plus GX Wide core  |
-| Sega Master System        | Retroarch Genesis Plus GX core       |
-| Sega Saturn               | Retroarch Yabause core               |
-| Sony Playstation          | Retroarch Beetle HW                  |
-| Sony Playstation Portable | Retroarch PPSSPP core                |
-| Super Nintendo            | Retroarch Snes9x Current core        |
-| Super Nintendo Widescreen | Retroarch bsnes hd beta Current core |
-| Wonderswan & Color        | Retroarch Beetle Cygne core          |
+| Console/System            | Folder Name  | Retroarch Core                       | Libretro Page                                                                                | BIOS Files                                                                                                         |
+|---------------------------|--------------|--------------------------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Atari 2600                | atari2600    | Retroarch Stella core                | https://docs.libretro.com/library/stella/                                                    |                                                                                                                    |
+| Atari Lynx                | lynx         | Retroarch Stella core                | https://docs.libretro.com/library/handy/                                                     |                                                                                                                    |
+| Final Burn Neo            | fbneo        | Retroarch Fbn core                   | https://docs.libretro.com/library/fbneo/                                                     | BIOS will be searched through 3 folders: 1) folder of the current romset 2) Emulation/bios/fbneo 3) Emulation/bios |
+| Mame 2003 Plus            | mame2003     | Retroarch Mame 2003 Plus core        | https://docs.libretro.com/library/mame2003_plus/                                             |                                                                                                                    |
+| Mame 2010                 | mame2010     | Retroarch Mame 2010 core             | https://docs.libretro.com/library/mame_2010/                                                 |                                                                                                                    |
+| mame-current              | mame         | Retroarch Mame Current core          | https://docs.libretro.com/development/cores/core-specific/mame/                              |                                                                                                                    |
+| Neo Geo Pocket & Color    | ngp          | Retroarch Beetle NeoPop              | https://docs.libretro.com/library/beetle_neopop/                                             |                                                                                                                    |
+| Nintendo 64               | n64          | Retroarch Mupen64plus-Next           | https://docs.libretro.com/library/mupen64plus/                                               |                                                                                                                    |
+| Nintendo DS               | nds          | Retroarch melonDS core               | https://docs.libretro.com/library/melonds/                                                   | bios7.bin, bios9.bin, firmware.bin                                                                                 |
+| Nintendo GameBoy          | gb           | Retroarch Gambatte core              | https://docs.libretro.com/library/gambatte/                                                  |                                                                                                                    |
+| Nintendo GameBoy Advance  | gba          | Retroarch mGBA core                  | https://docs.libretro.com/library/mgba/                                                      |                                                                                                                    |
+| Nintendo GameBoy Color    | gbc          | Retroarch Gambatte core              | https://docs.libretro.com/library/gambatte/                                                  |                                                                                                                    |
+| Nintendo NES              | nes          | Retroarch Nestopia core              | https://docs.libretro.com/library/mesen/                                                     |                                                                                                                    |
+| Sega 32X                  | sega32x      | Retroarch PicoDrive core             | https://docs.libretro.com/library/picodrive/                                                 |                                                                                                                    |
+| Sega CD                   | segacd       | Retroarch Genesis Plus GX core       | https://docs.libretro.com/library/genesis_plus_gx/                                           | bios_CD_E.bin, bios_CD_U.bin, bios_CD_J.bin                                                                        |
+| Sega Dreamcast            | dreamcast    | Retroarch FlyCast Core               | https://docs.libretro.com/library/flycast/                                                   | dc/dc_boot.bin (requires subfolder called dc)                                                                      |
+| Sega Game Gear            | gamegear     | Retroarch Genesis Plus GX core       | https://docs.libretro.com/library/genesis_plus_gx/                                           |                                                                                                                    |
+| Sega Genesis / Mega Drive | genesis      | Retroarch Genesis Plus GX core       | https://docs.libretro.com/library/genesis_plus_gx/                                           |                                                                                                                    |
+| Sega Genesis Widescreen   | genesiswide  | Retroarch Genesis Plus GX Wide core  | https://www.libretro.com/index.php/genesis-plus-gx-wide-now-available-for-libretroretroarch/ |                                                                                                                    |
+| Sega Master System        | mastersystem | Retroarch Genesis Plus GX core       | https://docs.libretro.com/library/emux_sms/#sega-master-system-mark-iii                      |                                                                                                                    |
+| Sega Saturn               | saturn       | Retroarch Yabause core               | https://docs.libretro.com/library/beetle_saturn/                                             | sega_101.bin, mpr-17933.bin                                                                                        |
+| Sony Playstation          | psx          | Retroarch Beetle HW                  | https://docs.libretro.com/library/beetle_psx/                                                | example set: scph5500.bin, scph5501.bin, scph5502.bin                                                              |
+| Sony Playstation Portable | psp          | PPSSPP Standalone                    | https://docs.libretro.com/library/ppsspp/                                                    | The retroarch core requires ppsspp.zip in the bios folder. You can obtain it from within RetroArch's downloader.   |
+| Super Nintendo            | snes         | Retroarch Snes9x Current core        | https://docs.libretro.com/library/snes9x//                                                   |                                                                                                                    |
+| Super Nintendo Widescreen | sneshd       | Retroarch bsnes hd beta Current core | https://github.com/DerKoun/bsnes-hd                                                          |                                                                                                                    |
+| Wonderswan & Color        | wonderswan   | Retroarch Beetle Cygne core          | https://docs.libretro.com/library/beetle_cygne/                                              |                                                                                                                    |
 
 # How to Change Shaders in Retroarch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
