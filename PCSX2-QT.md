@@ -42,8 +42,6 @@ Combo hotkeys have been mapped for this emulator.
 | Load State              | Select + L1    |
 | Save State              | Select + R1    |
 | Full Screen             | Select + R3    |
-| Swap Screens            | -              |
-| Toggle Layout           | -              |
 
 # File Formats
 .iso .bin .chd
