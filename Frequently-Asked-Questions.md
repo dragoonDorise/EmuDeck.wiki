@@ -83,6 +83,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/roms`
 
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
+**Note:** Your SD Card may be named: `mmcblk0p1`
 
 ### Internal SSD
 
@@ -97,6 +98,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 1. `/run/media/SDCARDNAME/Emulation/bios` 
 2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
 
+**Note:** Your SD Card may be named: `mmcblk0p1`
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
 ### Internal SSD
