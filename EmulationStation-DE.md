@@ -8,7 +8,7 @@ EmulationStation-DE's Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/
 
 EmulationStation-DE's FAQ: https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md
 
-EmulationStation-DE currently scrapes from https://thegamesdb.net/ and https://www.screenscraper.fr/
+EmulationStation-DE currently scrapes art from https://thegamesdb.net/ and https://www.screenscraper.fr/
 
 Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn more about Steam Rom Manager and how it can be used in tandem with EmulationStation-DE!
 
