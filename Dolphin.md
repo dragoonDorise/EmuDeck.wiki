@@ -52,7 +52,6 @@ For a visual, watch the following GIF:
 | Fast Forward            | Select + R2    |
 | Load State              | Select + L1    |
 | Save State              | Select + R1    |
-| Full Screen             | Select + R3    |
 
 # File Formats
 
