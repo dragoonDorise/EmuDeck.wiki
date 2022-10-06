@@ -19,17 +19,17 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 **Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-## Installing DLC and Updates
-Installing DLC and Updates are done through the Yuzu menu.
-
-Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
-
 ## File Formats
 
 .kp .nca .nro .nso .nsp .xci
 
 \* Some of these formats may require title keys. We cannot help you get these.
 
+
+## Installing DLC and Updates
+Installing DLC and Updates are done through the Yuzu menu.
+
+Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
 
 ## Works with:
 * Steam Rom Manager
