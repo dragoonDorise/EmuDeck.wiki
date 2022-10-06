@@ -1,12 +1,44 @@
 # Steam Rom Manager is a tool to add ROMS as Non-Steam Game Shortcuts. 
 
-EmuDeck installs Steam Rom Manager (https://github.com/SteamGridDB/steam-rom-manager), which allows you to add your ROMS directly to your library.  It can either be used as an alternative or in tandem with EmulationStation-DE (a frontend application to manage your ROMS.).
+EmuDeck installs Steam Rom Manager https://github.com/SteamGridDB/steam-rom-manager, which allows you to add your ROMS directly to your library.  It can either be used as an alternative or in tandem with EmulationStation-DE (a frontend application to manage your ROMS.).
+
+Steam Rom Manager's Website: https://github.com/SteamGridDB/steam-rom-manager
 
 Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
+## Configuration
+
+Updating EmulationStation-DE:
+* Run the `Emudeck Tools Updater` on your desktop.
+
+Config Location:
+* `/home/deck/.config/steam-rom-manager`
+
+Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+
+# Table of Contents
+
+1. [Getting started with Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
+      - [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
+
+2. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
+      - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
+      - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
+      - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
 
 ***
 
-# General Tips
+# Getting started with Steam Rom Manager
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+# Precautions
+
+## Steam Deck Controls
+
+When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to "lizard mode". You can use `L2 `to right click, `R2 `to left click, and the right trackpad to move the mouse.
+
+Alternatively, you can either use a bluetooth mouse/keyboard or remote into your Steam Deck.
+
+Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
 
 ## "Please shutdown Steam if it is running"
 
@@ -16,7 +48,11 @@ This message is a warning to confirm that you have closed Steam. If Steam is alr
 
 If you have more than 1,000 ROMS, it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
 
+# Steam Rom Manager Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
 # How to Generate and Save an App List
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 Generating and saving an App List is how you add your ROMS to your Steam library. 
 
@@ -27,11 +63,12 @@ Generating and saving an App List is how you add your ROMS to your Steam library
 
 For a visual, watch the following GIF:
 
-![How to Generate and Save an App List](https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif" width="600" height="400">
 
 ***
 
 # How to Fix a Mismatched Entry
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM name matches the SteamGridDB entry as closely as possible. 
 
@@ -49,11 +86,13 @@ If the above does not work, you can create an exception in Steam Rom Manager. On
 
 For a visual, watch the following GIF:
 
-![How to Fix a Mismatched Entry](https://github.com/rawdatafeel/Emudeck-GIFS/blob/f38567032581cf61034389e5cd9fe1523c5631b6/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/f38567032581cf61034389e5cd9fe1523c5631b6/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif" width="600" height="400">
+
 
 ***
 
-# How to hide an entry in Steam Rom Manager
+# How to Hide an Entry in Steam Rom Manager
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 If you have multiple discs for a game and you are using M3U files (refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create one), you may want to hide the discs in Steam Rom Manager. 
 
@@ -72,7 +111,7 @@ To do so, you can create an exception in Steam Rom Manager to hide each disc. On
 
 For a visual, watch the following GIF:
 
-![How to hide an entry in Steam Rom Manager](https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif" width="600" height="400">
 
 
 ***
