@@ -2,7 +2,7 @@
 
 Website: https://rpcs3.net/
 
-Quickstart Guide: https://rpcs3.net/quickstart
+Quickstart Guide: https://github.com/RPCS3/rpcs3
 
 Github: https://github.com/RPCS3/rpcs3
 
@@ -14,7 +14,7 @@ Updating this Emulator:
 # Configuration
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
 * ROM location: `/Emulation/roms/ps3`
-* Firmware: Install the firmware following the Quickstart Guide above
+* Firmware: Install the firmware following the [Quickstart Guide](https://github.com/RPCS3/rpcs3)
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
