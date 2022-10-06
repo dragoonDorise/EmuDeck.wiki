@@ -17,6 +17,10 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+## File Formats
+
+.ciso .dol .elf .gcm .gcz .iso .nkit .iso .rvz .wad .wia .wbfs
+
 # General Tips
 
 ## Power Tools
@@ -39,7 +43,7 @@ To locate your game's `gameid`, open the Dolphin emulator, right click the game 
 
 For a visual, watch the following GIF:
 
-![How to Install Custom Textures for Dolphin](https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" width="600" height="400">
 
 # Hotkeys
 
@@ -53,6 +57,3 @@ For a visual, watch the following GIF:
 | Load State              | Select + L1    |
 | Save State              | Select + R1    |
 
-# File Formats
-
-.ciso .dol .elf .gcm .gcz .iso .nkit .iso .rvz .wad .wia .wbfs
