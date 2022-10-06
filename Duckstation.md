@@ -19,7 +19,7 @@ Updating this Emulator:
 
 **Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
 
-## Configuring Duckstation files to work with Retroarch's Beetle HW PSX core
+## Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core
 
 * ROM files for Retroarch's Beetle HW PSX core are shared with Duckstation in `/Emulation/roms/psx`. 
 * BIOS files Retroarch's Beetle HW PSX core are shared with Duckstation in `/Emulation/bios` (no subfolders).
