@@ -19,6 +19,9 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+## File Formats
+* .iso (xiso formatted) 
+
 # General Tips
 
 ## Formatting ROMS in xiso format
@@ -34,5 +37,3 @@ Updating this Emulator:
 1. In your Xbox roms folder (`Emulation/roms/xbox`), right click, select `Open Terminal`.
 2. Enter this command to convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`, press `Enter`.
 
-# File Formats
-.iso (xiso formatted)
