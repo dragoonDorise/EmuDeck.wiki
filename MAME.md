@@ -13,11 +13,11 @@ Updating this Emulator:
 * Config Location: `/home/deck/.mame`
 * ROM location: `/Emulation/roms/arcade`
 
+**Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
 ## File Formats
 * .zip 
 * .chd
-
-**Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## BIOS files
 
