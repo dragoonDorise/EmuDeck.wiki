@@ -8,11 +8,12 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
-     - [How do I install Power Tools?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools)
+     - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-decky-loader)
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
 
 
@@ -134,6 +135,20 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 
 > * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
 
+## Expert Mode is asking for a password, what does that mean?
+
+When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, PowerTools and SteamDeckGyroDSU. To install these tools, oyu need a sudo password.
+
+To create a sudo password, follow these steps:
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools for more information on Deckyloader and PowerTools.
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for more information on SteamDeckGyroDSU. 
+
+1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
+3. Exit out of Konsole. 
+
 ## Why are my emulators stuttering? How do I improve emulator performance?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
@@ -213,7 +228,7 @@ _Note: If you haven't already, format your SD card in game mode._
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games. The EmuDeck installer is designed to be re-run.
 7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
 
-## How do I install Power Tools?
+## How do I install Power Tools and Deckyloader?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ### Preface
