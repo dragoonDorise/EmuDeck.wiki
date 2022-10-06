@@ -18,6 +18,11 @@ Updating this Emulator:
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
+## File Formats
+.3ds .3dsx .app .axf .cii .cxi .elf
+
+.cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
+
 # General Tips
 
 ## Installing Custom Textures
@@ -28,7 +33,7 @@ To locate your game's titleid, use the last column on this link: https://3ds.jdb
 
 For a visual, watch the following GIF:
 
-![How to Install Custom Textures for Citra](https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif" width="600" height="400">
 
 
 # Hotkeys
@@ -40,8 +45,3 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 |  Layout Toggle          | L5    |
 |  Swap Screens           | R4    |
 |  Quit                   | `Long Press` R5    |
-
-# File Formats
-.3ds .3dsx .app .axf .cii .cxi .elf
-
-.cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
