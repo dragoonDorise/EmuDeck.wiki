@@ -2,7 +2,7 @@
 
 EmuDeck installs EmulationStation-DE, which allows you to manage your ROMS through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMS as game shortcuts to your Steam Library).
 
-Website: https://es-de.org/
+EmulationStation-DE's Website: https://es-de.org/
 
 EmulationStation-DE's Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 
