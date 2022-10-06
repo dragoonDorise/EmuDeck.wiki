@@ -8,6 +8,8 @@ EmulationStation-DE's Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/
 
 EmulationStation-DE's FAQ: https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md
 
+Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn more about Steam Rom Manager and how it can be used in tandem with EmulationStation-DE!
+
 ## Configuration
 
 Updating EmulationStation-DE:
