@@ -55,7 +55,7 @@ Watch the following GIF for a visual:
 
 ## Quick-jumping through menus
 
-* If you use the shoulder and trigger buttons, you can quick-jump through all menus. 
+* If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus. 
 
 # How to pick a different emulator on a per-game basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
