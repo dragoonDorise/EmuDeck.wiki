@@ -18,6 +18,18 @@ Updating this Emulator:
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
+# General Tips
+
+## Installing Custom Textures
+
+To install custom textures for Citra, place texture files directly in `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures/[titleid]`.
+
+To locate your game's titleid, use the last column on this link: https://3ds.jdbye.com/?details=USA&split=0&display=0
+
+For a visual, watch the following GIF:
+
+https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif
+
 
 # Hotkeys
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below  can only be used if you have the Steam Input profile active.
