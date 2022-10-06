@@ -1,8 +1,22 @@
 # EmulationStation-DE is a frontend application to manage all of your ROMS. 
 
-EmuDeck installs EmulationStation-DE (https://es-de.org/), which allows you to manage your ROMS through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMS as game shortcuts to your Steam Library).
+EmuDeck installs EmulationStation-DE, which allows you to manage your ROMS through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMS as game shortcuts to your Steam Library).
 
-EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md. 
+Website: https://es-de.org/
+
+EmulationStation-DE's Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
+
+EmulationStation-DE's FAQ: https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md
+
+## Configuration
+
+Updating EmulationStation-DE:
+* Run the `Emudeck Tools Updater` on your desktop.
+
+Config Location:
+* `/home/deck/.emulationstation`
+
+Note: `~/.emulationstaton` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 # Table of Contents
 
