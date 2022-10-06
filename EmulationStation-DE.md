@@ -4,19 +4,47 @@ EmuDeck installs EmulationStation-DE (https://es-de.org/), which allows you to m
 
 EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md. 
 
+# Table of Contents
+
+1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
+      - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
+
+2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
+      - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
+      - [How to pick a different emulator on a per-game basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
+      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
+
 
 ***
+
+# Getting started with EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+
 # How to add EmulationStation-DE to your Steam Library
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. 
 
 Watch the following GIF for a visual: 
 
-![Adding EmulationStation-DE to Steam](https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif" width="600" height="400">
 
 
 ***
+
+# EmulationStation-DE Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+# Tips for Navigating EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+## Quick-jumping through menus
+
+* If you use the shoulder and trigger buttons, you can quick-jump through all menus. 
+
 # How to pick a different emulator on a per-game basis
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
 
@@ -26,9 +54,10 @@ On a game in a console list, press the `select ` button, scroll down and select 
 
 Watch the following GIF for a visual:
 
-![Alternative Emulators in ES-DE](https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif)
+<img src="https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif" width="600" height="400">
 
 # How to Manage Multiple Discs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 ## Method 1: Create an m3u file and hide each of the disc entries in EmulationStation-DE
 
