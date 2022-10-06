@@ -55,14 +55,6 @@ Once you put roms in place, you must refresh the list of games by right clicking
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
 
-## "Not Enough Space"
-
-Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
-
-This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
-
-You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
-
 ## Installing DLC/Updates Through Cemu
 
 ![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
@@ -94,6 +86,14 @@ US Breath of the wild for example:
 * Update: `mlc01/usr/title/0005000e/101c9400/` {code, content, meta } go here
 
 * DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
+
+## "Not Enough Space"
+
+Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
+
+This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
+
+You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
 
 # General Tips
