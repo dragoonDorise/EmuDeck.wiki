@@ -13,6 +13,10 @@ Updating this Emulator:
 * Config Location: `/home/deck/.mame`
 * ROM location: `/Emulation/roms/arcade`
 
+## File Formats
+* .zip 
+* .chd
+
 **Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 BIOS will be searched through 3 folders
@@ -22,5 +26,3 @@ BIOS will be searched through 3 folders
 
 **Note:** EmulationStation-DE will ONLY work with the BIOS in the arcade folder.
 
-# File Formats
-.zip .chd
