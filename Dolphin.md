@@ -18,8 +18,18 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## File Formats
-
-.ciso .dol .elf .gcm .gcz .iso .nkit .iso .rvz .wad .wia .wbfs
+* .ciso 
+* .dol 
+* .elf 
+* .gcm 
+* .gcz 
+* .iso 
+* .nkit 
+* .iso 
+* .rvz 
+* .wad 
+* .wia 
+* .wbfs
 
 # General Tips
 
