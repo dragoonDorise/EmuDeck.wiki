@@ -128,6 +128,16 @@ Some games require use of the gamepad.
 15. Your game should now be running at a stable 40 FPS (with temporary occasional hiccups in new areas while it compiles shaders)
 
 
+# Hotkeys
+Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+|  Hotkey                 | CEMU           |
+|-------------------------|----------------|
+|  Toggle Screens         | R4    |
+|  Swap Screens           | R5    |
+|  Exit                   | Select + Start |
+
+
 # Known Issues:
 Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
 Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
