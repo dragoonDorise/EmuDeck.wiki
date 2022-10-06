@@ -6,7 +6,7 @@ Steam Rom Manager's Website: https://github.com/SteamGridDB/steam-rom-manager
 
 Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
-Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn more about EmulationStation-DE and how it can be in tandem with Steam Rom Manager! 
+Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn more about EmulationStation-DE and how it can be used in tandem with Steam Rom Manager! 
 
 ## Configuration
 
