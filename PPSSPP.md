@@ -16,5 +16,5 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-# File Formats
+## File Formats
 .elf .cso .iso .pbp .prx
