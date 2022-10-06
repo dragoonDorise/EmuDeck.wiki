@@ -20,7 +20,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 1. [Getting started with Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
       - [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
 
-2. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#emulationstation-de-tips-and-tricks)
+2. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
