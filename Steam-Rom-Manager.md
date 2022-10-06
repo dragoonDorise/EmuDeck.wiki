@@ -5,6 +5,9 @@ EmuDeck installs Steam Rom Manager https://github.com/SteamGridDB/steam-rom-mana
 Steam Rom Manager's Website: https://github.com/SteamGridDB/steam-rom-manager
 
 Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
+
+Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn more about EmulationStation-DE! 
+
 ## Configuration
 
 Updating EmulationStation-DE:
