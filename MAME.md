@@ -50,8 +50,6 @@ To understand how MAME works, look up the difference between merged and split RO
 
 # Hotkeys
 
-Combo hotkeys have been mapped for this emulator.
-
 |  Hotkey                 | MAME           |
 |-------------------------|----------------|
 | Fast Forward            | Select + R2    |
