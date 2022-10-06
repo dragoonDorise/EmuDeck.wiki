@@ -189,7 +189,9 @@ _Note: If you haven't already, format your SD card in game mode._
 
 Deckyloader is a plugin manager, used in `Game Mode`. `Power Tools` is a plugin for Deckyloader that allows you to use additional power settings in the QAM (`...` button).
 
-**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4. Power Tools can help improve many emulator's performance. 
+**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT, and set the thread count to 4. 
+
+In addition to Dolphin (Gamecube and Wii), Power Tools can help improve many emulator's performance.
 
 Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
 
