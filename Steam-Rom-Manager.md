@@ -50,7 +50,7 @@ This message is a warning to confirm that you have closed Steam. If Steam is alr
 
 ## Large ROM Collections 
 
-If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind that using all parsers will mean that every ROM will show up in your Steam library) , it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
+If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind that using all parsers will mean that every ROM will show up in your Steam library), it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
 
 # Steam Rom Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
