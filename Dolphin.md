@@ -35,7 +35,7 @@ To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, us
 
 To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
 
-To locate your game's titleid, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string. Create a new folder with this string in the above file path. 
+To locate your game's `gameid`, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string to the right of `Game ID`. Create a new folder with this string in the above file path. 
 
 For a visual, watch the following GIF:
 
