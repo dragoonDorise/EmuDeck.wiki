@@ -31,6 +31,16 @@ Step by Step Instructions on how to Install Power Tools: https://github.com/drag
 
 To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
 
+## Installing Custom Textures
+
+To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
+
+To locate your game's titleid, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string. Create a new folder with this string in the above file path. 
+
+For a visual, watch the following GIF:
+
+![How to Install Custom Textures for Dolphin](https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif)
+
 # Hotkeys
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
