@@ -162,6 +162,14 @@ Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDe
 ## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### Preface
+
+When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMS, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD. 
+
+However, you may decide to buy an SD Card and want to move that install location from your internal SSD to your SD card. Or you may want to move all of your files back to the internal SSD. 
+
+Here's how:
+
 **Transferring from internal SSD to SD Card**
 
 _Note: If you haven't already, format your SD card in game mode._
