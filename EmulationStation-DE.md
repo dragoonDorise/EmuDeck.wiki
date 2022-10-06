@@ -25,7 +25,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
       - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#tips-for-navigating-emulationstation-de)
-      - [How to pick a different emulator on a per-game basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
+      - [How to Pick a Different Emulator on a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
 
 
@@ -53,11 +53,11 @@ Watch the following GIF for a visual:
 # Tips for Navigating EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-## Quick-jumping through menus
+## Quick-Jumping Through Menus
 
 * If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus. 
 
-# How to pick a different emulator on a per-game basis
+# How to Pick a Different Emulator on a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
