@@ -208,9 +208,9 @@ _Note: If you haven't already, format your SD card in game mode._
 1. Switch to desktop mode.
 2. Open your SD card, you should see the "Emulation" folder, right click your "Emulation" folder, click cut.
 3. Open your home folder, right click, press paste. 
-4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing. The EmuDeck installer is designed to be re-run.
+4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing. 
 5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your internal SSD. This installer will not delete any of your files. 
-6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
+6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games. The EmuDeck installer is designed to be re-run.
 7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
 
 ## How do I install Power Tools?
