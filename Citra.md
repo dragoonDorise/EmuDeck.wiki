@@ -28,7 +28,7 @@ To locate your game's titleid, use the last column on this link: https://3ds.jdb
 
 For a visual, watch the following GIF:
 
-https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif
+![How to Install Custom Textures for Citra](https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif)
 
 
 # Hotkeys
