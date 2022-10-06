@@ -8,6 +8,7 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [How do I remotely control my Steam Deck?]((https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
@@ -135,6 +136,22 @@ There may be a number of reasons for this, but your first debugging tool should 
 To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
 
 **Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
+
+## How do I remotely control my Steam Deck?
+
+### Method 1: Anydesk 
+
+In desktop mode, click the start menu, open Discover (an included flatpak store), and install Anydesk. On your other device, install Anydesk: https://anydesk.com/en. 
+
+### Method 2: Steam Link
+
+On your other device, install Steam Link: https://store.steampowered.com/remoteplay#anywhere. You do not need to install any additional software on your Steam Deck. You should be able to connect as long as Steam is open on the Steam Deck. As a bonus, you should also be able to connect while the Steam Deck is in Game Mode.
+
+**Note:** If you are using Steam Rom Manager, it will close out of Steam and disconnect you from Steam Link. 
+
+### Method 3: Barrier
+
+In desktop mode, click the start menu, open Discover (an included flatpak store), and install Barrier. On your other device, install Barrier: https://github.com/debauchee/barrier. 
 
 ## How do I transfer files to my Steam Deck?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
