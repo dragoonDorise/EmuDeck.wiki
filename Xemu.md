@@ -38,6 +38,8 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 
 Link: https://github.com/XboxDev/extract-xiso
 
+**Instructions**
+
 1. Go to the releases tab: https://github.com/XboxDev/extract-xiso/releases/tag/build-202204252159
 2. Download the .EXE
 3. Extract it somewhere on your computer
