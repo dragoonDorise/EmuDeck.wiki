@@ -34,7 +34,7 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 ![2](https://user-images.githubusercontent.com/108900299/194170057-95e650e2-7dfb-4dcc-99b8-f4e6b5aaf689.png)
 ![3](https://user-images.githubusercontent.com/108900299/194170067-4062edeb-cafc-4606-88db-7f091030606e.png)
  
-## Method 2: extract-iso
+### Method 2: extract-iso
 
 Link: https://github.com/XboxDev/extract-xiso
 
