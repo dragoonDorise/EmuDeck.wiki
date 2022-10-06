@@ -20,11 +20,12 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 **Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## File Formats
-
-.kp .nca .nro .nso .nsp .xci
-
-\* Some of these formats may require title keys. We cannot help you get these.
-
+* .kp 
+* .nca 
+* .nro 
+* .nso 
+* .nsp 
+* .xci
 
 ## Installing DLC and Updates
 Installing DLC and Updates are done through the Yuzu menu.
