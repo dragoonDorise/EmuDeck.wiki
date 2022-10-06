@@ -24,6 +24,13 @@ Installing DLC and Updates are done through the Yuzu menu.
 
 Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
 
+## File Formats
+
+.kp .nca .nro .nso .nsp .xci
+
+\* Some of these formats may require title keys. We cannot help you get these.
+
+
 ## Works with:
 * Steam Rom Manager
 * EmulationStation-DE
@@ -71,11 +78,6 @@ Combo hotkeys have been mapped for this emulator.
 | Full Screen             | -              |
 | Swap Screens            | -              |
 | Toggle Layout           | -              |
-
-# Formats:
-.kp .nca .nro .nso .nsp .xci
-
-\* Some of these formats may require title keys. We cannot help you get these.
 
 # Known Issues:
 * Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
