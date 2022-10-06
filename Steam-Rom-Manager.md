@@ -13,7 +13,7 @@ Updating EmulationStation-DE:
 Config Location:
 * `/home/deck/.config/steam-rom-manager`
 
-Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 # Table of Contents
 
