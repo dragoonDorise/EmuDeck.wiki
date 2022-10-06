@@ -25,6 +25,9 @@ Methods for launching this emulator in desktop mode:
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+## File Formats
+.iso .bin .chd
+
 ## Works with:
 * Steam Rom Manager
 * EmulationStation-DE
@@ -43,5 +46,3 @@ Combo hotkeys have been mapped for this emulator.
 | Save State              | Select + R1    |
 | Full Screen             | Select + R3    |
 
-# File Formats
-.iso .bin .chd
