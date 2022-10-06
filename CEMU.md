@@ -109,6 +109,25 @@ Some games require use of the gamepad.
 
 <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
 
+## Breath of the Wild Optimization
+
+1. After you have added the rom to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh. You should now see Breath of the Wild in your game list
+2. Right click, click "Edit graphic packs"
+3. Open the Mods drop down list
+4. Toggle on FPS++
+5. Select FPS++
+6. Change the mode to "Advanced Settings"
+7. Change the Framerate Limit to 40FPS
+8. Close out of Cemu
+9. Open Breath of the Wild in game mode
+10. Click the "..." (the QAM) button
+11. Click the battery icon
+12. Click "Advanced View"
+13. Turn on "Use per-game profile"
+14. Set the refresh rate to 40
+15. Your game should now be running at a stable 40 FPS (with temporary occasional hiccups in new areas while it compiles shaders)
+
+
 # Known Issues:
 Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
 Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
