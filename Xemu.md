@@ -28,11 +28,19 @@ Updating this Emulator:
 
 ### Method 1: Use XDVDMulleter (Windows)
 
+Link: https://archive.org/details/xdvdmulleterv10.2beta
+
 ![1](https://user-images.githubusercontent.com/108900299/194170038-5b4f69ed-853c-4332-b9c5-00b43679b449.png)
 ![2](https://user-images.githubusercontent.com/108900299/194170057-95e650e2-7dfb-4dcc-99b8-f4e6b5aaf689.png)
 ![3](https://user-images.githubusercontent.com/108900299/194170067-4062edeb-cafc-4606-88db-7f091030606e.png)
  
-### Method 2: Konsole (Steam Deck)
+## Method 2: extract-iso
+
+Link: https://github.com/XboxDev/extract-xiso
+
+Tutorial: https://xemu.app/docs/disc-images/
+
+### Method 3: Konsole (Steam Deck)
 
 1. In your Xbox roms folder (`Emulation/roms/xbox`), right click, select `Open Terminal`.
 2. Enter this command to convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`, press `Enter`.
