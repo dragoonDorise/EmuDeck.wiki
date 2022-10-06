@@ -55,6 +55,8 @@ Once you put roms in place, you must refresh the list of games by right clicking
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
 
+## Out of Space
+
 Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
 
 This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
