@@ -19,6 +19,9 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+## File Formats
+.kp .nca .nro .nso .nsp .xci
+
 ## DLC and Updates
 Create a folder for DLC and Updates. In the next update, this folder will be pre-created by EmuDeck: `Emulation/storage/Ryujinx`
 
@@ -51,6 +54,3 @@ Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDori
 Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
 
 If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
-
-# Formats:
-.kp .nca .nro .nso .nsp .xci
