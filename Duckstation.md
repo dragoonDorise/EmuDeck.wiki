@@ -20,7 +20,13 @@ Updating this Emulator:
 **Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
 
 ## File Formats
-.cue .chd .ecm .iso .m3u .mds .pbp
+* .cue 
+* .chd 
+* .ecm 
+* .iso 
+* .m3u 
+* .mds 
+* .pbp
 
 # General Tips
 
