@@ -41,7 +41,7 @@ Link: https://github.com/XboxDev/extract-xiso
 **Instructions**
 
 1. Go to the releases tab: https://github.com/XboxDev/extract-xiso/releases/tag/build-202204252159
-2. Download the .EXE
+2. Download the release .ZIP
 3. Extract it somewhere on your computer
 4. Put the untrimmed Xbox .ISO in the same directory
 5. Rename the .ISO to something without spaces like `game-redump.iso` (doesn't have to be this exact name)
