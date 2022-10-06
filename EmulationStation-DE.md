@@ -10,7 +10,7 @@ EmulationStation-DE's wiki can be found here: https://gitlab.com/es-de/emulation
       - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
-      - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
+      - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#tips-for-navigating-emulationstation-de)
       - [How to pick a different emulator on a per-game basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
 
