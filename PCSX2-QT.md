@@ -33,7 +33,7 @@ Methods for launching this emulator in desktop mode:
 
 Combo hotkeys have been mapped for this emulator.
 
-|  Hotkey                 | pcsx2          |
+|  Hotkey                 | PCSX2-QT       |
 |-------------------------|----------------|
 | Menu                    | Select + R3    |
 | Exit                    | Select + Start |
