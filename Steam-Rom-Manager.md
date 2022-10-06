@@ -31,6 +31,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 # Precautions
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 ## Steam Deck Controls
 
