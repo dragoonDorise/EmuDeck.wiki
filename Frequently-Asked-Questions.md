@@ -65,6 +65,8 @@ If you do not see an emulator in the list above, it is likely installed as a Ret
 
 Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
 
+Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
+
 ***
 
 ## Where do I get ROMS?
