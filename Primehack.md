@@ -74,6 +74,14 @@ For a visual, refer to the below image:
 
 ***
 
+## Configuring Primehack to work with EmulationStation-DE
+
+You need to move your `Metroid Prime Trilogy` to `Emulation/roms/wii` and choose an alternative emulator for the ROM in EmulationStation-DE.
+
+For further instructions, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis. 
+
+***
+
 # Hotkeys
 
 **Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
