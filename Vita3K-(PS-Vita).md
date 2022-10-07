@@ -32,7 +32,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ## How to Configure Vita3K For EmulationStation-DE
 
 1. In `/Emulation/roms/psvita`, right click and create a new text file 
-2. Name it [gamename].psvita`
+2. Name it `[gamename].psvita`
 3. Edit and paste the game ID's title id on a single line (if you're not sure, open the Vita3K emulator, it'll be the alphanumerical string next to the game name) 
 4. Save
 5. Repeat for each psvita ROM
