@@ -82,6 +82,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 \* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
 
 **IMPORTANT:** Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
+
 **IMPORTANT:** Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
