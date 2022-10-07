@@ -37,6 +37,6 @@ Instructions:
 
 # Updating this Emulator
 
-* Use `Discover` (Shopping bag icon) to update ScummVM
+* Use `Discover` (Shopping Bag icon) to update ScummVM
 * Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
  
