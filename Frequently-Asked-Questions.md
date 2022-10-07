@@ -161,7 +161,7 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 
 * **CHDScript:** Install the latest version of our CHD conversion script? (`Emudeck Compression Tool`)
 * **PowerTools:** Install Power Tools for CPU control? (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for instructions)
-* **SteamGyro:** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#installing-deckyloader-and-power-tools for instructions)
+* **SteamGyro:** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu for instructions)
 * **updateSRM:** Install/Update Steam Rom Manager? Customization will not be reset.
 * **updateESDE:** Install/Update Emulation Station DE? Customization and scrapes will not be reset.
 * **selectEmulators:** Select the emulators to install.
