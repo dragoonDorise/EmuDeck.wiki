@@ -44,9 +44,9 @@ For additional detail, read EmulationStation-DE's section on Vita3K: https://git
 
 1. Extract the VPK (if it extracted files and not a folder, create a folder for the extracted files)
 2. Rename the folder to match the game ID (typically in this format: PCSEXXXXX, PCSAXXXXX)
-3. Place the game folder in Emulation/roms/psvita/InstalledGames
+3. Place the game folder in `Emulation/roms/psvita/InstalledGames`
 4. Open Vita3K, and click the refresh button in the top right
 5. (optional) Parse the game in Steam Rom Manager
-6. (optional) For ES-DE, create a text file and place it in Emulation/roms/psvita, name it: "[gamename].psvita", edit the text file and put the game ID on a single line 
+
 
 
