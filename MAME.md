@@ -4,7 +4,9 @@ Website: https://www.mamedev.org/
 
 Github: https://github.com/mamedev/mame
 
-Wiki: https://docs.mamedev.org/whatis.html
+MAME Wiki: https://docs.mamedev.org/whatis.html
+
+MAME FAQ: https://wiki.mamedev.org/index.php/Frequently_Asked_Questions
 
 Arcade Database: http://adb.arcadeitalia.net/default.php
 
