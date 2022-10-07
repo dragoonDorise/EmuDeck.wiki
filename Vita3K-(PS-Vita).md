@@ -17,7 +17,6 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ## File Formats
 * .pkg
 * NoNpDrm
-* FAGDec
 * Manually decrypted games
 * Installed `.vpk`
 
