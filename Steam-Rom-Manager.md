@@ -53,6 +53,7 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 ***
 
 ## Steam Deck Controls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `lizard mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
 
@@ -61,18 +62,21 @@ Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C
 Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
 
 ## "Please shutdown Steam if it is running"
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 This message is a warning to confirm that you have closed Steam. If Steam is already closed, you may proceed with generating your App List.
 
 ***
 
 ## Large ROM Collections 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind that using all parsers will mean that every ROM will show up in your Steam library), it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam Rom Manager, instead pick smaller sets that you would like to appear in your Steam library. 
 
 ***
 
 ## Why are My Games Are Not Showing Up in Steam Rom Manager?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 Your games may not show up for a few reasons: 
 
