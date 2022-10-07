@@ -16,7 +16,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
-      - [Steam Deck Controls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
+      - [Steam Deck Controls when Steam Rom Manager is Open](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
       - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
       - [Why are My Games Are Not Showing Up in Steam Rom Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
