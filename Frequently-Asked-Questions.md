@@ -13,6 +13,7 @@
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
+     - [How do I change the Steam Input controller profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
@@ -327,6 +328,30 @@ _Note: If you haven't already, format your SD card in game mode._
 5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your internal SSD. This installer will not delete any of your files. 
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games. The EmuDeck installer is designed to be re-run.
 7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
+
+***
+
+## How do I change the Steam Input controller profile?
+
+### Preface 
+
+EmuDeck comes with a few Steam Input profiles to make hotkeys easier to use in a few emulators. If an emulator does not have a Steam Input Profile, make sure you're on `Gamepad with Joystick Trackpad`, otherwise some controls may not work.
+
+EmuDeck comes with Steam Input Profiles for the following emulators:
+
+* Duckstation
+* Cemu
+  * The Steam Input Profile is necessary to switch screens
+* Citra
+  * The Steam Input Profile is necessary to switch screens
+
+### Changing Steam Input Profiles
+
+In Game Mode, single click the game you would like to change the Steam Input Profile for, and click the `Controller Icon` on the right of the screen. Click the layout (whatever name it is currently set to) at the top, and you will see a drop-down menu. When playing a PSX, 3DS, or Wii U Game, switch to the respective Steam Input Profile.
+
+For a visual, watch the following GIF:
+
+<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
 
 ***
 
