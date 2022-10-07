@@ -1,5 +1,7 @@
 # Steam Rom Manager is a tool to add ROMs as Non-Steam Game Shortcuts. 
 
+## Introduction
+
 EmuDeck installs Steam Rom Manager https://github.com/SteamGridDB/steam-rom-manager, which allows you to add your ROMs directly to your library.  It can either be used as an alternative or in tandem with EmulationStation-DE (a frontend application to manage your ROMs.).
 
 Steam Rom Manager's Website: https://github.com/SteamGridDB/steam-rom-manager
