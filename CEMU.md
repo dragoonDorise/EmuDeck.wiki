@@ -157,6 +157,8 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 |  Swap Screens           | R5    |
 |  Exit                   | Select + Start |
 
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
+
 ***
 
 ## Known Issues:
