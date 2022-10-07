@@ -21,6 +21,8 @@ Compatibility List: https://compat.cemu.info/
       - [Gamepad](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gamepad)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
+***
+
 # Getting started with CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
@@ -35,6 +37,8 @@ To launch the emulator in Desktop mode on the Steam Deck
 1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 3. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+
+***
 
 ## Special Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
@@ -70,12 +74,16 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
+***
+
 ## Installing DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 ### Preface
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
+
+***
 
 ### Installing DLC/Updates Through Cemu
 
@@ -88,6 +96,8 @@ Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for D
 You may encounter difficulty if the files you wish to install aren't in the same path as Cemu is. Please make sure to temporarily copy the update / DLC folders to the wiiu folder if you get an error like the one above.
 
 <img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
+
+***
 
 ### Manual DLC / Update Install Method
 
@@ -109,6 +119,8 @@ US Breath of the wild for example:
 
 * DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
 
+***
+
 ### "Not Enough Space"
 
 Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
@@ -116,6 +128,8 @@ Because of the way Proton launches Cemu, Cemu may claim you are out of space, ev
 This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
 
 You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
+
+***
 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
@@ -128,6 +142,7 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 |  Swap Screens           | R5    |
 |  Exit                   | Select + Start |
 
+***
 
 ## Known Issues:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
@@ -138,9 +153,12 @@ Cemu will fail to launch on version 1.27.1 and above when there's no internet an
 
 The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
 
+***
 
 # CEMU Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+***
 
 ## Gyro
 Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a sudo password (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean for additional detail). 
@@ -149,12 +167,16 @@ Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDori
 
 A second controller profile is setup for use with gyro, should you want it.
 
+***
+
 ## Gamepad
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 Some games require use of the gamepad or you may choose to use the gamepad controller layout. Refer to the image below for configuration. 
 
 <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
+
+***
 
 ## Breath of the Wild Optimization
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
@@ -175,4 +197,4 @@ Some games require use of the gamepad or you may choose to use the gamepad contr
 14. Set the refresh rate to 40
 15. Your game should now be running at a stable 40 FPS (with temporary occasional hiccups in new areas while it compiles shaders)
 
-
+***
