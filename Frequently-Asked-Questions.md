@@ -196,9 +196,12 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 6. Setup a connection to your deck using the following format: 
 
 **IP Address / Host Name** =  `steamdeck` or the `V4` number you received in `Step 4`
+
 **port**= `22`
+
 **username**= `deck`
-**password **= whatever you set in `Step 2`
+
+**password**= whatever you set in `Step 2`
 
 **Tutorial 2**
 
