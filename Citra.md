@@ -35,7 +35,7 @@ Updating this Emulator:
 
 To install custom textures for Citra, place texture files directly in `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures/[titleid]`.
 
-To locate your game's titleid, use the last column on this link: https://3ds.jdbye.com/?details=USA&split=0&display=0
+To locate your game's `titleid`, use the last column on this link: https://3ds.jdbye.com/?details=USA&split=0&display=0
 
 **IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from Steam Rom Manager or EmulationStation-DE. 
 
