@@ -398,5 +398,6 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 7. SteamDeckGyroDSU is now installed.
 
 ## How do I manage ROMs with multiple discs?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-manage-roms-with-multiple-discs 
