@@ -1,6 +1,6 @@
-# EmulationStation-DE is a frontend application to manage all of your ROMS. 
+# EmulationStation-DE is a frontend application to manage all of your ROMs. 
 
-EmuDeck installs EmulationStation-DE, which allows you to manage your ROMS through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMS as game shortcuts to your Steam Library).
+EmuDeck installs EmulationStation-DE, which allows you to manage your ROMs through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMs as game shortcuts to your Steam Library).
 
 EmulationStation-DE's Website: https://es-de.org/
 
@@ -42,11 +42,11 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 # How to add EmulationStation-DE to your Steam Library
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. 
+Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. It's recommended to turn on the `Emulators` parser too so you can configure your Emulators directly in `Game Mode`.
 
 Watch the following GIF for a visual: 
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif" width="600" height="400">
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif" height="400">
 
 
 ***
@@ -72,7 +72,7 @@ On a game in a console list, press the `select ` button, scroll down and select 
 
 Watch the following GIF for a visual:
 
-<img src="https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif" width="600" height="400">
+<img src="https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif" height="400">
 
 # How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
