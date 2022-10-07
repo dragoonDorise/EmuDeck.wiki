@@ -6,6 +6,8 @@ To manage multiple files for a single game, it's recommended to use EmuDeck's `C
 
 This compression will make it a lot easier to manage your files. 
 
+**Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam Rom Manager after compression to update your shortcuts. 
+
 ## Method 1: Creating an m3u file
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
