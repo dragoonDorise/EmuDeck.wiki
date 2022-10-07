@@ -12,7 +12,8 @@ Updating this Emulator:
 # Configuration
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
 * ROM location: `/Emulation/roms/3ds`
-* `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` (Only necessary if the 3DS ROM is encrypted)
+* `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
+   * _Only necessary if the 3DS ROM is encrypted_
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
@@ -27,7 +28,7 @@ Updating this Emulator:
 * .cxi 
 * .elf
 
-**IMPORTANT:** .cia (For install only - do not place in ROMS folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
+**IMPORTANT:** .cia (For install only - do not place in ROMs folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
 
 # General Tips
 
