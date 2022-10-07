@@ -147,11 +147,9 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 ## Known Issues:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Xenoblade Chronicles X crashes on 1.27 with high frequency.
-
-Cemu will fail to launch on version 1.27.1 and above when there's no internet and Gyro is enabled.
-
-The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
+* Xenoblade Chronicles X crashes on 1.27 with high frequency.
+* Cemu will fail to launch on version 1.27.1 and above when there's no internet and Gyro is enabled.
+* The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
 
 ***
 
