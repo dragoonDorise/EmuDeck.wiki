@@ -1,5 +1,11 @@
 # How to handle ROMS with multiple discs
 
+## Preface
+
+To manage multiple files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. For `PBP` (PSX) files, refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
+
+This compression will make it a lot easier to manage your files. 
+
 ## Method 1: Creating an m3u file
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
