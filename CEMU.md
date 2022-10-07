@@ -189,7 +189,7 @@ A second controller profile is setup for use with gyro, should you want it.
 
 Some games require use of the gamepad or you may choose to use the gamepad controller layout. Refer to the image below for configuration. 
 
-<img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
+<img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
 
 ***
 
