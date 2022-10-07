@@ -59,3 +59,5 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 |  Layout Toggle          | L5    |
 |  Swap Screens           | R4    |
 |  Quit                   | `Long Press` R5    |
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
