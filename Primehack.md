@@ -82,7 +82,7 @@ For further instructions, refer to: https://github.com/dragoonDorise/EmuDeck/wik
 
 ***
 
-# Hotkeys
+# Controls
 
 **Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
 
