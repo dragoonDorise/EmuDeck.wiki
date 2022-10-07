@@ -16,6 +16,7 @@
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
 
+***
 
 # Getting Started with EmuDeck
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -64,6 +65,7 @@ If you do not see an emulator in the list above, it is likely installed as a Ret
 
 Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
 
+***
 
 ## Where do I get ROMS?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -71,6 +73,8 @@ Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroa
 Legally, ROMS must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
 
 Read this Reddit thread for additional information: https://www.reddit.com/r/RetroArch/comments/ul15v7/where_to_get_roms_and_games_for_retroarch/
+
+***
 
 ## Where do I get BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -80,6 +84,8 @@ EmuDeck does not come with BIOS files, you must obtain these on your own.
 Legally, BIOS files or firmware must be obtained from your console. Various emulator websites have guides on how to dump BIOS files or firmware. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord.
 
 Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
+
+***
 
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -94,12 +100,16 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 **Note:** Your SD Card may be named: `mmcblk0p1`
 
+***
+
 ### Internal SSD
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
 
 ## Where do I put my BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
 
 ### SD Card
 
@@ -111,15 +121,21 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
+***
+
 ### Internal SSD
 
 If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
+
+***
 
 ### Keep in Mind
 
 Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
 
 **IMPORTANT:** Unless otherwise specified on [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml), do not create any additional folders in `/Emulation/bios`.
+
+***
 
 ## How do I update EmuDeck and emulators?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -134,6 +150,8 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 3) EmulationStation-DE or Steam Rom Manager:
 
 > * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
+
+***
 
 ## Expert Mode is asking for a password, what does that mean?
 
@@ -159,11 +177,15 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 
 **Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
 
+***
+
 ## How do I remotely control my Steam Deck?
 
 ### Method 1: Anydesk 
 
 In desktop mode, click the start menu, open Discover (an included flatpak store), and install Anydesk. On your other device, install Anydesk: https://anydesk.com/en. 
+
+***
 
 ### Method 2: Steam Link
 
@@ -171,9 +193,13 @@ On your other device, install Steam Link: https://store.steampowered.com/remotep
 
 **Note:** If you are using Steam Rom Manager, it will close out of Steam and disconnect you from Steam Link. 
 
+***
+
 ### Method 3: Barrier
 
 In desktop mode, click the start menu, open Discover (an included flatpak store), and install Barrier. On your other device, install Barrier: https://github.com/debauchee/barrier. 
+
+***
 
 ## How do I transfer files to my Steam Deck?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -181,6 +207,8 @@ In desktop mode, click the start menu, open Discover (an included flatpak store)
 ### Preface
 
 By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
+
+***
 
 ### Method 1: Use WinSCP, Filezilla, or the terminal
 
@@ -247,6 +275,8 @@ When you install EmuDeck, EmuDeck prompts for an install location, either the SD
 
 However, you may decide to buy an SD Card and want to move that install location from your internal SSD to your SD card. Or you may want to move all of your files back to the internal SSD. 
 
+***
+
 Here's how:
 
 **Transferring from internal SSD to SD Card**
@@ -260,6 +290,8 @@ _Note: If you haven't already, format your SD card in game mode._
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
 7. Your Emudeck setup will now officially be transferred over to your SD card. 
 
+***
+
 **Transferring from SD Card to Internal SSD**
 1. Switch to desktop mode.
 2. Open your SD card, you should see the "Emulation" folder, right click your "Emulation" folder, click cut.
@@ -268,6 +300,8 @@ _Note: If you haven't already, format your SD card in game mode._
 5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your internal SSD. This installer will not delete any of your files. 
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games. The EmuDeck installer is designed to be re-run.
 7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
+
+***
 
 ## How do I install Power Tools and Deckyloader?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -284,6 +318,8 @@ Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
 
 Powertools Website: https://github.com/NGnius/PowerTools
 
+***
+
 ### Installing Deckyloader and Power Tools
 
 By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloader itself in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
@@ -297,6 +333,8 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloa
 6. Restart your Steam Deck.
 7. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
 8. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
+
+***
 
 ## How do I install SteamDeckGyroDSU?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -313,6 +351,8 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 * [Dolphin](https://dolphin-emu.org/)
 * [Ryujinx](https://ryujinx.org/)
 * [Yuzu](https://yuzu-emu.org/) 
+
+***
 
 ### Installing SteamDeckGyroDSU
 
