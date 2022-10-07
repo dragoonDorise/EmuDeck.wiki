@@ -6,6 +6,10 @@ Website: https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-m
 
 Github: https://github.com/shiiion/metroid-prime-source-mod/releases/
 
+Primehack Wiki: https://github.com/shiiion/dolphin/wiki
+
+Primehack FAQ: https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Questions
+
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update Primehack
 
