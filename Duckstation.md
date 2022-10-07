@@ -64,7 +64,6 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 
 For a visual refer to the below GIF and image:
 
-<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif width="700" height="400">
+<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" width="700" height="400">
 
-<img src="DuckStation SteamInput" src="https://user-images.githubusercontent.com/108900299/194612504-51a3b2ef-a3cd-4e7b-9c0c-c781e99b87ca.png" width="700" height="400">
-
+<img width="700" alt="DuckStation SteamInput" src="https://user-images.githubusercontent.com/108900299/194612802-304e8891-812b-4d60-9055-e002037ba2ce.png">
