@@ -340,6 +340,7 @@ _Note: If you haven't already, format your SD card in game mode._
 ***
 
 ## How do I change the Steam Input Controller Profile?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ### Preface 
 
