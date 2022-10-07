@@ -42,7 +42,7 @@ To understand how MAME works, look up the difference between merged and split RO
 **Note:** Refer to https://docs.mamedev.org/usingmame/aboutromsets.html, for additional information. 
 
 ## How to Add Custom Bezels
-1. Open `Emulation/storage/mame
+1. Open `Emulation/storage/mame`
 2. Copy bezel files, in .zip format, into this folder, named the same as the rom. 
 3. Done.
 
