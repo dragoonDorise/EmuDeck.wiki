@@ -21,7 +21,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0/
 
 Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and https://wiki.scummvm.org/index.php?title=Category:Supported_Games for additional detail. 
 
-For Steam Rom Manager and EmulationStation-DE support, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to create a scummvm file matching the game name. 
+For Steam Rom Manager and EmulationStation-DE support, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to create a .scummvm file matching the game name. 
 
 Instructions:
 
