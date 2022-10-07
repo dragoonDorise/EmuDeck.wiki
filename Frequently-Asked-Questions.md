@@ -14,7 +14,7 @@
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
 
-2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
+2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#tips-and-tricks)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
@@ -396,6 +396,8 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 5. Choose expert mode, and install gyro.
 6. Restart your Steam Deck.
 7. SteamDeckGyroDSU is now installed.
+
+***
 
 ## How do I manage ROMs with multiple discs?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
