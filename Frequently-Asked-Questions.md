@@ -3,7 +3,7 @@
 
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
-     - [Where do I get ROMS?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
+     - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
@@ -73,10 +73,10 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 
 ***
 
-## Where do I get ROMS?
+## Where do I get ROMs?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-Legally, ROMS must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
+Legally, ROMs must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
 
 Read this Reddit thread for additional information: https://www.reddit.com/r/RetroArch/comments/ul15v7/where_to_get_roms_and_games_for_retroarch/
 
@@ -147,7 +147,7 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 1) EmuDeck: 
-> * Rerun the original installer, or the icon on your desktop that says EmuDeck (version) . This will update you to the latest iteration of EmuDeck, or let you customize your install.
+> * Rerun the original installer, or the icon on your desktop that says EmuDeck (version). This will update you to the latest iteration of EmuDeck, or let you customize your install.
 
 2) Emulators: 
 > * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
@@ -182,7 +182,7 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 
 ## Expert Mode is asking for a password, what does that mean?
 
-When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, PowerTools and SteamDeckGyroDSU. To install these tools, oyu need a sudo password.
+When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, PowerTools and SteamDeckGyroDSU. To install these tools, you need a sudo password.
 
 To create a sudo password, follow these steps:
 
@@ -298,7 +298,7 @@ Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDe
 
 ### Preface
 
-When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMS, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD. 
+When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMs, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD. 
 
 However, you may decide to buy an SD Card and want to move that install location from your internal SSD to your SD card. Or you may want to move all of your files back to the internal SSD. 
 
