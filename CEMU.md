@@ -22,7 +22,7 @@ To launch the emulator in Desktop mode on the Steam Deck
 
 * executable/installation location: `Emulation/roms/wiiu/cemu.exe`
 * config file: `Emulation/roms/wiiu/settings.xml`
-* persistent storage: `Emulation/roms/wiiu/mlc01/
+* persistent storage: `Emulation/roms/wiiu/mlc01/`
 * Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
 * `keys.txt` location: `Emulation/roms/wiiu`(Only necessary if the Wii U ROM is encrypted)
 
