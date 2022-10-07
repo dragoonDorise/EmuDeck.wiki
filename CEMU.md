@@ -6,7 +6,26 @@ Github: https://github.com/cemu-project/Cemu
 
 Compatibility List: https://compat.cemu.info/
 
-Updating this Emulator:
+# Table of Contents
+
+1. [Getting started with CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
+      - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
+      - [Special Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#special-configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
+      - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
+      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
+
+2. [CEMU Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gyro)
+      - [Gamepad](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gamepad)
+      - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
+
+# Getting started with CEMU
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+# Updating and Launching CEMU
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 1. Running the Emudeck installation script
 2. Running the Emudeck Tools Updater.
@@ -17,8 +36,8 @@ To launch the emulator in Desktop mode on the Steam Deck
 2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 3. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 
-
-# Special Configuration:
+# Special Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * executable/installation location: `Emulation/roms/wiiu/cemu.exe`
 * config file: `Emulation/roms/wiiu/settings.xml`
@@ -32,7 +51,9 @@ We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) f
 
 There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
-## File Formats
+# File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
 * Loadline (rpx)
     *three folders (code, content, meta). folders should be inside a folder with the name of the game, which is inside the roms directory.
 * WUA (requires Cemu 1.27 or higher)
@@ -50,6 +71,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
 # Installing DLC and Updates
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 ## Preface
 
@@ -95,23 +117,44 @@ This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by 
 
 You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
+# Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-# General Tips
+Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-## Gyro
-Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
+|  Hotkey                 | CEMU           |
+|-------------------------|----------------|
+|  Toggle Screens         | R4    |
+|  Swap Screens           | R5    |
+|  Exit                   | Select + Start |
+
+
+# Known Issues:
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
+Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
+
+
+# CEMU Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+# Gyro
+Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a sudo password (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean for additional detail). 
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 A second controller profile is setup for use with gyro, should you want it.
 
-## Gamepad
+# Gamepad
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Some games require use of the gamepad.
+Some games require use of the gamepad or you may choose to use the gamepad controller layout. Refer to the image below for configuration. 
 
 <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
 
-## Breath of the Wild Optimization
+# Breath of the Wild Optimization
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 1. After you have added the rom to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh. You should now see Breath of the Wild in your game list
 2. Right click, click "Edit graphic packs"
@@ -130,16 +173,3 @@ Some games require use of the gamepad.
 15. Your game should now be running at a stable 40 FPS (with temporary occasional hiccups in new areas while it compiles shaders)
 
 
-# Hotkeys
-Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
-
-|  Hotkey                 | CEMU           |
-|-------------------------|----------------|
-|  Toggle Screens         | R4    |
-|  Swap Screens           | R5    |
-|  Exit                   | Select + Start |
-
-
-# Known Issues:
-Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
-Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
