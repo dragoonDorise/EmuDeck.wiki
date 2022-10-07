@@ -78,6 +78,9 @@ We have implemented this by making a custom script to launch via Valve's Proton.
     * Encrypted, requires `keys.txt`
 * WUD 
     * Encrypted, requires `keys.txt`
+* NUS
+    * Contains a folder of files with `.h3` and `.app` files
+    * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption cannot be discussed here or on the EmuDeck discord.
 
 \* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
 
