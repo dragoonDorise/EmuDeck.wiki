@@ -186,6 +186,13 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 **Tutorials (Pick one)**
 
+**Preface:** These tutorials require you to turn on `sshd`. If you decide to enable `sshd`, make sure to use a strong password. If you do decide to use a weak password, do not use your Steam Deck on public wifi without turning `sshd` off first. 
+
+Do one of the following options to disable `sshd` (not necessary until after you've completed one of the three tutorials below):
+
+* Enter this command: `sudo systemctl disable sshd --now` to disable it 
+* Install `System Toolbox`, a plugin for Deckyloader (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader). You can use the QAM ("...") button to disable `sshd` in `Game Mode`
+
 ***
 
 **Tutorial 1**
@@ -204,13 +211,6 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 **username**= `deck`
 
 **password**= whatever you set in `Step 2`
-
-**Concluding Note:** If you enable `sshd`, make sure to use a strong password. If you do decide to use a weak password, do not use your Steam Deck on public wifi without turning `sshd` off first. 
-
-Do one of the following options to disable `sshd`:
-
-* Enter this command: `sudo systemctl disable sshd --now` to disable it 
-* Install `System Toolbox`, a plugin for Deckyloader (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader). You can use the QAM ("...") button to disable `sshd` in `Game Mode`
 
 ***
 
