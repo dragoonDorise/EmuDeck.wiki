@@ -12,9 +12,9 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/primehacks`
 * Primehack does not need any additional BIOS files to run.
 
-**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
-
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
 
 ***
 
@@ -81,3 +81,4 @@ For a visual, refer to the below image:
 | Lock On, Grapple    | `LT`      |
 | Shoot, Interact     | `RT`      |
 
+**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
