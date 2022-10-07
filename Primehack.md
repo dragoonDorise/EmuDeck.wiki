@@ -76,7 +76,7 @@ To install custom textures for Primehack:
 
 ## Configuring Primehack to work with EmulationStation-DE
 
-You need to move your `Metroid Prime Trilogy` to `Emulation/roms/wii` and choose an alternative emulator for the ROM in EmulationStation-DE.
+You need to move your `Metroid Prime Trilogy` ROM to `Emulation/roms/wii` and choose an alternative emulator for the ROM in EmulationStation-DE.
 
 For further instructions, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis. 
 
