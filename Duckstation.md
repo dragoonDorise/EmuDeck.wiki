@@ -62,3 +62,9 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Swap Disc               | Left Trackpad Radial Menu |
 | Full Screen             | Select + R3            |
 
+For a visual refer to the below GIF and image:
+
+<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif width="700" height="400">
+
+<img src="DuckStation SteamInput" src="https://user-images.githubusercontent.com/108900299/194612504-51a3b2ef-a3cd-4e7b-9c0c-c781e99b87ca.png" width="700" height="400">
+
