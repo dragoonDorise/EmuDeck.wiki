@@ -1,4 +1,4 @@
-# Primehack is a fork of Dolphin (Gamecube and Wii Emulator), intended to modernize `Metroid Prime Trilogy`
+# Primehack is a fork of Dolphin (Gamecube and Wii Emulator), intended to modernize the Metroid Prime Trilogy.
 
 ***
 
