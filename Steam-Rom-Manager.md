@@ -62,7 +62,7 @@ If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind 
 
 Your games may not show up for a few reasons: 
 
-* Make sure your file path is correct. If your ROMs are in `emudeck/backend/[systemname]`, your ROMs are not in the right place. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games, for where to put your ROMs
+* Make sure your file path is correct. If your ROMs are in `emudeck/backend/[systemname]`, your ROMs are not in the right place. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games, for where to put your ROMs.
 * Make sure your ROMs are in the correct file format. Refer to 
 [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for the correct file format.
 * Make sure you know how to generate an App List, refer to https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, for further instructions. 
