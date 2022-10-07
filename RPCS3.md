@@ -36,7 +36,7 @@ Updating this Emulator:
 
 **Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "/run/media/external/Emulation/roms/ps3/Asura's Wrath/PS3_GAME"`
 
-7. Your game should now show up in EmulationStation-DE and work.
+7. Your game should now show up in EmulationStation-DE and work
 
 Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-3, for additional information. 
 
