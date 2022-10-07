@@ -71,6 +71,7 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 * Loadline (rpx)
     * Three folders (code, content, meta) 
     * Folders should be inside a folder with the name of the game. This game folder is placed in `Emulation/roms/wiiu/roms` (note the second `roms`)
+    * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194643616-cdf86618-1869-4ba5-b95e-f14066e77ac1.png" width="300">
     * Decrypted, does not require `keys.txt`
 * WUA (requires Cemu 1.27 or higher) 
     * Decrypted, does not require `keys.txt`
