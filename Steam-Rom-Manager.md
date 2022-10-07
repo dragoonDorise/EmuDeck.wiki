@@ -35,6 +35,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 ***
 
 ## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 Updating Steam Rom Manager:
 * Run the `Emudeck Tools Updater` on your desktop.
