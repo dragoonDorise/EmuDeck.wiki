@@ -25,9 +25,9 @@ Updating this Emulator:
 ## BIOS files
 
 BIOS will be searched through 3 folders
-* Emulation/roms/arcade/ folder
-* Emulation/bios/mame/* 
-* Emulation/bios/
+* `Emulation/roms/arcade/`
+* `Emulation/bios/mame/*`
+* `Emulation/bios/`
 
 **Note:** EmulationStation-DE will ONLY work with the BIOS in the arcade folder
 
