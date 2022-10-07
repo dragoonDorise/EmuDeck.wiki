@@ -69,14 +69,20 @@ We have implemented this by making a custom script to launch via Valve's Proton.
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * Loadline (rpx)
-    *three folders (code, content, meta). folders should be inside a folder with the name of the game, which is inside the roms directory.
-* WUA (requires Cemu 1.27 or higher)
+    * Three folders (code, content, meta) 
+    * Folders should be inside a folder with the name of the game. This game folder is placed in `Emulation/roms/wiiu/roms` (note the second `roms`)
+    * Decrypted, does not require `keys.txt`
+* WUA (requires Cemu 1.27 or higher) 
+    * Decrypted, does not require `keys.txt`
 * WUX
-* WUD
+    * Encrypted, requires `keys.txt`
+* WUD 
+    * Encrypted, requires `keys.txt`
 
 \* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
 
 **IMPORTANT:** Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
+**IMPORTANT:** Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
 
