@@ -158,21 +158,21 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 
 ## Demystifying Expert Mode
 
-* **CHDScript** Install the latest version of our CHD conversion script? (`Emudeck Compression Tool`)
-* **PowerTools** Install Power Tools for CPU control? (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for instructions)
-* **SteamGyro** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#installing-deckyloader-and-power-tools for instructions)
-* **updateSRM** Install/Update Steam Rom Manager? Customization will not be reset.
-* **updateESDE** Install/Update Emulation Station DE? Customization and scrapes will not be reset.
-* **selectEmulators** Select the emulators to install.
-* **selectEmulatorConfig** Customize emulator configuration reset. (**Note:** Fixes will be skipped if boxes are unchecked)
-* **selectRABezels** Turn on Bezels for Retroarch?
-* **selectRAAutoSave** Turn on Retroarch AutoSave/Restore state?
-* **snesAR** SNES 8:7 Aspect Ratio? (unchecked is 4:3)
-* **selectWideScreen** Customize Emulator Widescreen Selection?
-* **setRAEnabled** Enable Retroachievments in Retroarch?
-* **setRASignIn** Change RetroAchievements Sign in?
-* **doESDEThemePicker** Choose your EmulationStation-DE Theme?
-* **doXboxButtons** Should facebutton letters match between Nintendo and Steamdeck? (**Note:** default is matched location)
+* **CHDScript:** Install the latest version of our CHD conversion script? (`Emudeck Compression Tool`)
+* **PowerTools:** Install Power Tools for CPU control? (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for instructions)
+* **SteamGyro:** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#installing-deckyloader-and-power-tools for instructions)
+* **updateSRM:** Install/Update Steam Rom Manager? Customization will not be reset.
+* **updateESDE:** Install/Update Emulation Station DE? Customization and scrapes will not be reset.
+* **selectEmulators:** Select the emulators to install.
+* **selectEmulatorConfig:** Customize emulator configuration reset. (**Note:** Fixes will be skipped if boxes are unchecked)
+* **selectRABezels:** Turn on Bezels for Retroarch?
+* **selectRAAutoSave:** Turn on Retroarch AutoSave/Restore state?
+* **snesAR:** SNES 8:7 Aspect Ratio? (unchecked is 4:3)
+* **selectWideScreen:** Customize Emulator Widescreen Selection?
+* **setRAEnabled:** Enable Retroachievments in Retroarch?
+* **setRASignIn:** Change RetroAchievements Sign in?
+* **doESDEThemePicker:** Choose your EmulationStation-DE Theme?
+* **doXboxButtons:** Should facebutton letters match between Nintendo and Steamdeck? (**Note:** default is matched location)
 
 ***
 
