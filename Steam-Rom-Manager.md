@@ -58,7 +58,7 @@ If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind 
 
 ***
 
-## My Games Are Not Showing Up in Steam Rom Manager
+## Why are My Games Are Not Showing Up in Steam Rom Manager?
 
 Your games may not show up for a few reasons: 
 
