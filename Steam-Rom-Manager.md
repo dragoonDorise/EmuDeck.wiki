@@ -8,22 +8,21 @@ Steam Rom Manager sources art from SteamGridDB: https://www.steamgriddb.com/
 
 Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn more about EmulationStation-DE and how it can be used in tandem with Steam Rom Manager! 
 
-## Configuration
-
-Updating EmulationStation-DE:
-* Run the `Emudeck Tools Updater` on your desktop.
-
-Config Location:
-* `/home/deck/.config/steam-rom-manager`
-
-Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+***
 
 # Table of Contents
 
 1. [Getting started with Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
-      - [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
+      - [Steam Deck Controls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
 
-2. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
+2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
+      - [Steam Deck Controls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
+      - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
+      - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
+      - [Why are My Games Are Not Showing Up in Steam Rom Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
+
+
+3. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
@@ -32,6 +31,20 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 
 # Getting started with Steam Rom Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+***
+
+## Configuration
+
+Updating Steam Rom Manager:
+* Run the `Emudeck Tools Updater` on your desktop.
+
+Config Location:
+* `/home/deck/.config/steam-rom-manager`
+
+Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+
+***
 
 # Precautions
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
