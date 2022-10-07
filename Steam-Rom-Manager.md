@@ -74,7 +74,7 @@ Your games may not show up for a few reasons:
 # Steam Rom Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-# How to Generate and Save an App List
+## How to Generate and Save an App List
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 Generating and saving an App List is how you add your ROMS to your Steam library. 
@@ -90,7 +90,7 @@ For a visual, watch the following GIF:
 
 ***
 
-# How to Fix a Mismatched Entry
+## How to Fix a Mismatched Entry
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM name matches the SteamGridDB entry as closely as possible. 
@@ -114,7 +114,7 @@ For a visual, watch the following GIF:
 
 ***
 
-# How to Hide an Entry in Steam Rom Manager
+## How to Hide an Entry in Steam Rom Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 If you have multiple discs for a game and you are using M3U files (refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create one), you may want to hide the discs in Steam Rom Manager. 
