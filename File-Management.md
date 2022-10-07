@@ -1,4 +1,4 @@
-# How to handle ROMs with multiple discs
+# How to manage ROMs with multiple discs
 
 ## Preface
 
