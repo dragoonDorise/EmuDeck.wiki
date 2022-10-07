@@ -184,7 +184,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 ### Method 1: Use WinSCP, Filezilla, or the terminal
 
-Tutorials (Pick one)
+**Tutorials (Pick one)**
 
 **Tutorial 1**
 
