@@ -24,7 +24,7 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-# Updating and Launching CEMU
+## Updating and Launching CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 1. Running the Emudeck installation script
@@ -36,7 +36,7 @@ To launch the emulator in Desktop mode on the Steam Deck
 2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 3. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 
-# Special Configuration
+## Special Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * executable/installation location: `Emulation/roms/wiiu/cemu.exe`
@@ -51,7 +51,13 @@ We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) f
 
 There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
 
-# File Formats
+We have implemented this by making a custom script to launch via Valve's Proton.
+
+### Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * Loadline (rpx)
@@ -60,24 +66,18 @@ There is outdated info on the internet that indicates you need to set proton on 
 * WUX
 * WUD
 
-\* Some of these formats may require keys. We cannot help you get these. You would put your keys in keys in `Emulation/roms/wiiu/keys.txt`
-
-## Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
-We have implemented this by making a custom script to launch via Valve's Proton.
+\* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt in: `Emulation/roms/wiiu`
 
 Once you put roms in place, you must refresh the list of games by right clicking and hitting Refresh games list
 
-# Installing DLC and Updates
+## Installing DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-## Preface
+### Preface
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
 
-## Installing DLC/Updates Through Cemu
+### Installing DLC/Updates Through Cemu
 
 ![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
 
@@ -89,7 +89,7 @@ You may encounter difficulty if the files you wish to install aren't in the same
 
 <img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
 
-## Manual DLC / Update Install Method
+### Manual DLC / Update Install Method
 
 You can manually position the update and DLC files in the correct spot without using the Title Manager in Cemu.
 
@@ -109,7 +109,7 @@ US Breath of the wild for example:
 
 * DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
 
-## "Not Enough Space"
+### "Not Enough Space"
 
 Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
 
@@ -117,7 +117,7 @@ This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by 
 
 You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
-# Hotkeys
+## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
@@ -129,31 +129,32 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 |  Exit                   | Select + Start |
 
 
-# Known Issues:
+## Known Issues:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Xenoblade Chronicles x crashes on 1.27 with a lot of frequency. Stick with 1.26.2f for now.
+Xenoblade Chronicles x crashes on 1.27 with a lot of frequency.
 Cemu will fail to launch on version 1.27.1 when there's no internet and Gyro is enabled.
+The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
 
 
 # CEMU Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-# Gyro
+## Gyro
 Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a sudo password (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean for additional detail). 
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 A second controller profile is setup for use with gyro, should you want it.
 
-# Gamepad
+## Gamepad
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 Some games require use of the gamepad or you may choose to use the gamepad controller layout. Refer to the image below for configuration. 
 
 <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" width="600" height="300">
 
-# Breath of the Wild Optimization
+## Breath of the Wild Optimization
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 1. After you have added the rom to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh. You should now see Breath of the Wild in your game list
