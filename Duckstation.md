@@ -13,6 +13,7 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `/Emulation/roms/psx`
 * BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for PSX BIOS)
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. DuckStation will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example Set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
