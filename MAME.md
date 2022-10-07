@@ -24,7 +24,7 @@ Updating this Emulator:
 
 ## BIOS files
 
-BIOS will be searched through 3 folders
+BIOS will be searched through 3 folders:
 * `Emulation/roms/arcade/`
 * `Emulation/bios/mame/*`
 * `Emulation/bios/`
