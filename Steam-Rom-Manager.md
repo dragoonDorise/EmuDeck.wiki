@@ -104,7 +104,7 @@ Generating and saving an App List is how you add your ROMS to your Steam library
 
 For a visual, watch the following GIF:
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif" width="600" height="400">
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif" height="400">
 
 ***
 
