@@ -64,7 +64,7 @@ To save space, you can compress `Metroid Prime Trilogy` from ISO to RVZ. To do s
 
 To install custom textures for Primehack: 
 
-* Place texture files directly in ` /home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures/R3M`.
+* Place texture files directly in `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures/R3M`.
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Primehack#configuration, if you cannot find the `~/.var` folder. 
   * Either create the `R3M` folder if it does not exist or copy the `R3M` folder directly from the texture pack if it includes one.
   * **Visual reference:** <img src="https://user-images.githubusercontent.com/108900299/194626704-56bff35f-f3fa-4f25-95d1-2a4ec0b7b4ca.png" height="300">
