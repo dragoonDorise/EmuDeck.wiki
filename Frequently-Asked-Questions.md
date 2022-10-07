@@ -210,7 +210,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 Do one of the following options to disable `sshd`:
 
 * Enter this command: `sudo systemctl disable sshd --now` to disable it 
-* Install `System Toolbox`, a plugin for Deckyloader (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader). You can use the QAM ("...") button to disable `sshd` in `Game Mode`.
+* Install `System Toolbox`, a plugin for Deckyloader (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader). You can use the QAM ("...") button to disable `sshd` in `Game Mode`
 
 ***
 
