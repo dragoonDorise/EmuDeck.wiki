@@ -13,7 +13,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 # Table of Contents
 
 1. [Getting started with Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
-      - [Steam Deck Controls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
       - [Steam Deck Controls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
