@@ -42,5 +42,5 @@ Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 
 For a visual, watch the following GIF: 
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/bb022f3adf8e4772e2f1b9ffd2bf6389a057c77a/GIFs/How%20to%20Configure%20RPCS3%20For%20EmulationStation-DE.gif" width="600" height="400">
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/bb022f3adf8e4772e2f1b9ffd2bf6389a057c77a/GIFs/How%20to%20Configure%20RPCS3%20For%20EmulationStation-DE.gif" width="700" height="400">
 
