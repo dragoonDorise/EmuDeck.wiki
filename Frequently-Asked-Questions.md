@@ -223,11 +223,13 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 Use a flash drive or a removable storage device that can be read on both Windows and Linux. You may need either a USB C adapter or a USB C Hub. 
 
+***
+
 ### Method 3: Use AnyDesk
 
 Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDesk on your other PC from the website: https://anydesk.com/. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
 
-
+***
 
 ## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
