@@ -21,7 +21,7 @@ Methods for launching this emulator in desktop mode:
 * Config Location: `/home/deck/.config/PCSX2`
 * ROM location: `Emulation/roms/ps2/`
 * BIOS location: `Emulation/bios/`  
-  * **IMPORTANT:** Files go directly in this folder. DO NOT MAKE OR USE A `PS2` , `PCSX2` OR ANY SORT OF FOLDER HERE. PCSX2 will not be able to find your bios files if they are in a folder. 
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
