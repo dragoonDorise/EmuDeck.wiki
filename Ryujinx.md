@@ -10,11 +10,11 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 # Configuration:
 
-* executable location: `~/Applications/publish/Ryujinx`
-* config location: `~/.config/Ryujinx/`
+* executable location: `/home/deck/Applications/publish/Ryujinx`
+* config location: `/home/deck/.config/Ryujinx/`
 * persistent storage: `Emulation/storage/Ryujinx`
 * ROMS: `Emulation/roms/switch/`
-* Firmware: Install through Ryujinx UI
+* Firmware: Install through Ryujinx GUI
 * Keys: `Emulation/bios/ryujinx/keys/`
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
