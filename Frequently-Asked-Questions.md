@@ -8,6 +8,7 @@
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [Demystifying Expert Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode)
      - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
@@ -152,6 +153,26 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 3) EmulationStation-DE or Steam Rom Manager:
 
 > * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
+
+***
+
+## Demystifying Expert Mode
+
+* **CHDScript** Install the latest version of our CHD conversion script? (`Emudeck Compression Tool`)
+* **PowerTools** Install Power Tools for CPU control? (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for instructions)
+* **SteamGyro** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#installing-deckyloader-and-power-tools for instructions)
+* **updateSRM** Install/Update Steam Rom Manager? Customization will not be reset.
+* **updateESDE** Install/Update Emulation Station DE? Customization and scrapes will not be reset.
+* **selectEmulators** Select the emulators to install.
+* **selectEmulatorConfig** Customize emulator configuration reset. (**Note:** Fixes will be skipped if boxes are unchecked)
+* **selectRABezels** Turn on Bezels for Retroarch?
+* **selectRAAutoSave** Turn on Retroarch AutoSave/Restore state?
+* **snesAR** SNES 8:7 Aspect Ratio? (unchecked is 4:3)
+* **selectWideScreen** Customize Emulator Widescreen Selection?
+* **setRAEnabled** Enable Retroachievments in Retroarch?
+* **setRASignIn** Change RetroAchievements Sign in?
+* **doESDEThemePicker** Choose your EmulationStation-DE Theme?
+* **doXboxButtons** Should facebutton letters match between Nintendo and Steamdeck? (**Note:** default is matched location)
 
 ***
 
