@@ -14,5 +14,5 @@
 * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
 * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
 * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
-* [Primehack (Metroid Prime)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack-(Metroid-Prime))
+* [Primehack (Metroid Prime)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
