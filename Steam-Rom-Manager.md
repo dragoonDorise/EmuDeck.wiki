@@ -19,7 +19,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [Steam Deck Controls when Steam Rom Manager is Open](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
       - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
-      - [Why are My Games Are Not Showing Up in Steam Rom Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
+      - [Why Are My Games Not Showing Up in Steam Rom Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
 
 
 3. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
@@ -75,7 +75,7 @@ If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind 
 
 ***
 
-## Why are My Games Are Not Showing Up in Steam Rom Manager?
+## Why Are My Games Not Showing Up in Steam Rom Manager?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 Your games may not show up for a few reasons: 
