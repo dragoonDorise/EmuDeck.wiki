@@ -186,6 +186,8 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 **Tutorials (Pick one)**
 
+***
+
 **Tutorial 1**
 
 1. Open `Konsole`
@@ -203,13 +205,19 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 **password**= whatever you set in `Step 2`
 
+***
+
 **Tutorial 2**
 
 Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
 
+***
+
 **Tutorial 3**
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
+
+***
 
 ### Method 2: Flash drive or removable storage device
 
