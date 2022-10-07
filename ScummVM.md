@@ -1,4 +1,4 @@
-# ScummVM is a program that allows you to play classic point-and-click adventure games and RPGs.
+# ScummVM is an application that allows you to play classic point-and-click adventure games and RPGs.
 
 Website: https://www.scummvm.org/
 
