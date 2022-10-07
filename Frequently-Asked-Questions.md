@@ -182,11 +182,31 @@ In desktop mode, click the start menu, open Discover (an included flatpak store)
 
 By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
 
-### Method 1: Use Secure Copy Protocol (WinSCP, Filezilla, or the terminal)
+### Method 1: Use WinSCP, Filezilla, or the terminal
 
 Tutorials (Pick one)
-* Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
-* Watch: https://www.youtube.com/watch?v=F790rBfyAQM
+
+**Tutorial 1**
+
+1. Open `Konsole`
+2. Type  `passwd` and follow the prompts to set a password for the account (your password will be invisible, press enter when you've finished, you will be prompted to type it once again as confirmation)
+3. Type  `sudo systemctl enable sshd` to enable the service or `sudo systemctl enable --now sshd` to permanently enable the service
+4. Type `ip addr`, jot down the `V4` number
+5. Install Filezilla or WinSCP on your computer (not the Steam Deck) (No additional program is needed on the Steam Deck)
+6. Setup a connection to your deck using the following format: 
+
+**IP Address / Host Name** =  `steamdeck` or the `V4` number you received in `Step 4`
+**port**= `22`
+**username**= `deck`
+**password **= whatever you set in `Step 2`
+
+**Tutorial 2**
+
+Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
+
+**Tutorial 3**
+
+Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 ### Method 2: Flash drive or removable storage device
 
