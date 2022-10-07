@@ -29,9 +29,13 @@ Compatibility List: https://compat.cemu.info/
 ## Updating and Launching CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
+**Updating**
+
 1. Running the Emudeck installation script
-2. Running the Emudeck Tools Updater.
+2. Running the `Emudeck Tool Updater`.
 3. Manual file replacement of `cemu.exe`.
+
+**Launching**
 
 To launch the emulator in Desktop mode on the Steam Deck
 1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
