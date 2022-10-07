@@ -1,4 +1,4 @@
-# Cemu is a Wii U emulator for windows.
+# Cemu is a Wii U Emulator.
 
 Website: https://cemu.info/
 
