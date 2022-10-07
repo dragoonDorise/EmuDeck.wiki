@@ -192,7 +192,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 1. Open `Konsole`
 2. Type  `passwd` and follow the prompts to set a password for the account (your password will be invisible, press enter when you've finished, you will be prompted to type it once again as confirmation)
-3. Type  `sudo systemctl enable sshd` to enable the service or `sudo systemctl enable --now sshd` to permanently enable the service
+3. Type `sudo systemctl enable --now sshd` to both start and permanently enable the service
 4. Type `ip addr`, jot down the `V4` number
 5. Install Filezilla or WinSCP on your computer (not the Steam Deck) (No additional program is needed on the Steam Deck)
 6. Setup a connection to your deck using the following format: 
