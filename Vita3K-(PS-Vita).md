@@ -24,7 +24,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 # Updating this Emulator
 
-1. Run `Update Emulators and Tools` in the `Tools & stuff` section of `Emudeck`
+1. Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
 2. Manual file replacement of Vita3K  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
 
 # General Tips
