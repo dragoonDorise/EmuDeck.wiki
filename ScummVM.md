@@ -10,7 +10,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0/
 
 # Configuration
 * Config Location: `/home/deck/.var/app/org.scummvm.ScummVM`
-* Game location: `/Emulation/roms/scummvm` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
+* Game location: `/Emulation/roms/scummvm`
 * ScummVM does not need any additional BIOS files or firmware to run. 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
