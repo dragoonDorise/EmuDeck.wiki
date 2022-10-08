@@ -11,7 +11,27 @@ Compatibility List: https://rpcs3.net/compatibility
 Updating this Emulator:
 * Use `Discover` (Shopping bag icon) to update RPCS3 (RPCS3 updates nightly)
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#getting-started-with-rpcs3)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
+
+2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#dolphin-tips-and-tricks)
+      - [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de)
+
+***
+
+# Getting Started with RPCS3
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
 * ROM location: `/Emulation/roms/ps3`
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
@@ -19,12 +39,21 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
 * /PS3_GAME/USRDIR/eboot.bin
 * Install .pkg files in RPCS3
 
-# General Tips
+***
+
+# RPCS3 Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+***
 
 ## How to Configure RPCS3 For EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
 1. In `Desktop Mode`, open RPCS3
 2. In the top left click, `File`, click `Add Game`, locate your game
 3. Right click your game, click `Create Shortcut`, click `Create Desktop Shortcut`
@@ -43,4 +72,6 @@ Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 For a visual, watch the following GIF: 
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/bb022f3adf8e4772e2f1b9ffd2bf6389a057c77a/GIFs/How%20to%20Configure%20RPCS3%20For%20EmulationStation-DE.gif" height="400">
+
+***
 
