@@ -188,7 +188,10 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 
 You can run EmuDeck in `Expert Mode` for more granular options, including a prompt that allows you to select which emulators you would like to install.
 
-For an in-depth breakdown of the options in `Expert Mode`, refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode. 
+**For a visual reference:** <img src="https://user-images.githubusercontent.com/108900299/194677447-1546e680-4bf8-4d14-a23a-4205b778cd84.png" height="300">
+
+
+**For an in-depth breakdown of the options in `Expert Mode`:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode. 
 
 ***
 
