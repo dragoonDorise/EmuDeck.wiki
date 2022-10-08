@@ -30,6 +30,8 @@ Updating this Emulator:
 ***
 
 ## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `/Emulation/roms/gc` or `/Emulation/roms/gamecube`
 * ROM location (Wii): `/Emulation/roms/wii`
