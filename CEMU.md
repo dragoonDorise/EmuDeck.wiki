@@ -51,7 +51,7 @@ To launch the emulator in Desktop mode on the Steam Deck
   * Use `cemu.sh` to launch CEMU in desktop mode. 
 * Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
   * Do not launch CEMU in desktop mode with `cemu.exe`.
-* Config File: `/Emulation/roms/wiiu/settings.xml`
+* CEMU Configuration File: `/Emulation/roms/wiiu/settings.xml`
 * Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
 * ROM Location: `/Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
