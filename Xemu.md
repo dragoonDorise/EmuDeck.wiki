@@ -20,7 +20,7 @@ Updating this Emulator:
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
 
 2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
-      - [Formatting ROMs in xiso Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
+      - [Formatting ROMs in xiso Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#formatting-roms-in-xiso-format)
 
 ***
 
