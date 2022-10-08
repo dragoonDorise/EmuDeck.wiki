@@ -25,13 +25,12 @@ For Steam Rom Manager and EmulationStation-DE support, once you place a compatib
 
 Instructions:
 
-1. In `/Emulation/roms/scummvm`, right click and create a new text file 
-2. Name it `[gamename].scummvm`
-3. Save
-4. Place this file in the respective ScummVM game's directory
-5. Rename the folder of the ScummVM game to match the file you created in `Step 2`, `[gamename].scummvm`
-6. Repeat for each ScummVM game
-7. Your game should now be compatible with both Steam Rom Manager and EmulationStation-DE
+1. In `/Emulation/roms/scummvm`, rename your game folder to `[gamename].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
+2. In the game folder, right click and create a new text file
+3. Name it `[gamename].scummvm`, matching the folder name exactly (No spaces, all lowercase including the file extension `.scummvm`)
+4. Save the text file
+5. Repeat for each ScummVM game
+6. Your game should now be compatible with both Steam Rom Manager and EmulationStation-DE
 
 **Note:** Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scummvm, for additional detail. 
 
