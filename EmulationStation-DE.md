@@ -14,6 +14,8 @@ EmulationStation-DE currently scrapes art from https://thegamesdb.net/ and https
 
 Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn more about Steam Rom Manager and how it can be used in tandem with EmulationStation-DE!
 
+***
+
 ## Configuration
 
 Updating EmulationStation-DE:
