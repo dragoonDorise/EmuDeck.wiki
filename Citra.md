@@ -9,7 +9,27 @@ Compatibility List: https://citra-emu.org/game/
 Updating this Emulator:
 * Use `Discover` (Shopping bag icon) to update Citra
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
+
+2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
+      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
+      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
+      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
+
+***
+
+# Getting Started with Citra
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
+***
+
+## Configuration
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
 * ROM location: `/Emulation/roms/3ds`
 * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
@@ -19,7 +39,7 @@ Updating this Emulator:
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
-## File Formats
+### File Formats
 * .3ds 
 * .3dsx 
 * .app 
@@ -30,7 +50,27 @@ Updating this Emulator:
 
 **IMPORTANT:** .cia (For install only - do not place in ROMs folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
 
-# General Tips
+***
+
+## Hotkeys
+
+# Hotkeys
+Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+|  Hotkey                 | Citra          |
+|-------------------------|----------------|
+|  Full Screen Toggle     | L4    |
+|  Layout Toggle          | L5    |
+|  Swap Screens           | R4    |
+|  Quit                   | `Long Press` R5    |
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
+
+***
+
+# Citra Tips and Tricks
+
+***
 
 ## Installing Custom Textures
 
@@ -50,14 +90,3 @@ For a visual on how to install custom textures, watch the following GIF:
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif" height="400">
 
 
-# Hotkeys
-Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
-
-|  Hotkey                 | Citra          |
-|-------------------------|----------------|
-|  Full Screen Toggle     | L4    |
-|  Layout Toggle          | L5    |
-|  Swap Screens           | R4    |
-|  Quit                   | `Long Press` R5    |
-
-For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
