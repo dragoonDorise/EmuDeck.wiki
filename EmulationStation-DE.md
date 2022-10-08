@@ -14,23 +14,13 @@ EmulationStation-DE currently scrapes art from https://thegamesdb.net/ and https
 
 Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn more about Steam Rom Manager and how it can be used in tandem with EmulationStation-DE!
 
-***
-
-## Configuration
-
-Updating EmulationStation-DE:
-* Run the `Emudeck Tools Updater` on your desktop.
-
-Config Location:
-* `/home/deck/.emulationstation`
-
-Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ***
 
 # Table of Contents
 
 1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
       - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
@@ -43,6 +33,20 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 
 # Getting started with EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+***
+
+***
+
+## Configuration
+
+Updating EmulationStation-DE:
+* Run the `Emudeck Tools Updater` on your desktop.
+
+Config Location:
+* `/home/deck/.emulationstation`
+
+Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ***
 
