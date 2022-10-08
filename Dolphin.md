@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
 
 2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
@@ -39,7 +40,11 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-### File Formats
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
 * .ciso 
 * .dol 
 * .elf 
