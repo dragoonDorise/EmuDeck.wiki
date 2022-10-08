@@ -115,7 +115,6 @@ Files with special characters in the ROM name will not launch from steam. Rename
 Known **Cases**:
 * `é` in `Pokémon`
 * `'` in `The Legend of Zelda: Link's Awakening`
-* 
 
 If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs.
 
