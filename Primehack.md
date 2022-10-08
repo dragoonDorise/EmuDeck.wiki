@@ -19,7 +19,7 @@ Updating this Emulator:
 
 1. [Getting Started with Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-primehack)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuration)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#file-formats
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#file-formats)
       - [Controls](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#controls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#hotkeys)
 
