@@ -22,7 +22,7 @@ When it comes time to switch discs, various emulators have an option or a button
 
 Fortunately these m3u files are easy to create. Create a text file in the folder with your ROM. Edit the text file, and place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
 
-**Note:** PCSX2 does not support m3u files. 
+**Note:** PCSX2 and Dolphin do not support m3u files. 
 
 **Important:** 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
