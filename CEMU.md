@@ -83,11 +83,13 @@ We have implemented this by making a custom script to launch via Valve's Proton.
     * Contains a folder of files with `.h3` and `.app` files
     * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption methods cannot be discussed here or on the EmuDeck discord.
 
-\* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
+**IMPORTANT::**
 
-**IMPORTANT:** Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
-
-**IMPORTANT:** Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
+* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
+  * `keys.txt` needs to contain keys that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
+* Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
+  * Your game will not show up in CEMU until you refresh. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
 
