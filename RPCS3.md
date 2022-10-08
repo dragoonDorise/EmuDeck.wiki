@@ -19,7 +19,7 @@ Updating this Emulator:
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
 
-2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#dolphin-tips-and-tricks)
+2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-tips-and-tricks)
       - [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de)
 
 ***
