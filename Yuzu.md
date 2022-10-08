@@ -97,15 +97,9 @@ Combo hotkeys have been mapped for this emulator.
 
 |  Hotkey                 | Yuzu           |
 |-------------------------|----------------|
-| Menu                    | -              |
 | Exit                    | Select + Start |
 | Pause/Unpause Emulation | Select + A     |
 | Fast Forward            | Select + R2    |
-| Load State              | -              |
-| Save State              | -              |
-| Full Screen             | -              |
-| Swap Screens            | -              |
-| Toggle Layout           | -              |
 
 ***
 
