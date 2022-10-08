@@ -8,18 +8,48 @@ Compatibility List: https://yuzu-emu.org/game/
 
 Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
-# Configuration:
+***
 
-* executable location: `~/Applications/yuzu.AppImage`
-* config location: `~/.local/share/yuzu/`
-* persistent storage: `Emulation/storage/yuzu`
-* ROMS: `Emulation/roms/switch/`
-* Firmware: `Emulation/bios/yuzu/firmware/`
-* Keys: `Emulation/bios/yuzu/keys/`
+
+# Table of Contents
+
+1. [Getting Started with Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#getting-started-with-yuzu)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
+      - [Updating Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-yuzu)
+      - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#installing-dlc-and-updates)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
+      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
+
+2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#gyro)
+
+***
+
+# Getting Started with Yuzu
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+## Configuration:
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+* Executable Location: `/home/deck/Applications/yuzu.AppImage`
+* Config Location: `/home/deck/.local/share/yuzu/`
+* Persistent Storage: `/Emulation/storage/yuzu`
+* ROMs: `/Emulation/roms/switch/`
+* Firmware: `/Emulation/bios/yuzu/firmware/`
+* Keys: `/Emulation/bios/yuzu/keys/`
 
 **Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+### Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+***
+
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
 * .kp 
 * .nca 
 * .nro 
@@ -27,16 +57,10 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 * .nsp 
 * .xci
 
-## Installing DLC and Updates
-Installing DLC and Updates are done through the Yuzu menu.
+***
 
-Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
-
-## Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
-# Updating this Emulator
+## Updating Yuzu
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 1. Running the Emudeck installation script
 2. Running the Emudeck Tools Updater. (This currently has a bug where it will not replace the version if it exists. You must delete the file in `~/Applications/yuzu.AppImage` and then it will download the new version. Scheduled to be fixed with the next release.)
@@ -52,19 +76,20 @@ Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version 
 
 If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
 
-# General Tips
+***
 
-## Gyro
-Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
+## Installing DLC and Updates
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+Installing DLC and Updates are done through the Yuzu menu.
 
-## Special Characters (', é)
-Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
+Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
 
-# Hotkeys
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 Combo hotkeys have been mapped for this emulator.
 
@@ -80,6 +105,30 @@ Combo hotkeys have been mapped for this emulator.
 | Swap Screens            | -              |
 | Toggle Layout           | -              |
 
-# Known Issues:
+***
+
+## Known Issues
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
 * Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
 * Files with special characters in the name will not launch from steam. (é in Pokémon, especially) rename your roms if they have this character.
+
+***
+
+# Yuzu Tips and Tricks
+
+***
+
+## Gyro
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
+
+Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+
+## Special Characters (', é)
+Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
+
+If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
+
+***
