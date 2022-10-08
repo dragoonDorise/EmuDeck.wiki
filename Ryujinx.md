@@ -8,18 +8,48 @@ Compatibility List: https://github.com/Ryujinx/Ryujinx-Games-List/issues
 
 Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide
 
-# Configuration:
+***
 
-* executable location: `/home/deck/Applications/publish/Ryujinx`
-* config location: `/home/deck/.config/Ryujinx/`
-* persistent storage: `Emulation/storage/Ryujinx`
-* ROMS: `Emulation/roms/switch/`
-* Firmware: Install through Ryujinx GUI
+# Table of Contents
+
+1. [Getting Started with Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#getting-started-with-ryujinx)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
+      - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx)
+      - [DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#installing-dlc-and-updates)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
+
+2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro)
+
+***
+
+#Getting Started with Ryujinx
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+***
+
+## Configuration:
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+* Executable Location: `/home/deck/Applications/publish/Ryujinx`
+* Config Location: `/home/deck/.config/Ryujinx/`
+* Persistent Storage: `/Emulation/storage/Ryujinx`
+* ROMs: `/Emulation/roms/switch/`
 * Keys: `Emulation/bios/ryujinx/keys/`
+* Firmware: Install through Ryujinx GUI
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+### Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+***
+
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
 * .kp 
 * .nca 
 * .nro 
@@ -27,16 +57,10 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 * .nsp 
 * .xci
 
-## DLC and Updates
-Create a folder for DLC and Updates. In the next update, this folder will be pre-created by EmuDeck: `Emulation/storage/Ryujinx`
+***
 
-Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them.
-
-## Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
-# Updating this Emulator
+## Updating and Launching Ryujinx
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
 1. Running the Emudeck installation script
 2. Running the Emudeck Tool Updater. 
@@ -48,9 +72,28 @@ Methods for launching this emulator in desktop mode:
 3. Launch the script from Emulation/tools/launchers, `ryujinx.sh`
 4. Launch from `~/Applications/publish/Ryujinx`
 
-# General Tips
+***
+
+## DLC and Updates
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+Create a folder for DLC and Updates. In the next update, this folder will be pre-created by EmuDeck: `Emulation/storage/Ryujinx`
+
+Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them.
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+***
+
+# Ryujinx Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+***
 
 ## Gyro
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
 Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a password. 
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
@@ -58,4 +101,6 @@ Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDori
 ## Special Characters (', é)
 Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
+If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS
+
+***
