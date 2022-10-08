@@ -13,7 +13,7 @@ Updating this Emulator:
 
 # Table of Contents
 
-1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra)
+1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
