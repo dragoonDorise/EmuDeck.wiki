@@ -20,7 +20,8 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
-      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro)
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro
+      - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
 
@@ -84,6 +85,12 @@ Do not keep your DLC / update files in the rom folder or Steam Rom Manager will 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
+|  Hotkey                 | Yuzu           |
+|-------------------------|----------------|
+| Exit                    | Select + Start |
+| Pause/Unpause Emulation | Select + A     |
+| Fast Forward            | Select + R2    |
+
 ***
 
 # Ryujinx Tips and Tricks
@@ -98,9 +105,18 @@ Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be install
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
-## Special Characters (', é)
-Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
+***
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS
+## Special Characters 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+Files with special characters in the ROM name will not launch from steam. Rename your ROMs and remove the special character.
+
+Known **Cases**:
+* `é` in `Pokémon`
+* `'` in `The Legend of Zelda: Link's Awakening`
+* 
+
+If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs.
 
 ***
