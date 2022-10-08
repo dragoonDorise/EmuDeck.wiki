@@ -19,7 +19,7 @@ Updating this Emulator:
 # Table of Contents
 
 1. [Getting Started with MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#getting-started-with-mame)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/mame#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys)
 
