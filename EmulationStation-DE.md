@@ -1,5 +1,7 @@
 # EmulationStation-DE is a frontend application to manage all of your ROMs. 
 
+## Introduction
+
 EmuDeck installs EmulationStation-DE, which allows you to manage your ROMs through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMs as game shortcuts to your Steam Library).
 
 EmulationStation-DE's Website: https://es-de.org/
@@ -22,6 +24,8 @@ Config Location:
 
 Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
+***
+
 # Table of Contents
 
 1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
@@ -38,8 +42,9 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 # Getting started with EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
+***
 
-# How to add EmulationStation-DE to your Steam Library
+## How to add EmulationStation-DE to your Steam Library
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. It's recommended to turn on the `Emulators` parser too so you can configure your Emulators directly in `Game Mode`.
@@ -54,14 +59,14 @@ Watch the following GIF for a visual:
 # EmulationStation-DE Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-# Tips for Navigating EmulationStation-DE
+## Tips for Navigating EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-## Quick-Jumping Through Menus
+### Quick-Jumping Through Menus
 
 * If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus. 
 
-# How to Pick a Different Emulator on a Per-Game Basis
+## How to Pick a Different Emulator on a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
@@ -74,7 +79,9 @@ Watch the following GIF for a visual:
 
 <img src="https://user-images.githubusercontent.com/108900299/193986411-74c137f0-c4d3-4c4a-a354-fd8f26fb546a.gif" height="400">
 
-# How to Manage Multiple Discs
+***
+
+## How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 ## Method 1: Create an m3u file and hide each of the disc entries in EmulationStation-DE
