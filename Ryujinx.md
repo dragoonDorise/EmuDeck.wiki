@@ -24,7 +24,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 ***
 
-#Getting Started with Ryujinx
+# Getting Started with Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
 ***
