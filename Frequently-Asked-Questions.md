@@ -160,11 +160,11 @@ No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to y
 
 EmuDeck also installs EmulationStation-DE, a front-end that manages all of your ROMs within a single app. You may choose to use either Steam Rom Manager, EmulationStation-DE, both, or neither of them. EmuDeck is simply a script, and how you choose to use its installed suite of tools and emulators is up to you. 
 
-**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs.
 
-**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager for more information on Steam Rom Manager
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager for more information on Steam Rom Manager.
 
-**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE for more information on EmulationStation-DE
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE for more information on EmulationStation-DE.
 
 ***
 
