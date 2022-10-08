@@ -12,10 +12,10 @@ Compatibility List: https://github.com/PCSX2
 1. [Getting Started with PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#getting-started-with-pcsx2)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#file-formats)
-      - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2)
+      - [Updating and Launching PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys)
 
-2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#ryujinx-tips-and-tricks)
+2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-tips-and-tricks)
 
 ***
 
