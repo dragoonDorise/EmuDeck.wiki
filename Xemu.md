@@ -11,7 +11,27 @@ Quickstart Guide (Skip the HDD requirement, it is pre-included with EmuDeck): ht
 Updating this Emulator:
 * Use `Discover` (Shopping bag icon) to update Xemu
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#getting-started-with-xemu)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
+
+2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
+      - [Formatting ROMs in xiso Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
+
+***
+
+# Getting Started with Xemu
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
 * ROM location: `/Emulation/roms/xbox`
 * BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
@@ -19,12 +39,20 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+***
+
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
 * .iso (xiso formatted) 
 
-# General Tips
+# Xemu Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-## Formatting ROMS in xiso format
+***
+
+## Formatting ROMs in xiso Format
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 ### Method 1: Use XDVDMulleter (Windows)
 
@@ -56,3 +84,4 @@ Xemu's Tutorial: https://xemu.app/docs/disc-images/
 1. In your Xbox roms folder (`Emulation/roms/xbox`), right click, select `Open Terminal`.
 2. Enter this command to convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`, press `Enter`.
 
+***
