@@ -85,7 +85,7 @@ Turning on Proton is not necessary because we created a custom script to launch 
 * WUD 
     * Encrypted, requires `keys.txt`
 * NUS
-    * Contains a folder of files with `.h3` and `.app` files
+    * A folder with `.h3` and `.app` files
     * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption methods cannot be discussed here or on the EmuDeck discord.
 
 **IMPORTANT:**
