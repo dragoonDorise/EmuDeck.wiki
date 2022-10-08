@@ -243,6 +243,7 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 ***
 
 ## How do I remotely control my Steam Deck?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ### Method 1: Anydesk 
 
