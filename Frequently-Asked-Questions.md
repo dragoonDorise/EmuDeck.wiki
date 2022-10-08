@@ -217,6 +217,7 @@ You can run EmuDeck in `Expert Mode` for more granular options, including a prom
 ***
 
 ## Expert Mode is asking for a password, what does that mean?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, PowerTools and SteamDeckGyroDSU. To install these tools, you need a sudo password.
 
