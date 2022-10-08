@@ -29,6 +29,8 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 # Getting Started with Yuzu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
+***
+
 ## Configuration:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
@@ -116,6 +118,7 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 # Yuzu Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 ***
 
