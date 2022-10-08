@@ -9,7 +9,30 @@ Compatibility List: https://docs.google.com/spreadsheets/d/1H66MxViRjjE5f8hOl5RQ
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update Duckstation
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#getting-started-with-duckstation)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#file-formats)
+      - [Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuring-duckstation-to-work-alongside-retroarch-beetle-hw-psx-core)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys)
+
+2. [Duckstation Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-tips-and-tricks)
+      - [Managing Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#managing-multiple-discs)
+
+***
+
+
+# Getting Started with Duckstation
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `/Emulation/roms/psx`
 * BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for PSX BIOS)
@@ -20,7 +43,21 @@ Updating this Emulator:
 
 **Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
 
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+* .cue 
+* .chd 
+* .ecm 
+* .iso 
+* .m3u 
+* .mds 
+* .pbp
+
 ## Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
 * ROM files for Retroarch's Beetle HW PSX core are shared with Duckstation in `/Emulation/roms/psx`. 
 * BIOS files for Retroarch's Beetle HW PSX core are shared with Duckstation in `/Emulation/bios` (no subfolders).
@@ -31,22 +68,10 @@ Updating this Emulator:
 
 To switch between the two in EmulationStation-DE, you can use the `alternative emulators` feature in the `start menu`.
 
-## File Formats
-* .cue 
-* .chd 
-* .ecm 
-* .iso 
-* .m3u 
-* .mds 
-* .pbp
+***
 
-# General Tips
-
-## Managing Multiple Discs
-
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to manage multiple discs for DuckStation. 
-
-# Hotkeys
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
 DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - DuckStation`. The radial menu for the hotkeys below are only visible if you have the Steam Input profile active.
 
@@ -63,3 +88,17 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Full Screen             | Select + R3            |
 
 For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
+
+***
+
+# Duckstation Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+***
+
+## Managing Multiple Discs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to manage multiple discs for DuckStation. 
+
+***
