@@ -31,16 +31,16 @@ Compatibility List: https://compat.cemu.info/
 
 **Updating**
 
-1. Running the Emudeck installation script
-2. Running the `Emudeck Tool Updater`.
-3. Manual file replacement of `cemu.exe`.
+1. Use the `Emudeck Tool Updater`.
+2. Manual file replacement of `cemu.exe`.
+3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
 
 **Launching**
 
 To launch the emulator in Desktop mode on the Steam Deck
 1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
-3. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
 
 ***
 
@@ -50,7 +50,7 @@ To launch the emulator in Desktop mode on the Steam Deck
 * Executable Location (CEMU Script):  `/Emulation/roms/wiiu/cemu.sh`
   * Use `cemu.sh` to launch CEMU in desktop mode. 
 * Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
-  * Do not launch CEMU in desktop mode with `cemu.exe`
+  * Do not launch CEMU in desktop mode with `cemu.exe`.
 * Config File: `/Emulation/roms/wiiu/settings.xml`
 * Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
 * ROM Location: `/Emulation/roms/wiiu/roms` 
