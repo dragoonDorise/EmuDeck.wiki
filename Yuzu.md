@@ -23,6 +23,8 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#gyro)
+      - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
+
 
 ***
 
@@ -123,9 +125,17 @@ Gyro requires a plugin for the deck called SteamDeckGyroDSU. This can be install
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
-## Special Characters (', é)
-Files with special characters in the name will not launch from steam, (é in Pokémon, especially). Rename your ROMS if they have this character.
+***
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMS. 
+## Special Characters 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+Files with special characters in the ROM name will not launch from steam. Rename your ROMs and remove the special character.
+
+Known **Cases**:
+* `é` in `Pokémon`
+* `'` in `The Legend of Zelda: Link's Awakening`
+
+If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs. 
 
 ***
