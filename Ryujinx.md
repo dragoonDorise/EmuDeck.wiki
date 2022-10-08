@@ -16,7 +16,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
       - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx)
-      - [DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#installing-dlc-and-updates)
+      - [DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
