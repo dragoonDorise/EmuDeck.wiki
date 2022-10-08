@@ -20,12 +20,12 @@ Compatibility List: https://github.com/PCSX2
 ***
 
 ## Getting Started with PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 * Config Location: `/home/deck/.config/PCSX2`
 * ROM location: `/Emulation/roms/ps2/`
@@ -44,7 +44,7 @@ Compatibility List: https://github.com/PCSX2
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 * .iso 
 * .bin 
@@ -53,7 +53,7 @@ Compatibility List: https://github.com/PCSX2
 ***
 
 ## Updating and Launching PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 Updating this Emulator:
 * Run the Emudeck installation script
@@ -69,7 +69,7 @@ Methods for launching this emulator in desktop mode:
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 Combo hotkeys have been mapped for this emulator.
 
@@ -86,6 +86,6 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 # PCSX2 Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 ***
