@@ -9,9 +9,9 @@ Compatibility List: https://compat.cemu.info/
 # Table of Contents
 
 1. [Getting started with CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
-      - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
-      - [Special Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#special-configuration)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
+      - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
@@ -26,25 +26,9 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-## Updating and Launching CEMU
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
-
-**Updating**
-
-1. Use the `Emudeck Tool Updater`.
-2. Manual file replacement of `cemu.exe`.
-3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
-
-**Launching**
-
-To launch the emulator in Desktop mode on the Steam Deck
-1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
-3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
-
 ***
 
-## Special Configuration
+## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * Executable Location (CEMU Script):  `/Emulation/roms/wiiu/cemu.sh`
@@ -97,6 +81,23 @@ Turning on Proton is not necessary because we created a custom script to launch 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
+
+## Updating and Launching CEMU
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+**Updating**
+
+1. Use the `Emudeck Tool Updater`.
+2. Manual file replacement of `cemu.exe`.
+3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
+
+**Launching**
+
+To launch the emulator in Desktop mode on the Steam Deck
+1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
+3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
+
 
 ## Installing DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
