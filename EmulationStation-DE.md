@@ -36,9 +36,8 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 ***
 
-***
-
 ## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 Updating EmulationStation-DE:
 * Run the `Emudeck Tools Updater` on your desktop.
