@@ -10,6 +10,7 @@
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
+     - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
      - [Demystifying Expert Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode)
      - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
@@ -181,6 +182,13 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 3) EmulationStation-DE or Steam Rom Manager:
 
 > * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
+
+## How do I choose which emulators to install?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+You can run EmuDeck in `Expert Mode` for more granular options, including a prompt that allows you to select which emulators you would like to install.
+
+For an in-depth breakdown of the options in `Expert Mode`, refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode. 
 
 ***
 
