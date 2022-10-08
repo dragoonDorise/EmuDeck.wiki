@@ -13,7 +13,28 @@ Arcade Database: http://adb.arcadeitalia.net/default.php
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update MAME
 
-# Configuration
+
+***
+
+# Table of Contents
+
+1. [Getting Started with MAME](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#getting-started-with-mame)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/mame#file-formats)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys)
+
+2. [MAME Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-tips-and-tricks)
+      - [Maintaining ROM Versions](https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions)
+      - [How to Add Custom Bezels](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-add-custom-bezels)
+
+***
+
+# Getting Started with MAME
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
 * Config Location: `/home/deck/.mame`
 * Storage: `Emulation/storage/mame` (contains `artwork`, `ctrlr`, `ini`, and `samples` folders)
 * ROM location: `/Emulation/roms/arcade`
@@ -21,10 +42,14 @@ Updating this Emulator:
 **Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+### ROMs
+
 * .zip 
 * .chd
 
-## BIOS files
+### BIOS Files
 
 BIOS will be searched through 3 folders:
 * `Emulation/roms/arcade/`
@@ -33,9 +58,24 @@ BIOS will be searched through 3 folders:
 
 **Note:** EmulationStation-DE will ONLY work with the BIOS in the arcade folder
 
-# General Tips
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+|  Hotkey                 | MAME           |
+|-------------------------|----------------|
+| Fast Forward            | Select + R2    |
+
+***
+
+# MAME Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+***
 
 ## Maintaining ROM Versions
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 Ideally use ROMS that are the same version as MAME's version. MAME often releases improved versions of ROMS to fix issues. Issues are less of a concern with the most popular classics because most of those haven't changed in years. But to avoid having to track multiple different versions of your ROMS, most people just keep their romsets updated as  the emulator updates. 
 
@@ -43,17 +83,16 @@ To understand how MAME works, look up the difference between merged and split RO
 
 **Note:** Refer to https://docs.mamedev.org/usingmame/aboutromsets.html, for additional information. 
 
+***
+
 ## How to Add Custom Bezels
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
 1. Open `Emulation/storage/mame`
 2. Copy bezel files, in .zip format, into this folder, named the same as the rom. 
 3. Done.
 
 **Note:** Use the Bezel Project to locate bezels for your MAME ROMS: https://github.com/thebezelproject/BezelProject-Windows
 
-
-# Hotkeys
-
-|  Hotkey                 | MAME           |
-|-------------------------|----------------|
-| Fast Forward            | Select + R2    |
+***
 
