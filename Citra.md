@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
@@ -39,7 +40,11 @@ Updating this Emulator:
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
-### File Formats
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
 * .3ds 
 * .3dsx 
 * .app 
