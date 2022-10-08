@@ -43,8 +43,13 @@ Updating this Emulator:
 * .pbp 
 * .prx
 
+***
+
 ## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
 | Hotkey | PPSSPP              |
 |--------|---------------------|
 | Menu   | `...` + `DPad Left` |
+
+***
