@@ -47,19 +47,21 @@ To launch the emulator in Desktop mode on the Steam Deck
 ## Special Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* executable/installation location: `Emulation/roms/wiiu/cemu.exe`
-* config file: `Emulation/roms/wiiu/settings.xml`
-* persistent storage: `Emulation/roms/wiiu/mlc01/`
-* Roms go in `Emulation/roms/wiiu/roms` (Please notice the second roms folder). Do not put DLC / update files in the rom path. Those should be installed in cemu (see below). 
-* `keys.txt` location: `Emulation/roms/wiiu`(Only necessary if the Wii U ROM is encrypted)
+* Executable Location: `/Emulation/roms/wiiu/cemu.exe`
+* Config File: `/Emulation/roms/wiiu/settings.xml`
+* Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
+* ROM Location: `/Emulation/roms/wiiu/roms` 
+  * Note the second `roms` folder in the path. 
+  * Do not put DLC / update files in the rom path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/CEMU#installing-dlc-and-updates for DLC and updates. 
+* `keys.txt` Location: `Emulation/roms/wiiu`
+   * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
+   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
 
-We have included a [Steam Input Profile](https://www.emudeck.com/#steam_input) for use with cemu. This allows you to hold a button on the back to view the gamepad of the wiiu. Touch works in this mode, if you have set your controller profile to gamepad.
+**IMPORTANT:**
 
-**NOTE:**
+There is outdated info on the internet that indicates you need to set Proton on CEMU or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on CEMU or CEMU games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
-There is outdated info on the internet that indicates you need to set proton on the app or on games added for this console by Steam Rom Manager in Steam. This is no longer the case with our setup. Please DO NOT set proton compatibity on Cemu or games added to steam. You also do NOT need to set STEAM_COMPAT_MOUNTS in parameters.
-
-We have implemented this by making a custom script to launch via Valve's Proton.
+Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.
 
 ### Works with:
 * Steam Rom Manager
