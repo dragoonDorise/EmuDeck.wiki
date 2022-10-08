@@ -19,6 +19,7 @@ Github: https://github.com/libretro/RetroArch
 ***
 
 # Getting Started with Retroarch
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 ***
 
