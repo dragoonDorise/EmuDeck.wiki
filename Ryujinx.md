@@ -20,7 +20,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
-      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
