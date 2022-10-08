@@ -9,7 +9,27 @@ Compatibility List: https://dolphin-emu.org/compat/
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update Dolphin
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
+
+2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
+      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
+      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#please-shutdown-steam-if-it-is-running)
+      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
+
+***
+
+# Getting Started with Dolphin
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+***
+
+## Configuration
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `/Emulation/roms/gc` or `/Emulation/roms/gamecube`
 * ROM location (Wii): `/Emulation/roms/wii`
@@ -17,7 +37,7 @@ Updating this Emulator:
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-## File Formats
+### File Formats
 * .ciso 
 * .dol 
 * .elf 
@@ -31,31 +51,9 @@ Updating this Emulator:
 * .wia 
 * .wbfs
 
-# General Tips
+***
 
-## Power Tools
-
-Dolphin may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
-
-In addition to `Power Tools`, you can use the Steam Deck's pre-included battery menu in the `QAM` ("..." button), enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200`. 
-
-Step by Step Instructions on how to Install Power Tools: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools
-
-## Compression
-
-To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
-
-## Installing Custom Textures
-
-To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
-
-To locate your game's `gameid`, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string to the right of `Game ID`. Create a new folder with this string in the above file path. 
-
-For a visual, watch the following GIF:
-
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" height="400">
-
-# Hotkeys
+## Hotkeys
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
@@ -67,3 +65,37 @@ For a visual, watch the following GIF:
 | Load State              | Select + L1    |
 | Save State              | Select + R1    |
 
+***
+
+# Dolphin Tips and Tricks
+
+***
+
+## Power Tools
+
+Dolphin may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
+
+In addition to `Power Tools`, you can use the Steam Deck's pre-included battery menu in the `QAM` ("..." button), enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200`. 
+
+Step by Step Instructions on how to Install Power Tools: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools
+
+***
+
+## Compression
+
+To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
+
+***
+
+## Installing Custom Textures
+
+To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
+
+To locate your game's `gameid`, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string to the right of `Game ID`. Create a new folder with this string in the above file path. 
+
+For a visual, watch the following GIF:
+
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" height="400">
+
+
+***
