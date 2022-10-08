@@ -75,7 +75,7 @@ Turning on Proton is not necessary because we created a custom script to launch 
     * Folders should be inside a folder with the name of the game. This game folder is placed in `Emulation/roms/wiiu/roms` (note the second `roms`)
     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194643616-cdf86618-1869-4ba5-b95e-f14066e77ac1.png" width="300">
     * Decrypted, does not require `keys.txt`
-* WUA (requires Cemu 1.27 or higher) 
+* WUA (requires Cemu 1.27.1 or higher) 
     * Decrypted, does not require `keys.txt`
 * WUX
     * Encrypted, requires `keys.txt`
@@ -146,7 +146,7 @@ Because of the way Proton launches Cemu, Cemu may claim you are out of space, ev
 
 This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
 
-You can use the Emudeck Tool Updater to switch to version 1.27 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
+Use the Emudeck Tool Updater to switch to version 1.27.1 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
 ***
 
@@ -168,7 +168,7 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ## Known Issues:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Xenoblade Chronicles X crashes on 1.27 with high frequency.
+* Xenoblade Chronicles X crashes on 1.27.1 with high frequency.
 * Cemu will fail to launch on version 1.27.1 and above when there's no internet and Gyro is enabled.
 * The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
 
