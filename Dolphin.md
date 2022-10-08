@@ -71,10 +71,12 @@ Updating this Emulator:
 ***
 
 # Dolphin Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 ***
 
 ## Power Tools
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 Dolphin may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
 
@@ -85,12 +87,14 @@ Step by Step Instructions on how to Install Power Tools: https://github.com/drag
 ***
 
 ## Compression
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
 
 ***
 
 ## Installing Custom Textures
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
 
