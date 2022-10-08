@@ -154,6 +154,7 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 ***
 
 ## If I install EmuDeck, will it clutter my Steam library?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to your Steam Deck. One tool that EmuDeck installs is "Steam Rom Manager", a tool that allows you to add ROMs as non-Steam game shortcuts to your library. You are not required to use Steam Rom Manager.
 
