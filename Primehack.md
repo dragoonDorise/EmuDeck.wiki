@@ -13,7 +13,32 @@ Primehack FAQ: https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Question
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update Primehack
 
-# Configuration
+***
+
+# Table of Contents
+
+1. [Getting Started with Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-primehack)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#file-formats
+      - [Controls](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#controls)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#hotkeys)
+
+2. [PrimehackTips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-tips-and-tricks)
+      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#power-tools)
+      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#compression)
+      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#installing-custom-textures)
+      - [Configuring Primehack to work with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuring-primehack-to-work-with-emulationstation-de)
+
+***
+
+# Getting Started with Primehack
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/io.github.shiiion.primehack`
 * ROM location: `/Emulation/roms/primehacks`
 * Primehack does not need any additional BIOS files to run.
@@ -25,6 +50,8 @@ Updating this Emulator:
 ***
 
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
 * .ciso 
 * .dol 
 * .elf 
@@ -40,11 +67,43 @@ Updating this Emulator:
 
 ***
 
-# General Tips
+## Controls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+**Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
+
+| Controls            | Primehack |
+|---------------------|-----------|
+| Jump, Spring Ball   | `A`       |
+| Grapple, Boost      | `B`       |
+| Morph               | `Y`       |
+| Missile, Super Bomb | `X`       |
+| Lock On, Grapple    | `LT`      |
+| Shoot, Interact     | `RT`      |
+
+**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
+
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+
+|  Hotkey                 | Primehack      |
+|-------------------------|----------------|
+| Exit                    | Select + Start |
+| Pause/Unpause Emulation | Select + A     |
+| Fast Forward            | Select + R2    |
+| Load State              | Select + L1    |
+| Save State              | Select + R1    |
+
+# Primehack Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 ***
 
 ## Power Tools
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 Primehack may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
 
@@ -55,12 +114,14 @@ Step by Step Instructions on how to Install Power Tools: https://github.com/drag
 ***
 
 ## Compression
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 To save space, you can compress `Metroid Prime Trilogy` from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
 
 ***
 
 ## Installing Custom Textures
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 To install custom textures for Primehack: 
 
@@ -75,6 +136,7 @@ To install custom textures for Primehack:
 ***
 
 ## Configuring Primehack to work with EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 You need to move your `Metroid Prime Trilogy` ROM to `Emulation/roms/wii` and choose an alternative emulator for the ROM in EmulationStation-DE.
 
@@ -82,17 +144,3 @@ For further instructions, refer to: https://github.com/dragoonDorise/EmuDeck/wik
 
 ***
 
-# Controls
-
-**Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
-
-| Controls            | Primehack |
-|---------------------|-----------|
-| Jump, Spring Ball   | `A`       |
-| Grapple, Boost      | `B`       |
-| Morph               | `Y`       |
-| Missile, Super Bomb | `X`       |
-| Lock On, Grapple    | `LT`      |
-| Shoot, Interact     | `RT`      |
-
-**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
