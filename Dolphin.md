@@ -19,7 +19,7 @@ Updating this Emulator:
 
 2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
-      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#please-shutdown-steam-if-it-is-running)
+      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
 
 ***
