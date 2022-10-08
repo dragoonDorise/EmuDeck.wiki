@@ -4,6 +4,57 @@ Website: https://pcsx2.net/
 
 Compatibility List: https://github.com/PCSX2
 
+
+***
+
+# Table of Contents
+
+1. [Getting Started with PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#getting-started-with-pcsx2)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#configuration)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#file-formats)
+      - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#updating-and-launching-pcsx2)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#hotkeys)
+
+2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#ryujinx-tips-and-tricks)
+
+***
+
+## Getting Started with PCSX2
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+* Config Location: `/home/deck/.config/PCSX2`
+* ROM location: `/Emulation/roms/ps2/`
+* BIOS location: `/Emulation/bios/`  
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+* Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
+
+**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+**Important Info:** Prior to version 0.17.6 of EmuDeck, we used the Flatpak version of PCSX2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
+
+### Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+* .iso 
+* .bin 
+* .chd
+
+***
+
+## Updating and Launching PCSX2
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
 Updating this Emulator:
 * Run the Emudeck installation script
 * Run the `Emudeck Tool Updater`.
@@ -15,27 +66,10 @@ Methods for launching this emulator in desktop mode:
 * Launch the script from `Emulation/tools/launchers`, `pcsx2-Qt.sh`
 * Launch the AppImage in `~/Applications/pcsx2-Qt.AppImage`
 
-**Important Info:** Prior to version 0.17.6 of Emudeck, we used the Flatpak version of pcsx2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
+***
 
-# Configuration
-* Config Location: `/home/deck/.config/PCSX2`
-* ROM location: `/Emulation/roms/ps2/`
-* BIOS location: `/Emulation/bios/`  
-  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
-* Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
-
-**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
-
-## File Formats
-* .iso 
-* .bin 
-* .chd
-
-## Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
-# Hotkeys
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
 Combo hotkeys have been mapped for this emulator.
 
@@ -49,3 +83,9 @@ Combo hotkeys have been mapped for this emulator.
 | Save State              | Select + R1    |
 | Full Screen             | Select + R3    |
 
+***
+
+# PCSX2 Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+***
