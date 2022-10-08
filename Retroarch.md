@@ -4,25 +4,68 @@ Website: https://www.retroarch.com/
 
 Github: https://github.com/libretro/RetroArch
 
-## Configuration
+***
 
-Updating Retroarch:
-* Use `Discover` (Shopping Bag icon) to update Retroarch
+# Table of Contents
+
+1. [Getting Started with Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
+      - [Updating Retroarch and its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#updating-retroarch-and-its-cores)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
+      - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
+2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)      
+      - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
+
+***
+
+# Getting Started with Retroarch
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 Config Location: 
 * `/home/deck/.var/app/org.libretro.RetroArch`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-# Table of Contents
+***
 
-1. [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch)
-
-      - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
-      - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
-
-# List of Retroarch Cores Used by EmuDeck
+## Updating Retroarch and its Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+### Updating Retroarch
+
+* Use `Discover` (Shopping Bag icon) to update Retroarch
+
+### Updating Retroarch Cores
+
+1. Open `Retroarch`
+2. Open the `Main Menu`
+3. Scroll down and select `Online Updater`
+4. Select `Update Installed Cores`
+
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+| Hotkeys            | Retroarch          |
+|--------------------|--------------------|
+| Menu               | `L3` + `R3`        |
+| Exit               | `Select` + `Start` |
+| Pause/Unpause      | `Select` + `A`     |
+| Fast Forward       | `Select` + `R2`    |
+| Save State         | `Select` + `R1`    |
+| Load State         | `Select` + `L1`    |
+| Swap Screens (NDS) | `R2`               |
+
+***
+
+## List of Retroarch Cores Used by EmuDeck
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
 | Console/System            | Folder Name                                   | Retroarch Core                       | Libretro Page                                                                                | File Types                              | BIOS Files (Files go directly into Emulation/bios unless otherwise specified)                                      |
 |---------------------------|-----------------------------------------------|--------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | Atari 2600                | atari2600                                     | Retroarch Stella core                | https://docs.libretro.com/library/stella/                                                    | .7z .a26 .bin .zip                      |                                                                                                                    |
@@ -53,7 +96,14 @@ Config Location:
 | Super Nintendo Widescreen | sneshd                                        | Retroarch bsnes hd beta Current core | https://github.com/DerKoun/bsnes-hd                                                          | .7z .bs .fig .sfc .smc .swx .zip        |                                                                                                                    |
 | Wonderswan & Color        | wonderswan                                    | Retroarch Beetle Cygne core          | https://docs.libretro.com/library/beetle_cygne/                                              | .7z .pc2 .ws .wsc .zip                  |                                                                                                                    |
 
-# How to Change Shaders in Retroarch
+***
+
+# Retroarch Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+***
+
+## How to Change Shaders in Retroarch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
@@ -74,3 +124,6 @@ the order they are listed in is the order they take precedence, from most genera
 1. Game = that specific rom.
 
 As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
+
+
+***
