@@ -16,7 +16,7 @@ Updating this Emulator:
 1. [Getting Started with Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#getting-started-with-duckstation)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#file-formats)
-      - [Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuring-duckstation-to-work-alongside-retroarch-beetle-hw-psx-core)
+      - [Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuring-duckstation-to-work-alongside-retroarchs-beetle-hw-psx-core)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys)
 
 2. [Duckstation Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-tips-and-tricks)
