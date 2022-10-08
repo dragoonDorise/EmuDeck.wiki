@@ -8,6 +8,7 @@
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
+     - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [Demystifying Expert Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode)
      - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean)
@@ -149,6 +150,20 @@ If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
 Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
 
 **IMPORTANT:** Unless otherwise specified on [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml), do not create any additional folders in `/Emulation/bios`.
+
+***
+
+## If I install EmuDeck, will it clutter my Steam library?
+
+No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to your Steam Deck. One tool that EmuDeck installs is "Steam Rom Manager", a tool that allows you to add ROMs as non-Steam game shortcuts to your library. You are not required to use Steam Rom Manager.
+
+EmuDeck also installs EmulationStation-DE, a front-end that manages all of your ROMs within a single app. You may choose to use either Steam Rom Manager, EmulationStation-DE, both, or neither of them. EmuDeck is simply a script, and how you choose to use its installed suite of tools and emulators is up to you. 
+
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs
+
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager for more information on Steam Rom Manager
+
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE for more information on EmulationStation-DE
 
 ***
 
