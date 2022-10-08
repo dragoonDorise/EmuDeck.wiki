@@ -100,7 +100,7 @@ Your games may not show up for a few reasons:
 Generating and saving an App List is how you add your ROMS to your Steam library. 
 
 1. Open `Steam Rom Manager`
-2. Choose which parsers you would like to use (Activated parsers are indicated with a green toggle)
+2. Choose which parsers you would like to use (Active parsers are indicated with a green toggle)
 3. Click `Preview`
 4. Click `Generate App list`
 5. Wait for all the images to download, click `Save App list` (It may take a few moments, check the Event Log tab to confirm that it is finished) 
