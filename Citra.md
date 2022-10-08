@@ -14,13 +14,11 @@ Updating this Emulator:
 # Table of Contents
 
 1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
-2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
-      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
-      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
-      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
+2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
+      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#installing-custom-textures)
 
 ***
 
@@ -30,6 +28,8 @@ Updating this Emulator:
 ***
 
 ## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
 * ROM location: `/Emulation/roms/3ds`
 * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
@@ -53,6 +53,7 @@ Updating this Emulator:
 ***
 
 ## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 # Hotkeys
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
@@ -69,10 +70,12 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ***
 
 # Citra Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 ***
 
 ## Installing Custom Textures
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 To install custom textures for Citra, place texture files directly in `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures/[titleid]`.
 
@@ -88,5 +91,7 @@ There are two workarounds:
 For a visual on how to install custom textures, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif" height="400">
+
+***
 
 
