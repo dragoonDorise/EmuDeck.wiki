@@ -1,4 +1,4 @@
-# Xemu is an Original Xbox Emulator
+# Xemu is an Original Xbox Emulator.
 
 Website: https://xemu.app/
 
