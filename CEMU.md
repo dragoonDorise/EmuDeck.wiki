@@ -184,6 +184,8 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Gyro
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
 Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a sudo password (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean for additional detail). 
 
 Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
