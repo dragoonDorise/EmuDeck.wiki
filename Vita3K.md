@@ -8,13 +8,37 @@ Compatibility List: https://vita3k.org/compatibility.html?lang=en
 
 Quickstart Guide: https://vita3k.org/quickstart.html
 
-# Configuration
+# Table of Contents
+
+1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k)
+      - [Workaround for a Failed VPK Install](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#workaround-for-a-failed-vpk-install)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats)
+      - [Updating and Launching Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k)
+
+2. [Vita3K Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-tips-and-tricks)
+      - [How to Configure Vita3K to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de)
+
+***
+
+# Getting Started with Vita3K
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Storage Location: `/Emulation/storage/Vita3K`
 * ROM location: `/Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
 
+***
+
 ## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
 * .pkg
 * NoNpDrm
 * Manually decrypted games
@@ -22,14 +46,42 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 **Note:** Vitamin dumps are not supported and Maidump is unstable.
 
-# Updating this Emulator
+***
+
+## Workaround for a Failed VPK Install
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+1. Extract the VPK (if it extracted files and not a folder, create a folder for the extracted files)
+2. Rename the folder to match the game ID (typically in this format: PCSEXXXXX, PCSAXXXXX)
+3. Place the game folder in `Emulation/roms/psvita/InstalledGames`
+4. Open Vita3K, and click the refresh button in the top right
+5. (optional) Parse the game in Steam Rom Manager
+
+
+## Updating and Launching Vita3K
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+### Updating
 
 1. Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
 2. Manual file replacement of Vita3K  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
 
-# General Tips
+### Launching in Desktop Mode
 
-## How to Configure Vita3K For EmulationStation-DE
+1. Launch `Vita3K EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+3. Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
+4. Launch from `/home/deck/Applications/Vita3K/Vita3K`
+
+***
+
+# Vita3K Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+***
+
+## How to Configure Vita3K to Work With EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
 1. In `/Emulation/roms/psvita`, right click and create a new text file 
 2. Name it `[gamename].psvita`
@@ -40,13 +92,6 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 For additional detail, read EmulationStation-DE's section on Vita3K: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-vita
 
-## Workaround for a failed .vpk Install
-
-1. Extract the VPK (if it extracted files and not a folder, create a folder for the extracted files)
-2. Rename the folder to match the game ID (typically in this format: PCSEXXXXX, PCSAXXXXX)
-3. Place the game folder in `Emulation/roms/psvita/InstalledGames`
-4. Open Vita3K, and click the refresh button in the top right
-5. (optional) Parse the game in Steam Rom Manager
 
 
 
