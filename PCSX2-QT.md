@@ -16,6 +16,7 @@ Compatibility List: https://github.com/PCSX2
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys)
 
 2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-tips-and-tricks)
+      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#compression)
 
 ***
 
@@ -87,5 +88,12 @@ Combo hotkeys have been mapped for this emulator.
 
 # PCSX2 Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+
+***
+
+## Compression
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+
+To save space, you can compress a PCSX2 ROM from ISO or BIN/CUE to CHD. To do so, use the `Emudeck Compression Tool` on your desktop.
 
 ***
