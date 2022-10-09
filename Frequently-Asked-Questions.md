@@ -24,6 +24,7 @@
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
+     - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
 
 ***
 
@@ -487,3 +488,12 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-manage-roms-with-multiple-discs 
+
+***
+
+## How do I link folders or files?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Use symlinks! 
+
+***
