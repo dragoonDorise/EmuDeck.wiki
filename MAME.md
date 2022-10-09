@@ -111,6 +111,6 @@ In order to use MAME (Standalone) for EmulationStation-DE, make sure you are sel
 1. In EmulationStation-DE, press the `Start` button
 2. Scroll down and select `Other Settings`
 3. Select `Alternative Emulators`
-4. Scroll down to `MAME` and select `MAME [Standalone]`
+4. Scroll down to `Arcade` and select `MAME [Standalone]`
 
 ***
