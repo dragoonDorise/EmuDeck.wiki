@@ -11,7 +11,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 # Table of Contents
 
 1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#configuration)
       - [Workaround for a Failed VPK Install](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#workaround-for-a-failed-vpk-install)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats)
       - [Updating and Launching Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k)
