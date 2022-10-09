@@ -54,6 +54,7 @@ Compatibility List: https://compat.cemu.info/
 ***
 
 ## The Dangers of Proton
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 **IMPORTANT:**
 
