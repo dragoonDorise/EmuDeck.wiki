@@ -57,6 +57,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ***
 
 # ScummVM Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
 ***
 
