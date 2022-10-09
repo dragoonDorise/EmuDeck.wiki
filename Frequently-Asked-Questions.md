@@ -496,6 +496,6 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 
 Use symlinks! 
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/8d69e956aae2dc3d7c35fc26effb0fac579b41a4/GIFs/How%20to%20Create%20a%20Symlink.gif" height="400">
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/60d68dadd56ab45cacadefafc1d5086647dd3c61/GIFs/How%20to%20Create%20a%20Symlink.gif" height="400">
 
 ***
