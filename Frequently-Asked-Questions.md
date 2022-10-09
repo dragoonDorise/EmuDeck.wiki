@@ -302,12 +302,6 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 ***
 
-**Tutorial 2**
-
-Read: https://www.reddit.com/r/SteamDeck/comments/ta8bv8/how_to_transfer_files_from_windows_to_steam_deck/
-
-***
-
 **Tutorial 3**
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
