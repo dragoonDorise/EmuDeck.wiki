@@ -27,7 +27,7 @@ Updating this Emulator:
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#power-tools)
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#compression)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#installing-custom-textures)
-      - [How to Configuring Primehack to work with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-configure-primehack-to-work-with-emulationstation-de)
+      - [How to Configure Primehack to work with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-configure-primehack-to-work-with-emulationstation-de)
 
 ***
 
