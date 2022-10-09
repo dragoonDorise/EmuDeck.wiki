@@ -66,7 +66,7 @@ Updating this Emulator:
 
 **Note:** By default, EmulationStation-DE uses Retroarch's Beetle HW PSX core. Both Retroarch's Beetle HW PSX core and Duckstation should work if you have set everything up properly. 
 
-To switch between the two in EmulationStation-DE, you can use the `alternative emulators` feature in the `start menu`.
+To switch between the two in EmulationStation-DE, you can use the `Alternative Emulators` feature. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-for-a-system, for instructions. 
 
 ***
 
