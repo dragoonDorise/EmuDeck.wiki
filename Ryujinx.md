@@ -51,17 +51,18 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 ## Updating and Launching Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-### Updating
+**Updating**
 
-1. Running the Emudeck installation script
-2. Running the Emudeck Tool Updater. 
-3. Manual file replacement of `Ryujinx `(Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
+1. Emudeck Tools Updater
+2. Manual file replacement of `Ryujinx`  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
+3. `Update Emudeck` or a fresh download from https://www.emudeck.com/ 
 
-Launching in Desktop Mode:
+**Launching**
+
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
-3. Launch the script from `/Emulation/tools/launchers`, `ryujinx.sh`
-4. Launch from `/home/deck/Applications/publish/Ryujinx`
+2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
+3. Launch the Appimage in `/home/deck/Applications/publish/Ryujinx`
+4. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager 
 
 ***
 
