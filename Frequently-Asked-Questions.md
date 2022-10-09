@@ -302,7 +302,7 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 ***
 
-**Tutorial 3**
+**Tutorial 2**
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
