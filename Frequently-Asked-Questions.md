@@ -404,6 +404,7 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 ***
 
 ## Does EmuDeck have a community games database?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 Manacharge, an EmuDeck community member put together a Google Form and a Google Spreadsheet to keep track of how emulated games run on the Steam Deck. 
 
