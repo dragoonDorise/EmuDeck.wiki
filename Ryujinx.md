@@ -14,8 +14,8 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 1. [Getting Started with Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#getting-started-with-ryujinx)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
       - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
       - [DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
@@ -48,18 +48,6 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
-
-* .kp 
-* .nca 
-* .nro 
-* .nso 
-* .nsp 
-* .xci
-
-***
-
 ## Updating and Launching Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
@@ -74,6 +62,19 @@ Launching in Desktop Mode:
 2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager * NOTE Open Mod location and similar features do not work if you do this.
 3. Launch the script from `/Emulation/tools/launchers`, `ryujinx.sh`
 4. Launch from `/home/deck/Applications/publish/Ryujinx`
+
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+* .kp 
+* .nca 
+* .nro 
+* .nso 
+* .nsp 
+* .xci
+
 
 ***
 
