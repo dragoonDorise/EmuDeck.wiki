@@ -459,11 +459,11 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 
 **Which emulators can use SteamDeckGyroDSU?** 
 
-* [Cemu](https://cemu.info/)
-* [Citra](https://citra-emu.org/)
-* [Dolphin](https://dolphin-emu.org/)
-* [Ryujinx](https://ryujinx.org/)
-* [Yuzu](https://yuzu-emu.org/) 
+* [Cemu (Wii U)](https://cemu.info/)
+* [Citra (3DS)](https://citra-emu.org/)
+* [Dolphin (Gamecube and Wii)](https://dolphin-emu.org/)
+* [Ryujinx (Switch)](https://ryujinx.org/)
+* [Yuzu (Switch)](https://yuzu-emu.org/) 
 
 ***
 
