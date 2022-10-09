@@ -18,6 +18,8 @@ Updating this Emulator:
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys)
 
+2. [PPSSPP Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-tips-and-tricks)
+
 ***
 
 # Getting Started with PPSSPP
@@ -51,5 +53,10 @@ Updating this Emulator:
 | Hotkey | PPSSPP              |
 |--------|---------------------|
 | Menu   | `...` + `DPad Left` |
+
+***
+
+# PPSSPP Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
 ***
