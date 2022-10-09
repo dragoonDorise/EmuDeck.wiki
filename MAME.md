@@ -26,6 +26,7 @@ Updating this Emulator:
 2. [MAME Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-tips-and-tricks)
       - [Maintaining ROM Versions](https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions)
       - [How to Add Custom Bezels](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-add-custom-bezels)
+      - [How to Configure MAME to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-configure-mame-to-work-with-emulationstation-de]
 
 ***
 
@@ -96,3 +97,17 @@ To understand how MAME works, look up the difference between merged and split RO
 
 ***
 
+## How to Configure MAME to Work With EmulationStation-DE
+
+EmuDeck installs both MAME (Standalone, installed as a flatpak), and Retroarch's MAME core. 
+
+In order to use MAME (Standalone), make sure your ROMs are in `/Emulation/roms/arcade`. 
+
+In order to use MAME (Standalone) for EmulationStation-DE, make sure you are selecting `MAME [Standalone]` in the `Alternative Emulators` menu.
+
+**Tutorial**
+
+1. In EmulationStation-DE, press the `Start` button
+2. Scroll down and select `Other Settings`
+3. Select `Alternative Emulators`
+4. Scroll down to `MAME` and select `MAME [Standalone]`
