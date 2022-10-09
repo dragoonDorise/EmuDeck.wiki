@@ -15,8 +15,8 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 1. [Getting Started with Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#getting-started-with-yuzu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
+      - [Updating and Launching Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-and-launching-yuzu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
-      - [Updating Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-yuzu)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#installing-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
@@ -47,23 +47,11 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 ### Works with:
 * Steam Rom Manager
-* EmulationStation-DE
+* EmulationStation-
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
-
-* .kp 
-* .nca 
-* .nro 
-* .nso 
-* .nsp 
-* .xci
-
-***
-
-## Updating Yuzu
+## Updating and Launching Yuzu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 1. Running the Emudeck installation script
@@ -79,6 +67,18 @@ Methods for launching this emulator in desktop mode:
 Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
 
 If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
+
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+* .kp 
+* .nca 
+* .nro 
+* .nso 
+* .nsp 
+* .xci
 
 ***
 
