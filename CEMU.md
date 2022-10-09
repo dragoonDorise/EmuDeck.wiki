@@ -61,13 +61,12 @@ Turning on Proton is not necessary because we created a custom script to launch 
 
 **Updating**
 
-1. Use the `Emudeck Tool Updater`.
-2. Manual file replacement of `cemu.exe`.
-3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
+1. `Emudeck Tools Updater`
+2. Manual file replacement of `cemu.exe`  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
+3. `Update Emudeck` or a fresh download from https://www.emudeck.com/ 
 
 **Launching**
 
-To launch the emulator in Desktop mode on the Steam Deck
 1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
