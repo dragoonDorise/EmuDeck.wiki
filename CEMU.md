@@ -10,9 +10,10 @@ Compatibility List: https://compat.cemu.info/
 
 1. [Getting started with CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
+      - ["Not Enough Space](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
 
@@ -54,6 +55,24 @@ Turning on Proton is not necessary because we created a custom script to launch 
 * Steam Rom Manager
 * EmulationStation-DE
 
+
+## Updating and Launching CEMU
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+**Updating**
+
+1. Use the `Emudeck Tool Updater`.
+2. Manual file replacement of `cemu.exe`.
+3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
+
+**Launching**
+
+To launch the emulator in Desktop mode on the Steam Deck
+1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
+3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
+
+
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
@@ -81,23 +100,6 @@ Turning on Proton is not necessary because we created a custom script to launch 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
-
-## Updating and Launching CEMU
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
-
-**Updating**
-
-1. Use the `Emudeck Tool Updater`.
-2. Manual file replacement of `cemu.exe`.
-3. Use the EmuDeck installation script (Either `Emudeck` on your desktop or a fresh `Emudeck` install from the website). 
-
-**Launching**
-
-To launch the emulator in Desktop mode on the Steam Deck
-1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
-3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
-
 
 ## Installing DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
@@ -144,7 +146,8 @@ US Breath of the wild for example:
 
 ***
 
-### "Not Enough Space"
+## "Not Enough Space"
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
 
