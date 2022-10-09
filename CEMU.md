@@ -13,7 +13,7 @@ Compatibility List: https://compat.cemu.info/
       - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
-      - ["Not Enough Space](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
+      - ["Not Enough Space"](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
 
