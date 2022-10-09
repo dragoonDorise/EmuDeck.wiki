@@ -60,7 +60,7 @@ Compatibility List: https://compat.cemu.info/
 
 There is outdated info on the internet that indicates you need to set Proton on CEMU or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on CEMU or CEMU games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
-Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.
+**Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.**
 
 Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the settings on the `Compatibility` screen in `Game Mode`. 
 
