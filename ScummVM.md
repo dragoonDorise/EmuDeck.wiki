@@ -15,7 +15,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 1. [Getting Started with ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#getting-started-with-scummvm)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#configuration)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#file-formats)
-      - [Updating ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#file-formats)
+      - [Updating ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-scummvm)
 
 2. [ScummVM Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-tips-and-tricks)
       - [How to Configure ScummVM to Work With Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)
