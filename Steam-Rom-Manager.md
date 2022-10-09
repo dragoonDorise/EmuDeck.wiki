@@ -97,7 +97,15 @@ Your games may not show up for a few reasons:
 ## How to Generate and Save an App List
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-Generating and saving an App List is how you add your ROMS to your Steam library. 
+### Preface
+
+Generating and saving an App List is how you add your ROMs to your Steam library. It's generally recommended that you turn on at least the `Emulators` parser and the `EmulationStation-DE` parser. 
+
+* The `Emulators` parser allows you to manage your emulators in game mode (game settings, controls, tweaks, etc). 
+* The `EmulationStation-DE` parser adds EmulationStation-DE as a shortcut to Steam. 
+  * EmulationStation-DE allows you to launch and play all of your ROMs from a single front-end. It can be either used as an alternative or combined with Steam Rom Manager. For further reading, refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE. 
+
+### Tutorial
 
 1. Open `Steam Rom Manager`
 2. Choose which parsers you would like to use (Active parsers are indicated with a green toggle)
