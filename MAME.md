@@ -98,6 +98,7 @@ To understand how MAME works, look up the difference between merged and split RO
 ***
 
 ## How to Configure MAME to Work With EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 EmuDeck installs both MAME (Standalone, installed as a flatpak), and Retroarch's MAME core. 
 
