@@ -20,6 +20,7 @@
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
+     - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
@@ -234,15 +235,6 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-question
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for more information on SteamDeckGyroDSU. 
 
 
-## Why are my emulators stuttering? How do I improve emulator performance?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
-
-There may be a number of reasons for this, but your first debugging tool should be to ensure that both the frame limiter and the refresh rate are off. Consider turning off half rate shading if you had it previously on. Half rate shading may cause visual glitches as well. 
-
-To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
-
-**Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
-
 ***
 
 ## How do I remotely control my Steam Deck?
@@ -397,6 +389,29 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 # EmuDeck Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
+
+## Why are my emulators stuttering? How do I improve emulator performance?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+There may be a number of reasons for this, but your first debugging tool should be to ensure that both the frame limiter and the refresh rate are off. Consider turning off half rate shading if you had it previously on. Half rate shading may cause visual glitches as well. 
+
+To find these options, press the QAM ("..." button), press the battery icon, press advanced view. 
+
+**Note:** It's a good idea to use per game profiles if you intend on changing any of these settings. 
+
+***
+
+## Does EmuDeck have a community games database?
+
+Manacharge, an EmuDeck community member put together a Google Form and a Google Spreadsheet to keep track of how emulated games run on the Steam Deck. 
+
+You can contribute to the community games database here: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform
+
+You can view the community database here: https://docs.google.com/spreadsheets/d/1fRqvAh_wW8Ho_8i966CCSBgPJ2R_SuDFIvvKsQCv05w/edit?usp=sharing
+
+***
 
 ## How do I install Power Tools and Deckyloader?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
