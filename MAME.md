@@ -26,7 +26,7 @@ Updating this Emulator:
 2. [MAME Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-tips-and-tricks)
       - [Maintaining ROM Versions](https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions)
       - [How to Add Custom Bezels](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-add-custom-bezels)
-      - [How to Configure MAME to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-configure-mame-to-work-with-emulationstation-de]
+      - [How to Configure MAME to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-configure-mame-to-work-with-emulationstation-de)
 
 ***
 
