@@ -10,6 +10,7 @@ Compatibility List: https://compat.cemu.info/
 
 1. [Getting started with CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
+      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
       - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
@@ -45,16 +46,26 @@ Compatibility List: https://compat.cemu.info/
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
 
+
+### Works with:
+* Steam Rom Manager
+* EmulationStation-DE
+
+***
+
+## The Dangers of Proton
+
 **IMPORTANT:**
 
 There is outdated info on the internet that indicates you need to set Proton on CEMU or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on CEMU or CEMU games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
 Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.
 
-### Works with:
-* Steam Rom Manager
-* EmulationStation-DE
+Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the settings on the `Compatibility` screen in `Game Mode`. 
 
+<img width="500" alt="proton" src="https://user-images.githubusercontent.com/108900299/194777064-526930f4-c36c-44be-b26a-ec192375ef7b.png">
+
+***
 
 ## Updating and Launching CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
