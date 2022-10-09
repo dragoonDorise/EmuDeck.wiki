@@ -25,7 +25,8 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
       - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#tips-for-navigating-emulationstation-de)
-      - [How to Pick a Different Emulator on a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-pick-a-different-emulator-on-a-per-game-basis)
+      - [How to Select a Different Emulator for a System](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-for-a-system)
+      - [How to Select a Different Emulator on a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-on-a-per-game-basis)
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
 
 
@@ -71,7 +72,23 @@ Watch the following GIF for a visual:
 
 * If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus. 
 
-## How to Pick a Different Emulator on a Per-Game Basis
+***
+
+## How to Select a Different Emulator for a System
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+1. In EmulationStation-DE, press the `Start` button
+2. Scroll down and select `Other Settings`
+3. Select `Alternative Emulators`
+4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator. 
+
+Watch the following GIF for a visual:
+
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/8a63e0196e44930de6a3a328ea24429beea15673/GIFs/How%20to%20Select%20a%20Different%20Emulator%20for%20a%20System.gif" height="400">
+
+***
+
+## How to Select a Different Emulator on a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
