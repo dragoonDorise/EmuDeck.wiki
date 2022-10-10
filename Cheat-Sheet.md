@@ -78,7 +78,7 @@
 ## Retroarch Core Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
-**Only Retroarch**
+### Only Retroarch
 
 | Console/System            | Folder Name                                   | Retroarch Core                       | Libretro Page                                                                                | File Types                              | BIOS Files (Files go directly into Emulation/bios unless otherwise specified)                                      |
 |---------------------------|-----------------------------------------------|--------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
