@@ -11,11 +11,11 @@
 # Cheat Sheets
 
 ## Cheat Sheet Deluxe
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheatsheet#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
 **The Full Package**
 
-[Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheatsheet#end)
+[Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 
 | System                    | Folder Name             | Emulator                             | Relevant Article                                                                                                                                                                             | Roms format                                                                               | File Required DIRECTLY in Emulation/bios<br>(or special consideration) cAsE sEnSiTiVe!                                                                                                                                                     |
@@ -68,7 +68,7 @@
 ### END
 
 ## Retroarch Core Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheatsheet#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
 **Only Retroarch**
 
