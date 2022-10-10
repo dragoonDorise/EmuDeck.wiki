@@ -79,9 +79,4 @@ Link: https://github.com/XboxDev/extract-xiso
 
 Xemu's Tutorial: https://xemu.app/docs/disc-images/
 
-### Method 3: Konsole (Steam Deck)
-
-1. In your Xbox roms folder (`Emulation/roms/xbox`), right click, select `Open Terminal`.
-2. Enter this command to convert a game from redump to xiso: `dd if=game-redump.iso of=game.iso skip=387k bs=1M`, press `Enter`.
-
 ***
