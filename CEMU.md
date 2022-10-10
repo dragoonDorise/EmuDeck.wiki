@@ -211,9 +211,9 @@ A second controller profile is setup for use with gyro, should you want it.
 ## Gamepad
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Some games require use of the gamepad or you may choose to use the gamepad controller layout. Refer to the image below for configuration. 
+Some games may require use of the gamepad or you may prefer to use the gamepad controller layout. You can change controller profiles on a per-game basis so it is persistent on EmuDeck updates. 
 
-<img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
 
 ***
 
