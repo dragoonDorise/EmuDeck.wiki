@@ -47,7 +47,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 ### Works with:
 * Steam Rom Manager
-* EmulationStation-
+* EmulationStation-DE
 
 ***
 
