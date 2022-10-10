@@ -48,6 +48,7 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
 * /PS3_GAME/USRDIR/eboot.bin
+  * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194906343-fff56d8a-5d38-4e98-bfb6-674894bdb9cc.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
 * Install `.rap` files directly through the RPCS3 UI
