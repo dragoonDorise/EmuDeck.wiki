@@ -5,6 +5,8 @@
 
 1. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
       - [Cheat Sheet Deluxe](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet-deluxe#cheat-sheet-deluxe)
+      - [Only Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet-deluxe#only-retroarch)
+
 
 # Cheat Sheets
 
