@@ -23,6 +23,8 @@
 [Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 
+**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+
 | System                    | Folder Name             | Emulator                             | Relevant Article                                                                                                                                                                             | Roms format                                                                               | BIOS Files (Files go directly into Emulation/bios unless otherwise specified) (Case Sensitive) (Optional if blank)                                                                                                                         |
 | ------------------------- | ----------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Atari 2600                | atari2600               | Retroarch Stella core                | [https://docs.libretro.com/library/stella/](https://docs.libretro.com/library/stella/)                                                                                                       | .7z .a26 .bin .zip                                                                        |                                                                                                                                                                                                                                            |
@@ -76,6 +78,8 @@
 
 ***
 
+**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+
 ## Retroarch Core Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
@@ -117,6 +121,8 @@
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
 ### Only the Standalones! 
+
+**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 | System                    | Folder Name    | Emulator                           | Relevant Article                                                                                                                                                                             | Roms format                                                                               | BIOS Files (Files go directly into Emulation/bios unless otherwise specified) (Case Sensitive) (Optional if blank)                                                                                                                         |
 | ------------------------- | -------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
