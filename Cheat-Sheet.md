@@ -17,7 +17,7 @@
 ## Cheat Sheet Deluxe
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
-**The Full Package**
+### The Full Package
 
 [Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
@@ -70,6 +70,8 @@
 | Wonderswan & Color        | wonderswan              | Retroarch Beetle Cygne core          | [https://docs.libretro.com/library/beetle\_cygne/](https://docs.libretro.com/library/beetle_cygne/)                                                                                          | .7z .pc2 .ws .wsc .zip                                                                    |                                                                                                                                                                                                                                            |
 
 ### END
+
+[Jump to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#the-full-package)
 
 ***
 
