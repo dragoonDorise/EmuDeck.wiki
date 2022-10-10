@@ -38,7 +38,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
 * Config Location: `/home/deck/.local/share/yuzu/`
-* Persistent Storage: `/Emulation/storage/yuzu`
+* Persistent Storage: `/Emulation/storage/yuzu`(contains `dump`, `load`, `nand`, `screenshots`, `sdmc`, `tas`)
 * ROMs: `/Emulation/roms/switch/`
 * Firmware: `/Emulation/bios/yuzu/firmware/`
 * Keys: `/Emulation/bios/yuzu/keys/`
