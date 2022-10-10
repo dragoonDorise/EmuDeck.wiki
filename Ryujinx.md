@@ -1,4 +1,4 @@
-# Ryujinx is a Nintendo Switch Emulator
+# Ryujinx is a Nintendo Switch Emulator.
 
 Website: https://ryujinx.org/
 
