@@ -122,8 +122,8 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
 ### SD Card
 
 If you installed EmuDeck to your SD Card (any of the following paths work): 
-1. `/run/media/SDCARDNAME/Emulation/roms` 
-2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/roms`
+* `/run/media/SDCARDNAME/Emulation/roms` 
+* In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/roms`
 
 **Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
@@ -133,7 +133,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 ### Internal SSD
 
-If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
+* `/home/deck/Emulation/roms`
 
 ***
 
@@ -145,18 +145,32 @@ If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/roms`
 ### SD Card
 
 If you installed EmuDeck to your SD Card (any of the following paths work): 
-1. `/run/media/SDCARDNAME/Emulation/bios` 
-2. In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
 
-**Note:** Your SD Card may be named: `mmcblk0p1`
+* `/run/media/SDCARDNAME/Emulation/bios` 
+* In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
 
-**Note:** To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
+**IMPORTANT:** 
+
+* Files go directly in this folder, unless otherwise specified on the [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml)
+* Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+* Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
+
+**Note:** 
+* Your SD Card may be named: `mmcblk0p1`
+* To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
 ***
 
 ### Internal SSD
 
-If you installed EmuDeck to your internal SSD: `/home/deck/Emulation/bios`
+* `/home/deck/Emulation/bios`
+
+
+**IMPORTANT:** 
+
+* Files go directly in this folder, unless otherwise specified on the [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml)
+* Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+* Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
 
 ***
 
