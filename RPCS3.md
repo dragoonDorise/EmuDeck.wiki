@@ -44,7 +44,9 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
 * /PS3_GAME/USRDIR/eboot.bin
-* Install .pkg files in RPCS3
+  * **Note:** The `PS3_Game` folder must be named the same as the game name. If it does not exist, create one.  
+* Install `.pkg` files in RPCS3
+* Install `.rap` files in RPCS3
 
 ***
 
