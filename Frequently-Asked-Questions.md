@@ -20,6 +20,7 @@
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
+     - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-a-folder-with-var-config-or-any-folder-with-a-period-in-front)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
@@ -414,6 +415,16 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 # EmuDeck Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
+
+## How do I find .var, .config, or any folder with a period in front?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+
+In Dolphin (the file manager), press the hamburger button in the top right, `☰`, select `Show Hidden Files`.
+
+<img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
 
 ***
 
