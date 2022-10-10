@@ -1,14 +1,18 @@
 # The Cheat Sheet is Your Tool for Success
 
+***
 
 # Table of Contents
 
 1. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
       - [Cheat Sheet Deluxe](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-deluxe)
-      - [Only Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#only-retroarch)
+      - [Retroarch Core Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#retroarch-core-cheat-sheet)
 
+***
 
 # Cheat Sheets
+
+***
 
 ## Cheat Sheet Deluxe
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
@@ -67,6 +71,8 @@
 
 ### END
 
+***
+
 ## Retroarch Core Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
@@ -101,3 +107,5 @@
 | Super Nintendo            | snes                                          | Retroarch Snes9x Current core        | https://docs.libretro.com/library/snes9x/                                                    | .7z .bs .fig .sfc .smc .swx .zip        |                                                                                                                    |
 | Super Nintendo Widescreen | sneshd                                        | Retroarch bsnes hd beta Current core | https://github.com/DerKoun/bsnes-hd                                                          | .7z .bs .fig .sfc .smc .swx .zip        |                                                                                                                    |
 | Wonderswan & Color        | wonderswan                                    | Retroarch Beetle Cygne core          | https://docs.libretro.com/library/beetle_cygne/                                              | .7z .pc2 .ws .wsc .zip                  |                                                                                                                    |
+
+***
