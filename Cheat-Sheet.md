@@ -23,7 +23,7 @@
 [Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 
-**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 | System                    | Folder Name             | Emulator                             | Relevant Article                                                                                                                                                                             | Roms format                                                                               | BIOS Files (Files go directly into Emulation/bios unless otherwise specified) (Case Sensitive) (Optional if blank)                                                                                                                         |
 | ------------------------- | ----------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -78,12 +78,12 @@
 
 ***
 
-**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
-
 ## Retroarch Core Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
 ### Only Retroarch
+
+**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 | Console/System            | Folder Name                                   | Retroarch Core                       | Libretro Page                                                                                | File Types                              | BIOS Files (Files go directly into Emulation/bios unless otherwise specified)                                      |
 |---------------------------|-----------------------------------------------|--------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
@@ -122,7 +122,7 @@
 
 ### Only the Standalones! 
 
-**IMPORTANT:** Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 | System                    | Folder Name    | Emulator                           | Relevant Article                                                                                                                                                                             | Roms format                                                                               | BIOS Files (Files go directly into Emulation/bios unless otherwise specified) (Case Sensitive) (Optional if blank)                                                                                                                         |
 | ------------------------- | -------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
