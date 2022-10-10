@@ -424,7 +424,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 **Tutorial**
 
 1. Open Dolphin (the file manager with a folder icon)
-2. In Dolphin (the file manager), Press the hamburger button in the top right, `☰`
+2. In Dolphin (the file manager), Press the hamburger button in the top right, `☰`.
 3. Select `Show Hidden Files`.
 4. You should now see a handful of folders with reduced transparency, including `.var` and `.config`. 
 
