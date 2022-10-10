@@ -421,8 +421,12 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## How do I find .var, .config, or any folder with a period in front?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+**Tutorial**
 
-In Dolphin (the file manager), press the hamburger button in the top right, `☰`, select `Show Hidden Files`.
+1. Open Dolphin (the file manager with a folder icon)
+2. In Dolphin (the file manager), Press the hamburger button in the top right, `☰`
+3. Select `Show Hidden Files`.
+4. You should now see a handful of folders with reduced transparency, including `.var` and `.config`. 
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
 
