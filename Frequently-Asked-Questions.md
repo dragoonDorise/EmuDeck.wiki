@@ -20,7 +20,7 @@
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
-     - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-a-folder-with-var-config-or-any-folder-with-a-period-in-front)
+     - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
