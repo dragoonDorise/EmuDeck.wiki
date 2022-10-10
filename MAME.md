@@ -37,7 +37,8 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 * Config Location: `/home/deck/.mame`
-* Storage: `Emulation/storage/mame` (contains `artwork`, `ctrlr`, `ini`, and `samples` folders)
+* Storage: `Emulation/storage/mame`
+  * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
 * ROM location: `/Emulation/roms/arcade`
 
 **Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
