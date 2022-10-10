@@ -6,7 +6,7 @@
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
-     - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators-or-systems)
+     - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
