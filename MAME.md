@@ -1,4 +1,4 @@
-# MAME is a Multiple Arcade Machine Emulator
+# MAME is a Multiple Arcade Machine Emulator.
 
 Website: https://www.mamedev.org/
 
