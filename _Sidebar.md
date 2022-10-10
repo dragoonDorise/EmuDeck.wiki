@@ -1,5 +1,6 @@
 * [Home](https://github.com/dragoonDorise/EmuDeck/wiki)
 * [FAQ (Frequently Asked Questions)](https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions)
+* [Cheat Sheet (Your Tool to Success](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * [Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager)
 * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
 * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
