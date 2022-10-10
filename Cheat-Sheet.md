@@ -1,4 +1,4 @@
-# The Cheat Sheet is Your Tool for Success
+# The Cheat Sheet is Your Tool to Success
 
 ***
 
