@@ -424,7 +424,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 In Dolphin (the file manager), press the hamburger button in the top right, `☰`, select `Show Hidden Files`.
 
-<img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
 
 ***
 
