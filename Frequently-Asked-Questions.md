@@ -428,7 +428,9 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 3. Select `Show Hidden Files`.
 4. You should now see a handful of folders with reduced transparency, including `.var` and `.config`. 
 
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
+**Visual Reference (View Hidden Files - Off):** <img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
+
+**Visual Reference (View Hidden Files - On):** <img src="https://user-images.githubusercontent.com/108900299/194965352-c7491487-85e2-406d-9e79-48a08b5c8806.png" height="300">
 
 ***
 
