@@ -145,11 +145,9 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 If you installed EmuDeck to your SD Card (any of the following paths work): 
 
 * `/run/media/SDCARDNAME/Emulation/bios` 
+  * **Note:** To locate this file path, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
+  * **Note:** Your SD Card may be named: `mmcblk0p1`
 * In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
-
-**Note:** 
-* Your SD Card may be named: `mmcblk0p1`
-* To locate the file path in #1, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
 
 **IMPORTANT:** 
 
