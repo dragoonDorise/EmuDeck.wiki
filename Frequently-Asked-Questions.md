@@ -6,6 +6,7 @@
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
+     - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators-or-systems)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
@@ -94,6 +95,15 @@ Read this Reddit thread for additional information: https://www.reddit.com/r/Ret
 Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
 
 ***
+
+## What are the expected file types for the various emulators?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
+
+***
+
+
 
 ## Where do I get BIOS files?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
