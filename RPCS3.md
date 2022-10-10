@@ -48,7 +48,7 @@ Updating this Emulator:
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
 * Install `.rap` files directly through the RPCS3 UI
-  * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
+  * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
 
 ***
 
