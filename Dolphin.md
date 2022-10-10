@@ -22,6 +22,7 @@ Updating this Emulator:
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
+      - [Per Game Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#per-game-profiles)
 
 ***
 
@@ -109,5 +110,16 @@ For a visual, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" height="400">
 
+
+***
+
+## Per Game Profiles
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+Per-game profiles allow you to set custom game layouts or game settings on a per-game basis. 
+
+For an guide on per-game profiles, refer to https://forums.dolphin-emu.org/Thread-unofficial-howto-using-gameini-settings-per-game.
+
+For additional settings, refer to https://wiki.dolphin-emu.org/index.php?title=GameINI.
 
 ***
