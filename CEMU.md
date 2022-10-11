@@ -33,13 +33,13 @@ Compatibility List: https://compat.cemu.info/
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Executable Location (CEMU Script):  `/Emulation/roms/wiiu/cemu.sh`
+* Executable Location (CEMU Script):  `Emulation/roms/wiiu/cemu.sh`
   * Use `cemu.sh` to launch CEMU in desktop mode. 
-* Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
+* Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
   * Do not launch CEMU in desktop mode with `cemu.exe`.
-* CEMU Configuration File: `/Emulation/roms/wiiu/settings.xml`
-* Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
-* ROM Location: `/Emulation/roms/wiiu/roms` 
+* CEMU Configuration File: `Emulation/roms/wiiu/settings.xml`
+* Persistent Storage: `Emulation/roms/wiiu/mlc01/`
+* ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
   * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/CEMU#installing-dlc-and-updates for DLC and updates. 
 * `keys.txt` Location: `Emulation/roms/wiiu`
@@ -119,7 +119,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
 
-**IMPORTANT:** Do not keep your DLC and update files in `/Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam Rom Manager.  
+**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam Rom Manager.  
 
 ***
 
