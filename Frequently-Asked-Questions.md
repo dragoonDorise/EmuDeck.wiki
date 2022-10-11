@@ -360,9 +360,10 @@ When you install EmuDeck, EmuDeck prompts for an install location, either the SD
 
 However, you may decide to buy an SD Card and want to move that install location from your internal SSD to your SD card. Or you may want to move all of your files back to the internal SSD. 
 
+**Here's how:**
+
 ***
 
-Here's how:
 
 **Transferring from internal SSD to SD Card**
 
