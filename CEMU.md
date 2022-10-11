@@ -219,7 +219,7 @@ When you launch some games, it prompts for a controller selection: `Wii U Gamepa
 
 You can change game profiles on a per game basis. 
 
-1. Right click the game, click `Properties`
+1. Right click the game, click `Edit game profile`
 2. Click the `Controller` tab
 3. Change the profile to `Deck`
 4. Exit and launch a game
