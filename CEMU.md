@@ -119,6 +119,8 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
 
+**IMPORTANT:** Do not keep your DLC and update files in `/Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping them in this directory will create duplicates in Steam Rom Manager.  
+
 ***
 
 ### Installing DLC/Updates Through Cemu
