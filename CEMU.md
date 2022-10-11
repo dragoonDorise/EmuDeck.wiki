@@ -41,7 +41,7 @@ Compatibility List: https://compat.cemu.info/
 * Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
 * ROM Location: `/Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
-  * Do not put DLC / update files in the rom path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/CEMU#installing-dlc-and-updates for DLC and updates. 
+  * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/CEMU#installing-dlc-and-updates for DLC and updates. 
 * `keys.txt` Location: `Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
