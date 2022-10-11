@@ -20,7 +20,7 @@ Compatibility List: https://compat.cemu.info/
 
 2. [CEMU Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gyro)
-      - [Gamepad](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gamepad)
+      - [Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#wii-u-pro-controller-configuration)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
 ***
@@ -208,10 +208,20 @@ A second controller profile is setup for use with gyro, should you want it.
 
 ***
 
-## Gamepad
+## Wii U Pro Controller Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Some games may require use of the gamepad or you may prefer to use the gamepad controller layout. You can change controller profiles on a per-game basis so it is persistent on EmuDeck updates. 
+Some games may require use of the Pro Controller or you may prefer to use the Pro Controller layout. 
+
+When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. You can change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
+
+You can change game profiles on a per game basis. 
+
+1. Right click the game, click `Properties`
+2. Click the `Controller` tab
+3. Change the profile to `Deck`
+4. Exit and launch a game
+5. Choose the `Wii U Pro Controller` layout on the game prompt
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
 
