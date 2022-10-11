@@ -28,6 +28,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
+      - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
 
 ***
 
@@ -169,3 +170,20 @@ For a visual, watch the following GIF:
 
 
 ***
+
+
+## How to Remove All Shortcuts From Your Steam Library
+
+### Preface
+
+This setting removes all of your ROMs from your Steam library. It does not remove the ROM files. It is a way to clean up, debug, or reduce the amount of ROMs you have in your Steam library.
+
+### Tutorial
+
+1. Open Steam Rom Manager
+2. Click `Settings` on the left
+3. Click the `Remove all added app entries` on the top left of the screen
+4. Wait
+5. All of your ROMs have now been removed from your Steam library (However, they are not deleted from your drive)
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/195199554-c1c05767-88cf-4049-b49a-b9993fcf3565.png" height="300">
