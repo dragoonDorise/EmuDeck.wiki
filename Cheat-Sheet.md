@@ -81,7 +81,7 @@
 ## Retroarch Core Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
 
-### Only Retroarch
+### Only Retroarch!
 
 **IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
