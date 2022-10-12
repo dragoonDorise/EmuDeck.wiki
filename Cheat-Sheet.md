@@ -23,7 +23,7 @@
 [Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 
-**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 | System                    | Folder Name             | Emulator                             | File Format                                                                               | BIOS Files                                                                                                                                                                                                                                 |
 | ------------------------- | ----------------------- | ------------------------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -83,7 +83,7 @@
 
 ### Only Retroarch
 
-**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 
 
 | Console/System            | Folder Name                                   | Retroarch Core                       | Libretro Page                                                                                | File Types                              | BIOS Files (Files go directly into Emulation/bios unless otherwise specified)                                      |
@@ -123,7 +123,7 @@
 
 ### Only the Standalones! 
 
-**IMPORTANT:** Files go directly in the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 | System                    | Folder<br>Name | Emulator                           | File<br>Format                                                                            | BIOS<br>Files                                                                                                                                                                                                                              |
 | ------------------------- | -------------- | ---------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Mame (Standalone)         | arcade         | MAME                               | .zip .chd                                                                                 | Bioses will be searched through 3 folders :<br>\* the Emulation/roms/arcade/ folder<br>\* the Emulation/bios/mame/<br>\* the Emulation/bios/<br>EmulationStation-DE will ONLY work with the bios in the arcade folder.                     |
