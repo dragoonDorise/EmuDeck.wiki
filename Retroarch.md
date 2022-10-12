@@ -51,7 +51,7 @@ Config Location:
 3. Scroll down and select `Online Updater`
 4. Select `Update Installed Cores`
 
-**Visual Reference:** <img src=" https://github.com/rawdatafeel/Emudeck-GIFS/blob/a27430f4c7730198ed2a2c003a0c680b71104ac6/GIFs/How%20to%20Update%20Retroarch%20Cores.gif" height="300">
+**Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/38f8243de29195d6390802226c9356118fb31ae0/GIFs/How%20to%20Update%20Retroarch%20Cores.gif" height="300">
 
 ***
 
