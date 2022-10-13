@@ -2,6 +2,8 @@
 
 ***
 
+# Table of Contents
+
 1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
       - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
 
