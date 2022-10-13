@@ -136,8 +136,6 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## Citra (3DS)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-# Hotkeys
-
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 |  Hotkey                 | Citra          |
