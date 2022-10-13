@@ -33,9 +33,13 @@
 
 ## Steam Deck Button Layout
 
-**Front:** <img src="https://user-images.githubusercontent.com/108900299/195712504-be9d0114-f376-47f9-b23c-d525d05e141b.png" height="400">
+**Front:**
 
-**Back:** <img src="https://user-images.githubusercontent.com/108900299/195712399-79832195-ac3f-443d-8267-c5d67a9cbccf.png" height="400">
+<img src="https://user-images.githubusercontent.com/108900299/195712504-be9d0114-f376-47f9-b23c-d525d05e141b.png" height="400">
+
+**Back and Top:** 
+
+<img src="https://user-images.githubusercontent.com/108900299/195712399-79832195-ac3f-443d-8267-c5d67a9cbccf.png" height="400">
 
 ## How to Select A Steam Input Profile
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
