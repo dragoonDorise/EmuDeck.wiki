@@ -75,17 +75,17 @@ To switch between the two in EmulationStation-DE, you can use the `Alternative E
 
 DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - DuckStation`. The radial menu for the hotkeys below are only visible if you have the Steam Input profile active.
 
-|  Hotkey                 | Duckstation    |
-|-------------------------|----------------|
-| Quick Menu              | Left Trackpad Radial Menu |
-| Pause/Unpause Emulation | Left Trackpad Radial Menu |
-| Fast Forward            | Left Trackpad Radial Menu |
-| Load State              | Left Trackpad Radial Menu |
-| Save State              | Left Trackpad Radial Menu |
-| Previous Slot           | Left Trackpad Radial Menu |
-| Next Slot               | Left Trackpad Radial Menu |
-| Swap Disc               | Left Trackpad Radial Menu |
-| Full Screen             | Select + R3            |
+| Hotkey                    | Duckstation               |
+|---------------------------|---------------------------|
+| Save State                | Left Trackpad Touch Menu  |
+| Load State                | Left Trackpad Touch Menu  |
+| Next Save Slot            | Left Trackpad Touch Menu  |
+| Previous Save Slot        | Left Trackpad Touch Menu  |
+| Pause/Play                | Left Trackpad Touch Menu  |
+| Quick Menu                | Left Trackpad Touch Menu  |
+| Swap Disc                 | Left Trackpad Touch Menu  |
+| Fast Forward (Toggle)     | Left Trackpad Touch Menu  |
+| Full Screen               | `Select` + `R3`           |  
 
 For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
 
