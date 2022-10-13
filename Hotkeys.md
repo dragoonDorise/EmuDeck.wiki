@@ -2,8 +2,8 @@
 
 ***
 
-1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
-       - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-steam-input-profile)
+1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
+      - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
 
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#hotkeys)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#retroarch)
