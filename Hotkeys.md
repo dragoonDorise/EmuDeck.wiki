@@ -43,6 +43,17 @@
 ## Retroarch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+
+| Hotkeys            | Retroarch          |
+|--------------------|--------------------|
+| Menu               | `L3` + `R3`        |
+| Exit               | `Select` + `Start` |
+| Pause/Unpause      | `Select` + `A`     |
+| Fast Forward       | `Select` + `R2`    |
+| Save State         | `Select` + `R1`    |
+| Load State         | `Select` + `L1`    |
+| Swap Screens (NDS) | `R2`               |
+
 ***
 
 ## Primehack (Metroid Prime Trilogy)
