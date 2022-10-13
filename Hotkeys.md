@@ -33,8 +33,6 @@
 
 ## Steam Deck Button Layout
 
-Front: 
-
 **Front:** <img src="https://user-images.githubusercontent.com/108900299/195712504-be9d0114-f376-47f9-b23c-d525d05e141b.png" height="400">
 
 **Back:** <img src="https://user-images.githubusercontent.com/108900299/195712399-79832195-ac3f-443d-8267-c5d67a9cbccf.png" height="400">
@@ -89,6 +87,21 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ## Primehack (Metroid Prime Trilogy)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+| Hotkey              | Primehack              |
+|---------------------|------------------------|
+| Menu                | N/A                    |
+| Exit                | `Select` + `Start`     |
+| Pause/Unpause       | `Select` + `A`         |
+| Fast Forward        | `Select` + `R2`        |
+| Save State          | `Select` + `R1`        |
+| Load State          | `Select` + `L1`        |
+| Next Save Slot      | `Start` + `R1`         |
+| Previous Save Slot  | `Start` + `L1`         |
+| Toggle Aspect Ratio | `Start` + `DPAD Right` |
+| Increase IR         | `Start` + `DPAD Up`    |
+| Decrease IR         | `Start` + `DPAD Down`  |
+| Graphics Toggle     | `Start` + `L3`         |
 
 ***
 
