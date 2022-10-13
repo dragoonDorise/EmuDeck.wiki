@@ -75,6 +75,7 @@ For Steam Rom Manager, once you place a compatible ScummVM game in `/Emulation/r
 5. Repeat for each ScummVM game
 6. Your game should now be compatible with Steam Rom Manager
 
+**Note:** This method is not compatible with EmulationStation-DE.
 
 ***
  
@@ -93,6 +94,10 @@ For EmulationStation-DE, once you place a compatible ScummVM game in `/Emulation
 5. Repeat for each ScummVM game
 6. Your game should now be compatible with EmulationStation-DE
 
-**Note:** Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scummvm, for additional detail. 
+**Note:** 
+
+* This method is compatible with Steam Rom Manager, but your ROMs may not be parsed  correctly. You may need to create exceptions to properly match your ROMs to their respective SteamGridDB entry. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-fix-a-mismatched-entry for instructions.
+* Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scummvm, for additional detail. 
+
 
 ***
