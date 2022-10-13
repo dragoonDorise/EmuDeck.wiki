@@ -159,6 +159,8 @@ CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 |  Exit                   | `Select` + `Start` |
 |  Blow Mic               | `R3`    |
 
+**Note:** The `Blow Mic` hotkey only works if you are using the gamepad. 
+
 For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
@@ -166,25 +168,53 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ## Yuzu (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+| Hotkey           | Yuzu                   |
+|------------------|------------------------|
+| Menu             | `Start` + `DPAD Up`    |
+| Full Screen      | `Start` + `DPAD Up`    |
+| Exit Full Screen | `Start` + `DPAD Down`  |
+| GPU Accuracy     | `Select` + `R3`        |
+| Docked Mode      | `Start` + `DPAD Right` |
+| Filter           | `Start` + `DPAD Left`  |
+
 ***
 
 ## Ryujinx (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+None yet!
 
 ***
 
 ## PPSSPP (Playstation Portable)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | PPSSPP               |
+|----------------|----------------------|
+| Quick Menu     | Left Trackpad Radial |
+| Save State     | Left Trackpad Radial |
+| Load State     | Left Trackpad Radial |
+| Next Save Slot | Left Trackpad Radial |
+| Fast Forward   | Left Trackpad Radial |
+
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
 ***
 
 ## Vita3K (Playstation Vita)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+None yet!
+
 ***
 
 ## Duckstation (Playstation 1)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+
 
 ***
 
