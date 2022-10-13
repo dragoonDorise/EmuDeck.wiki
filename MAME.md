@@ -9,6 +9,9 @@ MAME Wiki: https://docs.mamedev.org/whatis.html
 MAME FAQ: https://wiki.mamedev.org/index.php/Frequently_Asked_Questions
 
 Arcade Database: http://adb.arcadeitalia.net/default.php
+* Usecases
+   - Lookup required files for MAME ROMs
+   - Lookup what a short name refers to
 
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update MAME
