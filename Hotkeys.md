@@ -138,7 +138,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 # Hotkeys
 
-Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
+Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 |  Hotkey                 | Citra          |
 |-------------------------|----------------|
@@ -154,7 +154,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## CEMU (Wii U)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 |  Hotkey                 | CEMU           |
 |-------------------------|----------------|
@@ -194,7 +194,7 @@ N/A
 ## PPSSPP (Playstation Portable)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
+PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 | Hotkey         | PPSSPP               |
 |----------------|----------------------|
@@ -219,7 +219,7 @@ N/A
 ## Duckstation (Playstation 1)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Duckstation`. The hotkeys below can only be used if you have the Steam Input profile active.
+Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Duckstation`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 | Hotkey                    | Duckstation               |
 |---------------------------|---------------------------|
