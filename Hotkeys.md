@@ -223,14 +223,14 @@ Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 
 | Hotkey                    | Duckstation               |
 |---------------------------|---------------------------|
-| Save State                | Left Trackpad Touch Menu |
-| Load State                | Left Trackpad Touch Menu |
-| Next Save Slot            | Left Trackpad Touch Menu |
-| Previous Save Slot        | Left Trackpad Touch Menu |
-| Pause/Play                | Left Trackpad Touch Menu |
-| Quick Menu                | Left Trackpad Touch Menu |
-| Swap Disc                 | Left Trackpad Touch Menu |
-| Fast Forward (Toggle)     | Left Trackpad Touch Menu |
+| Save State                | Left Trackpad Touch Menu  |
+| Load State                | Left Trackpad Touch Menu  |
+| Next Save Slot            | Left Trackpad Touch Menu  |
+| Previous Save Slot        | Left Trackpad Touch Menu  |
+| Pause/Play                | Left Trackpad Touch Menu  |
+| Quick Menu                | Left Trackpad Touch Menu  |
+| Swap Disc                 | Left Trackpad Touch Menu  |
+| Fast Forward (Toggle)     | Left Trackpad Touch Menu  |
 | Fast Forward (Hold)       | `Select` + `R2`           |
 | Rewind                    | `Back` + `L2`             |
 | Increase Resolution Scale | `Start` + `DPAD Up`       |
