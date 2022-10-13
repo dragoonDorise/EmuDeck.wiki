@@ -11,7 +11,7 @@
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
-      - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeysdolphin-gamecube-and-wii)
+      - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
       - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
       - [CEMU (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
       - [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#yuzu-switch)
