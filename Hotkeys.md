@@ -132,10 +132,34 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## Citra (3DS)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+# Hotkeys
+
+Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+|  Hotkey                 | Citra          |
+|-------------------------|----------------|
+|  Full Screen Toggle     | `L4`    |
+|  Layout Toggle          | `L5`    |
+|  Swap Screens           | `R4`    |
+|  Quit                   | Long Press `R5`    |
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
 ***
 
 ## CEMU (Wii U)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+|  Hotkey                 | CEMU           |
+|-------------------------|----------------|
+|  Toggle Screens         | `R4`    |
+|  Swap Screens           | `R5`    |
+|  Exit                   | `Select` + `Start` |
+|  Blow Mic               | `R3`    |
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
 
