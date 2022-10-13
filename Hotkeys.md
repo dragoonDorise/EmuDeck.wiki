@@ -33,6 +33,28 @@
 ## How to Select A Steam Input Profile
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+### Preface 
+
+EmuDeck comes with a few Steam Input profiles to make hotkeys easier to use in a few emulators. If an emulator does not have a Steam Input Profile, make sure you're on `Gamepad with Joystick Trackpad`, otherwise some controls may not work.
+
+EmuDeck comes with Steam Input Profiles for the following emulators:
+
+* Duckstation
+* PPSSPP
+* Cemu
+  * The Steam Input Profile is necessary to switch screens
+* Citra
+  * The Steam Input Profile is necessary to switch screens
+
+### Selecting  Steam Input Profiles
+
+In Game Mode, single click the game you would like to change the Steam Input Profile for, and click the `Controller Icon` on the right of the screen. Click the layout (whatever name it is currently set to) at the top, and you will see a drop-down menu. When playing a PSX, 3DS, or Wii U Game, switch to the respective Steam Input Profile.
+
+For a visual, watch the following GIF (Duckstation is being used as an example):
+
+<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
+
+
 ***
 
 # Hotkeys
