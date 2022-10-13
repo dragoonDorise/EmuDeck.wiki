@@ -29,51 +29,51 @@
 ***
 
 ## How to Select A Steam Input Profile
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ***
 
 # Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Retroarch
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Primehack (Metroid Prime Trilogy)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Dolphin (Gamecube and Wii)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Citra (3DS)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## CEMU (Wii U)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Yuzu (Switch)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Ryujinx (Switch)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## PPSSPP (Playstation Portable)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Vita3K (Playstation Vita)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Duckstation (Playstation 1)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## PCSX2 (Playstation 2)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## RPCS3 (Playstation 3)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## MAME
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## ScummVM
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
