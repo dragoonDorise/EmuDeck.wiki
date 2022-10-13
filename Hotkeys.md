@@ -218,16 +218,18 @@ N/A
 ## Duckstation (Playstation 1)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
+
 | Hotkey                    | Duckstation               |
 |---------------------------|---------------------------|
-| Save State                | Left Trackpad Radial Menu |
-| Load State                | Left Trackpad Radial Menu |
-| Next Save Slot            | Left Trackpad Radial Menu |
-| Previous Save Slot        | Left Trackpad Radial Menu |
-| Pause/Play                | Left Trackpad Radial Menu |
-| Quick Menu                | Left Trackpad Radial Menu |
-| Swap Disc                 | Left Trackpad Radial Menu |
-| Fast Forward (Toggle)     | Left Trackpad Radial Menu |
+| Save State                | Left Trackpad Touch  Menu |
+| Load State                | Left Trackpad Touch  Menu |
+| Next Save Slot            | Left Trackpad Touch  Menu |
+| Previous Save Slot        | Left Trackpad Touch  Menu |
+| Pause/Play                | Left Trackpad Touch  Menu |
+| Quick Menu                | Left Trackpad Touch  Menu |
+| Swap Disc                 | Left Trackpad Touch  Menu |
+| Fast Forward (Toggle)     | Left Trackpad Touch  Menu |
 | Fast Forward (Hold)       | `Select` + `R2`           |
 | Rewind                    | `Back` + `L2`             |
 | Increase Resolution Scale | `Start` + `DPAD Up`       |
@@ -235,6 +237,8 @@ N/A
 | Toggle Widescreen         | `Start` + `DPAD Right`    |
 | Toggle PGXP               | `Start` + `DPAD Left`     |
 | Toggle SoftwareRendering  | `Start` + `L3`            |
+
+For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
 
