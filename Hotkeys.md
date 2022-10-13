@@ -108,6 +108,25 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## Dolphin (Gamecube and Wii)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+| Hotkey                       | Dolphin                       |
+|------------------------------|-------------------------------|
+| Menu                         | N/A                           |
+| Exit                         | `Select` + `Start`            |
+| Pause/Unpause                | `Select` + `A`                |
+| Fast Forward                 | `Select` + `R2`               |
+| Save State                   | `Select` + `R1`               |
+| Load State                   | `Select` + `L1`               |
+| Next Save Slot               | `Start` + `R1`                |
+| Previous Save Slot           | `Start` + `L1`                |
+| Next Wii Profile Select      | `Select` + `Left Stick Right` |
+| Previous Wii Profile Select  | `Select` + `Left Stick Left`  |
+| Next Game Profile Select     | `Select` + `Left Stick Up`    |
+| Previous Game Profile Select | `Select` + `Left Stick Down`  |
+| Toggle Aspect Ratio          | `Start` + `DPAD Right`        |
+| Increase IR                  | `Start` + `DPAD Up`           |
+| Decrease IR                  | `Start` + `DPAD Down`         |
+| Graphics Toggle              | `Start` + `L3`                |
+
 ***
 
 ## Citra (3DS)
