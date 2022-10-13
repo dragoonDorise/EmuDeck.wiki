@@ -182,7 +182,7 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ## Ryujinx (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-None yet!
+N/A
 
 ***
 
@@ -193,11 +193,11 @@ PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input pr
 
 | Hotkey         | PPSSPP               |
 |----------------|----------------------|
-| Quick Menu     | Left Trackpad Radial |
-| Save State     | Left Trackpad Radial |
-| Load State     | Left Trackpad Radial |
-| Next Save Slot | Left Trackpad Radial |
-| Fast Forward   | Left Trackpad Radial |
+| Quick Menu     | Left Trackpad Radial Menu |
+| Save State     | Left Trackpad Radial Menu |
+| Load State     | Left Trackpad Radial Menu |
+| Next Save Slot | Left Trackpad Radial Menu |
+| Fast Forward   | Left Trackpad Radial Menu |
 
 
 For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
@@ -207,33 +207,77 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 ## Vita3K (Playstation Vita)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-None yet!
+N/A
 
 ***
 
 ## Duckstation (Playstation 1)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-
+| Hotkey                    | Duckstation               |
+|---------------------------|---------------------------|
+| Save State                | Left Trackpad Radial Menu |
+| Load State                | Left Trackpad Radial Menu |
+| Next Save Slot            | Left Trackpad Radial Menu |
+| Previous Save Slot        | Left Trackpad Radial Menu |
+| Pause/Play                | Left Trackpad Radial Menu |
+| Quick Menu                | Left Trackpad Radial Menu |
+| Swap Disc                 | Left Trackpad Radial Menu |
+| Fast Forward (Toggle)     | Left Trackpad Radial Menu |
+| Fast Forward (Hold)       | `Select` + `R2`           |
+| Rewind                    | `Back` + `L2`             |
+| Increase Resolution Scale | `Start` + `DPAD Up`       |
+| Decrease Resolution Scale | `Start` + `DPAD Down`     |
+| Toggle Widescreen         | `Start` + `DPAD Right`    |
+| Toggle PGXP               | `Start` + `DPAD Left`     |
+| Toggle SoftwareRendering  | `Start` + `L3`            |
 
 ***
 
 ## PCSX2 (Playstation 2)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+|            Hotkey           |        PCSX2-QT        |
+|:---------------------------:|:----------------------:|
+| Menu                        | `Start` + `L3`         |
+| Full Screen                 | `Select` + `R3`        |
+| Exit                        | `Select` + `Start`     |
+| Pause/Unpause Emulation     | `Select` + `A`         |
+| Fast Forward                | `Select` + `R2`        |
+| Load State                  | `Select` + `L1`        |
+| Save State                  | `Select` + `R1`        |
+| Next Save Slot              | `Start` + `R1`         |
+| Previous Save Slot          | `Start` + `L1`         |
+| Full Screen                 | `Select` + `R3`        |
+| Increase Upscale Multiplier | `Start` + `DPad Up`    |
+| Decrease Upscale Multiplier | `Start` + `DPad Down`  |
+| Cycle Aspect Ratio          | `Start` + `DPad Right` |
+| Toggle Software Rendering   | `Start` + `DPad Left`  |
+
 ***
 
 ## RPCS3 (Playstation 3)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
 
 ***
 
 ## MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
+| Hotkey           | MAME            |
+|------------------|-----------------|
+| Coin for player  | `Select`        |
+| Start for player | `Start`         |
+| Fast Forward     | `Select` + `R2` |
+
+
 ***
 
 ## ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
 
 ***
