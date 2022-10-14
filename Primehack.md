@@ -154,6 +154,7 @@ To install custom textures for Primehack:
 * Make sure `Load Custom Textures` is checked in the `Graphics` > `Advanced` tab. 
   * **Visual reference:** <img width="500" alt="Primehack Graphic Settings" src="https://user-images.githubusercontent.com/108900299/194638432-e44da32f-9639-47f5-bcc9-c40ffed55ad6.png">
 
+Refer to https://retrogamecorps.com/2022/03/16/metroid-prime-hd-emulation-guide/ for additional instructions. 
 
 ***
 
