@@ -63,7 +63,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 **Launching Ryujinx in Desktop Mode**
 
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
+2. Launch the script from `/Emulation/tools/launchers`, `ryujinx.sh`
 3. Launch the binary in `/home/deck/Applications/publish/Ryujinx`
 4. Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
 
