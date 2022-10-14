@@ -214,11 +214,11 @@ A second controller profile is setup for use with gyro, should you want it.
 ## Wii U Pro Controller Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Some games may require use of the Pro Controller or you may prefer to use the Pro Controller layout. 
+Some games may require use of the Pro Controller or you may choose to use the Pro Controller layout. 
 
-When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. You can change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
+When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. In order to use the `Wii U Pro Controller` layout, you need to change the controller profile in CEMU. Make sure to change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
 
-You can change game profiles on a per game basis. 
+**Tutorial**
 
 1. Right click the game, click `Edit game profile`
 2. Click the `Controller` tab
