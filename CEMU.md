@@ -76,7 +76,6 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
 * Manual file replacement of `Cemu.exe` 
-  * Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-or-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
