@@ -7,6 +7,7 @@
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
      - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators)
+     - [Which folders match which systems?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-folders-match-which-systems)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
      - [What are the hotkeys for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-hotkeys-for-the-various-emulators)
@@ -120,6 +121,12 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 
 ***
 
+## Which folders match which systems?
+
+Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a mapping of the folders and their respective systems. 
+
+***
+
 ## Where do I put my games?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
@@ -191,7 +198,7 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 ## What are the hotkeys for the various emulators?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys. 
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for a list of hotkeys per system.
 
 
 ***
