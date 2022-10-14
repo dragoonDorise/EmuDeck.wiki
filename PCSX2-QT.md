@@ -94,10 +94,7 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 ## Power Tools
-
-Power Tools
-
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 In some games on PCSX2, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
 
