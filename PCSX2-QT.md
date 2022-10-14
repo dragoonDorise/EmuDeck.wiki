@@ -60,16 +60,20 @@ Compatibility List: https://github.com/PCSX2
 ## Updating and Launching PCSX2
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
-Updating this Emulator:
-* Run the Emudeck installation script
-* Run the `Emudeck Tool Updater`.
-* Manual file replacement of pcsx2-Qt.AppImage (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
+**Updating PCSX2**
 
-Methods for launching this emulator in desktop mode:
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+* Manual file replacement of `pcsx2-Qt.AppImage` 
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions
+
+**Launching PCSX2 in Desktop Mode**
+
 * Launch `PCSX2-QT-EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 * Launch the script from `Emulation/tools/launchers`, `pcsx2-Qt.sh`
 * Launch the AppImage in `~/Applications/pcsx2-Qt.AppImage`
+* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+
 
 ***
 
