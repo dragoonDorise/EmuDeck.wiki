@@ -54,7 +54,7 @@ Updating this Emulator:
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching PPSSPP in Desktop Mode**
+**Launching Duckstation in Desktop Mode**
 
 * Launch `DuckStation` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `duckstation.sh`
