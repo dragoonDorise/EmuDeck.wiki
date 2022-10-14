@@ -269,7 +269,7 @@ You can run EmuDeck in `Expert Mode` for more granular options, including a prom
 ## Expert Mode is asking for a password, what does that mean?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, PowerTools and SteamDeckGyroDSU. To install these tools, you need a sudo password.
+When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, Power Tools and SteamDeckGyroDSU. To install these tools, you need a sudo password.
 
 To create a sudo password, follow these steps:
 
@@ -277,7 +277,7 @@ To create a sudo password, follow these steps:
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
 3. Exit out of Konsole. 
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools for more information on Deckyloader and PowerTools.
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools for more information on Deckyloader and Power Tools.
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for more information on SteamDeckGyroDSU. 
 
@@ -501,9 +501,9 @@ In addition to Dolphin (Gamecube and Wii), Power Tools can help improve many emu
 
 Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
 
-Powertools Website: https://github.com/NGnius/PowerTools
+Power Tools Website: https://github.com/NGnius/PowerTools
 
-**An Explanation of Powertools:** 
+**An Explanation of Power Tools:** 
 
 > The Steam Deck has a 4 Core and 8 threads CPU. A thread refers to multi threading. Multi threading in turn refers to virtual cores, which can handle two tasks per core. 
 > In game mode, the Steam Deck spoofs that it has a 8 core CPU, so a game can spawn more multi threaded jobs. If the game is optimized for more multi-threading jobs, it can be more energy efficient. 
