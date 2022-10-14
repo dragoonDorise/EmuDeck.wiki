@@ -55,20 +55,22 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 ## Updating and Launching Yuzu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-**Updating**
+**Updating Yuzu**
 
-1. Emudeck Tools Updater
-2. Manual file replacement of `yuzu.AppImage`  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
-3. `Update Emudeck` or a fresh download from https://www.emudeck.com/ 
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install on your desktop
+* Manual file replacement of `Yuzu`
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-or-binaries for instructions. 
+*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching**
+**Launching Yuzu in Desktop Mode**
 
-1. Launch `Yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
-3. Launch the Appimage in `/home/deck/Applications/yuzu.AppImage`
-4. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager 
+* Launch `yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
+* Launch the AppImage in `/home/deck/Applications/Yuzu.AppImage`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
 
-Important info: Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
+**Important info:** Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
 
 If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
 
