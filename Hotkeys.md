@@ -21,6 +21,7 @@
       - [Duckstation (Playstation 1)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#duckstation-playstation-1)
       - [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
       - [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
+      - [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xemu-og-xbox)
       - [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
       - [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
 
@@ -266,6 +267,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ## RPCS3 (Playstation 3)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
+
+***
+
+## Xemu (OG Xbox)
 
 N/A
 
