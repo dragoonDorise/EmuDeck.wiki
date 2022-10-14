@@ -58,6 +58,7 @@ Compatibility List: https://github.com/PCSX2
 * Run through the `EmuDeck` install
 * Manual file replacement of `pcsx2-Qt.AppImage` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions
+*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 **Launching PCSX2 in Desktop Mode**
 
