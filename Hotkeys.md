@@ -119,26 +119,30 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## Dolphin (Gamecube and Wii)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-| Hotkey                       | Dolphin                       |
-|------------------------------|-------------------------------|
-| Menu                         | N/A                           |
-| Exit                         | `Select` + `Start`            |
-| Pause/Unpause                | `Select` + `A`                |
-| Fast Forward (Hold)                 | `Select` + `R2`               |
-| Save State                   | `Select` + `R1`               |
-| Load State                   | `Select` + `L1`               |
-| Next Save Slot               | `Start` + `R1`                |
-| Previous Save Slot           | `Start` + `L1`                |
-| Attach Wiimote               | `Select` + `Left Stick Down`  |
-| Next Wii Profile Select      | `Select` + `Left Stick Right` |
-| Previous Wii Profile Select  | `Select` + `Left Stick Left`  |
-| Next Game Profile Select     | `Select` + `Left Stick Up`    |
-| Previous Game Profile Select | `Select` + `Left Stick Down`  |
-| Toggle Aspect Ratio          | `Start` + `DPAD Right`        |
-| Increase IR                  | `Start` + `DPAD Up`           |
-| Decrease IR                  | `Start` + `DPAD Down`         |
-| Decrease IR                  | `Start` + `DPAD Down`         |
-| Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1`  |
+| Hotkey                       | Dolphin                             |
+|------------------------------|-------------------------------------|
+| Menu                         | N/A                                 |
+| Exit                         | `Select` + `Start`                  |
+| Pause/Unpause                | `Select` + `A`                      |
+| Fast Forward (Hold)          | `Select` + `R2`                     |
+| Save State                   | `Select` + `R1`                     |
+| Load State                   | `Select` + `L1`                     |
+| Next Save Slot               | `Start` + `R1`                      |
+| Previous Save Slot           | `Start` + `L1`                      |
+| Shake Wiimote                | `L2`                                |
+| Shake Nunchuck               | `R2`                                |
+| Attach Wiimote               | `Select` + `Left Stick Down`        |
+| Next Wii Profile Select      | `Select` + `Left Stick Right`       |
+| Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
+| Next Game Profile Select     | `Select` + `Left Stick Up`          |
+| Previous Game Profile Select | `Select` + `Left Stick Down`        |
+| Toggle Aspect Ratio          | `Start` + `DPAD Right`              |
+| Increase IR                  | `Start` + `DPAD Up`                 |
+| Decrease IR                  | `Start` + `DPAD Down`               |
+| Decrease IR                  | `Start` + `DPAD Down`               |
+| Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
+| Decrease IR                  | `Start` + `DPAD Down`               |
+| Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
 
 
 
