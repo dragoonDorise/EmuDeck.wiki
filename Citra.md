@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
+      - [Updating and Launching Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#updating-and-launching-citra)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
@@ -39,6 +40,23 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
+
+***
+
+## Updating and Launching Citra
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+**Updating Citra**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+
+**Launching Dolphin in Desktop Mode**
+
+* Launch `Citra` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `citra.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
