@@ -51,7 +51,6 @@ Updating this Emulator:
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install
 
 **Launching Dolphin in Desktop Mode**
 
