@@ -19,6 +19,7 @@ Updating this Emulator:
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
       - [Updating and Launching RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#updating-and-launching-rpcs3)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#hotkeys)
 
 2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-tips-and-tricks)
       - [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de)
@@ -74,6 +75,11 @@ Updating this Emulator:
   * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
 
 ***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+N/A
 
 # RPCS3 Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
