@@ -30,8 +30,11 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Config Location: 
-* `/home/deck/.var/app/org.libretro.RetroArch`
+* Config Location: `/home/deck/.var/app/org.libretro.RetroArch`
+* Storage: `/Emulation/storage/retroarch`
+  * Contains: `cheats`
+* ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
+* BIOS `/Emulation/roms/bios`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
