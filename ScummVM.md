@@ -63,7 +63,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 **Launching ScummVM in Desktop Mode**
 
 * Launch `ScummVM` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `scummvm.sh`
+* Launch the script from `/Emulation/tools/launchers`, `scummvm.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
