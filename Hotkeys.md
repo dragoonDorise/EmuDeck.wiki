@@ -190,14 +190,13 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## Yuzu (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-| Hotkey           | Yuzu                   |
-|------------------|------------------------|
-| Menu             | `Start` + `DPAD Up`    |
-| Full Screen      | `Start` + `DPAD Up`    |
-| Exit Full Screen | `Start` + `DPAD Down`  |
-| GPU Accuracy     | `Select` + `R3`        |
-| Docked Mode      | `Start` + `DPAD Right` |
-| Filter           | `Start` + `DPAD Left`  |
+| Hotkey       | Yuzu                  |
+|--------------|-----------------------|
+| Menu         | `Select` + `R3`       |
+| Full Screen  | `Select` + `R3`       |
+| Docked Mode  | `Start` + `DPAD Up`   |
+| GPU Accuracy | `Start` + `DPAD Down` |
+| Filter       | `Start` + `DPAD Left` |
 
 ***
 
