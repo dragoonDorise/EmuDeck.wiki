@@ -72,7 +72,7 @@ Compatibility List: https://github.com/PCSX2
 * Launch `PCSX2-QT-EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `pcsx2-Qt.sh`
 * Launch the AppImage in `~/Applications/pcsx2-Qt.AppImage`
-* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 
 ***
