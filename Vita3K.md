@@ -35,6 +35,10 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 * ROM location: `/Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
 
+### Works With
+* Steam Rom Manager
+* EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de for instructions)
+
 ***
 
 ## Updating and Launching Vita3K
