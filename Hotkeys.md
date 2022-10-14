@@ -123,6 +123,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Load State                   | `Select` + `L1`               |
 | Next Save Slot               | `Start` + `R1`                |
 | Previous Save Slot           | `Start` + `L1`                |
+| Attach Wiimote               | `Select` + `Left Stick Down`  |
 | Next Wii Profile Select      | `Select` + `Left Stick Right` |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`  |
 | Next Game Profile Select     | `Select` + `Left Stick Up`    |
@@ -130,6 +131,10 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`        |
 | Increase IR                  | `Start` + `DPAD Up`           |
 | Decrease IR                  | `Start` + `DPAD Down`         |
+| Decrease IR                  | `Start` + `DPAD Down`         |
+| Reset                        | `A` + `B` + `X` `Y` + `L1` + `R1`  |
+
+
 
 ***
 
