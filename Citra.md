@@ -44,7 +44,7 @@ Updating this Emulator:
 ***
 
 ## Updating and Launching Citra
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 **Updating Citra**
 
