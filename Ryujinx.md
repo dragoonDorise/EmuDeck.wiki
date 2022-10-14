@@ -42,6 +42,10 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+### Works With
+* Steam Rom Manager
+* EmulationStation-DE
+
 ### Works with:
 * Steam Rom Manager
 * EmulationStation-DE
