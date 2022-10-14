@@ -12,6 +12,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#configuration)
+      - [Updating and Launching Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k)
       - [Workaround for a Failed VPK Install](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#workaround-for-a-failed-vpk-install)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats)
       - [Updating and Launching Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k)
@@ -33,6 +34,26 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 * Storage Location: `/Emulation/storage/Vita3K`
 * ROM location: `/Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
+
+***
+
+## Updating and Launching Vita3K
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+**Updating Vita3K**
+
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+* Manual file replacement of `Vita3K` 
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
+*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
+
+**Launching Vita3K in Desktop Mode**
+
+* Launch `Vita3K EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
+* Launch the binary in `/home/deck/Applications/Vita3K/Vita3K`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
