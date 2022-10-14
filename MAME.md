@@ -46,6 +46,10 @@ Updating this Emulator:
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 * `Mame [Standalone]` shares its `/Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam Rom Manager will cause duplicates in your App List. 
 
+### Works With
+* Steam Rom Manager
+* EmulationStation-DE
+
 ***
 
 ## Updating and Launching MAME
