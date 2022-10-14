@@ -122,6 +122,7 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 ***
 
 ## Which folders match which systems?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a mapping of the folders and their respective systems. 
 
