@@ -46,11 +46,6 @@ Compatibility List: https://compat.cemu.info/
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
 
-
-### Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
 ***
 
 ## The Dangers of Proton
