@@ -43,18 +43,18 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 ## Launching and Updating Retroarch and its Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-***Launching Retroarch in Desktop Mode***
+**Launching Retroarch in Desktop Mode**
 
 * Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
-***Updating Retroarch***
+**Updating Retroarch**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-***Updating Retroarch Cores***
+**Updating Retroarch Cores**
 
 1. Open `Retroarch`
 2. Open the `Main Menu`
