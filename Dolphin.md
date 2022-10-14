@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
+      - [Updating and Launching Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#updating-and-launching-dolphin)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
 
@@ -40,6 +41,23 @@ Updating this Emulator:
 * Dolphin does not need any additional bios files to run.
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+***
+
+## Updating and Launching Dolphin
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+**Updating Dolphin**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+
+**Launching Dolphin in Desktop Mode**
+
+* Launch `Dolphin Emulator` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `dolphin-emu.sh`
+* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 
 ***
 
