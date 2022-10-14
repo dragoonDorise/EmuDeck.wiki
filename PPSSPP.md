@@ -54,7 +54,7 @@ Updating this Emulator:
 **Launching PPSSPP in Desktop Mode**
 
 * Launch `PPSSPP` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `ppsspp.sh`
+* Launch the script from `/Emulation/tools/launchers`, `ppsspp.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
