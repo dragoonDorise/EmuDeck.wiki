@@ -9,6 +9,7 @@
      - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators)
      - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
      - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
+     - [What are the hotkeys for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/what-are-the-hotkeys-for-the-various-emulators)
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
@@ -184,6 +185,13 @@ Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PAC
   * **IMPORTANT:** PCSX2 will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders.   
 * Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your BIOS files if they are in a folder. 
   * **IMPORTANT:** Duckstation and Beetle PSX will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders. 
+
+***
+
+## What are the hotkeys for the various emulators?
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys. 
+
 
 ***
 
