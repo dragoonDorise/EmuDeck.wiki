@@ -132,7 +132,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Increase IR                  | `Start` + `DPAD Up`           |
 | Decrease IR                  | `Start` + `DPAD Down`         |
 | Decrease IR                  | `Start` + `DPAD Down`         |
-| Reset                        | `A` + `B` + `X` `Y` + `L1` + `R1`  |
+| Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1`  |
 
 
 
