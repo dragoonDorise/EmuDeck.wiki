@@ -17,6 +17,7 @@ Updating this Emulator:
 
 1. [Getting Started with Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#getting-started-with-xemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
+      - [Updating and Launching Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#updating-and-launching-xemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
 
 2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
@@ -38,6 +39,22 @@ Updating this Emulator:
 * Required BIOS: `mcpx_1.0.bin` and modified retail `"COMPLEX 4627" BIOS`, named `Complex_4627v1.03.bin` exactly. 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+***
+
+## Updating and Launching Xemu
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
+**Updating Xemu**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching Xemu in Desktop Mode**
+
+* Launch `xemu` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `xemu.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
