@@ -88,7 +88,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
-You do not have to match the original name to replace these files, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
+You do not have to match the original name to Yuzu, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
 
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
