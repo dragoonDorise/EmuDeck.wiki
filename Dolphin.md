@@ -54,7 +54,7 @@ Updating this Emulator:
 
 **Launching Dolphin in Desktop Mode**
 
-* Launch `Dolphin Emulator` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch `Dolphin Emulator` (Blue Dolphin Animal Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `dolphin-emu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
