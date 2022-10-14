@@ -14,7 +14,7 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 
 1. [Getting Started with Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
-      - [Updating Retroarch and its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#updating-retroarch-and-its-cores)
+      - [Launching and Updating Retroarch and its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#launching-and-updating-retroarch-and-its-cores)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)      
@@ -40,14 +40,21 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
-## Updating Retroarch and its Cores
+## Launching and Updating Retroarch and its Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-### Updating Retroarch
+***Launching Retroarch in Desktop Mode***
 
-* Use `Discover` (Shopping Bag icon) to update Retroarch
+* Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
-### Updating Retroarch Cores
+***Updating Retroarch***
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+***Updating Retroarch Cores***
 
 1. Open `Retroarch`
 2. Open the `Main Menu`
