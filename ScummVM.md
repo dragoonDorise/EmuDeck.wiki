@@ -56,7 +56,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching PPSSPP in Desktop Mode**
+**Launching ScummVM in Desktop Mode**
 
 * Launch `ScummVM` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `scummvm.sh`
