@@ -38,6 +38,10 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
+### Works With
+* Steam Rom Manager
+* EmulationStation-DE
+
 ***
 
 ## Launching and Updating Retroarch and its Cores
