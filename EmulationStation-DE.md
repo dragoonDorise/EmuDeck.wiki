@@ -21,6 +21,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
+      - [Updating and Launching EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#updating-and-launching-emulationstation-de)
       - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
