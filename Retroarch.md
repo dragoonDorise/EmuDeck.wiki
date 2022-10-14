@@ -50,7 +50,7 @@ Retroarch's FAQ: https://www.retroarch.com/?page=faq
 **Launching Retroarch in Desktop Mode**
 
 * Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
+* Launch the script from `/Emulation/tools/launchers`, `retroarch.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 **Updating Retroarch**
