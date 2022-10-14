@@ -61,7 +61,7 @@ Updating this Emulator:
 **Launching RPCS3 in Desktop Mode**
 
 * Launch `RPCS3` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `rpcs3.sh`
+* Launch the script from `/Emulation/tools/launchers`, `rpcs3.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
