@@ -44,9 +44,19 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 ***
 
-# How to swap out AppImages/Binaries for Yuzu, Ryujinx, and PCSX2
+# How to swap out AppImages or Binaries
 
-Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. For PCSX2, Yuzu, and Ryujinx specifically, you can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
+**Supported Emulators/Tools**
+
+* EmulationStation-DE
+* PCSX2-QT
+* Ryujinx
+* Steam ROM Manager
+* Vita3K
+* Yuzu
+* CEMU (Swap out its EXE)
+
+Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
 You do not have to match the original name to replace these files, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
 
