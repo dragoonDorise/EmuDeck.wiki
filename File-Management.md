@@ -72,7 +72,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 **Supported Emulators/Tools**
 
 * CEMU (Swap out its EXE)
-  * Executable Location: `Emulation/roms/wiiu/cemu.exe`
+  * Executable Location: `/Emulation/roms/wiiu/cemu.exe`
 * EmulationStation-DE
   * Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
 * PCSX2-QT
@@ -80,7 +80,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 * Ryujinx
   * Executable Location: `/home/deck/Applications/publish/Ryujinx`
 * Steam ROM Manager
-  * Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+  * Executable Location: `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 * Vita3K
   * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Yuzu
