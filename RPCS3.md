@@ -35,6 +35,8 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
+* Storage Location: `/Emulation/storage/rpcs3`
+  * Contains: `dev_hdd0` (contains `disc`, `game`, `home`, `photo`, and `savedata`)
 * ROM location: `/Emulation/roms/ps3`
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
 
