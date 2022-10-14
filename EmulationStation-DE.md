@@ -61,7 +61,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 **Launching EmulationStation-DE in Desktop Mode**
 
 * Launch the AppImage in `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
-* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+* Launch EmulationStation-DE from `Steam` after adding it via the `EmulationStationDE` parser in `Steam Rom Manager`
 
 ***
 
