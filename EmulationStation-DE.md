@@ -40,13 +40,28 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-Updating EmulationStation-DE:
-* Run the `Emudeck Tools Updater` on your desktop.
-
-Config Location:
-* `/home/deck/.emulationstation`
+* Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+* Config Location: `/home/deck/.emulationstation`
+  * Contains: `collections`, `custom_systems`, `gamelists`, `scrapers`, `scripts`, and `themes`
 
 Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+
+***
+
+## Updating and Launching EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+**Updating EmulationStation-DE**
+
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+* Manual file replacement of `EmulationStation-DE-x64_SteamDeck.AppImage`
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions
+
+**Launching EmulationStation-DE in Desktop Mode**
+
+* Launch the AppImage in `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+* Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
 
 ***
 
