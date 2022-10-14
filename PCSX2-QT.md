@@ -31,6 +31,8 @@ Compatibility List: https://github.com/PCSX2
 
 * Config Location: `/home/deck/.config/PCSX2`
   * Contains: `cheats`, `cheats_ni`, `cheats_ws`, `gamesettings`, `inis`, `inputprofiles`, and `logs`
+* Storage Location: `/Emulation/storage/PCSX2`
+  * Contains: `cache`, `covers`, `snaps`, and `textures`
 * ROM location: `/Emulation/roms/ps2/`
 * BIOS location: `/Emulation/bios/`  
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
