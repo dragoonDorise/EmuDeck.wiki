@@ -57,7 +57,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
 * Manual file replacement of `EmulationStation-DE-x64_SteamDeck.AppImage`
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-or-binaries for instructions.
 
 **Launching EmulationStation-DE in Desktop Mode**
 
