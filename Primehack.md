@@ -19,6 +19,7 @@ Updating this Emulator:
 
 1. [Getting Started with Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#getting-started-with-primehack)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuration)
+      - [Updating and Launching Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#updating-and-launching-primehack)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#file-formats)
       - [Controls](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#controls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#hotkeys)
@@ -46,6 +47,22 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 **IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
+
+***
+
+## Updating and Launching Primehack
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+**Updating Primehack**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching Primehack in Desktop Mode**
+
+* Launch `Dolphin Emulator` (Metroid Prime Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `primehack.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
