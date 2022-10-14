@@ -29,6 +29,7 @@ Compatibility List: https://github.com/PCSX2
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
+* Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Config Location: `/home/deck/.config/PCSX2`
   * Contains: `cheats`, `cheats_ni`, `cheats_ws`, `gamesettings`, `inis`, `inputprofiles`, and `logs`
 * Storage Location: `/Emulation/storage/PCSX2`
@@ -57,7 +58,7 @@ Compatibility List: https://github.com/PCSX2
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
 * Manual file replacement of `pcsx2-Qt.AppImage` 
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions
+  * Refer to /Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage for instructions.
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 **Launching PCSX2 in Desktop Mode**
