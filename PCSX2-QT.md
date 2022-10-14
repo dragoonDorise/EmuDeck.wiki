@@ -43,10 +43,9 @@ Compatibility List: https://github.com/PCSX2
 
 **Important Info:** Prior to version 0.17.6 of EmuDeck, we used the Flatpak version of PCSX2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
 
-### Works with:
+### Works With
 * Steam Rom Manager
 * EmulationStation-DE
-
 
 ***
 
