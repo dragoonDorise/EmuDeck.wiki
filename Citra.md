@@ -75,7 +75,8 @@ Updating this Emulator:
 * .cxi 
 * .elf
 
-**IMPORTANT:** .cia (For install only - do not place in ROMs folder) (not compatible with Steam Rom Manager and EmulationStation-DE)
+**IMPORTANT:** 
+*.cia can only be used if you install it through Citra. **Do not** place your .cia ROMs in `Emulation/roms/3ds` folder. The .cia file format is not compatible with Steam Rom Manager and EmulationStation-DE.
 
 ***
 
