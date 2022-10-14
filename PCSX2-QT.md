@@ -4,6 +4,7 @@ Website: https://pcsx2.net/
 
 Compatibility List: https://github.com/PCSX2
 
+PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 ***
 
