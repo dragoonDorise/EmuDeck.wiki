@@ -89,11 +89,7 @@ Do not keep your DLC / update files in the rom folder or Steam Rom Manager will 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-|  Hotkey                 | Yuzu           |
-|-------------------------|----------------|
-| Exit                    | Select + Start |
-| Pause/Unpause Emulation | Select + A     |
-| Fast Forward            | Select + R2    |
+N/A
 
 ***
 
