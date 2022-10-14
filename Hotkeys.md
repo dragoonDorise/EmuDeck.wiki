@@ -130,7 +130,6 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`        |
 | Increase IR                  | `Start` + `DPAD Up`           |
 | Decrease IR                  | `Start` + `DPAD Down`         |
-| Graphics Toggle              | `Start` + `L3`                |
 
 ***
 
