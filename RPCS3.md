@@ -17,6 +17,7 @@ Updating this Emulator:
 
 1. [Getting Started with RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#getting-started-with-rpcs3)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
+      - [Updating and Launching RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#updating-and-launching-rpcs3)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
 
 2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-tips-and-tricks)
@@ -41,6 +42,22 @@ Updating this Emulator:
 ### Works with:
 * Steam Rom Manager
 * EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de for instructions)
+
+***
+
+## Updating and Launching RPCS3
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+**Updating RPCS3**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching RPCS3 in Desktop Mode**
+
+* Launch `RPCS3` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `rpcs3.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
