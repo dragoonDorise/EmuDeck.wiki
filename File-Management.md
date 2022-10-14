@@ -1,12 +1,29 @@
-# File Management
+# File Management, learn how to manage your files like a wizard.
 
 ***
 
-# How to manage ROMs with multiple discs
+# Table of Contents
+
+
+1. [Managing ROM Files](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#managing-rom-files)
+      - [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs)
+
+2. [Managing Emulators and Tools](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#managing-emulators-and-tools)
+      - [How to Swap out AppImages and Binaries](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries)
 
 ***
 
-## Preface
+# Managing ROM Files
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+
+***
+
+## How to Manage ROMs with Multiple Discs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+
+***
+
+### Preface
 
 To manage multiple files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. For `PBP` (PSX) files, refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
 
@@ -16,7 +33,7 @@ This compression will make it a lot easier to manage your files.
 
 ***
 
-## Method 1: Creating an m3u file
+### Method 1: Creating an m3u file
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
@@ -34,7 +51,7 @@ Watch the following GIF for a visual:
 
 ***
 
-## Method 2: Creating a PBP file (for PSX only)
+### Method 2: Creating a PBP file (for PSX only)
 
 For Playstation 1 specifically, you can convert your multi-disc games to a single `.pbp` file.
 
@@ -44,17 +61,30 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 ***
 
-# How to swap out AppImages or Binaries
+# Managing Emulators and Tools
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+
+***
+
+## How to Swap out AppImages and Binaries
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
 
 **Supported Emulators/Tools**
 
 * EmulationStation-DE
+  * Executable Location: 
 * PCSX2-QT
+  * Executable Location: 
 * Ryujinx
+  * Executable Location: 
 * Steam ROM Manager
+  * Executable Location: 
 * Vita3K
+  * Executable Location: 
 * Yuzu
+  * Executable Location: 
 * CEMU (Swap out its EXE)
+  * Executable Location: 
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
