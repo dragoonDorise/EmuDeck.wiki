@@ -63,7 +63,7 @@ Updating this Emulator:
 **Launching MAME in Desktop Mode**
 
 * Launch `MAME` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `mame.sh`
+* Launch the script from `/Emulation/tools/launchers`, `mame.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
