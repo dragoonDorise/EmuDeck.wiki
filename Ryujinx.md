@@ -46,10 +46,6 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 * Steam Rom Manager
 * EmulationStation-DE
 
-### Works with:
-* Steam Rom Manager
-* EmulationStation-DE
-
 ***
 
 ## Updating and Launching Ryujinx
