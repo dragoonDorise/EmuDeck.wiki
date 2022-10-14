@@ -11,8 +11,8 @@ Compatibility List: https://github.com/PCSX2
 
 1. [Getting Started with PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#getting-started-with-pcsx2)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#configuration)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#file-formats)
       - [Updating and Launching PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys)
 
 2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-tips-and-tricks)
@@ -46,14 +46,6 @@ Compatibility List: https://github.com/PCSX2
 * Steam Rom Manager
 * EmulationStation-DE
 
-***
-
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
-
-* .iso 
-* .bin 
-* .chd
 
 ***
 
@@ -74,6 +66,14 @@ Compatibility List: https://github.com/PCSX2
 * Launch the AppImage in `~/Applications/pcsx2-Qt.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+
+* .iso 
+* .bin 
+* .chd
 
 ***
 
