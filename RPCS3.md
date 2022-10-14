@@ -37,7 +37,9 @@ Updating this Emulator:
 * ROM location: `/Emulation/roms/ps3`
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** 
+* `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+* Your game will not show in the RPCS3 UI until you add it manually through the `Add Game` option under `File` in the top left. 
 
 ### Works with:
 * Steam Rom Manager
