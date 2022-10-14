@@ -46,7 +46,7 @@ For a tutorial (pick one):
 
 **Read:** Wagner's TechTalk guide: https://wagnerstechtalk.com/sd-emudeck/ 
 
-[The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) should be by your side when you're first setting up EmuDeck. It contains a list of included emulators, ROM formats, and the names of the expected files in `Emulation/bios`. 
+[The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) should be by your side when you're first setting up EmuDeck. It contains a list of included emulators, ROM formats, and the names of the expected files in `Emulation/bios`. 
 
 [The EmuDeck Emulation Database](https://docs.google.com/spreadsheets/d/1fRqvAh_wW8Ho_8i966CCSBgPJ2R_SuDFIvvKsQCv05w/edit?usp=sharing): This community database is an excellent tool to find games that run well. 
 
@@ -96,14 +96,14 @@ Read this Reddit thread for additional information: https://www.reddit.com/r/Ret
 ## Which emulators require BIOS files or firmware?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
+Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of required BIOS files. 
 
 ***
 
 ## What are the expected file types for the various emulators?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of the expected file types. 
+Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of the expected file types. 
 
 ***
 
@@ -116,7 +116,7 @@ EmuDeck does not come with BIOS files, you must obtain these on your own.
 
 Legally, BIOS files or firmware must be obtained from your console. Various emulator websites have guides on how to dump BIOS files or firmware. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord.
 
-Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
+Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of required BIOS files. 
 
 ***
 
@@ -155,7 +155,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 **IMPORTANT:** 
 
-* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml)
+* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
 * Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation and Beetle PSX will not be able to find your BIOS files if they are in a folder. 
 
@@ -168,7 +168,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 **IMPORTANT:** 
 
-* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml)
+* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
 * Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your BIOS files if they are in a folder. 
 
@@ -176,11 +176,11 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 ### Keep in Mind
 
-Refer to [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for a list of required BIOS files. 
+Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of required BIOS files. 
 
 **IMPORTANT:** 
 
-* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml)
+* Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
   * **IMPORTANT:** PCSX2 will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders.   
 * Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your BIOS files if they are in a folder. 
