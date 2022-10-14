@@ -66,7 +66,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 **Launching Yuzu in Desktop Mode**
 
 * Launch `yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
+* Launch the script from `/Emulation/tools/launchers`, `yuzu.sh`
 * Launch the AppImage in `/home/deck/Applications/Yuzu.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
 
