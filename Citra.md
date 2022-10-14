@@ -20,6 +20,7 @@ Updating this Emulator:
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
+      - [Powertools](https://github.com/dragoonDorise/EmuDeck/wiki/citra#powertools)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#installing-custom-textures)
 
 ***
@@ -97,6 +98,21 @@ For a tutorial on how to switch Steam Input Profiles, refer to: https://github.c
 
 # Citra Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
+***
+
+## Powertools
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
+In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off and set the thread count to 2. 
+
+**Step by Step Instructions on how to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+
+**An Explanation of Powertools:** 
+
+> The Steam Deck has a 4 Core and 8 threads CPU. A thread refers to multi threading. Multi threading in turn refers to virtual cores, which can handle two tasks per core. 
+> In game mode, the Steam Deck spoofs that it has a 8 core CPU, so a game can spawn more multi threaded jobs. If the game is optimized for more multi-threading jobs, it can be more energy efficient. 
+> Turning SMT off in Power Tools is the equivalent of turning multi threading off, which allows the CPU to become a 4 core CPU with 4 threads. This reduction allows for jobs to hit less cores which means that the clock curve clocks them higher, due to a higher load. As a result, the four cores are less energy efficient because the cores are higher clocked. In some emulators, turning off SMT leads to better performance.
 
 ***
 
