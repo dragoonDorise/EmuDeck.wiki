@@ -8,10 +8,7 @@ MAME Wiki: https://docs.mamedev.org/whatis.html
 
 MAME FAQ: https://wiki.mamedev.org/index.php/Frequently_Asked_Questions
 
-Arcade Database: http://adb.arcadeitalia.net/default.php
-* Usecases
-   - Lookup required files for MAME ROMs
-   - Lookup what a short name refers to
+Arcade Database (Lookup required files for MAME ROMs, or what a MAME short name refers to): http://adb.arcadeitalia.net/default.php
 
 Updating this Emulator:
 * Use `Discover` (Shopping Bag icon) to update MAME
@@ -23,6 +20,7 @@ Updating this Emulator:
 
 1. [Getting Started with MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#getting-started-with-mame)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#configuration)
+      - [Updating and Launching MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#updating-and-launching-mame)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/mame#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys)
 
@@ -47,6 +45,24 @@ Updating this Emulator:
 **Note:** 
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 * `Mame [Standalone]` shares its `/Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam Rom Manager will cause duplicates in your App List. 
+
+***
+
+## Updating and Launching MAME
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+**Updating MAME**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching MAME in Desktop Mode**
+
+* Launch `MAME` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `mame.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+
+***
 
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
