@@ -37,6 +37,10 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
+### Works With
+* Steam Rom Manager (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager for instructions)
+* EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de for instructions)
+
 ***
 
 ## File Formats
