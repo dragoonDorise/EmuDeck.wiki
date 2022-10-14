@@ -1,4 +1,4 @@
-# Steam Rom Manager is a tool to add ROMs as Non-Steam Game Shortcuts. 
+# Steam ROM Manager is a tool to add ROMs as Non-Steam Game Shortcuts. 
 
 ## Introduction
 
@@ -16,6 +16,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 1. [Getting started with Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
+      - [Updating and Launching Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager)
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
       - [Steam Deck Controls when Steam Rom Manager is Open](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-deck-controls)
@@ -40,15 +41,32 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-Updating Steam Rom Manager:
-* Run the `Emudeck Tools Updater` on your desktop.
-
-Config Location:
-* `/home/deck/.config/steam-rom-manager`
+* Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+* Config Location: `/home/deck/.config/steam-rom-manager`
 
 Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ***
+
+## Updating and Launching Steam ROM Manager
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+**Updating Steam ROM Manager**
+
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install
+* Manual file replacement of `Steam-ROM-Manager.AppImage`
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
+*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
+
+**Launching Steam ROM Manager in Desktop Mode**
+
+* Launch `Steam ROM Manager` through `Tools & stuff` in `EmuDeck`
+* Launch the AppImage in `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+
+
+***
+
 
 # Precautions
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
