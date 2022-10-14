@@ -32,6 +32,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Storage Location: `/Emulation/storage/Vita3K`
+  * Contains: `ux0`
 * ROM location: `/Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
 
