@@ -4,9 +4,9 @@ Website: https://www.retroarch.com/
 
 Github: https://github.com/libretro/RetroArch
 
-Retroarch's Wiki: https://docs.libretro.com/
+Retroarch Wiki: https://docs.libretro.com/
 
-Retroarch's FAQ: https://www.retroarch.com/?page=faq
+Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
