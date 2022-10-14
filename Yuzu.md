@@ -60,7 +60,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
 * Manual file replacement of `Yuzu`
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-or-binaries for instructions. 
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 **Launching Yuzu in Desktop Mode**
