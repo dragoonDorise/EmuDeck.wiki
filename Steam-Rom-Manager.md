@@ -143,7 +143,7 @@ For a visual, watch the following GIF:
 ## How to Fix a Mismatched Entry
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM name matches the SteamGridDB entry as closely as possible. 
+First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM file name matches the SteamGridDB entry as closely as possible. Edit your ROM file in your ROM folder directly to match the SteamGridDB entry. 
 
 If the above does not work, you can create an exception in Steam Rom Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
