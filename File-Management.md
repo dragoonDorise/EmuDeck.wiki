@@ -71,20 +71,20 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 **Supported Emulators/Tools**
 
-* EmulationStation-DE
-  * Executable Location: 
-* PCSX2-QT
-  * Executable Location: 
-* Ryujinx
-  * Executable Location: 
-* Steam ROM Manager
-  * Executable Location: 
-* Vita3K
-  * Executable Location: 
-* Yuzu
-  * Executable Location: 
 * CEMU (Swap out its EXE)
-  * Executable Location: 
+  * Executable Location: `Emulation/roms/wiiu/cemu.exe`
+* EmulationStation-DE
+  * Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+* PCSX2-QT
+  * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
+* Ryujinx
+  * Executable Location: `/home/deck/Applications/publish/Ryujinx`
+* Steam ROM Manager
+  * Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+* Vita3K
+  * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
+* Yuzu
+  * Executable Location: `/home/deck/Applications/yuzu.AppImage`
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
