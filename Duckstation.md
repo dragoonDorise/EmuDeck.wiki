@@ -62,7 +62,7 @@ Updating this Emulator:
 **Launching Duckstation in Desktop Mode**
 
 * Launch `DuckStation` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `duckstation.sh`
+* Launch the script from `/Emulation/tools/launchers`, `duckstation.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
