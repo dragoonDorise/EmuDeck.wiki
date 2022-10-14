@@ -137,10 +137,9 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
 | Previous Game Profile Select | `Select` + `Left Stick Down`        |
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`              |
-| Increase IR                  | `Start` + `DPAD Up`                 |
-| Decrease IR                  | `Start` + `DPAD Down`               |
+| Increase Internal Resolution | `Start` + `DPAD Up`                 |
+| Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
-
 
 ***
 
