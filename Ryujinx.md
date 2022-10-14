@@ -57,7 +57,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 2. Manual file replacement of `Ryujinx`  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
 3. `Update Emudeck` or a fresh download from https://www.emudeck.com/ 
 
-**Launching**
+**Launching Ryujinx in Desktop Mode**
 
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
