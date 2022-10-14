@@ -109,7 +109,7 @@ In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `
 
 **Step by Step Instructions on how to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
-**An Explanation of Powertools:** 
+**An Explanation of Power Tools:** 
 
 > The Steam Deck has a 4 Core and 8 threads CPU. A thread refers to multi threading. Multi threading in turn refers to virtual cores, which can handle two tasks per core. 
 > In game mode, the Steam Deck spoofs that it has a 8 core CPU, so a game can spawn more multi threaded jobs. If the game is optimized for more multi-threading jobs, it can be more energy efficient. 
