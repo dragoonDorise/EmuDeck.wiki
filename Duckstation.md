@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#getting-started-with-duckstation)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuration)
+      - [Updating and Launching Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#updating-and-launching-duckstation)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#file-formats)
       - [Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuring-duckstation-to-work-alongside-retroarchs-beetle-hw-psx-core)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys)
@@ -42,6 +43,22 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 **Note:** Refer to: https://en.wikipedia.org/wiki/PlayStation_models#Comparison_of_models, for a full list of PSX bios (BIOS files and PSX BIOS have matching names)
+
+***
+
+## Updating and Launching Duckstation
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+**Updating Duckstation**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching PPSSPP in Desktop Mode**
+
+* Launch `DuckStation` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `duckstation.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
