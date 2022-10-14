@@ -14,8 +14,8 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 
 1. [Getting Started with ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#getting-started-with-scummvm)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#configuration)
+      - [Updating and Launching ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-and-launching-scummvm)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#file-formats)
-      - [Updating ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-scummvm)
 
 2. [ScummVM Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-tips-and-tricks)
       - [How to Configure ScummVM to Work With Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)
@@ -48,11 +48,19 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 
 ***
 
-## Updating ScummVM
+## Updating and Launching ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-* Use `Discover` (Shopping Bag icon) to update ScummVM
-* Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
+**Updating ScummVM**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching PPSSPP in Desktop Mode**
+
+* Launch `ScummVM` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `scummvm.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
 
