@@ -248,7 +248,7 @@ Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Swap Disc                 | Left Trackpad Touch Menu  |
 | Fast Forward (Toggle)     | Left Trackpad Touch Menu  |
 | Fast Forward (Hold)       | `Select` + `R2`           |
-| Rewind                    | `Back` + `L2`             |
+| Rewind                    | `Select` + `L2`           |
 | Increase Resolution Scale | `Start` + `DPAD Up`       |
 | Decrease Resolution Scale | `Start` + `DPAD Down`     |
 | Toggle Widescreen         | `Start` + `DPAD Right`    |
