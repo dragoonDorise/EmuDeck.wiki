@@ -15,6 +15,7 @@ Updating this Emulator:
 
 1. [Getting Started with PPSSPP](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#getting-started-with-ppsspp)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#configuration)
+      - [Updating and Launching Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#updating-and-launching-ppsspp)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys)
 
@@ -35,6 +36,23 @@ Updating this Emulator:
 * PPSSPP does not require any additional BIOS or firmware
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+## Updating and Launching PPSSPP
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+
+**Updating PPSSPP**
+
+* Update through `Discover` (Shopping bag icon)
+* Run `Update Emulators & Tools` in `EmuDeck`
+
+**Launching Dolphin in Desktop Mode**
+
+* Launch `PPSSPP` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `ppsspp.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+
+***
+
 
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
