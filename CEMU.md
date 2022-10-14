@@ -71,17 +71,20 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ## Updating and Launching CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Updating**
+**Updating CEMU**
 
-1. `Emudeck Tools Updater`
-2. Manual file replacement of `cemu.exe`  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
-3. `Update Emudeck` or a fresh download from https://www.emudeck.com/ 
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Run through the `EmuDeck` install on your desktop
+* Manual file replacement of `Cemu.exe` 
+  * Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-or-binaries for instructions. 
+*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching**
+**Launching CEMU in Desktop Mode**
 
-1. Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `cemu.sh`
-3. Launch the emulator from Steam after adding it via the `Emulators` Parser in Steam Rom Manager
+* Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `cemu.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
 
 
 ## File Formats
