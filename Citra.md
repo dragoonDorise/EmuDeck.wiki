@@ -41,6 +41,10 @@ Updating this Emulator:
 
 **Note:** If the `sysdata` folder does not exist by default, create it. 
 
+### Works With
+* Steam Rom Manager
+* EmulationStation-DE
+
 ***
 
 ## Updating and Launching Citra
