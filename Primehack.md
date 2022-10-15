@@ -147,16 +147,19 @@ To save space, you can compress `Metroid Prime Trilogy` from ISO to RVZ. To do s
 ## Installing Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
-To install custom textures for Primehack: 
+Here's how to install custom textures for Primehack: 
 
-* Place texture files directly in `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures/R3M`.
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Primehack#configuration, if you cannot find the `~/.var` folder. 
-  * Either create the `R3M` folder if it does not exist or copy the `R3M` folder directly from the texture pack if it includes one.
-  * **Visual reference:** <img src="https://user-images.githubusercontent.com/108900299/194626704-56bff35f-f3fa-4f25-95d1-2a4ec0b7b4ca.png" height="300">
-* Make sure `Load Custom Textures` is checked in the `Graphics` > `Advanced` tab. 
-  * **Visual reference:** <img width="500" alt="Primehack Graphic Settings" src="https://user-images.githubusercontent.com/108900299/194638432-e44da32f-9639-47f5-bcc9-c40ffed55ad6.png">
+1. Open the Dolphin emulator, click `Graphics` in the top right (or `Options` > `Graphic Settings`), click `Advanced`, make sure `Load Custom Textures` and `Prefetch Custom Textures` are checked. 
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001664-b2265732-e7e1-41b8-9052-9af087a2dbd3.png" height="200">
+2. Open `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures`
+   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
+   2. If the `Load` and `Textures` folder do not exist, create them.
+   3. Visual reference: <img src="https://user-images.githubusercontent.com/108900299/194638432-e44da32f-9639-47f5-bcc9-c40ffed55ad6.png" height="200">
+3. In the `Textures` folder from Step 2, create a folder named `R3M`. 
+4. Put your texture files directly into this folder.
+5. Your texture pack should now be installed. 
+   1. If the game crashes with custom textures, it is likely too demanding for the Steam Deck. You can turn off `Prefetch Custom Textures` as a workaround, but performance will still take a hit. 
 
-Refer to https://retrogamecorps.com/2022/03/16/metroid-prime-hd-emulation-guide/ for additional instructions. 
 
 ***
 
