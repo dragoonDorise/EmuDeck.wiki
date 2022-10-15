@@ -50,7 +50,7 @@ Fortunately these m3u files are easy to create.
 
 Watch the following GIF for a visual: 
 
-<img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="300">
+<img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="400">
 
 ***
 
@@ -111,7 +111,7 @@ You do not have to match the original name to Yuzu, which may help with keeping 
 
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif" height="300">
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif" height="400">
 
 ***
 
