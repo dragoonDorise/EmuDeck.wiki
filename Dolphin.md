@@ -130,9 +130,18 @@ To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, us
 ## Installing Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-To install custom textures for Dolphin, place texture files directly in ` /home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`.
+Here's how to install custom textures for Dolphin: 
 
-To locate your game's `gameid`, open the Dolphin emulator, right click the game you would like to install custom textures for, click `properties`, click the `Info` tab, copy the 6 character alphanumerical string to the right of `Game ID`. Create a new folder with this string in the above file path. 
+1. Open the Dolphin emulator, right click the game you would like to install custom textures for, click `Properties`, click the `Info` tab, note down the `GameID`.
+2. In the Dolphin emulator, click `Graphics` in the top right (or `Options` > `Graphic Settings`), click `Advanced`, make sure `Load Custom Textures and `Prefetch Custom Textures are checked. 
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001664-b2265732-e7e1-41b8-9052-9af087a2dbd3.png" height="200">
+3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`
+   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
+   2. If the `Load` and `Textures` folder do not exist, create them.
+4. In the `Textures` folder from Step 2, create a folder matching the `GameID` from Step 1.
+5. Put your texture files directly into this folder.
+6. Your texture pack should now be installed. 
+   1. If the game crashes with custom textures, it is likely too demanding for the Steam Deck. You can turn off `Prefetch Custom Textures` as a workaround, but performance will still take a hit. 
 
 For a visual, watch the following GIF:
 
