@@ -92,16 +92,17 @@ Updating this Emulator:
 ## Controls
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
-**Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
 
-| Controls            | Primehack |
-|---------------------|-----------|
-| Jump, Spring Ball   | `A`       |
-| Grapple, Boost      | `B`       |
-| Morph               | `Y`       |
-| Missile, Super Bomb | `X`       |
-| Lock On, Grapple    | `LT`      |
-| Shoot, Interact     | `RT`      |
+| Controls            | Primehack                |
+|---------------------|--------------------------|
+| Jump, Spring Ball   | `A`                      |
+| Grapple, Boost      | `B`                      |
+| Morph               | `Y`                      |
+| Missile, Super Bomb | `X`                      |
+| Lock On, Grapple    | `LT`                     |
+| Shoot, Interact     | `RT`                     |
+| Cycle Beams         | `L1` + `DPad Up/Down`    |
+| Cycle Visors        | `L1` + `DPad Left/Right` |
 
 **IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
 
@@ -110,6 +111,7 @@ Updating this Emulator:
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
+**Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
 
 |  Hotkey                 | Primehack      |
 |-------------------------|----------------|
