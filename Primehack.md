@@ -150,11 +150,11 @@ To save space, you can compress `Metroid Prime Trilogy` from ISO to RVZ. To do s
 Here's how to install custom textures for Primehack: 
 
 1. Open the Primehack emulator, click `Graphics` in the top right (or `Options` > `Graphic Settings`), click `Advanced`, make sure `Load Custom Textures` and `Prefetch Custom Textures` are checked. 
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001664-b2265732-e7e1-41b8-9052-9af087a2dbd3.png" height="200">
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001948-ae428327-5ca5-4a1a-b649-2a620678790c.png" height="200">
 2. Open `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures`
    1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
    2. If the `Load` and `Textures` folder do not exist, create them.
-   3. Visual reference: <img src="https://user-images.githubusercontent.com/108900299/194638432-e44da32f-9639-47f5-bcc9-c40ffed55ad6.png" height="200">
+   3. Visual Reference: 
 3. In the `Textures` folder from Step 2, create a folder named `R3M`. 
 4. Put your texture files directly into this folder.
 5. Your texture pack should now be installed. 
