@@ -52,7 +52,10 @@ Watch the following GIF for a visual:
 
 <img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="300">
 
+***
+
 **Important:** 
+
 * PCSX2 and Dolphin do not support m3u files. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
