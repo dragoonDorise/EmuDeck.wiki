@@ -8,8 +8,7 @@ Github: https://github.com/RPCS3/rpcs3
 
 Compatibility List: https://rpcs3.net/compatibility
 
-Updating this Emulator:
-* Use `Discover` (Shopping bag icon) to update RPCS3 (RPCS3 updates nightly)
+RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 
 ***
 
