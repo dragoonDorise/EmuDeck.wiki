@@ -99,8 +99,8 @@ Updating this Emulator:
 | Grapple, Boost      | `B`                      |
 | Morph               | `Y`                      |
 | Missile, Super Bomb | `X`                      |
-| Lock On, Grapple    | `LT`                     |
-| Shoot, Interact     | `RT`                     |
+| Lock On, Grapple    | `L2`                     |
+| Shoot, Interact     | `R2`                     |
 | Cycle Beams         | `L1` + `DPad Up/Down`    |
 | Cycle Visors        | `L1` + `DPad Left/Right` |
 
