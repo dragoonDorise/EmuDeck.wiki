@@ -118,7 +118,6 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ## Dolphin (Gamecube and Wii)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
 | Menu                         | N/A                                 |
@@ -131,6 +130,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Previous Save Slot           | `Start` + `L1`                      |
 | Shake Wiimote                | `L2`                                |
 | Shake Nunchuck               | `R2`                                |
+| Sideways Toggle              | `Select` + `R3`                     |
 | Attach Wiimote               | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
