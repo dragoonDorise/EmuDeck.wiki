@@ -37,17 +37,25 @@ This compression will make it a lot easier to manage your files.
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
-Fortunately these m3u files are easy to create. Create a text file in the folder with your ROM. Edit the text file, and place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
+Fortunately these m3u files are easy to create. 
 
-**Note:** PCSX2 and Dolphin do not support m3u files. 
+**Here's How:**
 
-**Important:** 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
+1. In your ROM folder, right click, click `Create New Text File`.
+2. Name it `[gamename].m3u`
+3. Right click the text file, click `Open with Kwrite` the text file
+4. Place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
+5. Save and close out of the text file. 
+6. Open your games from now on, using this newly created m3u file. 
 
 Watch the following GIF for a visual: 
 
-![How to Create an M3U File](https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif)
+<img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="300">
+
+**Important:** 
+* PCSX2 and Dolphin do not support m3u files. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
 ***
 
@@ -90,9 +98,17 @@ Sometimes, when an emulator updates, there can be regressions for certain games 
 
 You do not have to match the original name to Yuzu, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
 
+**Here's How:**
+
+1. Download the version of the emulator you would like to use. 
+2. Open the respective emulator location using the list above.
+3. Rename or delete the original emulator file.
+   1. Rename it so it is either different enough from the original name (`Yuzu` to `Yauzu` or add a `.bak` to the end of the file extension) 
+4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, click `Is executable`. 
+
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
-![Swapping out AppImages and Binaries](https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif)
+<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif" height="300">
 
 ***
 
