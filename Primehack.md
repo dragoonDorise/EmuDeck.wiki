@@ -154,7 +154,7 @@ Here's how to install custom textures for Primehack:
 2. Open `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load/Textures`
    1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
    2. If the `Load` and `Textures` folder do not exist, create them.
-   3. Visual Reference: 
+   3. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001972-9b887344-b246-4c3d-9109-dfc9d76840f3.png" height="200">
 3. In the `Textures` folder from Step 2, create a folder named `R3M`. 
 4. Put your texture files directly into this folder.
 5. Your texture pack should now be installed. 
