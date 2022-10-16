@@ -74,9 +74,18 @@ Updating this Emulator:
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
-| Hotkey | PPSSPP              |
-|--------|---------------------|
-| Menu   | `...` + `DPad Left` |
+PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | PPSSPP               |
+|----------------|----------------------|
+| Quick Menu     | Left Trackpad Radial Menu |
+| Save State     | Left Trackpad Radial Menu |
+| Load State     | Left Trackpad Radial Menu |
+| Next Save Slot | Left Trackpad Radial Menu |
+| Fast Forward   | Left Trackpad Radial Menu |
+
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
 
