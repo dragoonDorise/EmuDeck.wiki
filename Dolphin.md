@@ -143,7 +143,7 @@ Here's how to install custom textures for Dolphin:
 
 1. Open the Dolphin emulator, right click the game you would like to install custom textures for, click `Properties`, click the `Info` tab, note down the `GameID`.
 2. In the Dolphin emulator, click `Graphics` in the top right (or `Options` > `Graphic Settings`), click `Advanced`, make sure `Load Custom Textures` and `Prefetch Custom Textures` are checked. 
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001664-b2265732-e7e1-41b8-9052-9af087a2dbd3.png" height="200">
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196001664-b2265732-e7e1-41b8-9052-9af087a2dbd3.png" height="300">
 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Textures/[gameidofgame]`
    1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
    2. If the `Load` and `Textures` folder do not exist, create them.
@@ -155,7 +155,6 @@ Here's how to install custom textures for Dolphin:
 For a visual, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" height="400">
-![Screenshot-20221015233256-1300x850]()
 
 
 ***
