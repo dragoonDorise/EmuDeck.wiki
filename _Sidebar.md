@@ -11,7 +11,6 @@
 * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
 * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
 * [PPSSPP (PSP)](https://github.com/dragoonDorise/EmuDeck/wiki/PPSSPP)
-* [Vita3K (PS Vita)][https://github.com/dragoonDorise/EmuDeck/wiki/Vita3K]
 * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
 * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT)
 * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
