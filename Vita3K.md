@@ -109,12 +109,15 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ## How to Configure Vita3K to Work With EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
-1. In `/Emulation/roms/psvita`, right click and create a new text file 
+1. Open Vita3K, and note down the Game ID next to the game name. 
+1. In `/Emulation/roms/psvita`, right click, `Create New - Text File` 
 2. Name it `[gamename].psvita`
-3. Edit and paste the game ID's title id on a single line (if you're not sure, open the Vita3K emulator, it'll be the alphanumerical string next to the game name) 
-4. Save
-5. Repeat for each psvita ROM
-5. Your game should now be added to Emulation Station and work
+3. Edit and paste the game ID's title id on a single line.
+   1. Refer to Step 1 for the Game ID. 
+   2. Visual Reference (`Tales of Heart R` is used as an example): <img src="https://user-images.githubusercontent.com/108900299/196052342-6957f67d-d31c-4479-b4fa-7456d74c085c.png" height="300">
+4. Save.
+5. Repeat for each PSVita ROM.
+5. Your game should now launch through EmulationStation-DE. 
 
 For additional detail, read EmulationStation-DE's section on Vita3K: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-vita
 
