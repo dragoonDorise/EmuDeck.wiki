@@ -85,7 +85,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Pause/Unpause      | `Select + A`            |
 | Fast Forward       | `Select` + `R2`         |
 | Rewind             | `Select` + `L1`         |
-| Save State         | `Select + R1`           |
+| Save State         | `Select` + `R1`         |
 | Load State         | `Select` + `L1`         |
 | Next Save Slot     | `Select` + `DPAD Right` |
 | Previous Save Slot | `Select` + `DPAD Left`  |
