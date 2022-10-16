@@ -573,7 +573,7 @@ Deckyloader is a plugin manager, used in `Game Mode`. `Power Tools` is a plugin 
 
 **Why use Power Tools?** 
 
-Power Tools can negate stutters in many emulators (Including Citra, Dolphin, PCSX2, and Yuzu).
+Power Tools can negate stutters in many emulators (Including Citra, Dolphin, PCSX2, and Yuzu). In the Power Tools menu, you can turn off SMT, which reduces the amount of threads the Steam Deck uses, allowing for increased performance. 
 
 Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
 
