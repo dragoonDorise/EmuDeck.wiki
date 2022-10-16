@@ -146,6 +146,7 @@ Here's how to install custom textures for Dolphin:
 For a visual, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/cf5594f726fed6af2eecf9d4e4c1746018c66e51/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Dolphin.gif" height="400">
+![Screenshot-20221015233256-1300x850]()
 
 
 ***
@@ -154,12 +155,14 @@ For a visual, watch the following GIF:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
-2. Click `Configure` to the right of `Port 1 Standard Controller`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016162-e22d7057-ef27-4739-8eb2-c5b4f7588901.png" height=
+2. 
+   1. For Gamecube: Click `Configure` to the right of `Port 1 Standard Controller
+   2. For Wii: Click `Configure` to the right of `Wii Remote 1 Emulated Wii Remote`
+   3. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016641-eb5d4e25-048e-480e-8c06-50767f3a3542.png" height="300">
 3. On this screen, configure your controllers however you like. 
 4. After you have finished configuring your controls, in the top right under `Profile`, enter the profile name you would like to use. 
 5. Click `Save` to the right.
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016240-c7cd5c37-a4c8-4db1-a754-a5878f1156e6.png" height="300">
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016662-edbef7c2-5e3e-4280-8efb-d1a9eda9df59.png" height="300">
    2. I named my profile `EXAMPLE`.
 6. Close out of the `Controller Settings` menu. 
 7. Right click the game you would like to use this controller profile for, and click `Properties`.
@@ -180,5 +183,15 @@ PadProfile1 = [Name of Profile]
 
 10. Exit out, and your game should now be using this profile. 
 
+If you would like to share your game profile, so others on the Steam Deck can use it, here's how:
+
+**Sharing your Controller Layout With Discord**
+1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config`
+   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/GCPad`
+   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/Wiimote`
+   3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
+2. Use https://wormhole.app/, to upload your `.ini` file, and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
+
+**Note:** You can also download `.ini` files for game profiles and place them in their respective folder above. You can also use the `Game Config` settings menu to allow a game to use one of your downloaded `.ini` files in the same way that is covered in the tutorial above. 
 
 ***
