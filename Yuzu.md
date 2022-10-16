@@ -132,7 +132,8 @@ Combo hotkeys have been mapped for this emulator.
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
 
-Step by Step Instructions on how to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+
 ***
 
 ## Power Tools
