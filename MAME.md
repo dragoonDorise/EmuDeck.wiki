@@ -90,9 +90,12 @@ BIOS will be searched through 3 folders:
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
-|  Hotkey                 | MAME           |
-|-------------------------|----------------|
-| Fast Forward            | Select + R2    |
+
+| Hotkey           | MAME            |
+|------------------|-----------------|
+| Coin for player  | `Select`        |
+| Start for player | `Start`         |
+| Fast Forward     | `Select` + `R2` |
 
 ***
 
