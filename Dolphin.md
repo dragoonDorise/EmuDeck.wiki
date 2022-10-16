@@ -194,7 +194,7 @@ You can also share your game profile on the EmuDeck Discord, so other EmuDeck us
    1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/GCPad`
    2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/Wiimote`
    3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
-2. Use https://wormhole.app/, to upload your `.ini` file, and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
+2. You can upload your `.ini` file directly to Discord (you may need to give it permissions first through Flatseal, download this software from Discover), and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
 
 **Note:** You can also download `.ini` files for game profiles and place them in their respective folder above. You can also use the `Game Config` settings menu to allow a game to use one of your downloaded `.ini` files in the same way that is covered in the tutorial above. 
 
