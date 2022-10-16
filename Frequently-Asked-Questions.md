@@ -3,6 +3,7 @@
 
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
+     - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
@@ -53,6 +54,13 @@ For a tutorial (pick one):
 
 [The EmuDeck Emulation Database Form](https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform): As you emulate games, make sure to submit how well they run to the EmuDeck Emulation Database! 
 
+Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
+
+***
+
+## What Does EmuDeck Install?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
 **List of Projects installed by EmuDeck**
 
 * [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader)
@@ -81,7 +89,7 @@ If you do not see an emulator in the list above, it is likely installed as a Ret
 
 Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
 
-Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
+You can pick and choose which emulators or tools you want to install through `Custom Mode`. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install for additional instructions.  
 
 ***
 
