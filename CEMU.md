@@ -208,8 +208,6 @@ Gyro for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 
 Step by Step Instructions on how to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
-A second controller profile is setup for use with gyro, should you want it.
-
 ***
 
 ## Wii U Pro Controller Configuration
