@@ -154,7 +154,9 @@ This section goes over how to create a custom INI profile for a specific game in
 
 While in game, you can use the following hotkey to cycle through profiles: 
 
-`Select` + tilt the `Left Joystick` `Left` or `Right`
+Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
+
+Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down`
 
 If you intend on using this INI profile for other games (without setting a specific game profile), keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
 
