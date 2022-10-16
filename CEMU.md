@@ -174,15 +174,16 @@ Use the Emudeck Tool Updater to switch to version 1.27.1 and this issue will be 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 |  Hotkey                 | CEMU           |
 |-------------------------|----------------|
-|  Toggle Screens         | R4    |
-|  Swap Screens           | R5    |
-|  Exit                   | Select + Start |
+|  Toggle Screens         | `R4`    |
+|  Swap Screens           | `R5`    |
+|  Exit                   | `Select` + `Start` |
+|  Blow Mic               | `R3`    |
 
-For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
+**Note:** The `Blow Mic` hotkey only works if you are using the gamepad. 
 
 ***
 
