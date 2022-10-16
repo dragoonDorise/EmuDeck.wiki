@@ -72,15 +72,21 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-| Hotkeys            | Retroarch          |
-|--------------------|--------------------|
-| Menu               | `L3` + `R3`        |
-| Exit               | `Select` + `Start` |
-| Pause/Unpause      | `Select` + `A`     |
-| Fast Forward       | `Select` + `R2`    |
-| Save State         | `Select` + `R1`    |
-| Load State         | `Select` + `L1`    |
-| Swap Screens (NDS) | `R2`               |
+|       Hotkeys      |        Retroarch        |
+|:------------------:|:-----------------------:|
+| Menu               | `L3` + `R3`             |
+| Exit               | `Select` + `Start `     |
+| Pause/Unpause      | `Select + A`            |
+| Fast Forward       | `Select` + `R2`         |
+| Rewind             | `Select` + `L1`         |
+| Save State         | `Select` + `R1`         |
+| Load State         | `Select` + `L1`         |
+| Next Save Slot     | `Select` + `DPAD Right` |
+| Previous Save Slot | `Select` + `DPAD Left`  |
+| Toggle Runahead    | `Select` + `DPad Up`    |
+| Toggle FPS Display | `Select` + `X`          |
+| Screenshot         | `Select` + `B`          |
+| Swap Screens (NDS) | `R2`                    |
 
 ***
 
