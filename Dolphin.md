@@ -190,9 +190,9 @@ You can also share your game profile on the EmuDeck Discord, so other EmuDeck us
 **Here's How:**
 
 **Sharing your Controller Layout With Discord**
-1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config`
-   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/GCPad`
-   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/Wiimote`
+1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles`
+   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
+   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
    3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
 2. You can upload your `.ini` file directly to Discord (you may need to give it permissions first through Flatseal, download this software from Discover), and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
 
