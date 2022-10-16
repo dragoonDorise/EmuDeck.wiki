@@ -120,9 +120,18 @@ In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `
 ## Installing Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
-To install custom textures for Citra, place texture files directly in `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures/[titleid]`.
+Here's how to install custom textures for Citra:
 
-To locate your game's `titleid`, use the last column on this link: https://3ds.jdbye.com/?details=USA&split=0&display=0
+1. Open the Citra emulator. Click `Emulation` in the top left. Click `Configuration`, `Graphics`, and check `Use Custom Textures`
+   1. `Preload Custom Textures` is generally recommended as well but in the current version of Citra, it crashes the emulator. Read the explanation below the tutorial for additional detail.
+   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196013341-d75408b8-2295-4946-a315-10c2186c90f2.png" height="300">
+2. Open https://3ds.jdbye.com/?details=USA&split=0&display=0 in a browser, and note down the `Title ID` for the game you would like to install custom textures for. 
+3. Open `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures`
+   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
+   2. If the `load` and `textures` folder do not exist, create them.
+4. In the `Textures` folder from Step 2, create a folder matching the `TitleID` from Step 2.
+5. Put your texture files directly into this folder.
+6. Your texture pack should now be installed. 
 
 **IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from Steam Rom Manager or EmulationStation-DE. 
 
