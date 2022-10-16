@@ -20,6 +20,7 @@ Updating this Emulator:
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
+      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#gyro)
       - [Powertools](https://github.com/dragoonDorise/EmuDeck/wiki/citra#powertools)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#installing-custom-textures)
 
@@ -108,6 +109,15 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 # Citra Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
+***
+
+## Gyro
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
+
+Step by Step Instructions on how to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 ***
 
