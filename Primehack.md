@@ -96,7 +96,7 @@ Updating this Emulator:
 | Controls            | Primehack                |
 |---------------------|--------------------------|
 | Jump, Spring Ball   | `A`                      |
-| Grapple, Boost      | `B`                      |
+| Grapple, Boost Ball      | `B`                      |
 | Morph               | `Y`                      |
 | Missile, Super Bomb | `X`                      |
 | Lock On, Grapple    | `L2`                     |
