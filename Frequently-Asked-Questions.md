@@ -307,13 +307,23 @@ On this `Tools & Stuff` menu, you will find a large set of customization tools f
 
 **Here's a breakdown:**
 
+***
+
 **PowerTools:**
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for additional detail.
 
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057721-ab906b1c-f68a-4602-80b7-a799ee889017.png" height="300">
+
+***
+
 **GyroDSU:**
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for additional detail.
+
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057783-26475656-8c67-4005-baf4-cee8da71ba9c.png" height="300">
+
+***
 
 **EmuDeck Compressor:**
 
@@ -322,6 +332,10 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-question
 
 **Note:** You will need to re-run Steam ROM Manager after using the EmuDeck Compressor.
 
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058271-51964ed2-01a1-4621-9b0b-0680b9643814.png" height="300">
+
+***
+
 **Update Emulators & Tools:**
 
 * Update Flatpaks
@@ -329,19 +343,51 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-question
 * Update AppImages (and CEMU)
   * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, CEMU, Vita3K, Xenia
 
-**Quick Settings:**
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057801-a874768d-2d21-45b5-bd5d-3fb2db94abe6.png" height="300">
 
-Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300"
+***
 
-**SaveBackup:**
+**Quick Settings**
+
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300">
+
+***
+
+**Check BIOS**
+
+This screen verifies that you have the correct BIOS for the following systems.
+
+* Playstation 1
+  * The BIOS Checker will rename your PS1 BIOS in accordance with Retroarch Beetle PSX's naming standards.
+* Playstation 2
+* Nintendo Switch Firmware
+* Sega CD
+* Sega Saturn
+* Nintendo DS
+* Dreamcast
+  * Your Dreamcast BIOS must be placed in: `/Emulation/bios/dc`
+
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057997-920bb8ca-46db-4501-8d51-8dc49ae24aec.png" height="300">
+
+***
+
+**SaveBackup**
 
 * Backup your ROM Saves
   * Choose from `Box`, `Dropbox`, `Google Drive`, `NextCloud`, and `OneDrive`
 
-**Steam ROM Manager:**
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058028-6788344b-422f-4c73-ad53-e766a94406c8.png" height="300">
+
+***
+
+**Steam ROM Manager**
 
 * Launch Steam ROM Manager and add ROMs to your Steam library
-  * The Steam ROM Manager short has been deleted on your desktop and moved here. 
+  * The Steam ROM Manager shortcut has been deleted on your desktop and moved here. 
+
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058064-d6d31c51-c684-47fe-a4e5-1fcf60c29168.png" height="300">
+
+***
 
 **Emulator Guides:**
 
@@ -350,13 +396,23 @@ Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/
   * Includes `Hotkeys`
   * Includes `Special Configuration`
 
-**Emulation Showcase:**
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058103-b25648d9-4e01-4280-b556-549a5962ac7a.png" height="300">
+
+***
+
+**Emulation Showcase**
 
 * A guide form RetroGameCorps on how to set up EmuDeck
 
-**Uninstall EmuDeck:**
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058168-a39102ed-339e-428f-97f0-7e4a6f7463d3.png" height="300">
+
+***
+
+**Uninstall EmuDeck**
 
 * Remove EmuDeck altogether from your system.
+
+Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058188-cec0d061-07fc-46ca-a018-83fb1e259f1f.png" height="300">
 
 ***
 
