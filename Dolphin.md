@@ -23,7 +23,7 @@ Updating this Emulator:
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
-      - [Per Game Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#per-game-profiles)
+      - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
 
 ***
 
@@ -150,13 +150,35 @@ For a visual, watch the following GIF:
 
 ***
 
-## Per Game Profiles
+## How to Create Per Game Controller Layouts
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-Per-game profiles allow you to set custom game layouts or game settings on a per-game basis. 
+1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
+2. Click `Configure` to the right of `Port 1 Standard Controller`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016162-e22d7057-ef27-4739-8eb2-c5b4f7588901.png" height=
+3. On this screen, configure your controllers however you like. 
+4. After you have finished configuring your controls, in the top right under `Profile`, enter the profile name you would like to use. 
+5. Click `Save` to the right.
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016240-c7cd5c37-a4c8-4db1-a754-a5878f1156e6.png" height="300">
+   2. I named my profile `EXAMPLE`.
+6. Close out of the `Controller Settings ` menu. 
+7. Right click the game you would like to use this controller profile for, and click `Properties`.
+8. On the `Game Config` tab, press the `Editor` sub-tab. 
+9. Under `User Config`, enter a controller profile using the following template: 
 
-For an guide on per-game profiles, refer to https://forums.dolphin-emu.org/Thread-unofficial-howto-using-gameini-settings-per-game.
+**Wii:**
+``` 
+[Controls] 
+WiimoteProfile1 = [Name of Profile]
+```
+**Gamecube:**
+```
+[Controls] 
+PadProfile1 = [Name of Profile]
+```
+**Example (using the profile name I set in Step 5):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
 
-For additional settings, refer to https://wiki.dolphin-emu.org/index.php?title=GameINI.
+10. Exit out, and your game should now be using this profile. 
+
 
 ***
