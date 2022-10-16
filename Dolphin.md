@@ -183,7 +183,11 @@ PadProfile1 = [Name of Profile]
 
 10. Exit out, and your game should now be using this profile. 
 
-If you would like to share your game profile, so others on the Steam Deck can use it, here's how:
+***
+
+You can also share your game profile on the EmuDeck Discord, so other EmuDeck users can use it. 
+
+**Here's How:**
 
 **Sharing your Controller Layout With Discord**
 1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config`
