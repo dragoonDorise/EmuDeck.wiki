@@ -103,11 +103,13 @@ Do not keep your DLC / update files in the rom folder or Steam Rom Manager will 
 
 Combo hotkeys have been mapped for this emulator.
 
-|  Hotkey                 | Yuzu           |
-|-------------------------|----------------|
-| Exit                    | Select + Start |
-| Pause/Unpause Emulation | Select + A     |
-| Fast Forward            | Select + R2    |
+| Hotkey       | Yuzu                  |
+|--------------|-----------------------|
+| Menu         | `Select` + `R3`       |
+| Full Screen  | `Select` + `R3`       |
+| Docked Mode  | `Start` + `DPAD Up`   |
+| GPU Accuracy | `Start` + `DPAD Down` |
+| Filter       | `Start` + `DPAD Left` |
 
 ***
 
