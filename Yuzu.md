@@ -132,7 +132,7 @@ Combo hotkeys have been mapped for this emulator.
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
 
-How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 ***
 
@@ -141,7 +141,7 @@ How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/f
 
 In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters (Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve them). In `Power Tools`, it's recommended to turn SMT off. 
 
-**Step by Step Instructions on how to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+**How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 ## Special Characters 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
