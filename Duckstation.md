@@ -95,7 +95,7 @@ To switch between the two in EmulationStation-DE, you can use the `Alternative E
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
-DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `game controller` icon in `Game Mode`, change the template to `Emudeck - DuckStation`. The radial menu for the hotkeys below are only visible if you have the Steam Input profile active.
+Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Duckstation`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 | Hotkey                    | Duckstation               |
 |---------------------------|---------------------------|
@@ -107,9 +107,16 @@ DuckStation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Quick Menu                | Left Trackpad Touch Menu  |
 | Swap Disc                 | Left Trackpad Touch Menu  |
 | Fast Forward (Toggle)     | Left Trackpad Touch Menu  |
+| Fast Forward (Hold)       | `Select` + `R2`           |
+| Rewind                    | `Select` + `L2`           |
+| Increase Resolution Scale | `Start` + `DPAD Up`       |
+| Decrease Resolution Scale | `Start` + `DPAD Down`     |
+| Toggle Widescreen         | `Start` + `DPAD Right`    |
+| Toggle PGXP               | `Start` + `DPAD Left`     |
+| Toggle SoftwareRendering  | `Start` + `L3`            |
 | Full Screen               | `Select` + `R3`           |  
 
-For a tutorial on how to switch Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile. 
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
 
