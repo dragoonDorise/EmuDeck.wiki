@@ -152,7 +152,9 @@ For a visual, watch the following GIF:
 
 This section goes over how to create a custom INI profile for a specific game in Dolphin. However, you can still use this INI profile for any Gamecube/Wii game. 
 
-While in game, you can use the hotkey `Select` + move the `Left Joystick` `Left` or `Right` to cycle through profiles. 
+While in game, you can use the following hotkey to cycle through profiles: 
+
+`Select` + tilt the `Left Joystick` `Left` or `Right`
 
 If you intend on using this INI profile for other games (without setting a specific game profile), keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
 
