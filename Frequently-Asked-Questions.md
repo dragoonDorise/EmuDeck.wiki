@@ -246,9 +246,9 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 ## How do I choose which emulators to install?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-You can run EmuDeck in `Expert Mode` for more granular options, including a prompt that allows you to select which emulators you would like to install.
+You can run EmuDeck in `Custom Mode` for more granular options, including a prompt that allows you to select which emulators you would like to install.
 
-**For a visual reference:** <img src="https://user-images.githubusercontent.com/108900299/194677447-1546e680-4bf8-4d14-a23a-4205b778cd84.png" height="300">
+**For a visual reference:** <img src="https://user-images.githubusercontent.com/108900299/196045960-e2daba03-fdf7-4601-9806-91568df6cf38.png" height="300">
 
 
 **For an in-depth breakdown of the options in `Expert Mode`:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode. 
@@ -571,9 +571,9 @@ You can view the community database here: https://docs.google.com/spreadsheets/d
 
 Deckyloader is a plugin manager, used in `Game Mode`. `Power Tools` is a plugin for Deckyloader that allows you to use additional power settings in the QAM (`...` button).
 
-**Why use Power Tools?** For Dolphin (Gamecube and Wii) especially, it's helpful to turn off SMT. 
+**Why use Power Tools?** 
 
-In addition to Dolphin (Gamecube and Wii), Power Tools can help improve many emulator's performance.
+Power Tools can negate stutters in many emulators (Including Citra, Dolphin, PCSX2, and Yuzu).
 
 Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
 
