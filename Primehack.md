@@ -104,7 +104,10 @@ Updating this Emulator:
 | Cycle Beams         | `L1` + `DPad Up/Down`    |
 | Cycle Visors        | `L1` + `DPad Left/Right` |
 
-**IMPORTANT:** Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
+**IMPORTANT:** 
+
+* EmuDeck includes a texture pack that matches Metroid Prime's buttons to the buttons in the above chart. 
+* Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
 
 ***
 
