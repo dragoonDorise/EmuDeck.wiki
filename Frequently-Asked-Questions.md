@@ -16,7 +16,7 @@
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
      - [Demystifying Custom Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode)
-     - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean)
+     - [Demystifying the Tools and Stuff Menu](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-the-tools-and-stuff-menu)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
@@ -251,7 +251,7 @@ You can run EmuDeck in `Expert Mode` for more granular options, including a prom
 **For a visual reference:** <img src="https://user-images.githubusercontent.com/108900299/194677447-1546e680-4bf8-4d14-a23a-4205b778cd84.png" height="300">
 
 
-**For an in-depth breakdown of the options in `Expert Mode`:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode. 
+**For an in-depth breakdown of the options in `Expert Mode`:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode. 
 
 ***
 
@@ -294,21 +294,69 @@ Screen 15: <img src="https://user-images.githubusercontent.com/108900299/1960461
 
 ***
 
-## Expert Mode is asking for a password, what does that mean?
+## Demystifying the Tools and Stuff Menu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-When you run EmuDeck in expert mode, it asks if you would like to install Deckyloader, Power Tools and SteamDeckGyroDSU. To install these tools, you need a sudo password.
+When you open EmuDeck again after successfully installing it, you will see a `Tools & Stuff button at the bottom of the screen. 
 
-To create a sudo password, follow these steps:
+Emudeck Main Menu: <img src="https://user-images.githubusercontent.com/108900299/196046468-da7ce746-7554-4f88-b767-57a62ad191bc.png" height="300">
 
-1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
-3. Exit out of Konsole. 
+Tools & Stuff Menu: <img src="https://user-images.githubusercontent.com/108900299/196046516-6ba6f3fb-3785-42c3-a1aa-9d8e02375b09.png" height="300">
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools for more information on Deckyloader and Power Tools.
+On this `Tools & Stuff` menu, you will find a large set of customization tools for your emulators. 
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for more information on SteamDeckGyroDSU. 
+**Here's a breakdown:**
 
+PowerTools:
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for additional detail.
+
+GyroDSU:
+
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for additional detail.
+
+EmuDeck Compressor:
+
+* Compresses your PSX, PS2, SegaCD, and Dreamcast games from Bin/Cue to CHD.
+* Compresses your Gamecube and Wii games to RVZ.
+
+**Note:** You will need to re-run Steam ROM Manager after using the EmuDeck Compressor.
+
+Update Emulators & Tools:
+
+* Update Flatpaks
+  * Retroarch, Primehack, RPCS3, Citra, Dolphin, Duckstation, PPSSPP, Xemu
+* Update AppImages (and CEMU)
+  * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, CEMU, Vita3K, Xenia
+
+Quick Settings:
+
+Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300"
+
+SaveBackup:
+
+* Backup your ROM Saves
+  * Choose from `Box`, `Dropbox`, `Google Drive`, `NextCloud`, and `OneDrive`
+
+Steam ROM Manager:
+
+* Launch Steam ROM Manager and add ROMs to your Steam library
+  * The Steam ROM Manager short has been deleted on your desktop and moved here. 
+
+Emulator Guides:
+
+* A guide for each emulator EmuDeck installs
+  * Includes the option to reset configurations on a per emulator basis
+  * Includes `Hotkeys`
+  * Includes `Special Configuration`
+
+Emulation Showcase:
+
+* A guide form RetroGameCorps on how to set up EmuDeck
+
+Uninstall EmuDeck:
+
+* Remove EmuDeck altogether from your system.
 
 ***
 
