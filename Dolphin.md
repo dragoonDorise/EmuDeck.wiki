@@ -150,7 +150,7 @@ For a visual, watch the following GIF:
 
 **Preface** 
 
-This section goes over how to create a custom INI profile for a specific game in Dolphin. However, you can still use this INI profile for any Gamecube/Wii game. 
+This section goes over how to create a custom game in Dolphin. However, you can still use this INI profile for any Gamecube/Wii game. 
 
 While in game, you can use the following hotkey to cycle through profiles: 
 
