@@ -88,6 +88,9 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 | Screenshot         | `Select` + `B`          |
 | Swap Screens (NDS) | `R2`                    |
 
+**Note:** Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
+
+
 ***
 
 ## List of Retroarch Cores Used by EmuDeck
