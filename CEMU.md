@@ -92,20 +92,20 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
     * Three folders (code, content, meta) 
     * Folders should be inside a folder with the name of the game. This game folder is placed in `Emulation/roms/wiiu/roms` (note the second `roms`)
     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194643616-cdf86618-1869-4ba5-b95e-f14066e77ac1.png" width="300">
-    * Decrypted, does not require `keys.txt`
+    * Decrypted, does not require `keys.txt` 
 * WUA (requires Cemu 1.27.1 or higher) 
-    * Decrypted, does not require `keys.txt`
+    * Decrypted, does not require `keys.txt` in `Emulation/roms/wiiu/`
 * WUX
-    * Encrypted, requires `keys.txt`
+    * Encrypted, requires `keys.txt` `Emulation/roms/wiiu/`
 * WUD 
-    * Encrypted, requires `keys.txt`
+    * Encrypted, requires `keys.txt` in `Emulation/roms/wiiu/`
 * NUS
     * A folder with `.h3` and `.app` files
     * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption methods cannot be discussed here or on the EmuDeck discord.
 
 **IMPORTANT:**
 
-* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
+* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `/Emulation/roms/wiiu`
   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
 * Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
   * Your game will not show up in CEMU until you refresh. 
