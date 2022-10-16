@@ -38,7 +38,7 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `/Emulation/roms/gc` or `/Emulation/roms/gamecube`
 * ROM location (Wii): `/Emulation/roms/wii`
-* Dolphin does not need any additional bios files to run.
+* Dolphin does not need any additional BIOS files to run.
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
