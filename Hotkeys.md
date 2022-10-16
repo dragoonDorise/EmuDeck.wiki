@@ -94,7 +94,11 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Screenshot         | `Select` + `B`          |
 | Swap Screens (NDS) | `R2`                    |
 
-**Note:** Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
+**Note:** 
+
+* For a list of which systems use these hotkeys, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck.
+* Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
+
 
 ***
 
