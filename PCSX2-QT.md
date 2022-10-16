@@ -82,17 +82,22 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
-Combo hotkeys have been mapped for this emulator.
-
-|  Hotkey                 | PCSX2-QT       |
-|-------------------------|----------------|
-| Menu                    | Select + R3    |
-| Exit                    | Select + Start |
-| Pause/Unpause Emulation | Select + A     |
-| Fast Forward            | Select + R2    |
-| Load State              | Select + L1    |
-| Save State              | Select + R1    |
-| Full Screen             | Select + R3    |
+|            Hotkey           |        PCSX2-QT        |
+|:---------------------------:|:----------------------:|
+| Menu                        | `Start` + `L3`         |
+| Full Screen                 | `Select` + `R3`        |
+| Exit                        | `Select` + `Start`     |
+| Pause/Unpause Emulation     | `Select` + `A`         |
+| Fast Forward                | `Select` + `R2`        |
+| Load State                  | `Select` + `L1`        |
+| Save State                  | `Select` + `R1`        |
+| Next Save Slot              | `Start` + `R1`         |
+| Previous Save Slot          | `Start` + `L1`         |
+| Full Screen                 | `Select` + `R3`        |
+| Increase Upscale Multiplier | `Start` + `DPad Up`    |
+| Decrease Upscale Multiplier | `Start` + `DPad Down`  |
+| Cycle Aspect Ratio          | `Start` + `DPad Right` |
+| Toggle Software Rendering   | `Start` + `DPad Left`  |
 
 ***
 
