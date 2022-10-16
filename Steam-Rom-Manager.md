@@ -62,6 +62,7 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 **Launching Steam ROM Manager in Desktop Mode**
 
 * Launch `Steam ROM Manager` through `Tools & stuff` in `EmuDeck`
+* Launch `Steam ROM Manager` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the AppImage in `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 
 
