@@ -82,6 +82,8 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [RPCS3](https://rpcs3.net/)
 * [Ryujinx](https://ryujinx.org/)
+* [ScummVM](https://www.scummvm.org/)
+* [Vita3K](https://vita3k.org/)
 * [Yuzu](https://yuzu-emu.org/)
 * [Xemu](https://xemu.app/)
 
@@ -231,11 +233,11 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 1) EmuDeck: 
-> * Rerun the original installer, or the icon on your desktop that says EmuDeck (version). This will update you to the latest iteration of EmuDeck, or let you customize your install.
+> * Rerun the original installer. This will update you to the latest iteration of EmuDeck, or let you customize your install.
 
 2) Emulators: 
 > * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
-> * The rest of the emulators can be updated with the EmuDeck Tool Updater icon on your desktop. You can choose what to update. Note this script is dumb, and will just pull the very latest available from the creator.
+> * The rest of the emulators can be updated within the EmuDeck Tools & Stuff Menu. Launch EmuDeck on your desktop, open the Tools & Stuff menu, and select Update Emulators & Tools.
 
 3) EmulationStation-DE or Steam Rom Manager:
 
@@ -253,24 +255,42 @@ You can run EmuDeck in `Expert Mode` for more granular options, including a prom
 
 ***
 
-## Demystifying Expert Mode
+## Demystifying Custom Mode
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-* **CHDScript:** Install the latest version of our CHD conversion script? (`Emudeck Compression Tool`)
-* **PowerTools:** Install Power Tools for CPU control? (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for instructions)
-* **SteamGyro:** Setup the SteamDeckGyroDSU for gyro control (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu for instructions)
-* **updateSRM:** Install/Update Steam Rom Manager? Customization will not be reset.
-* **updateESDE:** Install/Update Emulation Station DE? Customization and scrapes will not be reset.
-* **selectEmulators:** Select the emulators to install.
-* **selectEmulatorConfig:** Customize emulator configuration reset. (**Note:** Fixes will be skipped if boxes are unchecked)
-* **selectRABezels:** Turn on Bezels for Retroarch?
-* **selectRAAutoSave:** Turn on Retroarch AutoSave/Restore state?
-* **snesAR:** SNES 8:7 Aspect Ratio? (unchecked is 4:3)
-* **selectWideScreen:** Customize Emulator Widescreen Selection?
-* **setRAEnabled:** Enable Retroachievments in Retroarch?
-* **setRASignIn:** Change RetroAchievements Sign in?
-* **doESDEThemePicker:** Choose your EmulationStation-DE Theme?
-* **doXboxButtons:** Should facebutton letters match between Nintendo and Steamdeck? (**Note:** default is matched location)
+Custom Mode allows you to select which emulators you would like to install, which configs you would like to reset, and various emulator graphic options. 
+
+Here's a screen by screen breakdown:
+
+Screen 1: <img src="https://user-images.githubusercontent.com/108900299/196045889-7071e7c5-cafe-42db-a2c8-b89c226dbd43.png" height="300">
+
+Screen 2: <img src="https://user-images.githubusercontent.com/108900299/196045913-2547d1c8-c215-4d38-a6fe-bd422d08f31d.png" height="300">
+
+Screen 3: <img src="https://user-images.githubusercontent.com/108900299/196045929-1693254d-737f-42dc-aac1-72e07b3e5969.png" height="300">
+
+Screen 4: <img src="https://user-images.githubusercontent.com/108900299/196045960-e2daba03-fdf7-4601-9806-91568df6cf38.png" height="300">
+
+Screen 5: <img src="https://user-images.githubusercontent.com/108900299/196045980-aab58310-b387-4c9b-96f6-bd4ae2230d9e.png" height="300">
+
+Screen 6: <img src="https://user-images.githubusercontent.com/108900299/196045998-887a64f9-a45a-4626-81cb-4a7fa0252595.png" height="300">
+
+Screen 7: <img src="https://user-images.githubusercontent.com/108900299/196046020-ccf5184e-aa35-4324-bb9e-63b583c34a3d.png" height="300">
+
+Screen 8: <img src="https://user-images.githubusercontent.com/108900299/196046039-bed03fc4-d937-4e9a-9119-369460cc5178.png" height="300">
+
+Screen 9: <img src="https://user-images.githubusercontent.com/108900299/196046055-18e5d074-19f9-4cec-b9b0-37ce4319e6a9.png" height="300">
+
+Screen 10: <img src="https://user-images.githubusercontent.com/108900299/196046068-e011ea04-efd3-4e61-914c-e65316a99f57.png" height="300">
+
+Screen 11: <img src="https://user-images.githubusercontent.com/108900299/196046105-853ab0a6-4b3a-4cf4-a068-1ea9be108ebb.png" height="300">
+
+Screen 12: <img src="https://user-images.githubusercontent.com/108900299/196046115-199e1834-5f89-41c4-bcee-d08322df5eff.png" height="300">
+
+Screen 13: <img src="https://user-images.githubusercontent.com/108900299/196046145-a5393996-1ff3-45a0-becc-2af839ff65f3.png" height="300">
+
+Screen 14: <img src="https://user-images.githubusercontent.com/108900299/196046159-3ca1b7bc-0a93-48fd-ac6f-c672586a55e8.png" height="300">
+
+Screen 15: <img src="https://user-images.githubusercontent.com/108900299/196046175-64793858-d180-4ce2-8fb8-e8fba60795c7.png" height="300">
 
 ***
 
