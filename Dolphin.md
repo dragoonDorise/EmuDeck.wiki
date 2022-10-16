@@ -123,9 +123,9 @@ Updating this Emulator:
 ## Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
+Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
 
-Step by Step Instructions on how to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 
 ***
@@ -137,7 +137,7 @@ In some games on Dolphin, you may notice stuttering. `Power Tools`, a plugin for
 
 In addition to `Power Tools`, you can use the Steam Deck's pre-included battery menu in the `QAM` ("..." button), enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200`. It's a good idea to use per game profiles if you intend on changing any of these settings.
 
-**Step by Step Instructions on how to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+**How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 
 ***
