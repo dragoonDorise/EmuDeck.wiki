@@ -355,7 +355,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 **Check BIOS**
 
-This screen verifies that you have the correct BIOS for the following systems.
+This screen verifies that you have the correct BIOS for the following systems:
 
 * Playstation 1
   * The BIOS Checker will rename your PS1 BIOS in accordance with Retroarch Beetle PSX's naming standards.
