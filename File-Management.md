@@ -106,7 +106,7 @@ You do not have to match the original name to Yuzu, which may help with keeping 
 1. Download the version of the emulator you would like to use. 
 2. Open the respective emulator location using the list above.
 3. Rename or delete the original emulator file.
-   1. Rename it so it is either different enough from the original name (`Yuzu` to `Yauzu` or add a `.bak` to the end of the file extension) 
+   1. Rename it so it can be distinguished from your downloaded file (`Yuzu` to `Yauzu` or add a `.bak` to the end of the file extension) 
 4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, click `Is executable`. 
 
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
