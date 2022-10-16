@@ -307,54 +307,54 @@ On this `Tools & Stuff` menu, you will find a large set of customization tools f
 
 **Here's a breakdown:**
 
-PowerTools:
+**PowerTools:**
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for additional detail.
 
-GyroDSU:
+**GyroDSU:**
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for additional detail.
 
-EmuDeck Compressor:
+**EmuDeck Compressor:**
 
 * Compresses your PSX, PS2, SegaCD, and Dreamcast games from Bin/Cue to CHD.
 * Compresses your Gamecube and Wii games to RVZ.
 
 **Note:** You will need to re-run Steam ROM Manager after using the EmuDeck Compressor.
 
-Update Emulators & Tools:
+**Update Emulators & Tools:**
 
 * Update Flatpaks
   * Retroarch, Primehack, RPCS3, Citra, Dolphin, Duckstation, PPSSPP, Xemu
 * Update AppImages (and CEMU)
   * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, CEMU, Vita3K, Xenia
 
-Quick Settings:
+**Quick Settings:**
 
 Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300"
 
-SaveBackup:
+**SaveBackup:**
 
 * Backup your ROM Saves
   * Choose from `Box`, `Dropbox`, `Google Drive`, `NextCloud`, and `OneDrive`
 
-Steam ROM Manager:
+**Steam ROM Manager:**
 
 * Launch Steam ROM Manager and add ROMs to your Steam library
   * The Steam ROM Manager short has been deleted on your desktop and moved here. 
 
-Emulator Guides:
+**Emulator Guides:**
 
 * A guide for each emulator EmuDeck installs
   * Includes the option to reset configurations on a per emulator basis
   * Includes `Hotkeys`
   * Includes `Special Configuration`
 
-Emulation Showcase:
+**Emulation Showcase:**
 
 * A guide form RetroGameCorps on how to set up EmuDeck
 
-Uninstall EmuDeck:
+**Uninstall EmuDeck:**
 
 * Remove EmuDeck altogether from your system.
 
