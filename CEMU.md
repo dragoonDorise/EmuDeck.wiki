@@ -204,9 +204,9 @@ CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 ## Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in expert mode, or it can be installed manually. Deck account must have a sudo password (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean for additional detail). 
+Gyro requires for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually. 
 
-Step by Step Instructions on how to Install Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+Step by Step Instructions on how to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
 A second controller profile is setup for use with gyro, should you want it.
 
