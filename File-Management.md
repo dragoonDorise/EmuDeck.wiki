@@ -43,7 +43,7 @@ Fortunately these m3u files are easy to create.
 
 1. In your ROM folder, right click, click `Create New Text File`.
 2. Name it `[gamename].m3u`
-3. Right click the text file, click `Open with Kwrite` the text file
+3. Right click the text file, click `Open with Kwrite`
 4. Place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
 5. Save and close out of the text file. 
 6. Open your games from now on, using this newly created m3u file. 
