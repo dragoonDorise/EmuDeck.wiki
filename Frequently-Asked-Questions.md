@@ -15,7 +15,7 @@
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
-     - [Demystifying Expert Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-expert-mode)
+     - [Demystifying Custom Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode)
      - [Expert Mode is asking for a password, what does that mean?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#expert-mode-is-asking-for-a-password-what-does-that-mean)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
@@ -548,11 +548,13 @@ By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloa
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
 3. Exit out of Konsole. 
-4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
-5. Choose expert mode, and install power tools.
-6. Restart your Steam Deck.
-7. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
-8. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
+4. Open "EmuDeck" on your desktop.
+5. Open the "Tools & Stuff" Menu.
+6. Select `PowerTools` 
+7. Enter your password, and click `Install PowerTools`
+8. Restart your Steam Deck.
+9. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
+10. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
 
 ***
 
@@ -583,10 +585,12 @@ By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudec
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
 3. Exit out of Konsole. 
-4. Run the "Update Emudeck" tool on your desktop. This tool will open the Emudeck installer. None of your files will be deleted.  
-5. Choose expert mode, and install gyro.
-6. Restart your Steam Deck.
-7. SteamDeckGyroDSU is now installed.
+4. Open "EmuDeck" on your desktop.
+5. Open the "Tools & Stuff" Menu.
+6. Select `GyroDSU` 
+7. Enter your password, and click `Install GyroDSU`
+8. Restart your Steam Deck.
+9. SteamDeckGyroDSU is now installed.
 
 ***
 
