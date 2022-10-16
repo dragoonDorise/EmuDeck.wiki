@@ -33,7 +33,7 @@ Compatibility List: https://compat.cemu.info/
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Executable Location (CEMU Script):  `/Emulation/roms/wiiu/cemu.sh`
+* Executable Location (CEMU Script):  `/Emulation/tools/launchers/cemu.sh`
   * Use `cemu.sh` to launch CEMU in desktop mode. 
 * Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
   * Do not launch CEMU in desktop mode with `cemu.exe`.
