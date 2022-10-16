@@ -148,7 +148,7 @@ For a visual, watch the following GIF:
 ## How to Create Per Game Controller Layouts
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-**Preface:** 
+**Preface** 
 
 This section goes over how to create a custom INI profile for a specific game in Dolphin. However, you can still use this INI profile for any Gamecube/Wii game. 
 
