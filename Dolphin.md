@@ -185,17 +185,39 @@ PadProfile1 = [Name of Profile]
 
 ***
 
-You can also share your game profile on the EmuDeck Discord, so other EmuDeck users can use it. 
+**How to Share  Your INI Profile:**
 
-**Here's How:**
-
-**Sharing your Controller Layout With Discord**
 1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles`
    1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
    2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
-   3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
+   3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click `view hidden files` to see these folders.  
 2. You can upload your `.ini` file directly to Discord (you may need to give it permissions first through Flatseal, download this software from Discover), and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
 
-**Note:** You can also download `.ini` files for game profiles and place them in their respective folder above. You can also use the `Game Config` settings menu to allow a game to use one of your downloaded `.ini` files in the same way that is covered in the tutorial above. 
+***
+
+**How to Download Custom INI Profiles and Set It For a Specific Game**
+
+1. Download an `.ini` file.
+2. Place it in either the Gamecube or the Wii Profile folder.
+   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
+   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
+3. Open the Dolphin emulator 
+4. Right click the game you would like to use this controller profile for, and click `Properties`.
+5. On the `Game Config` tab, press the `Editor` sub-tab. 
+6. Under `User Config`, enter a controller profile using the following template: 
+
+**Wii:**
+``` 
+[Controls] 
+WiimoteProfile1 = [Downloaded Profile Name]
+```
+**Gamecube:**
+```
+[Controls] 
+PadProfile1 = [Downloaded Profile Name]
+```
+**Example (using `EXAMPLE` profile):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
+
+7. Exit out, and your game should now be using the downloaded profile. 
 
 ***
