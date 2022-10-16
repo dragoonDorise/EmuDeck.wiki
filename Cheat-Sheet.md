@@ -23,7 +23,10 @@
 [Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 
-**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** 
+* Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+* If the BIOS box is empty, that means the BIOS file is not required to play the respective system.
+
 | System                    | Folder Name             | Emulator                       | File Format                                                                               | BIOS Files                                                                                                                                                                                                             |
 | ------------------------- | ----------------------- | ------------------------------ | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Atari 2600                | atari2600               | Retroarch Stella               | .7z .a26 .bin .zip                                                                        |                                                                                                                                                                                                                        |
@@ -82,8 +85,9 @@
 
 ### Only Retroarch!
 
-**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
-
+**IMPORTANT:** 
+* Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+* If the BIOS box is empty, that means the BIOS file is not required to play the respective system.
 
 | Console/System            | Folder Name             | Retroarch Core                 | Libretro Page                                                                                | File Types                              | BIOS Files                                                                                                         |
 |---------------------------|-------------------------|--------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------|
@@ -126,7 +130,10 @@
 
 ### Only the Standalones! 
 
-**IMPORTANT:** Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+**IMPORTANT:** 
+* Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+* If the BIOS box is empty, that means the BIOS file is not required to play the respective system.
+
 | System                    | Folder<br>Name                | Emulator                  | File<br>Format                                                                            | BIOS<br>Files                                                                                                                                                                                                          |
 | ------------------------- | ----------------------------- | ------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | MAME (Standalone)         | arcade                        | MAME                      | .zip .chd                                                                                 | Bioses will be searched through 3 folders :<br>\* the Emulation/roms/arcade/ folder<br>\* the Emulation/bios/mame/<br>\* the Emulation/bios/<br>EmulationStation-DE will ONLY work with the bios in the arcade folder. |
