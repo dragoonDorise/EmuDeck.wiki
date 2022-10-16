@@ -148,6 +148,10 @@ For a visual, watch the following GIF:
 ## How to Create Per Game Controller Layouts
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
+***
+
+**How to Create a Per Game Controller Layout**
+
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
 2. 
    1. For Gamecube: Click `Configure` to the right of `Port 1 Standard Controller
@@ -179,7 +183,7 @@ PadProfile1 = [Name of Profile]
 
 ***
 
-**How to Share  Your INI Profile:**
+**How to Share  Your INI Profile**
 
 1. Open: 3. Open `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles`
    1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
