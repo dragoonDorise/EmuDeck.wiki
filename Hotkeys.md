@@ -94,6 +94,8 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Screenshot         | `Select` + `B`          |
 | Swap Screens (NDS) | `R2`                    |
 
+**Note:** Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
+
 ***
 
 ## Primehack (Metroid Prime Trilogy)
