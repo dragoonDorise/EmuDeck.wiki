@@ -94,11 +94,11 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194643616-cdf86618-1869-4ba5-b95e-f14066e77ac1.png" width="300">
     * Decrypted, does not require `keys.txt` 
 * WUA (requires Cemu 1.27.1 or higher) 
-    * Decrypted, does not require `keys.txt` in `Emulation/roms/wiiu/`
+    * Decrypted, does not require `keys.txt` in `/Emulation/roms/wiiu/`
 * WUX
-    * Encrypted, requires `keys.txt` `Emulation/roms/wiiu/`
+    * Encrypted, requires `keys.txt` `/Emulation/roms/wiiu/`
 * WUD 
-    * Encrypted, requires `keys.txt` in `Emulation/roms/wiiu/`
+    * Encrypted, requires `keys.txt` in `/Emulation/roms/wiiu/`
 * NUS
     * A folder with `.h3` and `.app` files
     * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption methods cannot be discussed here or on the EmuDeck discord.
