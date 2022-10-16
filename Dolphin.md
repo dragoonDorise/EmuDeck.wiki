@@ -161,7 +161,7 @@ For a visual, watch the following GIF:
 5. Click `Save` to the right.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016240-c7cd5c37-a4c8-4db1-a754-a5878f1156e6.png" height="300">
    2. I named my profile `EXAMPLE`.
-6. Close out of the `Controller Settings ` menu. 
+6. Close out of the `Controller Settings` menu. 
 7. Right click the game you would like to use this controller profile for, and click `Properties`.
 8. On the `Game Config` tab, press the `Editor` sub-tab. 
 9. Under `User Config`, enter a controller profile using the following template: 
