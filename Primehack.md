@@ -106,7 +106,7 @@ Updating this Emulator:
 
 **IMPORTANT:** 
 
-* EmuDeck includes a texture pack that matches Metroid Prime's buttons to the buttons in the above chart. 
+* EmuDeck includes a texture pack that matches Metroid Prime's button prompts to the buttons in the above chart. 
 * The Steam Input profile for Primehack is: `Gamepad with Joystick Trackpad`. Community Layouts conflict with EmuDeck's pre-configured controls. 
 * Only `Metroid Prime Trilogy` (Wii)'s controls are configured. The Gamecube versions do not have controls configured at this time.
 
