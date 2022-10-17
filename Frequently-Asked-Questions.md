@@ -297,7 +297,7 @@ Screen 15: <img src="https://user-images.githubusercontent.com/108900299/1960461
 ## Demystifying the Tools and Stuff Menu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-When you open EmuDeck again after successfully installing it, you will see a `Tools & Stuff button at the bottom of the screen. 
+When you open EmuDeck again after successfully installing it, you will see a `Tools & Stuff` button at the bottom of the screen. 
 
 Emudeck Main Menu: <img src="https://user-images.githubusercontent.com/108900299/196046468-da7ce746-7554-4f88-b767-57a62ad191bc.png" height="300">
 
