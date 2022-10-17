@@ -92,7 +92,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Toggle Runahead    | `Select` + `DPad Up`    |
 | Toggle FPS Display | `Select` + `X`          |
 | Screenshot         | `Select` + `B`          |
-| Toggle Screen Layout (NDS) | `R2`                    |
+| Toggle Screen Layout (Nintendo DS) | `R2`                    |
 
 **Note:** 
 
