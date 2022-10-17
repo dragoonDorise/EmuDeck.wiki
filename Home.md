@@ -36,7 +36,7 @@ Could you do everything EmuDeck does on your own? You sure could, but now you do
 3.  If you would like to customize your install, please choose `Custom Mode during the installer.
     1. A Breakdown of Custom Mode: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode
 4.  We have included a tool to update emulators outside of the Discover Store. Use it any time you want to update CEMU, EmulationStation-DE, PCSX2-QT, Ryujinx, Steam ROM Manager, Vita3K, and Yuzu.
-    1. You can do so on the `Tools & Stuff Menu: <img src="https://user-images.githubusercontent.com/108900299/196100096-e9c4114b-7eaf-49cd-93d0-1fca35048bcb.png" height="300">
+    1. You can do so on the `Tools & Stuff` Menu: <img src="https://user-images.githubusercontent.com/108900299/196100096-e9c4114b-7eaf-49cd-93d0-1fca35048bcb.png" height="300">
 5.  If you come across something where the configuration seems wrong, please create an issue: https://github.com/dragoonDorise/EmuDeck/issues and we will get back to you shortly!
    1. We can't promise there will not be bugs. Please report any bugs you come across by submitting an issue on the GitHub page.
 
