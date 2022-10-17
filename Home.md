@@ -1,7 +1,10 @@
 # Welcome to the EmuDeck wiki!
 
-### Video Guide by RetroGameCorps:  
-[![Video Breakdown](http://img.youtube.com/vi/rs9jDHIDKkU/0.jpg)](https://www.youtube.com/watch?v=rs9jDHIDKkU "Video Title")
+### Video Guide by RetroGameCorps:
+
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=rs9jDHIDKkU"><img src="https://user-images.githubusercontent.com/108900299/196098097-5244faf8-6931-4044-b92d-d591f037f564.png" height="300" alt="Steam Deck Emulation (EmuDeck) Guide"></a>
+</div>
 
 # What the *hell* is EmuDeck anyways?
 Emudeck is an installation script that helps you get started with emulation on the Deck. It is not an all in one solution like some other software. Instead, it strives to provide the best possible official options to you, set up and ready to go. 
