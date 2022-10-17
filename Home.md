@@ -35,9 +35,11 @@ Could you do everything EmuDeck does on your own? You sure could, but now you do
     2. We recommend allowing EmuDeck to reset your general emulator configurations on each update, in order to be up to date with the latest optimizations. To make changes, we recommend making per-game settings. These will not be overwritten by updates. 
 3.  If you would like to customize your install, please choose `Custom Mode during the installer.
     1. A Breakdown of Custom Mode: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode
-4.  We have included a tool to update emulators outside of the Discover Store. Use it any time you want to update CEMU, EmulationStation-DE, PCSX2-QT, Ryujinx, Steam ROM Manager, Vita3K, and Yuzu.
+4. After you run EmuDeck once, re-open EmuDeck to use the `Tools & Stuff` menu for additional configuration. 
+    1. A Breakdown of the `Tools & Stuff` Menu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-the-tools-and-stuff-menu
+5.  We have included a tool to update emulators outside of the Discover Store. Use it any time you want to update CEMU, EmulationStation-DE, PCSX2-QT, Ryujinx, Steam ROM Manager, Vita3K, and Yuzu.
     1. You can do so on the `Tools & Stuff` Menu: <img src="https://user-images.githubusercontent.com/108900299/196100096-e9c4114b-7eaf-49cd-93d0-1fca35048bcb.png" height="300">
-5.  If you come across something where you feel that the configurations should be updated, please create an issue: https://github.com/dragoonDorise/EmuDeck/issues and we will get back to you shortly!
+6.  If you come across something where you feel that the configurations should be updated, please create an issue: https://github.com/dragoonDorise/EmuDeck/issues and we will get back to you shortly!
     1. We can't promise it will be a bug-free experience. Please report any bugs you come across by submitting an issue on the GitHub page.
 
 Setup Required:
