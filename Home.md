@@ -25,9 +25,10 @@ Could you do everything EmuDeck does on your own? You sure could, but now you do
 # General Usage:
 <img width="59" alt="icon" src="">
 
-1.  Please download and run the installer from the main page at www.emudeck.com
-2.  Updates are handled by simply running EmuDeck again. You can find EmuDeck on your desktop: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
-    1. We recommend allowing EmuDeck to reset your general emulator configurations on each update, in order to be up to date with the latest optimizations. To make changes, we recommend making per-game settings. These will not be overwritten by updates. 
+1.  To begin with EmuDeck, please download and run the installer from the main page at www.emudeck.com.
+2.  Updates are handled by simply running EmuDeck again.
+    1. You can find EmuDeck on your desktop: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
+    2. We recommend allowing EmuDeck to reset your general emulator configurations on each update, in order to be up to date with the latest optimizations. To make changes, we recommend making per-game settings. These will not be overwritten by updates. 
 3.  If you would like to customize your install, please choose `Custom Mode during the installer.
     1. A Breakdown of Custom Mode: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode
 4.  We have included a tool to update emulators outside of the Discover Store. Use it any time you want to update CEMU, EmulationStation-DE, PCSX2-QT, Ryujinx, Steam ROM Manager, Vita3K, and Yuzu.
