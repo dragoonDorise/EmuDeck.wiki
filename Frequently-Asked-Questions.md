@@ -22,7 +22,8 @@
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
-     - [Help! I just opened Steam Rom Manager and I Have No Controls](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+     - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
+     - [Help! I just opened Steam ROM Manager and I Have No Controls](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
@@ -573,7 +574,19 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ***
 
+## Where Did Steam ROM Manager Go?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+The latest EmuDeck update removed all of its shortcuts from your desktop except for EmuDeck itself. These shortcuts included: Steam ROM Manager, an Emulator Updater, and an uninstaller.
+
+The current update moves all of these icons directly into EmuDeck itself. After you run the new EmuDeck update for the first time, open it again, and you will find a `Tools & Stuff` button at the bottom. In this menu, you can open Steam ROM Manager as usual.
+
+In addition to the above, you will also find Steam ROM Manager as a shortcut in the bottom left menu, in desktop mode (Steam Deck icon). 
+
+***
+
 ## Help! I just opened Steam Rom Manager and I Have No Controls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
 
