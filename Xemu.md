@@ -102,7 +102,7 @@ Xemu's Tutorial: https://xemu.app/docs/disc-images/
 
 ### Method 3: extract-iso (Linux)
 
-**Note: cannot be used on the Steam Deck itself.**
+Note: Cannot be *built* on the Steam Deck, but can be built elsewhere and copied. Then, it is usable on Steam Deck.
 
 1. Enter these commands in your terminal
 ```
