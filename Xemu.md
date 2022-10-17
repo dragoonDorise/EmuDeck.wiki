@@ -100,4 +100,33 @@ Link: https://github.com/XboxDev/extract-xiso
 
 Xemu's Tutorial: https://xemu.app/docs/disc-images/
 
+### Method 3: extract-iso (Linux)
+
+**Note: cannot be used on the Steam Deck itself.**
+
+1. Enter these commands in your terminal
+```
+# Install dependencies
+# Example for Arch:
+sudo pacman -Syu build-essential cmake
+
+# Clone Repo
+git clone https://github.com/XboxDev/extract-xiso.git
+
+# cd into directory
+cd extract-xiso
+
+# Create working directory
+mkdir build
+cd build
+
+# Build project
+cmake ..
+make
+```
+2. Put the untrimmed Xbox .ISO in the same directory
+3. Rename the .ISO to something without spaces like `game-redump.iso` (doesn't have to be this exact name)
+4. Navigate to the directory containing your .ISO
+5. Run `extract-xiso -r game-redump.iso` 
+
 ***
