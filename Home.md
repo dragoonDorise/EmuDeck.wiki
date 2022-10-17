@@ -21,7 +21,7 @@ Hotkeys?    Yup. Where possible these are consistent. By the nature of there bei
 
 Settings?    We've done our best to optimize every emulator for the deck. You can certainly tweak stuff, but it's recommended to do so with per-game settings.
 
-Updates?    These are available in the Discover store, the EmuDeck `Tools & Stuff` Menu, or by re-running the EmuDeck installer.
+Emulator Updates?    These are available in the Discover store, the EmuDeck `Tools & Stuff` Menu, or by re-running the EmuDeck installer.
 
 Could you do everything EmuDeck does on your own? You sure could, but now you don't have to.
 
