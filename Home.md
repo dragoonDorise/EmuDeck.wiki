@@ -37,8 +37,8 @@ Could you do everything EmuDeck does on your own? You sure could, but now you do
     1. A Breakdown of Custom Mode: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode
 4.  We have included a tool to update emulators outside of the Discover Store. Use it any time you want to update CEMU, EmulationStation-DE, PCSX2-QT, Ryujinx, Steam ROM Manager, Vita3K, and Yuzu.
     1. You can do so on the `Tools & Stuff` Menu: <img src="https://user-images.githubusercontent.com/108900299/196100096-e9c4114b-7eaf-49cd-93d0-1fca35048bcb.png" height="300">
-5.  If you come across something where the configuration seems wrong, please create an issue: https://github.com/dragoonDorise/EmuDeck/issues and we will get back to you shortly!
-   1. We can't promise there will not be bugs. Please report any bugs you come across by submitting an issue on the GitHub page.
+5.  If you come across something where you feel that the configurations should be updated, please create an issue: https://github.com/dragoonDorise/EmuDeck/issues and we will get back to you shortly!
+    1. We can't promise it will be a bug-free experience. Please report any bugs you come across by submitting an issue on the GitHub page.
 
 Setup Required:
 Many emulators require BIOS files. Generally place them in the `/Emulation/bios` directly with no subfolders. There are a few exceptions. You can check the cheat sheet for more information, https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet.
