@@ -17,7 +17,7 @@ Hotkeys?    Yup. Where possible these are consistent. By the nature of there bei
 
 Settings?    We've done our best to optimize every emulator for the deck. You can certainly tweak stuff, but it's recommended to do so with per-game settings.
 
-Updates?    These are available in the discover store, the EmuDeck `Tools & Stuff` Menu, or by re-running the EmuDeck installer.
+Updates?    These are available in the Discover store, the EmuDeck `Tools & Stuff` Menu, or by re-running the EmuDeck installer.
 
 Could you do everything EmuDeck does on your own? You sure could, but now you don't have to.
 
@@ -38,6 +38,8 @@ Setup Required:
 Many emulators require BIOS files. Generally place them in the `/Emulation/bios` directly with no subfolders. There are a few exceptions. You can check the cheat sheet for more information, https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet.
 
 Please note - we cannot help you obtain ROMs, BIOS files, or any other copyrighted files; and none are provided to you in the EmuDeck install.
+
+And while you're here, check out the rest of the EmuDeck wiki on the sidebar to learn more about all of the wonderful tools and emulators installed by EmuDeck.
 
 Enjoy retro gaming! 
 
