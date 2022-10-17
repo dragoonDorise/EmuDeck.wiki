@@ -81,7 +81,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 |       Hotkeys      |        Retroarch        |
 |:------------------:|:-----------------------:|
 | Menu               | `L3` + `R3`             |
-| Exit               | `Select` + `Start `     |
+| Exit               | `Select` + `Start`      |
 | Pause/Unpause      | `Select' + 'A`          |
 | Fast Forward       | `Select` + `R2`         |
 | Rewind             | `Select` + `L1`         |
