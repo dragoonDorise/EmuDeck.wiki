@@ -7,7 +7,7 @@
 </div>
 
 # What the *hell* is EmuDeck anyways?
-Emudeck is an installation script that helps you get started with emulation on the Steam Deck. It is not an all in one solution like some other software. Instead, it strives to provide the best possible official options to you, set up and ready to go. 
+EmuDeck is an installation script that helps you get started with emulation on the Steam Deck. It is not an all in one solution like some other software. Instead, it strives to provide the best possible official options to you, set up and ready to go. 
 
 Install Emulators?   Done for you. Software is either installed from the available Software Store (Discover), or directly from the Emulators official repositories.
 
