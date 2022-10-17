@@ -88,6 +88,7 @@
 **IMPORTANT:** 
 * Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 * If the BIOS box contains: `Not Required`, that means the BIOS file is not required to play the respective system.
+
 | Console/System            | Folder Name             | Retroarch Core (Click for Libretro Article)                                                                               | File Types                              | BIOS Files                                                                                                                                                                                          |
 |---------------------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Atari 2600                | atari2600               | [Retroarch Stella](https://docs.libretro.com/library/stella/)                                                             | .7z .a26 .bin .zip                      | N/A                                                                                                                                                                                                 |
