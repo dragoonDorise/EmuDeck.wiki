@@ -3,6 +3,7 @@
 * [Cheat Sheet (Your Tool to Success)](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
 * [Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager)
+* [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
 * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
 * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
 * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
@@ -18,7 +19,4 @@
 * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
 * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
 * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
-* [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
-
-
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
