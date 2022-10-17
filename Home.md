@@ -1,10 +1,14 @@
 # Welcome to the EmuDeck wiki!
 
+***
+
 ### Video Guide by RetroGameCorps:
 
 <div align="left">
   <a href="https://www.youtube.com/watch?v=rs9jDHIDKkU"><img src="https://user-images.githubusercontent.com/108900299/196098097-5244faf8-6931-4044-b92d-d591f037f564.png" height="300" alt="Steam Deck Emulation (EmuDeck) Guide"></a>
 </div>
+
+***
 
 # What the *hell* is EmuDeck anyways?
 EmuDeck is an installation script that helps you get started with emulation on the Steam Deck. It is not an all in one solution like some other software. Instead, it strives to provide the best possible official options to you, set up and ready to go. 
@@ -21,9 +25,9 @@ Updates?    These are available in the Discover store, the EmuDeck `Tools & Stuf
 
 Could you do everything EmuDeck does on your own? You sure could, but now you don't have to.
 
+***
 
 # General Usage:
-<img width="59" alt="icon" src="">
 
 1.  To begin with EmuDeck, please download and run the installer from the main page at www.emudeck.com.
 2.  Updates are handled by simply running EmuDeck again.
@@ -40,6 +44,8 @@ Setup Required:
 Many emulators require BIOS files. Generally place them in the `/Emulation/bios` directly with no subfolders. There are a few exceptions. You can check the cheat sheet for more information, https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet.
 
 Please note - we cannot help you obtain ROMs, BIOS files, or any other copyrighted files; and none are provided to you in the EmuDeck install.
+
+***
 
 And while you're here, check out the rest of the EmuDeck wiki on the sidebar to learn more about all of the wonderful tools and emulators installed by EmuDeck.
 
