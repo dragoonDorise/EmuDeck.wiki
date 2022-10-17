@@ -4,6 +4,7 @@
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
+     - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
@@ -92,6 +93,13 @@ If you do not see an emulator in the list above, it is likely installed as a Ret
 Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
 
 You can pick and choose which emulators or tools you want to install through `Custom Mode`. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install for additional instructions.  
+
+***
+
+## Where Does EmuDeck install?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMs, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD.
 
 ***
 
