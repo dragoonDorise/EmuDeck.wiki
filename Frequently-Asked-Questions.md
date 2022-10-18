@@ -124,6 +124,8 @@ You can fix these issues by adjusting your DNS, in System Settings within Deskto
 
 **Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/main/GIFs/How%20to%20Configure%20Internet%20Settings.gif?raw=true" height="400">
 
+**Note:** If the above steps still do not fix the issue for you, you can try switching to a 2.4 GHz WiFi network if your ISP provides you with one. 
+
 ***
 
 ## Where do I get ROMs?
