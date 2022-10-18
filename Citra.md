@@ -142,7 +142,7 @@ Here's how to install custom textures for Citra:
 3. Open `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures`
    1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
    2. If the `load` and `textures` folder do not exist, create them.
-4. In the `Textures` folder from Step 2, create a folder matching the `TitleID` from Step 2.
+4. In the `textures` folder from Step 3, create a folder matching the `TitleID` from Step 2.
 5. Put your texture files directly into this folder.
 6. Your texture pack should now be installed. 
 
