@@ -5,7 +5,7 @@
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
-     - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-won't-emudeck-download)
+     - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-wont-emudeck-download)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
