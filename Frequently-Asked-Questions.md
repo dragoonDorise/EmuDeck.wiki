@@ -5,6 +5,7 @@
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
+     - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-won't-emudeck-download)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
      - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
@@ -34,6 +35,7 @@
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
+
 
 ***
 
@@ -101,6 +103,26 @@ You can pick and choose which emulators or tools you want to install through `Cu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMs, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD.
+
+***
+
+## Why won't EmuDeck download?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Internet issues are an increasingly common issue among Steam Decks, even if your internet works perfectly fine on other devices, or you have the latest and fastest internet. You may notice that EmuDeck isn't installing properly, or is taking a long time time to install. You may notice these same internet issues when you try to browse the internet or download a game and the internet speeds are much slower than you would expect. 
+
+You can fix these issues by adjusting your DNS, in System Settings within Desktop Mode, in `Configure Network Settings`. 
+
+**Here's How:** 
+
+1. Click the bottom left icon in the taskbar (Steam Deck icon), click `Settings` in the list, open `System Settings`.
+2. Click `Connections` on the left.
+3. On the `IPv4` tab, change the `Method` to `Automatic (Only Addresses)`.
+4. In the `DNS Servers` box, enter `1.1.1.1`.
+5. Click the `IPv6` tab at the top, change the `Method` to `Disabled`.
+6. For good measure, restart your Steam Deck.
+
+**Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/main/GIFs/How%20to%20Configure%20Internet%20Settings.gif?raw=true" height="400">
 
 ***
 
