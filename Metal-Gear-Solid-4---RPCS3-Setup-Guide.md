@@ -44,6 +44,9 @@ https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
 
 ### 5. Apply and Save your patch settings then run the game
 
+***
+
+
 The game takes ~2 hours to install initially so be ready for a long wait
 	
 I recommend adding all the patches to boost performance as much as possible. This game is really hard to run so you need all the help you can get.
