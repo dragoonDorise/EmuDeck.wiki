@@ -1,7 +1,7 @@
 
 
 
-### **NOTE:** This is a user guide written by AwkwaBear and is not from the official EmuDeck Team
+### **NOTE:** This is a user guide written by ***AwkwaBear*** and is not from the official EmuDeck Team
 
 
  
@@ -10,7 +10,7 @@
 
 MGS4 when first imported into RPCS3 will freeze natively and needs some work to get functioning.
 
-I believe trying to patch the file using the built in RPCS3 patch manager will not fix the issue and the game needs to be patched manually to get it working.
+I believe trying to patch the file using the built in RPCS3 patch manager will not fix the issue and the game needs to be patched manually to get it working. (Let me know if anyone else is able to prove otherwise)
 
 ### 1. Follow the PS3 setup guide from RGC to get mgs4 added and rpcs3 setup
 - https://retrogamecorps.com/2022/10/16/steam-deck-emulation-starter-guide/
@@ -48,9 +48,9 @@ The game takes ~2 hours to install initially so be ready for a long wait
 	
 I recommend adding all the patches to boost performance as much as possible. This game is really hard to run so you need all the help you can get.
 	
-These are just the settings i got to work, maybe mess around with it and let me know if something works better and i can update this guide. 
+These are just the settings O got to work, maybe mess around with it and let me know if something works better and I can update this guide. 
 	
-Good luck out there, this game will work now albeit running like absolute trash lol
+Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether.
 	
 ## o7
 	
