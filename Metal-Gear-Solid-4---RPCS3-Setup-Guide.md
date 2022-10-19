@@ -18,7 +18,7 @@ I believe trying to patch the file using the built in RPCS3 patch manager will n
 
 
 
-### 2. Patch using the "Manually adding custom patches" section on this page and the MGS4 patch section in the second link
+### 2. Patch using the "Manually adding custom patches" section on this page and the MGS4 patch section in the second link. (You can make the patch yourself using the rpcs3 wiki link or download the one I have made from my github repo linked just below)
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches#Using_game_patches
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches/Canary
 
