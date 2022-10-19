@@ -53,7 +53,7 @@ I recommend adding all the patches to boost performance as much as possible. Thi
 	
 These are just the settings I got to work, maybe mess around with it and let me know if something works better and I can update this guide. 
 	
-Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether.
+Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether but it is technically able to be played (though I would not consider it above the threshold of "playable")
 	
 # o7
 	
