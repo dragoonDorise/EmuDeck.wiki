@@ -13,7 +13,7 @@ MGS4 when first imported into RPCS3 will freeze natively and needs some work to 
 
 I believe trying to patch the file using the built in RPCS3 patch manager will not fix the issue and the game needs to be patched manually to get it working. (Let me know if anyone else is able to prove otherwise)
 
-### 1. Follow the PS3 setup guide from RGC to get mgs4 added and rpcs3 setup
+### 1. If you haven't done so already, follow the PS3 setup guide from RGC to get mgs4 added and rpcs3 setup
 - https://retrogamecorps.com/2022/10/16/steam-deck-emulation-starter-guide/
 
 
