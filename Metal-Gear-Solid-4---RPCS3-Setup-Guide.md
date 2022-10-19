@@ -22,7 +22,7 @@ I believe trying to patch the file using the built in RPCS3 patch manager will n
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches#Using_game_patches
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches/Canary
 
-I have also linked a copy of the .yml patch file below in case you wanted to make sure you didnt mess it up, you can download it from this github repo.
+Link to premade manual patch: 
 https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
 
 
