@@ -303,11 +303,14 @@ N/A
 ## MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-| Hotkey           | MAME            |
-|------------------|-----------------|
-| Coin for player  | `Select`        |
-| Start for player | `Start`         |
-| Fast Forward     | `Select` + `R2` |
+| Hotkey           | MAME               |
+|------------------|--------------------|
+| Coin for player  | `Select`           |
+| Start for player | `Start`            |
+| Fast Forward     | `Select` + `R2`    |
+| Save State       | `Select` + `R1`    |
+| Load State       | `Select` + `L1`    |
+| Exit Emulator    | `Select` + `Start` |
 
 
 ***
