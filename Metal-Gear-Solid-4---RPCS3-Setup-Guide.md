@@ -51,7 +51,7 @@ The game takes ~2 hours to install initially so be ready for a long wait
 	
 I recommend adding all the patches to boost performance as much as possible. This game is really hard to run so you need all the help you can get.
 	
-These are just the settings O got to work, maybe mess around with it and let me know if something works better and I can update this guide. 
+These are just the settings I got to work, maybe mess around with it and let me know if something works better and I can update this guide. 
 	
 Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether.
 	
