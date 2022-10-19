@@ -1,3 +1,7 @@
+### **NOTE:** This guide was written by AwkwaBear and is not from the official EmuDeck Team, follow at your own discretion
+
+
+ 
 MGS4 when first imported into RPCS3 will freeze natively and needs some work to get functioning.
 
 I believe trying to patch the file using the built in RPCS3 patch manager will not fix the issue and the game needs to be patched manually to get it working.
