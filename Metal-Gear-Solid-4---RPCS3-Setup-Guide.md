@@ -1,0 +1,45 @@
+MGS4 when first imported into RPCS3 will freeze natively and needs some work to get functioning.
+
+I believe trying to patch the file using the built in RPCS3 patch manager will not fix the issue and the game needs to be patched manually to get it working.
+
+# Getting MGS4 running on steam deck with rpcs3
+### 1. Follow the PS3 setup guide from RGC to get mgs4 added and rpcs3 setup
+- https://retrogamecorps.com/2022/10/16/steam-deck-emulation-starter-guide/
+
+
+
+### 2. Patch using the "Manually adding custom patches" section on this page and the MGS4 patch section in the second link
+- https://wiki.rpcs3.net/index.php?title=Help:Game_Patches#Using_game_patches
+- https://wiki.rpcs3.net/index.php?title=Help:Game_Patches/Canary
+
+I have also linked a copy of the .yml patch file below in case you wanted to make sure you didnt mess it up
+
+
+
+### 3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead which is:
+	~/.var/app/net.rpcs3.RPCS3/config/rpcs3/patches
+
+
+
+### 4. Navigate to the Patch Manager (Select Manage > Game Patches) and tick the checkbox corresponding to the patches you wish to apply.
+* Select Metal Gear solid 4: Guns of the Patriots in the game list and click the tab to expand
+* expand both tabs for the version of the game you have
+*  select the `cellspurs urgent commands hack - 4.8x` (where 'x' is the ps3 firmware version you installed)
+*  select `Crash Fix`
+*  select `Disable Shadows`
+*  select `Disable spawned effects`
+*  select `Reduce Stage quality`
+*  select `Unlock FPS`
+
+
+	
+I recommend adding all the patches to boost performance as much as possible. This game is really hard to run so you need all the help you can get.
+	
+These are just the settings i got to work, maybe mess around with it and let me know if something works better and i can update this guide. 
+	
+Good luck out there, this game will work now albeit running like absolute trash lol
+	
+## o7
+	
+	
+	
