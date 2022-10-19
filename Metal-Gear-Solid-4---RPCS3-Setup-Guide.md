@@ -26,7 +26,8 @@ Link to premade manual patch:
 https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
 
 
-### 3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead which is:
+### 3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead of the usual Linux one.
+The location is:
 	~/.var/app/net.rpcs3.RPCS3/config/rpcs3/patches
 
 
