@@ -31,7 +31,7 @@ https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
 
 
 
-### 4. Navigate to the Patch Manager (Select Manage > Game Patches) and tick the checkbox corresponding to the patches you wish to apply.
+### 4. Open RPCS3 Navigate to the Patch Manager (Select Manage > Game Patches) and tick the checkbox corresponding to the patches you wish to apply.
 * Select Metal Gear solid 4: Guns of the Patriots in the game list and click the tab to expand
 * expand both tabs for the version of the game you have
 *  select the `cellspurs urgent commands hack - 4.8x` (where 'x' is the ps3 firmware version you installed)
