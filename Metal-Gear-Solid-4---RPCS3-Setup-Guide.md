@@ -12,8 +12,8 @@ I believe trying to patch the file using the built in RPCS3 patch manager will n
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches#Using_game_patches
 - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches/Canary
 
-I have also linked a copy of the .yml patch file below in case you wanted to make sure you didnt mess it up
-
+I have also linked a copy of the .yml patch file below in case you wanted to make sure you didnt mess it up, you can download it from this github repo.
+https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
 
 
 ### 3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead which is:
