@@ -91,11 +91,14 @@ BIOS will be searched through 3 folders:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 
-| Hotkey           | MAME            |
-|------------------|-----------------|
-| Coin for player  | `Select`        |
-| Start for player | `Start`         |
-| Fast Forward     | `Select` + `R2` |
+| Hotkey           | MAME               |
+|------------------|--------------------|
+| Coin for player  | `Select`           |
+| Start for player | `Start`            |
+| Fast Forward     | `Select` + `R2`    |
+| Load State       | `Select` + `L1`    |
+| Save State       | `Select` + `R1`    |
+| Exit Emulator    | `Select` + `Start` |
 
 ***
 
