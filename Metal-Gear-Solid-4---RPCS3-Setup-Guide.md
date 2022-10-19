@@ -1,9 +1,9 @@
 ### THIS GUIDE IS FOR STEAM DECK RPCS3 USING EMUDECK
 
 
-### **NOTE:** This is a user guide written by ***AwkwaBear*** and is not from the official EmuDeck Team
+### **NOTE:** This guide is just to set up MGS4 and getting it ***RUNNING WITHOUT CRASHING*** on Steam Deck, much work is still needed to get it working with an optimized playable configuration free from audio issues and framerate hitching. This page is still a work in progress and will updated as better configuration options are determined
 
-### NOTE 2: This guide is just to set up MGS4 and getting it ***RUNNING WITHOUT CRASHING*** on Steam Deck, much work is still needed to get it working with an optimized playable configuration free from audio issues and framerate hitching. This page is still a work in progress and will updated as better configuration options are determined
+### This is a user guide written by ***AwkwaBear*** and is not from the official EmuDeck Team
 
  
 ***
