@@ -55,9 +55,7 @@ These are just the settings O got to work, maybe mess around with it and let me 
 	
 Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether.
 	
-## o7
-	
+# o7
 	
 	
 
-***
