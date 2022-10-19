@@ -31,7 +31,11 @@ I have also linked a copy of the .yml patch file below in case you wanted to mak
 *  select `Reduce Stage quality`
 *  select `Unlock FPS`
 
+![Screenshot_20221018_212251](https://user-images.githubusercontent.com/19947797/196624586-81718981-902d-43f1-8a4d-28d5a718a79b.png)
 
+### 5. Apply and Save your patch settings then run the game
+
+The game takes ~2 hours to install initially so be ready for a long wait
 	
 I recommend adding all the patches to boost performance as much as possible. This game is really hard to run so you need all the help you can get.
 	
