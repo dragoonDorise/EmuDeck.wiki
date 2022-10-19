@@ -1,4 +1,4 @@
-THIS GUIDE IS FOR STEAM DECK RPCS3 USING EMUDECK
+### THIS GUIDE IS FOR STEAM DECK RPCS3 USING EMUDECK
 
 
 ### **NOTE:** This is a user guide written by ***AwkwaBear*** and is not from the official EmuDeck Team
