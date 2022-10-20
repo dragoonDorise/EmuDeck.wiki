@@ -4,7 +4,7 @@
 
 # Table of Contents
 
-1. Controller Configurations
+1. [Controller Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#controller-configurations)
       1. [Steam Input](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input)
           1. [Nintendo 64 Controller](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#nintendo-64-controller)
       2. [Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin)
