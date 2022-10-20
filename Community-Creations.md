@@ -51,7 +51,7 @@ Replace this with your controller config and a brief description.
 # Special Game Configurations
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-**Important:** This section is for game configurations that require elaborate setup. For minor tweaks, please use Manacharge's community database.
+**Important:** This section is for game configurations that require elaborate setup. For minor tweaks and settings, please use Manacharge's community database. You can link back here in the community database as well. 
 
 You can contribute to the community games database here: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform
 
