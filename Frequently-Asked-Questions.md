@@ -660,7 +660,7 @@ Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
    1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="300">
 6. Your selected emulator has been reset.
 
-**Visual Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
+**GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
 
 ***
 
