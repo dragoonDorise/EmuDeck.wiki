@@ -40,6 +40,7 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
 
 **Note:** 
+* Firmware is required to play RPCS3
 * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 * Your game will not show in the RPCS3 UI until you add it manually through the `Add Game` option under `File` in the top left. 
 
