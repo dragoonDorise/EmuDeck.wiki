@@ -20,3 +20,4 @@
 * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
 * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
+* [Community Creations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations)
