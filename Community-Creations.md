@@ -11,7 +11,7 @@
           1. [Sharing Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles)
           2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
           3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
-          4. [Wiimote Motion Controls](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls)
+          4. [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
           5. [Dolphin Config 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-3)
           6. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
           7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
@@ -198,10 +198,12 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 ***
 
-### Wiimote Motion Controls
+### Wiimote Motion Controls With Nunchuck
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 **REQUIRES STEAMDECKGYRODSU TO BE INSTALLED**
+
+How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
 This config is basically the Nunchuck config, with modifications to enable proper, true motion controls. This can be easily ocnverted into a standalone Wii Remote config with motion by simply removing the Nunchuck in the Dolphin menu, but keep in mind that I swapped some buttons around, so you might want to tweak it if you do that.
 
