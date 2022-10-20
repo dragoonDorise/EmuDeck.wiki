@@ -41,11 +41,11 @@ You can use the Steam Input profile here: steam://controllerconfig/2156317717/28
 ## Dolphin
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-For instructions on how to create Dolphin game profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts.
+For instructions on how to create Dolphin controller profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts.
 
-For instructions on how to share Dolphin game profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles. 
+For instructions on how to share Dolphin controller profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles. 
 
-For instructions on how to download Dolphin game profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles. 
+For instructions on how to download Dolphin controller profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles. 
 
 
 ***
