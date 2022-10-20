@@ -91,8 +91,8 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 2. In either the `Gamecube` or the `Wii` profile folders, right click, `Create New`, `Text File`
 3. Paste the contents of a profile you would like to use
 4. Save the profile, either matching the profile name or something descriptive with an `.ini` file extension
-5. Without the `.ini` file extension, the profile will not work
-6. You now have successfully downloaded a profile 
+   1. Without the `.ini` file extension, the profile will not work
+5. You now have successfully downloaded a profile 
 
 ***
 
