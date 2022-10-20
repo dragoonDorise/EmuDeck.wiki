@@ -11,7 +11,7 @@
           1. [Sharing Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles)
           2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
           3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
-          4. [Dolphin Config 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-2)
+          4. [Wiimote Motion Controls](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls)
           5. [Dolphin Config 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-3)
           6. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
           7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
@@ -198,7 +198,7 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 ***
 
-### Dolphin Config 2
+### Wiimote Motion Controls
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 **REQUIRES STEAMDECKGYRODSU TO BE INSTALLED**
