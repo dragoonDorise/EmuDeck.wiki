@@ -11,10 +11,11 @@
           1. [Sharing Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles)
           2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
           3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
-          4. [Dolphin Config 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-2)
-          5. [Dolphin Config 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-3)
-          6. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
-          7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
+          4. [Dolphin Config 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-2)
+          5. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-3)
+          6. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
+          7. [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
+          8. [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-6)
 
 2. [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#special-game-configurations)
       1. [Playstation 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#playstation-3)
@@ -69,7 +70,7 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 **Tutorial**
 
 1. Create a new section on this page under Dolphin in the `Table of Contents`, refer to `Dolphin Config 1` as a sample
-   1. At the moment, `Dolphin Config 1` through `Dolphin Config 5` can be edited and replaced with your templates. 
+   1. At the moment, `Dolphin Config 2` through `Dolphin Config 5` can be edited and replaced with your templates. 
 2. After locating your profile layout, click `Open with Kwrite`
 3. Either:
     1. Right click, click `Select All`, right click, click `Copy`
@@ -196,13 +197,6 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 ***
 
-### Dolphin Config 1
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
-
-Replace this with your controller config and a brief description. 
-
-***
-
 ### Dolphin Config 2
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
@@ -217,7 +211,6 @@ Replace this with your controller config and a brief description.
 
 ***
 
-
 ### Dolphin Config 4
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
@@ -227,6 +220,14 @@ Replace this with your controller config and a brief description.
 
 
 ### Dolphin Config 5
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+Replace this with your controller config and a brief description. 
+
+***
+
+
+### Dolphin Config 6
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 Replace this with your controller config and a brief description. 
