@@ -29,6 +29,7 @@
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
      - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
+     - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
@@ -638,6 +639,28 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 **Visual Reference (View Hidden Files - Off):** <img src="https://user-images.githubusercontent.com/108900299/194964848-c3ae95e9-1a11-448b-86df-660fe46cfbf3.png" height="300">
 
 **Visual Reference (View Hidden Files - On):** <img src="https://user-images.githubusercontent.com/108900299/194965352-c7491487-85e2-406d-9e79-48a08b5c8806.png" height="300">
+
+***
+
+## How do I reset an emulator's configurations?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Sometimes after installing EmuDeck, you may notice an emulator's configurations were not set properly or you tweaked something on accident and you do not remember the default settings. In the latest update of EmuDeck, there is a `Guides` section that allows you to pick which emulator you would like to reset. 
+
+**Tutorial**
+
+Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
+
+
+1. Open EmuDeck on your desktop.
+2. Click the `Tools & stuff` button at the bottom of the screen3.
+3. Click the `Emulator Guides` button.
+4. Select which emulator configurations you would like to reset in the drop-down menu.
+5. Click `Reset configuration`, wait a moment.
+   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="300">
+6. Your selected emulator has been reset.
+
+**Visual Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
 
 ***
 
