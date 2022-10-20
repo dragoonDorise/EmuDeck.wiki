@@ -70,7 +70,7 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 **Tutorial**
 
 1. Create a new section on this page under Dolphin in the `Table of Contents`, refer to `Dolphin Config 1` as a sample
-   1. At the moment, `Dolphin Config 2` through `Dolphin Config 5` can be edited and replaced with your templates. 
+   1. At the moment, `Dolphin Config 2` through `Dolphin Config 6` can be edited and replaced with your templates. 
 2. After locating your profile layout, click `Open with Kwrite`
 3. Either:
     1. Right click, click `Select All`, right click, click `Copy`
