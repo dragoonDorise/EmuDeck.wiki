@@ -30,6 +30,7 @@
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
      - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
      - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
+     - [How do I navigate to my SD Card through an emulator's menu?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
      - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
      - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
      - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
@@ -661,6 +662,36 @@ Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
 6. Your selected emulator has been reset.
 
 **GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
+
+***
+
+## How do I navigate to my SD Card through an emulator's menu?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+For some emulators, you may need to navigate to your SD Card to install updates/DLC or locate a file of some sort for the emulator. On Linux, your SD card is a file path, so navigating there through the menu will look different. 
+
+**Using Yuzu as a Reference:**
+
+1. Open Yuzu.
+2. Click `Files`, `Install files to NAND`.
+3. Click `Computer` on the left.
+4. Your SD Card path is `/run/media/mmcblk0p1`.
+   1. `mmcblk0p1` is the default name of the SD Card when formatted by the Steam Deck.
+5. You will now see your `Emulation` folder and you can proceed to locate your files. 
+
+For some emulators, you may need to click `Other Locations` first before seeing `Computer`. 
+
+Visual Reference (Ryujinx):
+* `Other Locations`, `Computer`: <img src="https://user-images.githubusercontent.com/108900299/197047851-c59bb1ce-f064-4111-8036-065799fbbfbd.png" height="300"
+* `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048116-4e762160-a5e0-48df-887c-24129123dffb.png" height="300"
+
+Visual Reference (Yuzu):
+* 'Computer`: <img src="https://user-images.githubusercontent.com/108900299/197048223-941a5f71-39db-4262-b89a-444e892f057d.png height ="300">
+* 'mmcblk0p1' (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048383-1e2c7101-da86-4c33-8065-3f734fcfbdf9.png" height="300">
+
+Visual Referencee (Dolphin):
+* `Other Locations`, `Computer`: <img src="https://user-images.githubusercontent.com/108900299/197048561-b791cd7f-34f9-4971-89a8-69c523098c6c.png" height="300"
+* `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048683-623c38ab-f2fd-4097-849a-77f62040a2d9.png" height="300">
 
 ***
 
