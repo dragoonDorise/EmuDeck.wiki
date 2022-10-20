@@ -653,7 +653,7 @@ Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
 
 
 1. Open EmuDeck on your desktop.
-2. Click the `Tools & stuff` button at the bottom of the screen3.
+2. Click the `Tools & stuff` button at the bottom of the screen.
 3. Click the `Emulator Guides` button.
 4. Select which emulator configurations you would like to reset in the drop-down menu.
 5. Click `Reset configuration`, wait a moment.
