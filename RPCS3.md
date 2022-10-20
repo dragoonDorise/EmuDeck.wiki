@@ -68,12 +68,20 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
-* /PS3_GAME/USRDIR/eboot.bin
+* Folder Format: /PS3_GAME/USRDIR/eboot.bin
+  * `.iso` files can be extracted into a folder
   * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194906343-fff56d8a-5d38-4e98-bfb6-674894bdb9cc.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
+  * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
 * Install `.rap` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
+  * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
+
+**Steam ROM Manager Parsers**
+
+* Folder Format: Use the `Sony PlayStation 3 - RPCS3 (Extracted ISO/PSN)` parser
+* PKG Format: Use the `Sony PlayStation 3 - RPCS3(Flatpak) (Installed PKG)` parser
 
 ***
 
