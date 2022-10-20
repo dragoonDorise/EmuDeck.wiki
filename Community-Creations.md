@@ -77,7 +77,8 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
     2. Press `Ctrl` + `A`, Press `Ctrl` + `C`
 4. Paste the contents of the file into your newly created section
 5. Place ``` at the top and the bottom of the pasted profile, refer to `Dolphin Config 1` as a sample
-6. You have now successfully shared your profile
+6. Save the page
+7. You have now successfully shared your profile
 
 ***
 
