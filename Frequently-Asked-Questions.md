@@ -693,6 +693,11 @@ Visual Referencee (Dolphin):
 * `Other Locations`, `Computer`: <img src="https://user-images.githubusercontent.com/108900299/197048561-b791cd7f-34f9-4971-89a8-69c523098c6c.png" height="300">
 * `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048683-623c38ab-f2fd-4097-849a-77f62040a2d9.png" height="300">
 
+Visual Reference (RPCS3):
+* `rootfs`: <img src="https://user-images.githubusercontent.com/108900299/197050154-f026381f-093d-45c6-8fc3-e9674ee2f8dd.png" height="300"
+* `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197050241-662e7d70-c99e-47e4-b6fe-13c51200a2db.png" height="300">
+
+
 ***
 
 ## Why are my emulators stuttering? How do I improve emulator performance?
