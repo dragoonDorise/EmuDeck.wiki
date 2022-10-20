@@ -657,7 +657,7 @@ Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
 3. Click the `Emulator Guides` button.
 4. Select which emulator configurations you would like to reset in the drop-down menu.
 5. Click `Reset configuration`, wait a moment.
-   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="300">
+   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="100">
 6. Your selected emulator has been reset.
 
 **GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
