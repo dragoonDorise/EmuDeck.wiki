@@ -34,7 +34,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 * Storage: `/Emulation/storage/retroarch`
   * Contains: `cheats`
 * ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
-* BIOS `/Emulation/roms/bios`
+* BIOS `/Emulation/bios`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
