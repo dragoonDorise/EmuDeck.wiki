@@ -531,9 +531,14 @@ Use a flash drive or a removable storage device that can be read on both Windows
 
 Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDesk on your other PC from the website: https://anydesk.com/. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
 
+***
+
 ### Method 4: SMB Shares
 
-Read: https://www.reddit.com/r/SteamDeck/comments/wdyqya/the_semiultimate_guide_to_smb_shares_on_steam_deck/ for a tutorial. 
+Pick a tutorial: 
+
+* Watch: https://www.youtube.com/watch?v=x4_Sexd1UAw
+* Read: https://www.reddit.com/r/SteamDeck/comments/wdyqya/the_semiultimate_guide_to_smb_shares_on_steam_deck/
 
 ***
 
