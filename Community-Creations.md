@@ -12,7 +12,7 @@
           2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
           3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
           4. [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
-          5. [Dolphin Config 3](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-3)
+          5. [Wiimote Motion Controls With No Attachment](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-no-attachment)
           6. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
           7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
           8. [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-6)
@@ -201,11 +201,13 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 ### Wiimote Motion Controls With Nunchuck
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
+Credit: `TrickTrigger`
+
 **REQUIRES STEAMDECKGYRODSU TO BE INSTALLED**
 
 How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
-This config is basically the Nunchuck config, with modifications to enable proper, true motion controls. This can be easily ocnverted into a standalone Wii Remote config with motion by simply removing the Nunchuck in the Dolphin menu, but keep in mind that I swapped some buttons around, so you might want to tweak it if you do that.
+This config is basically the Nunchuck config, with modifications to enable proper, true motion controls. This can be easily converted into a standalone Wii Remote config with motion by simply removing the Nunchuck in the Dolphin menu, but keep in mind that I swapped some buttons around, so you might want to tweak it if you do that.
 
 _You are advised to examine the motion inputs so you can learn how to get SDGyroDSU to work properly with Dolphin. It's kind of a pain, since Dolphin registers it as a separate controller from the buttons. This config features workarounds so the issue is resolved._
 
@@ -294,10 +296,107 @@ Hotkeys/Upright Toggle = SELECT&THUMBR
 
 ***
 
-### Dolphin Config 3
+### Wiimote Motion Controls With No Attachment
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Replace this with your controller config and a brief description. 
+Credit: `Trick Trigger`
+
+**REQUIRES STEAMDECKGYRODSU TO BE INSTALLED**
+
+How to Install SteamDeckGyroDSU: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
+
+This config is the Nunchuck config with no attachment, and modifications to enable proper, true motion controls. Keep in mind that I swapped some buttons around, so you might want to tweak it if you do that.
+
+_You are advised to examine the motion inputs so you can learn how to get SDGyroDSU to work properly with Dolphin. It's kind of a pain, since Dolphin registers it as a separate controller from the buttons. This config features workarounds so the issue is resolved._
+
+Profile Name: `Wii_no_attachment_with_true_motion.ini`
+
+```
+[Profile]
+Device = evdev/0/Microsoft X-Box 360 pad 0
+Buttons/A = SOUTH
+Buttons/B = `Full Axis 5+`
+Buttons/1 = EAST
+Buttons/2 = NORTH
+Buttons/- = SELECT
+Buttons/+ = START
+Buttons/Home = Return
+IR/Vertical Offset = 12.0
+IR/Total Yaw = 19.0
+IR/Total Pitch = 22.0
+IR/Auto-Hide = True
+IR/Up = `Axis 4-`
+IR/Down = `Axis 4+`
+IR/Left = `Axis 3-`
+IR/Right = `Axis 3+`
+IR/Hide = THUMBR
+IR/Calibration = 100.00 101.96 108.24 112.67 116.44 114.62 108.11 101.96 100.00 101.96 108.11 113.10 115.81 113.90 108.24 101.96 100.00 101.96 108.24 114.93 115.13 115.19 108.24 101.96 100.00 101.96 108.13 112.88 112.20 110.97 108.24 101.96
+Tilt/Modifier/Range = 50.0
+Shake/X = EAST
+Shake/Y = EAST
+Shake/Z = EAST
+IMUAccelerometer/Up = `DSUClient/0/steamdeckgyro:Accel Up`
+IMUAccelerometer/Down = `DSUClient/0/steamdeckgyro:Accel Down`
+IMUAccelerometer/Left = `DSUClient/0/steamdeckgyro:Accel Left`
+IMUAccelerometer/Right = `DSUClient/0/steamdeckgyro:Accel Right`
+IMUAccelerometer/Forward = `DSUClient/0/steamdeckgyro:Accel Forward`
+IMUAccelerometer/Backward = `DSUClient/0/steamdeckgyro:Accel Backward`
+IMUGyroscope/Pitch Up = `DSUClient/0/steamdeckgyro:Gyro Pitch Up`
+IMUGyroscope/Pitch Down = `DSUClient/0/steamdeckgyro:Gyro Pitch Down`
+IMUGyroscope/Roll Left = `DSUClient/0/steamdeckgyro:Gyro Roll Left`
+IMUGyroscope/Roll Right = `DSUClient/0/steamdeckgyro:Gyro Roll Right`
+IMUGyroscope/Yaw Left = `DSUClient/0/steamdeckgyro:Gyro Yaw Left`
+IMUGyroscope/Yaw Right = `DSUClient/0/steamdeckgyro:Gyro Yaw Right`
+IMUIR/Recenter = TR
+Nunchuk/Buttons/C = TL
+Nunchuk/Buttons/Z = `Full Axis 2+`
+Nunchuk/Stick/Up = `Axis 1-`
+Nunchuk/Stick/Down = `Axis 1+`
+Nunchuk/Stick/Left = `Axis 0-`
+Nunchuk/Stick/Right = `Axis 0+`
+Nunchuk/Stick/Modifier/Range = 50.0
+Nunchuk/Stick/Calibration = 100.00 101.96 107.70 111.02 112.30 107.98 106.91 101.96 100.00 101.96 108.24 113.14 114.55 111.79 108.24 101.96 100.00 101.96 108.24 113.60 114.92 113.33 108.24 101.96 100.00 101.96 108.24 110.60 109.10 108.88 108.24 101.96
+Nunchuk/Tilt/Modifier/Range = 50.0
+Nunchuk/Shake/X = NORTH
+Nunchuk/Shake/Y = NORTH
+Nunchuk/Shake/Z = NORTH
+Classic/Buttons/A = EAST
+Classic/Buttons/B = SOUTH
+Classic/Buttons/X = WEST
+Classic/Buttons/Y = NORTH
+Classic/Buttons/ZL = TL
+Classic/Buttons/ZR = TR
+Classic/Buttons/- = SELECT
+Classic/Buttons/+ = START
+Classic/Left Stick/Up = `Axis 1-`
+Classic/Left Stick/Down = `Axis 1+`
+Classic/Left Stick/Left = `Axis 0-`
+Classic/Left Stick/Right = `Axis 0+`
+Classic/Left Stick/Modifier/Range = 50.0
+Classic/Left Stick/Calibration = 100.00 101.96 107.63 112.05 110.67 111.78 105.49 101.89 100.00 101.96 108.24 112.08 112.34 109.50 107.04 101.96 100.00 101.96 106.95 114.00 115.73 117.91 108.24 101.96 100.00 101.96 108.24 106.97 109.81 109.07 108.24 101.96
+Classic/Right Stick/Up = `Axis 4-`
+Classic/Right Stick/Down = `Axis 4+`
+Classic/Right Stick/Left = `Axis 3-`
+Classic/Right Stick/Right = `Axis 3+`
+Classic/Right Stick/Modifier/Range = 50.0
+Classic/Right Stick/Calibration = 100.00 101.96 107.60 112.29 113.04 111.78 108.24 101.96 100.00 101.96 108.24 109.67 111.62 109.71 104.61 101.96 100.00 101.96 108.12 116.15 116.97 117.85 107.67 101.96 100.00 101.96 108.24 107.11 107.45 110.21 108.24 101.96
+Classic/Triggers/L = `Full Axis 2+`
+Classic/Triggers/R = `Full Axis 5+`
+Classic/Triggers/L-Analog = `Full Axis 2+`
+Classic/Triggers/R-Analog = `Full Axis 5+`
+Guitar/Stick/Modifier/Range = 50.0
+Drums/Stick/Modifier/Range = 50.0
+Turntable/Stick/Modifier/Range = 50.0
+uDraw/Stylus/Modifier/Range = 50.0
+Drawsome/Stylus/Modifier/Range = 50.0
+Rumble/Motor = Strong
+D-Pad/Up = `Axis 7-`
+D-Pad/Down = `Axis 7+`
+D-Pad/Left = `Axis 6-`
+D-Pad/Right = `Axis 6+`
+Hotkeys/Sideways Toggle = SELECT&THUMBR
+```
+
 
 ***
 
