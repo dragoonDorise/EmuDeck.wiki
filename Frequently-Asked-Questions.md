@@ -48,11 +48,11 @@
 
 For a tutorial (pick one):
 
-**Watch:** Fan the Deck's Youtube video: https://www.youtube.com/watch?v=AvzSHxccmIg
+**Watch:** Retro Game Corps' video: https://www.youtube.com/watch?v=rs9jDHIDKkU
 
-**Watch:** Wagner's TechTalk video: https://www.youtube.com/watch?v=c08JAn4ZIHw
+**Watch (In Spanish):** D0aTech's video: https://www.youtube.com/watch?v=eZhHWwHmUnM
 
-**Read:** Wagner's TechTalk guide: https://wagnerstechtalk.com/sd-emudeck/ 
+**Read:** Retro Game Corps' guide: https://retrogamecorps.com/2022/10/16/steam-deck-emulation-starter-guide/
 
 [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) should be by your side when you're first setting up EmuDeck. It contains a list of included emulators, ROM formats, and the names of the expected files in `Emulation/bios`. 
 
