@@ -556,27 +556,38 @@ However, you may decide to buy an SD Card and want to move that install location
 ***
 
 
-**Transferring from internal SSD to SD Card**
+**Transferring from the Internal SSD to SD Card**
 
 _Note: If you haven't already, format your SD card in game mode._
-1. Switch to desktop mode.
-2. Open your home folder, right click your "Emulation" folder, click cut.
-3. Open your SD card, right click, press paste. 
-4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing.
-5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your SD card. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
+1. Switch to Desktop Mode.
+2. Locate the `/home/deck` folder, right click the `Emulation` folder, click cut.
+   1. You will not see `deck` in the file path, this folder is the `home` folder for the user, `deck`.
+3. Open the SD card, right click, press paste. 
+   1. To locate this file path, either: 
+   2. Open Dolphin (file manager), click Primary on the left.
+   3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
+       1. Your SD Card may be named: `mmcblk0p1`
+4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/.
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
+5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your SD card. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
-7. Your Emudeck setup will now officially be transferred over to your SD card. 
+7. Your EmuDeck setup will now officially be transferred over to your SD card. 
 
 ***
 
-**Transferring from SD Card to Internal SSD**
+**Transferring from SD Card to the Internal SSD**
 1. Switch to desktop mode.
-2. Open your SD card, you should see the "Emulation" folder, right click your "Emulation" folder, click cut.
-3. Open your home folder, right click, press paste. 
-4. Open "Update Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/. Both do the same thing. 
-5. The "Update Emudeck" tool will re-run the Emudeck installer. Point it to your internal SSD. This installer will not delete any of your files. 
-6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games. The EmuDeck installer is designed to be re-run.
-7. Your Emudeck setup will now officially be transferred over to your internal SSD. 
+2. Open the SD card, right click the `Emulation` folder, click cut. 
+   1. To locate this file path, either: 
+   2. Open Dolphin (file manager), click Primary on the left.
+   3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
+       1. Your SD Card may be named: `mmcblk0p1`
+2. Locate the `/home/deck` folder, click paste.
+   1. You will not see `deck` in the file path, this folder is the `home` folder for the user, `deck`.
+4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/.
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
+5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your internal SSD. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
+7. Your EmuDeck setup will now officially be transferred over to your internal SSD. 
 
 ***
 
