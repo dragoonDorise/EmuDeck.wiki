@@ -129,6 +129,18 @@ To understand how MAME works, look up the difference between merged and split RO
 
 ***
 
+## How to Enable Shaders/Scanlines
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+1. In Desktop Mode, open `/home/deck/.mame/mame.ini`
+2. Under the `OSD VIDEO OPTIONS` section, set `video` to `bgfx`
+3. Under the `BGFX POST-PROCESSING OPTIONS` section, set `bgfx_screen_chains` to the shader of your choice, for example: `crt-geom-deluxe`
+4. Save your changes to the file
+
+**Note:** Other shader values can be found here: https://docs.mamedev.org/advanced/bgfx.html
+
+***
+
 ## How to Configure MAME to Work With EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
