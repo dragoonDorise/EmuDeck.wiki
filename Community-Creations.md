@@ -60,7 +60,7 @@ This section will go over how to share and post your Steam Input Layouts on this
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/197309905-2d1c25ee-aacd-4eff-9cf6-1205ce23fd9b.png" height="300">
 6. Click `Controller Configuration`, `Browse Configs` at the bottom of the screen, select the layout you created.
 7. Click `Export Layout` at the bottom of the screen.
-   1. Visual Reference: <img src="Screenshot-20221021211809-1300x775](https://user-images.githubusercontent.com/108900299/197310108-e3ddfdfe-0081-489c-aa07-90c314223fa7.png" height="300">
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/197310108-e3ddfdfe-0081-489c-aa07-90c314223fa7.png" height="300">
 8. Click `Save new-local-only binding file` and save your controller layout.
 9. Exit out of Big Picture Mode.
 10. Your template will be saved to: `/home/deck/.steam/steam/userdata/[yourID]/241100/remote/controller_config/[gamename]`.
