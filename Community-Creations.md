@@ -1863,6 +1863,8 @@ For instructions on how to share Dolphin controller profiles, refer to: https://
 
 For instructions on how to download Dolphin controller profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles. 
 
+For instructions on how to set a Dolphin controller profile for a specific game, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-download-dolphin-controller-profiles-and-set-it-for-a-specific-game
+
 
 ***
 
@@ -1906,6 +1908,8 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 4. Save the profile, either matching the profile name or something descriptive with an `.ini` file extension
    1. Without the `.ini` file extension, the profile will not work
 5. You now have successfully downloaded a profile 
+
+**Note:** For instructions on how to set a Dolphin controller profile for a specific game, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-download-dolphin-controller-profiles-and-set-it-for-a-specific-game
 
 ***
 
