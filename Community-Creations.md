@@ -85,7 +85,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 	"controller_type"		"controller_neptune"
 	"major_revision"		"0"
 	"minor_revision"		"0"
-	"Timestamp"		change to: "4"
+	"Timestamp"		leave this alone
 	"localization"
 ```
 
