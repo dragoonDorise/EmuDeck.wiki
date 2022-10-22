@@ -2,7 +2,7 @@
 * [FAQ (Frequently Asked Questions)](https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions)
 * [Cheat Sheet (Your Tool to Success)](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
-* [Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager)
+* [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager)
 * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
 * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
 * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
