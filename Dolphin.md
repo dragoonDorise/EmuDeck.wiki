@@ -23,7 +23,7 @@ Updating this Emulator:
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#gyro)
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
-      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
+      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
       - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
       - [How to Download Dolphin Controller Profiles and Set It For a Specific Game](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-download-dolphin-controller-profiles-and-set-it-for-a-specific-game)
@@ -151,7 +151,7 @@ To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, us
 
 ***
 
-## Installing Custom Textures
+## How To Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 Here's how to install custom textures for Dolphin: 
