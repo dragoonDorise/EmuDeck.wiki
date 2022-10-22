@@ -129,7 +129,7 @@ To understand how MAME works, look up the difference between merged and split RO
 
 ***
 
-## How to Enable Shaders/Scanlines
+## How to Enable Shaders/Scanlines in MAME (Standalone)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 1. In Desktop Mode, open `/home/deck/.mame/mame.ini`
