@@ -101,8 +101,8 @@ Updating this Emulator:
 | Missile, Super Bomb | `X`                      |
 | Lock On, Grapple    | `L2`                     |
 | Shoot, Interact     | `R2`                     |
-| Cycle Beams         | `L1` + `DPad Up/Down`    |
-| Cycle Visors        | `L1` + `DPad Left/Right` |
+| Cycle Beams         | `DPad Up/Down`           | 
+| Cycle Visors        | `DPad Left/Right`        |
 
 **IMPORTANT:** 
 
