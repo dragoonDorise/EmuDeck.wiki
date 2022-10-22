@@ -705,7 +705,7 @@ Visual Reference (Yuzu):
 * `Computer`: <img src="https://user-images.githubusercontent.com/108900299/197048223-941a5f71-39db-4262-b89a-444e892f057d.png" height ="300">
 * `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048383-1e2c7101-da86-4c33-8065-3f734fcfbdf9.png" height="300">
 
-Visual Referencee (Dolphin):
+Visual Reference (Dolphin):
 * `Other Locations`, `Computer`: <img src="https://user-images.githubusercontent.com/108900299/197048561-b791cd7f-34f9-4971-89a8-69c523098c6c.png" height="300">
 * `mmcblk0p1` (your SD Card): <img src="https://user-images.githubusercontent.com/108900299/197048683-623c38ab-f2fd-4097-849a-77f62040a2d9.png" height="300">
 
