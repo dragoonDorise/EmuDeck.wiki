@@ -567,7 +567,7 @@ _Note: If you haven't already, format your SD card in game mode._
    2. Open Dolphin (file manager), click Primary on the left.
    3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
        1. Your SD Card may be named: `mmcblk0p1`
-4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/.
+4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download it from Emudeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your SD card. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
 6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
@@ -584,7 +584,7 @@ _Note: If you haven't already, format your SD card in game mode._
        1. Your SD Card may be named: `mmcblk0p1`
 2. Locate the `/home/deck` folder, click paste.
    1. You will not see `deck` in the file path, this folder is the `home` folder for the user, `deck`.
-4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download the script from Emudeck's website: http://www.emudeck.com/.
+4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download it from Emudeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your internal SSD. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
 7. Your EmuDeck setup will now officially be transferred over to your internal SSD. 
