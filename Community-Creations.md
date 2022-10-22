@@ -49,7 +49,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 **Tutorial**
 
 1. Create a new Steam Input Layout in Game Mode. 
-2. After you are finished, press the Gear icon on the controller layout screen, click `Export Layout`, change `Export Type` to `New Template`
+2. After you are finished, press the Gear icon on the controller layout screen, click `Export Layout`, change `Export Type` to `New Template`.
    1. Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/197309764-e203bc69-e0b3-4bbf-947c-4141f1d895df.png" height="300">
    2. Visual Reference 2: <img src="https://user-images.githubusercontent.com/108900299/197309794-404dbe92-6509-485a-8b1f-59f71d965584.png" height="300">
    3. Visual Reference 3: <img src="https://user-images.githubusercontent.com/108900299/197309814-b63298d2-3db4-48c7-8b88-260481e885a3.png" height="300">
