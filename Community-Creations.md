@@ -1008,7 +1008,7 @@ You can use the Steam Input profile here: steam://controllerconfig/2156317717/28
 ### EmuDeck MelonDS Trackpad
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-**Description:** This layout uses the trackpad instead of the touch screen for Nintendo DS Games. This layout simply changes the trackpad to a mouse and reduces the sensitivity.
+**Description:** This layout uses the trackpad instead of the touch screen for Nintendo DS Games. This layout simply changes the trackpad to a mouse, sets the click to `Left Click`, and reduces the sensitivity.
 
 Additional configuration is required in Retroarch:
 
