@@ -25,6 +25,8 @@ Updating this Emulator:
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#installing-custom-textures)
       - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
+      - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
+      - [How to Download Dolphin Controller Profiles and Set It For a Specific Game](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-download-dolphin-controller-profiles-and-set-it-for-a-specific-game)
 
 ***
 
@@ -177,7 +179,7 @@ For a visual, watch the following GIF:
 
 **Preface** 
 
-This section goes over how to create a custom game in Dolphin. However, you can still use this INI profile for any Gamecube/Wii game. 
+This section goes over how to create a custom game in Dolphin. However, you can still use this profile for any Gamecube/Wii game. 
 
 While in game, you can use the following hotkey to cycle through profiles: 
 
@@ -189,7 +191,7 @@ If you intend on using this INI profile for other games (without setting a speci
 
 ***
 
-**How to Create a Per Game Controller Layout**
+***How to Create a Per Game Controller Layout***
 
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
 2. 
@@ -222,20 +224,18 @@ PadProfile1 = [Name of Profile]
 
 ***
 
-**How to Share Your Controller Profile**
+## How to Share Your Dolphin Controller Profile
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-1. Open: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles`
-   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
-   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
-   3. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click `view hidden files` to see these folders.  
-2. Your game profile should end with an `.ini` extension.
-3. You can upload your `.ini` file directly to Discord (you may need to give it permissions first through Flatseal, download this software from Discover), and share your controller profile on the EmuDeck Discord if you think it would benefit others! 
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles, for instructions and a page to collect Dolphin profiles. 
 
 ***
 
-**How to Download Custom Controller Profiles and Set It For a Specific Game**
+## How to Download Dolphin Controller Profiles and Set It For a Specific Game
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 1. Download a controller profile with an `.ini` extension type.
+   1. We have a page to collect Dolphin profiles here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin.
 2. Place it in either the Gamecube or the Wii Profile folder.
    1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
    2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
