@@ -251,12 +251,12 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
 **Wii:**
 ``` 
 [Controls] 
-WiimoteProfile1 = [Downloaded Profile Name]
+WiimoteProfile1 = [Selected Profile Name]
 ```
 **Gamecube:**
 ```
 [Controls] 
-PadProfile1 = [Downloaded Profile Name]
+PadProfile1 = [Selected Profile Name]
 ```
 **Example (using `EXAMPLE` profile):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
 
