@@ -27,7 +27,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 3. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
-      - [Unexpected End](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-output)
+      - [Unexpected end of JSON output](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-output)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
@@ -200,7 +200,7 @@ If you receive an error while trying to save the App List that is similar to thi
 
 `syntaxerror: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON output`
 
-You will need to delete the file and try again. It's possible to have more than one corrupted file in this way, and is related to the Steam Rom Manager process being terminated before it is done saving.
+You will need to delete the file by opening the path in the error message. After deleting the file, try generating your app list again. It's possible to have more than one corrupted file in this way, and is related to the Steam Rom Manager process being terminated before it is done saving.
 
 ***
 
