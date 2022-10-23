@@ -96,7 +96,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * WUA (requires Cemu 1.27.1 or higher) 
     * Decrypted, does not require `keys.txt`
 * WUX
-    * Encrypted, requires `keys.txt` `/Emulation/roms/wiiu/`
+    * Encrypted, requires `keys.txt` in `/Emulation/roms/wiiu/`
 * WUD 
     * Encrypted, requires `keys.txt` in `/Emulation/roms/wiiu/`
 * NUS
