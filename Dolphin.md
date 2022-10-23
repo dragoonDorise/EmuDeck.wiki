@@ -238,7 +238,7 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
    1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
       1. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
       2. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
-   2. Download community layouts: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin.
+   2. Download community layouts: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin
 2. Place it in either the Gamecube or the Wii Profile folder.
    1. Skip this step if you are using an EmuDeck included layout.
    2. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
