@@ -198,7 +198,7 @@ For a visual, watch the following GIF:
 
 If you receive an error while trying to save the App List that is similar to this:
 
-syntaxerror: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON output
+`syntaxerror: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON output`
 
 You will need to delete the file and try again. It's possible to have more than one corrupted file in this way, and is related to the Steam Rom Manager process being terminated before it is done saving.
 
