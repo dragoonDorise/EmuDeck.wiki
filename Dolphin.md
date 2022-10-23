@@ -105,8 +105,8 @@ Updating this Emulator:
 | Shake Nunchuck               | `R2`                                |
 | Sideways Toggle              | `Select` + `R3`                     |
 | Attach Wiimote               | `Select` + `Left Stick Down`        |
-| Next Wii Profile Select      | `Select` + `Left Stick Right`       |
-| Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
+| Next Input Profile Select    | `Select` + `Left Stick Right`       |
+| Previous Input Profile Select| `Select` + `Left Stick Left`        |
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
 | Previous Game Profile Select | `Select` + `Left Stick Down`        |
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`              |
