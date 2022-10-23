@@ -24,7 +24,7 @@ Updating this Emulator:
       - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#power-tools)
       - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#compression)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
-      - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
+      - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
       - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
 
@@ -174,20 +174,21 @@ For a visual, watch the following GIF:
 
 ***
 
-## How to Create Per Game Controller Layouts
+## How to Create Dolphin Controller Profiles
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 **Preface** 
 
-This section goes over how to create a custom game in Dolphin. However, you can still use this profile for any Gamecube/Wii game. 
-
-While in game, you can use the following hotkey to cycle through profiles: 
+This section goes over how to create a custom controller profile in Dolphin. You can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkey to cycle through profiles: 
 
 Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
 
 Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down`
 
-If you intend on using this INI profile for other games (without setting a specific game profile), keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
+Keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
+
+You can also set a specific game to use it: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis.  
+
 
 ***
 
