@@ -179,7 +179,7 @@ For a visual, watch the following GIF:
 
 **Preface** 
 
-This section goes over how to create a custom controller profile in Dolphin. You can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkey to cycle through profiles: 
+This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkey to cycle through profiles: 
 
 Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
 
@@ -187,12 +187,12 @@ Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down`
 
 Keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
 
-You can also set a specific game to use it: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis.  
+
 
 
 ***
 
-***How to Create a Per Game Controller Layout***
+***How to Create Dolphin Controller Profiles***
 
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
 2. 
