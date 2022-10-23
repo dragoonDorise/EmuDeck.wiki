@@ -26,7 +26,7 @@ Updating this Emulator:
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
       - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
-      - [How to Download Dolphin Controller Profiles and Set It For a Specific Game](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-download-dolphin-controller-profiles-and-set-it-for-a-specific-game)
+      - [How to Set Dolphin Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-profiles-on-a-per-game-basis)
 
 ***
 
@@ -231,14 +231,18 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
 
 ***
 
-## How to Download Dolphin Controller Profiles and Set It For a Specific Game
+## How to Set Dolphin Profiles On a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-1. Download a controller profile with an `.ini` extension type.
-   1. We have a page to collect Dolphin profiles here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin.
+1. Either download a controller profile with an `.ini` extension type or use one of EmuDeck's included layouts.
+   1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
+      1. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
+      2. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
+   2. We have a page to collect Dolphin profiles here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin.
 2. Place it in either the Gamecube or the Wii Profile folder.
-   1. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
-   2. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
+   1. Skip this step if you are using an EmuDeck included layout.
+   2. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
+   3. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
 3. Open the Dolphin emulator 
 4. Right click the game you would like to use this controller profile for, and click `Properties`.
 5. On the `Game Config` tab, press the `Editor` sub-tab. 
