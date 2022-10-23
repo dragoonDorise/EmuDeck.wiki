@@ -76,7 +76,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 |:------------------:|:-----------------------:|
 | Menu               | `L3` + `R3`             |
 | Exit               | `Select` + `Start `     |
-| Pause/Unpause      | `Select + A`            |
+| Pause/Unpause      | `Select` + `A`          |
 | Fast Forward       | `Select` + `R2`         |
 | Rewind             | `Select` + `L1`         |
 | Save State         | `Select` + `R1`         |
