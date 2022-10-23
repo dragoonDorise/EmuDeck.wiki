@@ -27,6 +27,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 3. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
+      - [Unexpected End](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-output)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
@@ -188,6 +189,18 @@ For a visual, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif" height="400">
 
+
+***
+
+## Unexpected end of JSON output
+
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+If you receive an error while trying to save the App List that is similar to this:
+
+syntaxerror: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON output
+
+You will need to delete the file and try again. It's possible to have more than one corrupted file in this way, and is related to the Steam Rom Manager process being terminated before it is done saving.
 
 ***
 
