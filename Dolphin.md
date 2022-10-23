@@ -26,7 +26,7 @@ Updating this Emulator:
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
       - [How to Create Per Game Controller Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
-      - [How to Set Dolphin Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-profiles-on-a-per-game-basis)
+      - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
 
 ***
 
@@ -231,7 +231,7 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
 
 ***
 
-## How to Set Dolphin Profiles On a Per-Game Basis
+## How to Set Dolphin Controller Profiles On a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 1. Either download a controller profile with an `.ini` extension type or use one of EmuDeck's included layouts.
