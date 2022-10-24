@@ -75,7 +75,7 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 
 * Folder Format: /PS3_GAME/USRDIR/eboot.bin
   * `.iso` files can be extracted into a folder
-  * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/197289187-e72b1e2f-28c2-4da2-aadc-5f0523998b1d.png" height="300">
+  * **Visual Reference:** <img src="https://user-images.githubusercontent.com/1683513/197632719-71784143-e637-4dc8-81f4-d61c59d4f28c.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
   * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
