@@ -36,7 +36,7 @@ Updating this Emulator:
 
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `/Emulation/roms/psx`
-* BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for PSX BIOS)
+* BIOS location: `/Emulation/bios` 
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example Set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
 
