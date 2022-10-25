@@ -25,15 +25,13 @@
 
 ### Preface
 
-To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. 
-
-**Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
+**Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
 However, managing multi-track games requires a different process. You can create a playlist file (m3u) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
 
 This section will go over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on those respective pages. 
 
-Playstation 1 can use PBP files, which compresses multiple discs into one file. For instructions, jump to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
+In addition to playlist files, Playstation 1 can use PBP files, which compresses multiple discs into one file. For instructions, jump to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
 
 **Important:** 
 
