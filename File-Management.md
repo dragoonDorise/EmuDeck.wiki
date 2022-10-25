@@ -97,7 +97,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
   * Download Link: https://github.com/Ryujinx/release-channel-master/releases
 * Steam ROM Manager
   * Executable Location: `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
-  * Download Link: https://github.com/SteamGridDB/steam-rom-manager
+  * Download Link: https://github.com/SteamGridDB/steam-rom-manager/releases
 * Vita3K
   * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Yuzu
