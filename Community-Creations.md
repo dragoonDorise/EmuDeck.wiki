@@ -2316,7 +2316,7 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 
 ***
 
-### The Legend Of Zelda: Link's Awakening
+### The Legend Of Zelda: Links Awakening
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 Yuzu on portable mode (idk if docked loses somes frames), accuracy on high, cpu on unsafe, make sure you have powertools and then use smt off & finally use v1.0.0 of the game + the 60fps mod found here https://cdn.discordapp.com/attachments/356187763139280896/724250990928461834/Stable-60fps-v2.zip
