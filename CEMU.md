@@ -31,7 +31,7 @@ Compatibility List: https://compat.cemu.info/
 Setting up CEMU Questionnaire:
 
 1. Is your ROM encrypted? If yes, is your `keys.txt` in the right place?
-   1. CEMU File Formats: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
+   1. Which CEMU File Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    2. `keys.txt` Location: `/Emulation/roms/wiiu`
 2. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
    1. `keys.txt` Location: `/Emulation/roms/wiiu`
@@ -39,7 +39,7 @@ Setting up CEMU Questionnaire:
    1. Even if you placed a key for your game in `keys.txt`, you may still have the incorrect key. 
 4. Did you transfer your ROM from another computer and did you compare file sizes to ensure it transferred successfully? 
 5. Did you turn on Proton in Steam? If yes, turn it off. If you are unsure, check.
-   1. Read: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton
+   1. How do I check?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton
 
 
 ***
