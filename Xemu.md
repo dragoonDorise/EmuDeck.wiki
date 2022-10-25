@@ -135,7 +135,7 @@ make
 
 ### Method 4: dd (Linux)
 
-**May not work on Steam Deck, needs testing**
+**Note:** May not work on Steam Deck, needs testing.
 
 Refer to Xemu's wiki for instructions, https://xemu.app/docs/disc-images/#about-redump-isos. 
 
