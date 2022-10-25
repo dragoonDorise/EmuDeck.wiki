@@ -85,18 +85,24 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 * CEMU (Swap out its EXE)
   * Executable Location: `/Emulation/roms/wiiu/cemu.exe`
+  * Download Link: https://github.com/cemu-project/Cemu
 * EmulationStation-DE
   * Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+  * Download Link: https://gitlab.com/es-de/emulationstation-de/-/packages/
 * PCSX2-QT
   * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
+  * Download Link: https://pcsx2.net/downloads/#nightly-anchor
 * Ryujinx
   * Executable Location: `/home/deck/Applications/publish/Ryujinx`
+  * Download Link: https://github.com/Ryujinx/release-channel-master/releases
 * Steam ROM Manager
   * Executable Location: `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+  * Download Link: https://github.com/SteamGridDB/steam-rom-manager
 * Vita3K
   * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Yuzu
   * Executable Location: `/home/deck/Applications/yuzu.AppImage`
+  * Download Link: https://github.com/yuzu-emu/yuzu-mainline/releases
 
 Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
@@ -108,7 +114,7 @@ You do not have to match the original name to Yuzu, which may help with keeping 
 2. Open the respective emulator location using the list above.
 3. Rename or delete the original emulator file.
    1. Rename it so it can be distinguished from your downloaded file (`Yuzu` to `Yauzu` or add a `.bak` to the end of the file extension) 
-4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, click `Is executable`. 
+4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, check `Is executable`. 
 
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
