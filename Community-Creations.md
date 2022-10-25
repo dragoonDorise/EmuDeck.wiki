@@ -29,7 +29,7 @@
       1. [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#rpcs3-playstation-3)
           1. [Metal Gear Solid 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#metal-gear-solid-4)
       2. [Yuzu (Nintendo Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch)
-          1. [The Legend of Zelda: Link's Awakening](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#switch-game-1)
+          1. [The Legend of Zelda: Link's Awakening](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#the-legend-of-zelda-links-awakening)
 
 ***
 
