@@ -25,11 +25,19 @@
 
 ### Preface
 
-To manage multiple files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. For `PBP` (PSX) files, refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
+To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. **Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam Rom Manager after compression to update your shortcuts. 
 
-This compression will make it a lot easier to manage your files. 
 
-**Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam Rom Manager after compression to update your shortcuts. 
+However, managing multi-track games requires a different process. You can create a playlist file (m3u) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. This section goes over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on those respective pages. 
+
+Playstation 1 can use PBP files, which compresses multiple discs into one file. For instructions, jump to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
+
+**Important:** 
+
+* PCSX2 and Dolphin do not support m3u files. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
+
 
 ***
 
@@ -51,14 +59,6 @@ Fortunately these m3u files are easy to create.
 Watch the following GIF for a visual: 
 
 <img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="400">
-
-***
-
-**Important:** 
-
-* PCSX2 and Dolphin do not support m3u files. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
 ***
 
