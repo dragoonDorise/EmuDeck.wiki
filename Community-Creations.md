@@ -28,6 +28,8 @@
 2. [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#special-game-configurations)
       1. [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#rpcs3-playstation-3)
           1. [Metal Gear Solid 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#metal-gear-solid-4)
+      2. [Yuzu (Nintendo Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch)
+          1. [Switch Game 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#switch-game-1)
 
 ***
 
@@ -2304,5 +2306,17 @@ These are just the settings I got to work, maybe mess around with it and let me 
 Good luck out there, this game will work now albeit running kinda like trash, there's a lot of frame inconsistencies and audio either cutting out or missing altogether but it is technically able to be played (though I would not consider it above the threshold of "playable") I think the results are promising and with some community tweaking we can get this masterpiece to generally playable state on steam deck.
 
 You can find the guide here: https://github.com/dragoonDorise/EmuDeck/wiki/Metal-Gear-Solid-4---RPCS3-Setup-Guide.
+
+***
+
+## Yuzu (Nintendo Switch)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+Refer to the EmuDeck wiki on how to set up and configure RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
+
+***
+
+### Switch Game 1
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 ***
