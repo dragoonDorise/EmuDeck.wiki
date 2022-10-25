@@ -2312,7 +2312,7 @@ You can find the guide here: https://github.com/dragoonDorise/EmuDeck/wiki/Metal
 ## Yuzu (Nintendo Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Refer to the EmuDeck wiki on how to set up and configure RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
+Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
 
 ***
 
