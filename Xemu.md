@@ -6,6 +6,8 @@ Github: https://github.com/mborgerson/xemu
 
 Compatibility List: https://xemu.app/#compatibility
 
+Xemu Wiki: https://xemu.app/docs/download/
+
 Quickstart Guide (Skip the HDD requirement, it is pre-included with EmuDeck): https://xemu.app/docs/required-files/
 
 Updating this Emulator:
@@ -128,5 +130,13 @@ make
 3. Rename the .ISO to something without spaces like `game-redump.iso` (doesn't have to be this exact name)
 4. Navigate to the directory containing your .ISO
 5. Run `extract-xiso -r game-redump.iso` 
+
+***
+
+### Method 4: dd (Linux)
+
+**May not work on Steam Deck, needs testing**
+
+Refer to Xemu's wiki for instructions, https://xemu.app/docs/disc-images/#about-redump-isos. 
 
 ***
