@@ -38,7 +38,8 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
 * ROM location: `/Emulation/roms/xbox`
 * BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
-* Required BIOS: `mcpx_1.0.bin` and modified retail `"COMPLEX 4627" BIOS`, named `Complex_4627v1.03.bin` exactly. 
+* Required BIOS: `mcpx_1.0.bin` and modified retail BIOS 
+  * Example: `"COMPLEX 4627" BIOS`, named `Complex_4627v1.03.bin` exactly. 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
