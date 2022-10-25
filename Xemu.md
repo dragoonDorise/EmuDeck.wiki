@@ -133,7 +133,19 @@ make
 
 ***
 
-### Method 4: dd (Linux)
+### Method 4: extract-iso (Mac)
+
+1. ⁠Open terminal
+2. In terminal type the following: `Xcode-select --install`
+3. Click allow on the Pop-up
+4. Navigate to `extract-xiso`, cd `the/path/to/extract-xiso`
+5. Type `make`
+6. Then type the following: `sudo chmod +x extract-iso`
+7. Finally run the executable: `./extract-xiso name\of\game.iso`
+
+***
+
+### Method 5: dd (Linux)
 
 **Note:** May not work on Steam Deck, needs testing.
 
