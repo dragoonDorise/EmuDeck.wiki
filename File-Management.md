@@ -27,7 +27,7 @@
 
 To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. 
 
-**Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam Rom Manager after compression to update your shortcuts. 
+**Note:** If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
 However, managing multi-track games requires a different process. You can create a playlist file (m3u) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
 
