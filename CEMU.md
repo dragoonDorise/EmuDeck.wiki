@@ -28,7 +28,7 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with CEMU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Setting up CEMU Questionnaire:
+**Setting up CEMU Questionnaire:**
 
 1. Is your ROM encrypted? If yes, is your `keys.txt` in the right place?
    1. Which CEMU File Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
