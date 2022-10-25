@@ -33,7 +33,7 @@ Setting up CEMU Questionnaire:
 1. Is your ROM encrypted? If yes, is your `keys.txt` in the right place?
    1. CEMU File Formats: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    2. `keys.txt` Location: `/Emulation/roms/wiiu`
-2. If you are getting an Unable to launch game error, did you place the `keys.txt` in the right place?
+2. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
    1. `keys.txt` Location: `/Emulation/roms/wiiu`
 3. If you placed the `keys.txt` in the right place, and your ROM is still not working, does your `keys.txt` have the correct key for the ROM?
    1. Even if you placed a key for your game in `keys.txt`, you may still have the incorrect key. 
