@@ -2316,13 +2316,20 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 
 ***
 
-### The Legend Of Zelda Links Awakening
+### The Legend Of Zelda: Link's Awakening
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Yuzu on portable mode (idk if docked loses somes frames), accuracy on high, cpu on unsafe, make sure you have powertools and then use smt off & finally use v1.0.0 of the game + the 60fps mod found here https://cdn.discordapp.com/attachments/356187763139280896/724250990928461834/Stable-60fps-v2.zip
+**Recommended Settings**
+* Yuzu on portable mode (idk if docked loses somes frames)
+* accuracy on high, cpu on unsafe, 
+* make sure you have powertools and then use smt off
+* use v1.0.0 of the game 
 
-This mod disables the blur effect which also increases some performance giving you some frames back https://cdn.discordapp.com/attachments/356187763139280896/798516893840965632/Blur_Removal.zip
+**Recommended Mods**
+* This mod disables the blur effect which also increases some performance giving you some frames back https://cdn.discordapp.com/attachments/356187763139280896/798516893840965632/Blur_Removal.zip
+* the 60fps mod found here https://cdn.discordapp.com/attachments/356187763139280896/724250990928461834/Stable-60fps-v2.zip
 
-This all equates to 60fps almost everywhere, I lose a couple of frames in Mabe Village and Animal Village but its not a big deal IMO.
+**How well does it perform after these tweaks?**
+* This all equates to 60fps almost everywhere, I lose a couple of frames in Mabe Village and Animal Village but its not a big deal IMO.
 
 ***
