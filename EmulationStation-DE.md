@@ -137,9 +137,10 @@ Watch the following GIF for a visual:
 2. Place all of your bin/cue or chd files with the m3u file in a folder. 
 3. Rename the folder to match the m3u file exactly. 
 
-**Note:** This method is not compatible with Steam ROM Manager. 
+**Note:** 
 
-**Note:** Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files for additional details.
+* This method is not compatible with Steam ROM Manager. 
+* Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files for additional details.
 
 
 ***
