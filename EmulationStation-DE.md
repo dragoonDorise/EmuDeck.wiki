@@ -127,7 +127,9 @@ Watch the following GIF for a visual:
 
 1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
 2. In EmulationStation-DE, press select on a disc entry, press `EDIT THIS GAME'S METADATA`, scroll down, toggle on `Hidden`, press `save`, `apply`.
-Repeat for each disc entry. 
+3. Repeat for each disc entry. 
+
+***
 
 ### Method 2:  Directories interpreted as files
 
@@ -135,7 +137,7 @@ Repeat for each disc entry.
 2. Place all of your bin/cue or chd files with the m3u file in a folder. 
 3. Rename the folder to match the m3u file exactly. 
 
-**Note:** This method is not compatible with Steam Rom Manager. 
+**Note:** This method is not compatible with Steam ROM Manager. 
 
 **Note:** Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files for additional details.
 
