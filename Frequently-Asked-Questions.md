@@ -344,7 +344,7 @@ On this `Tools & Stuff` menu, you will find a large set of customization tools f
 
 ***
 
-**PowerTools:**
+### PowerTools
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for additional detail.
 
@@ -352,7 +352,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**GyroDSU:**
+### GyroDSU
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for additional detail.
 
@@ -360,7 +360,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**EmuDeck Compressor:**
+### EmuDeck Compressor
 
 * Compresses your PSX, PS2, SegaCD, and Dreamcast games from Bin/Cue to CHD.
 * Compresses your Gamecube and Wii games to RVZ.
@@ -371,7 +371,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**Update Emulators & Tools:**
+### Update Emulators & Tools
 
 * Update Flatpaks
   * Retroarch, Primehack, RPCS3, Citra, Dolphin, Duckstation, PPSSPP, Xemu
@@ -382,13 +382,13 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**Quick Settings**
+### Quick Settings
 
 Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300">
 
 ***
 
-**Check BIOS**
+### Check BIOS
 
 This screen verifies that you have the correct BIOS for the following systems:
 
@@ -406,7 +406,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**SaveBackup**
+### SaveBackup
 
 * Backup your ROM Saves
   * Choose from `Box`, `Dropbox`, `Google Drive`, `NextCloud`, and `OneDrive`
@@ -415,7 +415,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**Steam ROM Manager**
+### Steam ROM Manager
 
 * Launch Steam ROM Manager and add ROMs to your Steam library
   * The Steam ROM Manager shortcut has been deleted on your desktop and moved here. 
@@ -424,7 +424,7 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**Emulator Guides:**
+### Emulator Guides
 
 * A guide for each emulator EmuDeck installs
   * Includes the option to reset configurations on a per emulator basis
@@ -435,15 +435,15 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 ***
 
-**Emulation Showcase**
+### Emulation Showcase 
 
-* A guide form RetroGameCorps on how to set up EmuDeck
+* A guide from RetroGameCorps on how to set up EmuDeck
 
 Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058168-a39102ed-339e-428f-97f0-7e4a6f7463d3.png" height="300">
 
 ***
 
-**Uninstall EmuDeck**
+### Uninstall EmuDeck
 
 * Remove EmuDeck altogether from your system.
 
