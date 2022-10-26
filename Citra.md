@@ -78,7 +78,7 @@ Updating this Emulator:
 * .elf
 
 **IMPORTANT:** 
-* `.cia` can only be used if you install it through Citra. **Do not** place your `.cia` ROMs in either the `/Emulation/roms/3ds` or the `Emulation/roms/n3ds` folder. The .cia file format **is not** compatible with Steam Rom Manager and EmulationStation-DE.
+* `.cia` can only be used if you install it through Citra. **Do not** place your `.cia` ROMs in either the `/Emulation/roms/3ds` or the `/Emulation/roms/n3ds` folders. The .cia file format **is not** compatible with Steam ROM Manager and EmulationStation-DE.
 
 ***
 
