@@ -34,12 +34,15 @@ Compatibility List: https://compat.cemu.info/
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
    2. Which CEMU ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    3. `keys.txt` Location: `/Emulation/roms/wiiu`
-2. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
+2. Is your ROM decrypted?
+    1. Which CEMU ROM Formats are decrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats
+    2. If your ROM is decrypted, place the ROM in `/Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
+3. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
    1. `keys.txt` Location: `/Emulation/roms/wiiu`
-3. If you placed the `keys.txt` in the right place, and your ROM is still not working, does your `keys.txt` have the correct key for the ROM?
+4. If you placed the `keys.txt` in the right place, and your ROM is still not working, does your `keys.txt` have the correct key for the ROM?
    1. Even if you placed a key for your game in `keys.txt`, you may still have the incorrect key. 
-4. Did you transfer your ROM from another computer and did you compare file sizes to ensure it transferred successfully? 
-5. Did you turn on Proton in Steam? If yes, turn it off. If you are unsure, check.
+5. Did you transfer your ROM from another computer and did you compare file sizes to ensure it transferred successfully? 
+6. Did you turn on Proton in Steam? If yes, turn it off. If you are unsure, check.
    1. How do I check?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton
 
 
