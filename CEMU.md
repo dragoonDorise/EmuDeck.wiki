@@ -30,7 +30,7 @@ Compatibility List: https://compat.cemu.info/
 
 **Setting up CEMU Questionnaire:**
 
-1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place?
+1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
    2. Which CEMU ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    3. `keys.txt` Location: `/Emulation/roms/wiiu`
