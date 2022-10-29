@@ -10,25 +10,25 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 # Table of Contents
 
-1. [Getting Started with PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#getting-started-with-pcsx2)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#configuration)
-      - [Updating and Launching PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#file-formats)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys)
+1. [Getting Started with PCSX2](#getting-started-with-pcsx2)
+      - [Configuration](#configuration)
+      - [Updating and Launching PCSX2](#updating-and-launching-pcsx2)
+      - [File Formats](#file-formats)
+      - [Hotkeys](#hotkeys)
 
-2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-tips-and-tricks)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-performance-power-tools)
-      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool)
-
+2. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
+      - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
+      - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
+      - [Switch to Folder Memory Cards](#switch-to-folder-memory-cards)
 ***
 
 ## Getting Started with PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Config Location: `/home/deck/.config/PCSX2`
@@ -51,7 +51,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 ## Updating and Launching PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **Updating PCSX2**
 
@@ -71,7 +71,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 * .iso 
 * .bin 
@@ -80,7 +80,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 |            Hotkey           |        PCSX2-QT        |
 |:---------------------------:|:----------------------:|
@@ -102,12 +102,12 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 # PCSX2 Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 In some games on PCSX2, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
 
@@ -120,7 +120,7 @@ In addition to `Power Tools`, you can use the Steam Deck's pre-included battery 
 
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
@@ -129,5 +129,23 @@ The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/198798630-9cf85bc5-ff42-45c4-bceb-7fc4ac740c3c.png" height="300">
+
+***
+
+## Switch to Folder Memory Cards
+[Back to the Top](#table-of-contents)
+
+By default PCSX2 stores each memory card as a single file. This doesn't have any compatibility problems, but means that once you hit the 8MB limit you'll have to start manually swapping cards. You can get around this by converting to folders for your memory cards:
+
+1. Open PCSX2
+2. Settings menu > Memory cards
+3. Eject the memory cards you wish to convert, by clicking the appropriate eject icons near the top of the window
+4. Right click each card to convert, and select "Convert"
+5. Ensure the conversion type dropdown is set to "Folder" and click OK
+   1. This process will create a new folder that is a copy of the original memory card file. The file will be left intact as a backup.
+6. Right click the newly converted memory card folder, and select Use for slot 1/Use for slot 2 as appropriate
+7. At the bottom of the window, ensure "Automatically manage saves based on running game" is checked
+
+PCSX2 will now give each game it's own separate memory card automatically.
 
 ***
