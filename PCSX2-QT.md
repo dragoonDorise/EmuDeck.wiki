@@ -17,8 +17,8 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys)
 
 2. [PCSX2 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-tips-and-tricks)
-      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#power-tools)
-      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#compression)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-performance-power-tools)
+      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool)
 
 ***
 
@@ -106,7 +106,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 ***
 
-## Power Tools
+## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 In some games on PCSX2, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
@@ -119,7 +119,7 @@ In addition to `Power Tools`, you can use the Steam Deck's pre-included battery 
 ***
 
 
-## Compression
+## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#table-of-contents)
 
 To save space, you can compress a PCSX2 ROM from ISO or BIN/CUE to CHD. To do so, use the `Emudeck Compression Tool` on your desktop.
