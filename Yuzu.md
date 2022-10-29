@@ -23,7 +23,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#gyro)
-      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#power-tools)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
 
 
@@ -136,7 +136,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 
 ***
 
-## Power Tools
+## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters (Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve them). In `Power Tools`, it's recommended to turn SMT off. 
