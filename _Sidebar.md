@@ -8,7 +8,7 @@
 * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
 * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
 * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
-* [CEMU (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/CEMU)
+* [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
 * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
 * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
 * [PPSSPP (PSP)](https://github.com/dragoonDorise/EmuDeck/wiki/PPSSPP)
