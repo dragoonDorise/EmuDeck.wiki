@@ -24,9 +24,9 @@ Updating this Emulator:
       - [Controls](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#controls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#hotkeys)
 
-2. [PrimehackTips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-tips-and-tricks)
-      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#power-tools)
-      - [Compression](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#compression)
+2. [Primehack Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-tips-and-tricks)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-optimize-performance-power-tools)
+      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-optimize-storage-compression-tool)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#installing-custom-textures)
       - [How to Configure Primehack to work with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-configure-primehack-to-work-with-emulationstation-de)
 
@@ -137,7 +137,7 @@ Updating this Emulator:
 
 ***
 
-## Power Tools
+## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 Primehack may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
@@ -148,10 +148,17 @@ In addition to `Power Tools`, you can use the Steam Deck's pre-included battery 
 
 ***
 
-## Compression
+## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
-To save space, you can compress `Metroid Prime Trilogy` from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
+To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
+
+The `EmuDeck Compression Tool` will compress your Metroid Prime Trilogy ROM from ISO to RVZ.
+
+After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/198798630-9cf85bc5-ff42-45c4-bceb-7fc4ac740c3c.png" height="300">
+
 
 ***
 
