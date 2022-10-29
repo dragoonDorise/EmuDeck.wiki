@@ -21,6 +21,7 @@ Updating this Emulator:
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys)
 
 2. [Duckstation Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-tips-and-tricks)
+      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-optimize-storage-compression-tool)
       - [Managing Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#managing-multiple-discs)
 
 ***
@@ -118,10 +119,26 @@ Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
+
+
+
 ***
 
 # Duckstation Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+***
+
+## How to Optimize Storage (Compression Tool)
+
+To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
+
+The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or BIN/CUE to CHD.
+
+After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/198798630-9cf85bc5-ff42-45c4-bceb-7fc4ac740c3c.png" height="300">
+
 
 ***
 
