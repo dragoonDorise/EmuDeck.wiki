@@ -45,10 +45,10 @@ Updating this Emulator:
 
 **Note:** 
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
-* `Mame [Standalone]` shares its `/Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam Rom Manager will cause duplicates in your App List. 
+* `MAME [Standalone]` shares its `/Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam ROM Manager will cause duplicates in your App List. 
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -65,7 +65,7 @@ Updating this Emulator:
 
 * Launch `MAME` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `/Emulation/tools/launchers`, `mame.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -111,9 +111,9 @@ BIOS will be searched through 3 folders:
 ## Maintaining ROM Versions
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
-Ideally use ROMS that are the same version as MAME's version. MAME often releases improved versions of ROMS to fix issues. Issues are less of a concern with the most popular classics because most of those haven't changed in years. But to avoid having to track multiple different versions of your ROMS, most people just keep their romsets updated as  the emulator updates. 
+Ideally use ROMs that are the same version as MAME's version. MAME often releases improved versions of ROMs to fix issues. Issues are less of a concern with the most popular classics because most of those haven't changed in years. But to avoid having to track multiple different versions of your ROMs, most people just keep their ROM sets updated as  the emulator updates. 
 
-To understand how MAME works, look up the difference between merged and split ROM sets, and learn what a sample and a chd are and how they're used in conjunction with roms to deliver a playable game. 
+To understand how MAME works, look up the difference between merged and split ROM sets, and learn what a sample and a chd are and how they're used in conjunction with ROMs to deliver a playable game. 
 
 **Note:** Refer to https://docs.mamedev.org/usingmame/aboutromsets.html, for additional information. 
 
@@ -123,7 +123,7 @@ To understand how MAME works, look up the difference between merged and split RO
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 1. Open `Emulation/storage/mame`
-2. Copy bezel files, in .zip format, into this folder, named the same as the rom. 
+2. Copy bezel files, in .zip format, into this folder, named the same as the ROM. 
 3. Done.
 
 **Note:** Use the Bezel Project to locate bezels for your MAME ROMS: https://github.com/thebezelproject/BezelProject-Windows
