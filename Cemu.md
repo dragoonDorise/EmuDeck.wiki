@@ -31,9 +31,10 @@ Compatibility List: https://compat.cemu.info/
 **Setting up Cemu Questionnaire:**
 
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
-   1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
+   1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
    2. Which Cemu ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    3. `keys.txt` Location: `/Emulation/roms/wiiu`
+   4. If your ROM is NUS Format (a folder with .h3 and .app files), you will need to decrypt your ROM into the Loadline format (folder format with three subfolders - code, content, meta). Decryption methods cannot be discussed here or on the EmuDeck discord.
 2. Is your ROM decrypted?
     1. Which Cemu ROM Formats are decrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats
     2. If your ROM is decrypted, place the ROM in `/Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
@@ -62,7 +63,7 @@ Compatibility List: https://compat.cemu.info/
   * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates for DLC and updates. 
 * `keys.txt` Location: `/Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
-   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
+   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
 
 ### Works With
 * Steam Rom Manager
