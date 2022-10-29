@@ -124,7 +124,7 @@ In addition to `Power Tools`, you can use the Steam Deck's pre-included battery 
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
-The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or BIN/CUE to CHD. The Compression Tool will only compress BIN/CUE ROMs. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
+The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or BIN/CUE to CHD. If your ROM is a BIN/CUE, the Compression Tool will only compress it if you have both the BIN and the CUE files for a ROM. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
 
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
