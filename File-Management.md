@@ -83,7 +83,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 
 **Supported Emulators/Tools**
 
-* CEMU (Swap out its EXE)
+* Cemu (Swap out its EXE)
   * Executable Location: `/Emulation/roms/wiiu/cemu.exe`
   * Download Link: https://github.com/cemu-project/Cemu
 * EmulationStation-DE
