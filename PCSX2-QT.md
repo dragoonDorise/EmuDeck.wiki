@@ -130,6 +130,4 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/198798630-9cf85bc5-ff42-45c4-bceb-7fc4ac740c3c.png" height="300">
 
-To optimize storage, you can compress a PCSX2 ROM from ISO or BIN/CUE to CHD. To do so, use the `Emudeck Compression Tool` on your desktop.
-
 ***
