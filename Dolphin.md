@@ -22,7 +22,7 @@ Updating this Emulator:
 2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools)
-      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#-how-to-optimize-storage-compression-tool)
+      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
       - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
