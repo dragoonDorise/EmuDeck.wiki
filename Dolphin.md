@@ -132,7 +132,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 
 ***
 
-## Power Tools
+## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 In some games on Dolphin, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
@@ -144,7 +144,7 @@ In addition to `Power Tools`, you can use the Steam Deck's pre-included battery 
 
 ***
 
-## Compression
+## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 To save space, you can compress a Gamecube/Wii rom from ISO to RVZ. To do so, use the `Emudeck Compression Tool` on your desktop. 
