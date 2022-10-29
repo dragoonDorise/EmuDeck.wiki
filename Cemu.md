@@ -1,4 +1,4 @@
-# CEMU is a Wii U Emulator.
+# Cemu is a Wii U Emulator.
 
 Website: https://cemu.info/
 
@@ -8,34 +8,34 @@ Compatibility List: https://compat.cemu.info/
 
 # Table of Contents
 
-1. [Getting started with CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
+1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
-      - [Updating and Launching CEMU](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
+      - [Updating and Launching Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
       - ["Not Enough Space"](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
 
-2. [CEMU Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
+2. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#gyro)
       - [Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#wii-u-pro-controller-configuration)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
 ***
 
-# Getting started with CEMU
+# Getting started with Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Setting up CEMU Questionnaire:**
+**Setting up Cemu Questionnaire:**
 
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
-   2. Which CEMU ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
+   2. Which Cemu ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
    3. `keys.txt` Location: `/Emulation/roms/wiiu`
 2. Is your ROM decrypted?
-    1. Which CEMU ROM Formats are decrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats
+    1. Which Cemu ROM Formats are decrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats
     2. If your ROM is decrypted, place the ROM in `/Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
 3. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
    1. `keys.txt` Location: `/Emulation/roms/wiiu`
@@ -51,15 +51,15 @@ Compatibility List: https://compat.cemu.info/
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Executable Location (CEMU Script):  `/Emulation/tools/launchers/cemu.sh`
-  * Use `cemu.sh` to launch CEMU in desktop mode. 
+* Executable Location (Cemu Script):  `/Emulation/tools/launchers/cemu.sh`
+  * Use `cemu.sh` to launch Cemu in desktop mode. 
 * Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
-  * Do not launch CEMU in desktop mode with `cemu.exe`.
-* CEMU Configuration File: `/Emulation/roms/wiiu/settings.xml`
+  * Do not launch Cemu in desktop mode with `cemu.exe`.
+* Cemu Configuration File: `/Emulation/roms/wiiu/settings.xml`
 * Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
 * ROM Location: `/Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
-  * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/CEMU#installing-dlc-and-updates for DLC and updates. 
+  * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates for DLC and updates. 
 * `keys.txt` Location: `/Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
@@ -75,7 +75,7 @@ Compatibility List: https://compat.cemu.info/
 
 **IMPORTANT:**
 
-There is outdated info on the internet that indicates you need to set Proton on CEMU or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on CEMU or CEMU games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
+There is outdated info on the internet that indicates you need to set Proton on Cemu or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on Cemu or Cemu games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
 **Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.**
 
@@ -85,10 +85,10 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 ***
 
-## Updating and Launching CEMU
+## Updating and Launching Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Updating CEMU**
+**Updating Cemu**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
@@ -96,7 +96,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching CEMU in Desktop Mode**
+**Launching Cemu in Desktop Mode**
 
 * Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `/Emulation/tools/launchers`, `cemu.sh`
@@ -125,8 +125,8 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 * Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `/Emulation/roms/wiiu`
   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
-* Once you put ROMs in place, you must refresh the list of games by right clicking in the CEMU UI and clicking `Refresh Games List`.
-  * Your game will not show up in CEMU until you refresh. 
+* Once you put ROMs in place, you must refresh the list of games by right clicking in the Cemu UI and clicking `Refresh Games List`.
+  * Your game will not show up in Cemu until you refresh. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
 
 ***
@@ -192,9 +192,9 @@ Use the Emudeck Tool Updater to switch to version 1.27.1 and this issue will be 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-|  Hotkey                 | CEMU           |
+|  Hotkey                 | Cemu           |
 |-------------------------|----------------|
 |  Toggle Screens         | `R4`    |
 |  Swap Screens           | `R5`    |
@@ -214,7 +214,7 @@ CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 
 ***
 
-# CEMU Tips and Tricks
+# Cemu Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 ***
@@ -222,7 +222,7 @@ CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 ## Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Gyro for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually. 
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually. 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
 
@@ -233,7 +233,7 @@ Gyro for CEMU requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 
 Some games may require use of the Pro Controller or you may choose to use the Pro Controller layout. 
 
-When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. In order to use the `Wii U Pro Controller` layout, you need to change the controller profile in CEMU. Make sure to change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
+When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. In order to use the `Wii U Pro Controller` layout, you need to change the controller profile in Cemu. Make sure to change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
 
 **Tutorial**
 
