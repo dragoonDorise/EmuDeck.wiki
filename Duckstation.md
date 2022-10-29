@@ -130,6 +130,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## How to Optimize Storage (Compression Tool)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
