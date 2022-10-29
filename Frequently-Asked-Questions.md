@@ -375,8 +375,8 @@ Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/
 
 * Update Flatpaks
   * Retroarch, Primehack, RPCS3, Citra, Dolphin, Duckstation, PPSSPP, Xemu
-* Update AppImages (and CEMU)
-  * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, CEMU, Vita3K, Xenia
+* Update AppImages (and Cemu)
+  * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, Cemu, Vita3K, Xenia
 
 Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057801-a874768d-2d21-45b5-bd5d-3fb2db94abe6.png" height="300">
 
