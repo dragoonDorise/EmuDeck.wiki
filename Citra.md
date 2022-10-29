@@ -21,7 +21,7 @@ Updating this Emulator:
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#gyro)
-      - [Power Tools](https://github.com/dragoonDorise/EmuDeck/wiki/citra#power-tools)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
       - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#installing-custom-textures)
 
 ***
@@ -122,7 +122,7 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 
 ***
 
-## Power Tools
+## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off and set the thread count to 2. 
