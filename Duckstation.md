@@ -134,7 +134,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
-The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or BIN/CUE to CHD.
+The `EmuDeck Compression Tool` will compress your Playstation 2 ROMs from ISO or BIN/CUE to CHD. The Compression Tool will only compress BIN/CUE ROMs. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
 
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
