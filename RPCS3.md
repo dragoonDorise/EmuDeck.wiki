@@ -81,7 +81,7 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
   * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
 * Install `.rap` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
-  * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
+  * `.rap` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
 
 **Steam ROM Manager Parsers**
 
