@@ -25,7 +25,7 @@
 
 **IMPORTANT:** 
 * Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
-* If the BIOS box contains: `N/A`, that means the BIOS file is not required to play the respective system.
+* If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 * The chart can be scrolled horizontally. 
 
 |           System          	|       Folder Name       	|            Emulator            	|                                                           File Format                                                           	|                                                                                                              BIOS Files                                                                                                              	|
@@ -89,7 +89,7 @@
 
 **IMPORTANT:** 
 * Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
-* If the BIOS box contains: `N/A`, that means the BIOS file is not required to play the respective system.
+* If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 
 | Console/System            	| Folder Name             	| Retroarch Core (Click for Libretro Article)                                                                               	| File Types                                                                  	| BIOS Files                                                                                                                                                                                          	|
 |---------------------------	|-------------------------	|---------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
@@ -134,7 +134,7 @@
 
 **IMPORTANT:** 
 * Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
-* If the BIOS box contains: `N/A`, that means the BIOS file is not required to play the respective system.
+* If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 
 | System 	| Folder<br>Name 	| Emulator 	| File<br>Format 	| BIOS<br>Files 	|
 |---	|---	|---	|---	|---	|
