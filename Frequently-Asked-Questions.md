@@ -538,7 +538,8 @@ Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDe
 Pick a tutorial: 
 
 * Watch: https://www.youtube.com/watch?v=x4_Sexd1UAw
-* Read: https://www.reddit.com/r/SteamDeck/comments/wdyqya/the_semiultimate_guide_to_smb_shares_on_steam_deck/
+* Read (Verbose): https://www.reddit.com/r/SteamDeck/comments/wdyqya/the_semiultimate_guide_to_smb_shares_on_steam_deck/
+* Read (Succinct): https://www.reddit.com/r/SteamDeck/comments/tfjq1m/how_to_connect_to_smb_shares/iosxjcm/
 
 ***
 
