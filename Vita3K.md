@@ -30,6 +30,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
+* Config Location: `/home/deck/Applications/Vita3K`
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Storage Location: `/Emulation/storage/Vita3K`
   * Contains: `ux0`
