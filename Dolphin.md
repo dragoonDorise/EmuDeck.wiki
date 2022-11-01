@@ -185,7 +185,7 @@ For a visual, watch the following GIF:
 
 **Preface** 
 
-This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkey to cycle through profiles: 
+This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkeys to cycle through profiles: 
 
 Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
 
