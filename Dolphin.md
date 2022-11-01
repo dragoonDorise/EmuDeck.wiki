@@ -185,20 +185,14 @@ For a visual, watch the following GIF:
 
 **Preface** 
 
-This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkeys to cycle through profiles: 
-
-Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
-
-Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down`
-
-**Keep in mind** 
-
-1. Creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
-2. EmuDeck currently comes with 6 profiles for Wii and 2 profiles for Gamecube.
+1. This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkeys to cycle through profiles: 
+      1. Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
+      2. Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down
+2. EmuDeck currently comes with 6 profiles for Wii and 2 profiles for Gamecube. You can use these as a base to create a profile for your game of choice, using this section's tutorial. 
       1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
       2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
       3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
-
+3. **Warning:** Creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
 
 ***
 
