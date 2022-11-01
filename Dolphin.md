@@ -191,9 +191,13 @@ Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
 
 Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down`
 
-Keep in mind, that creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
+**Keep in mind** 
 
-
+1. Creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
+2. EmuDeck currently comes with 6 profiles for Wii and 2 profiles for Gamecube.
+      1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
+      2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
+      3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
 
 
 ***
