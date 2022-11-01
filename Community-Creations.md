@@ -65,7 +65,7 @@ This section will go over how to share and post your Steam Input Layouts on this
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/197310108-e3ddfdfe-0081-489c-aa07-90c314223fa7.png" height="300">
 8. Click `Save new-local-only binding file` and save your controller layout.
 9. Exit out of Big Picture Mode.
-10. Your template will be saved to: `/home/deck/.steam/steam/userdata/[yourID]/241100/remote/controller_config/[gamename]`.
+10. Your template will be saved to: `/home/deck/.steam/steam/userdata/[yourID]/241100/remote/controller_config/[gamename]/`.
     1. `.steam` is an invisible folder by default, click the hamburger menu in the top right, click `Show Hidden Files` to un-hide it. 
 11. Copy this template to another folder of your choice.
 12. Right click, click `Open with Kwrite`.
