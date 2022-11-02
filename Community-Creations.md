@@ -107,8 +107,8 @@ This section will go over how to share and post your Steam Input Layouts on this
 ```
 
 10. Create a new section on this page under Steam Input in the `Table of Contents`, refer to `Steam Input Layout 1` as a sample.
-   1. Create a Github Account to edit this page first, if you have not done so already. 
-   2. At the moment, `Steam Input Layout 4` through `Steam Input Layout 7` can be edited and replaced with your templates. 
+    1. Create a Github Account to edit this page first, if you have not done so already. 
+    2. At the moment, `Steam Input Layout 4` through `Steam Input Layout 7` can be edited and replaced with your templates. 
 11. Paste the contents of the file into your newly created section, include a brief description and any prerequisites. 
 12. Place ``` at the top and the bottom of the pasted profile, refer to `Steam Input Layout 1` as a sample.
 13. Save the page.
