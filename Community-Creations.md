@@ -51,25 +51,20 @@ This section will go over how to share and post your Steam Input Layouts on this
 **Tutorial**
 
 1. Create a new Steam Input Layout in Game Mode. 
-2. After you are finished, press the Gear icon on the controller layout screen, click `Export Layout`, change `Export Type` to `New Template`.
+2. After you are finished, press the Gear icon on the controller layout screen, click `Export Layout`, change `Export Type` to `New Personal Save`.
    1. Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/197309764-e203bc69-e0b3-4bbf-947c-4141f1d895df.png" height="300">
    2. Visual Reference 2: <img src="https://user-images.githubusercontent.com/108900299/197309794-404dbe92-6509-485a-8b1f-59f71d965584.png" height="300">
-   3. Visual Reference 3: <img src="https://user-images.githubusercontent.com/108900299/197309814-b63298d2-3db4-48c7-8b88-260481e885a3.png" height="300">
+   3. Visual Reference 3: <img src="https://user-images.githubusercontent.com/108900299/199398759-7db86406-0c13-4f68-8545-4857d1a507ea.png" height="300">
 3. Switch to Desktop Mode.
-4. In Desktop Mode, open Steam, click `View` at the top, click `Big Picture Mode`. 
-   1. If it crashes, try again.
-5. Click `Library`, select the game you created the layout for, click `Manage Shortcut` on the left.
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/197309905-2d1c25ee-aacd-4eff-9cf6-1205ce23fd9b.png" height="300">
-6. Click `Controller Configuration`, `Browse Configs` at the bottom of the screen, select the layout you created.
-7. Click `Export Layout` at the bottom of the screen.
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/197310108-e3ddfdfe-0081-489c-aa07-90c314223fa7.png" height="300">
-8. Click `Save new-local-only binding file` and save your controller layout.
-9. Exit out of Big Picture Mode.
-10. Your template will be saved to: `/home/deck/.steam/steam/userdata/[yourID]/241100/remote/controller_config/[gamename]/`.
-    1. `.steam` is an invisible folder by default, click the hamburger menu in the top right, click `Show Hidden Files` to un-hide it. 
-11. Copy this template to another folder of your choice.
-12. Right click, click `Open with Kwrite`.
-13. Edit the top part of the file using the following template: 
+4. Open Konsole. 
+5. In Konsole, enter: `grep --recursive "<yourprofilename>" ~/.steam/steam/userdata`
+   1. Replace `<yourprofilename>` entirely with the profile name you created in Step 1. 
+   2. Visual Reference (Using `Community Creations` as an example): <img src="https://user-images.githubusercontent.com/108900299/199399154-1d4a9e60-f2cd-4a13-bf89-c2fb2fb4280a.png" height="300">
+6. Open the folder path outputted by the command. 
+   1. `~/.steam` is an invisible folder by default, in Dolphin (File Explorer), press the hamburger button in the top right, ☰, press `Show Hidden Files`.  
+7. Copy this template to another folder of your choice.
+8. Right click, click `Open with Kwrite` or a text editor of your choice.
+9. Edit the top part of the file using the following template: 
 
 **Template:**
 
@@ -111,12 +106,13 @@ This section will go over how to share and post your Steam Input Layouts on this
 	"localization"
 ```
 
-14. Create a new section on this page under Steam Input in the `Table of Contents`, refer to `Steam Input Layout 1` as a sample.
-   1. At the moment, `Steam Input Layout 4` through `Steam Input Layout 7` can be edited and replaced with your templates. 
-15. Paste the contents of the file into your newly created section, include a brief description and any prerequisites. 
-16. Place ``` at the top and the bottom of the pasted profile, refer to `Steam Input Layout 1` as a sample
-17. Save the page
-18. You have now successfully shared your profile
+10. Create a new section on this page under Steam Input in the `Table of Contents`, refer to `Steam Input Layout 1` as a sample.
+   1. Create a Github Account to edit this page first, if you have not done so already. 
+   2. At the moment, `Steam Input Layout 4` through `Steam Input Layout 7` can be edited and replaced with your templates. 
+11. Paste the contents of the file into your newly created section, include a brief description and any prerequisites. 
+12. Place ``` at the top and the bottom of the pasted profile, refer to `Steam Input Layout 1` as a sample.
+13. Save the page.
+14. You have now successfully shared your profile. 
 
 ***
 
