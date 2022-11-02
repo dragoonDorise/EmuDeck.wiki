@@ -63,6 +63,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 6. Open the folder path outputted by the command. 
    1. `~/.steam` is an invisible folder by default, in Dolphin (File Explorer), press the hamburger button in the top right, ☰, press `Show Hidden Files`.  
 7. Copy this template to another folder of your choice.
+   1. Rename the copied file to something descriptive, like the profile name created in Step 1. 
 8. Right click, click `Open with Kwrite` or a text editor of your choice.
 9. Edit the top part of the file using the following template: 
 
@@ -77,11 +78,11 @@ This section will go over how to share and post your Steam Input Layouts on this
 	"description"		leave this alone
 	"creator"		leave this alone
 	"progenitor"		leave this alone
-	"url"		        change to: "template://[file name].vdf"
+	"url"		        change to: "template://<file name>.vdf"
 	"export_type"		change to:  "template"
 	"controller_type"		"controller_neptune"
-	"major_revision"		"0"
-	"minor_revision"		"0"
+	"major_revision"	leave this alone
+	"minor_revision"	leave this alone
 	"Timestamp"		leave this alone
 	"localization"
 ```
