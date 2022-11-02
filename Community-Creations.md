@@ -52,7 +52,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 
 1. Create a new Steam Input Layout in Game Mode. 
 2. After you are finished, press the Gear icon on the controller layout screen, click `Export Layout`, change `Export Type` to `New Personal Save`.
-   1. Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/197309764-e203bc69-e0b3-4bbf-947c-4141f1d895df.png" height="300">
+   1. Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/199400389-e35e7877-0dec-4fde-bdea-28104d981dab.png" height="300">
    2. Visual Reference 2: <img src="https://user-images.githubusercontent.com/108900299/197309794-404dbe92-6509-485a-8b1f-59f71d965584.png" height="300">
    3. Visual Reference 3: <img src="https://user-images.githubusercontent.com/108900299/199398759-7db86406-0c13-4f68-8545-4857d1a507ea.png" height="300">
 3. Switch to Desktop Mode.
