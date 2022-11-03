@@ -69,11 +69,11 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 
 **List of Projects installed by EmuDeck**
 
-* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader)
+* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
 * [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
-* [Power Tools](https://github.com/NGnius/PowerTools)
+* [Power Tools](https://github.com/NGnius/PowerTools) *Optional
 * [Retroarch](https://github.com/libretro/RetroArch/)
-* [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU)
+* [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
 * [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
 **List of Standalone Emulators installed by EmuDeck**
