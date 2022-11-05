@@ -1000,7 +1000,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 
 Piximator, an EmuDeck community member, created a Steam Input profile for the NSO Nintendo 64 Controller, https://www.nintendo.com/store/products/nintendo-64-controller/. 
 
-**Profile Name:** `template://ppsspp_controller_config.vdf`
+**Profile Name:** `nintendo switch online n64 controller.vdf`
 
 ```
 "controller_mappings"
