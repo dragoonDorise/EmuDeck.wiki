@@ -3080,6 +3080,8 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 ### The Legend Of Zelda: Link's Awakening
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
+**Credit:** `SardineCat`
+
 **Recommended Settings**
 * Yuzu on portable mode (idk if docked loses somes frames)
 * accuracy on high, cpu on unsafe, 
