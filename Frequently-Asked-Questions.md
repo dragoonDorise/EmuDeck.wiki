@@ -767,8 +767,6 @@ Power Tools Website: https://github.com/NGnius/PowerTools
 
 ### Installing Deckyloader and Power Tools
 
-By default, Emudeck installs Power Tools, a plugin for Deckyloader, and Deckyloader itself in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install Power Tools (EmuDeck is designed to be re-run):
-
 **Note:** Skip step 1-3 if you have already set a sudo password. 
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
