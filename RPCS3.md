@@ -75,13 +75,14 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 
 * Folder Format: /PS3_GAME/USRDIR/eboot.bin
   * `.iso` files can be extracted into a folder
+  * Place the folder in `/Emulation/roms/ps3`
   * **Visual Reference:** <img src="https://user-images.githubusercontent.com/1683513/197632719-71784143-e637-4dc8-81f4-d61c59d4f28c.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
-  * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
+  * `.pkg` files are installed to: `/Emulation/storage/rpcs3/dev_hdd0/game/`
 * Install `.rap` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
-  * `.rap` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
+  * `.rap` files are installed to: `/Emulation/storage/rpcs3/dev_hdd0/game/`
 
 **Steam ROM Manager Parsers**
 
