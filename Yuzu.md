@@ -117,6 +117,8 @@ Combo hotkeys have been mapped for this emulator.
 | Docked Mode  | `Start` + `DPAD Up`   |
 | GPU Accuracy | `Start` + `DPAD Down` |
 | Filter       | `Start` + `DPAD Left` |
+| Pause        | `Select` + `A`        |
+| Fast Forward | `Select` + `R2`       |
 
 ***
 
