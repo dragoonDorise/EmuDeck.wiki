@@ -30,6 +30,8 @@ Compatibility List: https://compat.cemu.info/
 
 **Setting up Cemu Questionnaire:**
 
+**Disclaimer:** Cemu is shifting away from encrypted ROMs (WUX, NUS, WUD). It is recommended you use decrypted ROMs (Loadline, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you intend on using an encrypted ROM, read the following questionnaire. 
+
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
    2. Which Cemu ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
