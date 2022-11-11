@@ -498,12 +498,18 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 **Tutorial 1**
 
+**On the Steam Deck**
+
 1. Open `Konsole`
-2. Type  `passwd` and follow the prompts to set a password for the account (your password will be invisible, press enter when you've finished, you will be prompted to type it once again as confirmation)
-3. Type `sudo systemctl enable --now sshd` to both start and permanently enable the service
-4. Type `ip addr`, jot down the `V4` number
-5. Install Filezilla or WinSCP on your computer (not the Steam Deck) (No additional program is needed on the Steam Deck)
-6. Setup a connection to your deck using the following format: 
+2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
+   1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
+3. In Konsole, type `sudo systemctl enable --now sshd` to both start and permanently enable the service
+4. In Konsole, type `ip addr`, jot down the `V4` number
+
+**On the Non-Steam Deck PC**
+
+1. Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck)
+2. Setup a connection to your deck using the following format: 
 
 **IP Address / Host Name** =  `steamdeck` or the `V4` number you received in `Step 4`
 
