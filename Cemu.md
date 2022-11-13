@@ -206,6 +206,8 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 
 **Note:** The `Blow Mic` hotkey only works if you are using the gamepad. 
 
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
 ***
 
 ## Known Issues:
