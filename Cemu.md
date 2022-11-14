@@ -141,6 +141,8 @@ The WUA format is a compressed version of the loadline format. It contains your 
 
 Here's how to convert to WUA:
 
+**Note:** Encrypted ROMs (WUX, WUD, NUS) cannot be converted to WUA. 
+
 1. Open Cemu
 2. Click `Tools`, `Title Manager`
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201561912-95b38755-1f00-405c-9f14-5d01fbbb5621.png" height="300">
