@@ -23,6 +23,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
       - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
       - [Why Are My Games Not Showing Up in Steam Rom Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
+      - [Why do some of my multi-disc games not show up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
 
 
 3. [Steam Rom Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
@@ -111,6 +112,16 @@ Your games may not show up for a few reasons:
 
 ***
 
+## Why do some of my multi-disc games not show up in Steam ROM Manager?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+Primarily with the Playstation 2 parser, turning on `Remove (...) and [...] brackets` will trim the ROM name and cause Steam ROM Manager to deem multiple discs of the same game as the same file. When you generate an app list, only one of your discs will show up. 
+
+To fix this, turn off `Remove (...) and [...] brackets` in the Playstation 2 Parser. 
+
+**Visual Reference:**  <img src="https://user-images.githubusercontent.com/108900299/201766872-18a0a927-95bb-43c6-bbac-2ef771b2bd85.png" height="300">
+
+***
 
 # Steam Rom Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
