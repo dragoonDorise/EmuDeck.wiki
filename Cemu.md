@@ -143,7 +143,7 @@ Here's how to convert to WUA:
 
 1. Open Cemu
 2. Click `Tools`, `Title Manager`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201561912-95b38755-1f00-405c-9f14-5d01fbbb5621.png" height="300"
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201561912-95b38755-1f00-405c-9f14-5d01fbbb5621.png" height="300">
 3. Either search for your ROM or find it in the list
 4. Select the ROM with the word `base` in the `Type` column
 5. Verify the pop-up prompt has your base game, your update, and your DLC files
