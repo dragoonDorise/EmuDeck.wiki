@@ -38,6 +38,12 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 # Getting started with Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
+**Steam ROM Manager Checklist**
+
+* Learn how to open Steam ROM Manager in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager
+* Learn how to use your Steam Deck controls while Steam ROM Manager is open: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls
+* Learn how to save and generate an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list
+
 ***
 
 ## Configuration
