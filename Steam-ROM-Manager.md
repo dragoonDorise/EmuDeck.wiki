@@ -123,6 +123,16 @@ To fix this, turn off `Remove (...) and [...] brackets` in the Playstation 2 Par
 
 ***
 
+## Unexpected end of JSON input
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+If you receive an error while trying to save the App List that is similar to this:
+
+`syntax error: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON input`
+
+You will need to delete the file by opening the path in the error message. After deleting the file, try generating your app list again. It's possible to have more than one corrupted file in this way and is related to the Steam ROM Manager process being terminated before it is done saving.
+
+***
 # Steam ROM Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
@@ -201,17 +211,6 @@ For a visual, watch the following GIF:
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif" height="400">
 
 
-***
-
-## Unexpected end of JSON input
-
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
-
-If you receive an error while trying to save the App List that is similar to this:
-
-`syntax error: /home/deck/.steam/steam/userdata/<USERID>/config/addeditemsv2.json: unexpected end of JSON input`
-
-You will need to delete the file by opening the path in the error message. After deleting the file, try generating your app list again. It's possible to have more than one corrupted file in this way and is related to the Steam ROM Manager process being terminated before it is done saving.
 
 ***
 
