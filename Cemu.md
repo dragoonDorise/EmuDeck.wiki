@@ -160,7 +160,7 @@ Here's how to convert to WUA:
 
 ### Preface
 
-DLC and Updates must be installed using the title manager. They save to mlc01 which resides in the wiiu folder.
+DLC and Updates must be installed using the title manager. They save to mlc01, in `/Emulation/roms/wiiu` folder.
 
 **IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam Rom Manager.  
 
@@ -168,15 +168,17 @@ DLC and Updates must be installed using the title manager. They save to mlc01 wh
 
 ### Installing DLC/Updates Through Cemu
 
-![image](https://user-images.githubusercontent.com/1683513/174212261-5bc5279a-e49c-4db4-9a97-5680e160009b.png)
+1. Launch Cemu on Desktop Mode
+2. Click `File` in the top left, click `Install game title, update, or DLC...`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201563073-05165165-6b0c-4b00-b0de-9a02e81de3fd.png" height="300">
+3. Click `/` and either navigate to your SD card, `/run/media/mmcblk0p1` or to your home folder `/home/deck`
+4. Select the parent folder (named '<Game Name: Update ###`> or `<Game Name: DLC Y`>) of your update or DLC
+5. On the right, you will see `code`, `content`, and `meta`
+6. Select `meta`, and click `OK` in the bottom right
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201563629-e619e6d7-af95-4778-8ed5-e6cea5f7fa3d.png" height="300">
+7. Wait a moment, and your DLC or update will be successfully installed. Repeat for each DLC or update
 
-Launch Cemu on Desktop Mode and use the above menu to install the meta.xml for DLC and Updates. **Note:** Do not use this for actual games. Installing the game will copy it to your MLC01 folder, taking up space which is already in use in your roms folder.
-
-<img src="https://user-images.githubusercontent.com/1683513/169674336-a72c5f87-e761-4ff3-9823-ad70d9678bac.png" width="200" height="100">
-
-You may encounter difficulty if the files you wish to install aren't in the same path as Cemu is. Please make sure to temporarily copy the update / DLC folders to the wiiu folder if you get an error like the one above.
-
-<img src="https://user-images.githubusercontent.com/1683513/169717197-31c2cfe5-8ac0-46a8-95c9-ef4eafe7b127.png" width="200" height="100">
+**GIF**: <img src="https://user-images.githubusercontent.com/108900299/201563676-12836b79-42b7-48d9-9756-f3edf2273534.gif" height="400">
 
 ***
 
