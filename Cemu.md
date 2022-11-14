@@ -28,7 +28,22 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Setting up Cemu Questionnaire:**
+**Setting up Cemu Checklist**
+
+* Place your ROMs in `/Emulation/roms/wiiu/roms`
+  * Do not place your updates and DLC here, follow the instructions here: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates to install your DLC and updates 
+* It is highly recommended that you use decrypted ROMs 
+  * Loadline
+  * WUA
+* If you plan on using encrypted ROMs, place your keys in `keys.txt`, in `/Emulation/roms/wiiu`
+  * WUX
+  * WUD
+  * NUS
+* After you have placed your ROMs in the folder above, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
+
+***
+
+**Setting up Cemu Questionnaire**
 
 **Disclaimer:** Cemu is shifting away from encrypted ROMs (WUX, NUS, WUD). It is recommended you use decrypted ROMs (Loadline, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you intend on using an encrypted ROM, read the following questionnaire. 
 
