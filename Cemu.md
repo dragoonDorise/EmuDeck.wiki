@@ -172,7 +172,7 @@ DLC and Updates must be installed using the title manager. They save to mlc01, i
 2. Click `File` in the top left, click `Install game title, update, or DLC...`
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201563073-05165165-6b0c-4b00-b0de-9a02e81de3fd.png" height="300">
 3. Click `/` and either navigate to your SD card, `/run/media/mmcblk0p1` or to your home folder `/home/deck`
-4. Select the parent folder (named '<Game Name: Update ###`> or `<Game Name: DLC Y`>) of your update or DLC
+4. Select the parent folder (named `<Game Name: Update ###>` or `<Game Name: DLC Y>`) of your update or DLC
 5. On the right, you will see `code`, `content`, and `meta`
 6. Select `meta`, and click `OK` in the bottom right
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201563629-e619e6d7-af95-4778-8ed5-e6cea5f7fa3d.png" height="300">
