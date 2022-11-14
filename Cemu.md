@@ -15,7 +15,6 @@ Compatibility List: https://compat.cemu.info/
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
-      - ["Not Enough Space"](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
 
@@ -204,16 +203,6 @@ US Breath of the wild for example:
 
 * DLC:     `mlc01/usr/title/0005000c/101c9400/` {code, content, meta } go here
 
-***
-
-## "Not Enough Space"
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
-
-Because of the way Proton launches Cemu, Cemu may claim you are out of space, even though you have plenty. 
-
-This is an issue with Cemu 1.26 (the stable build of Cemu which is installed by default). 
-
-Use the Emudeck Tool Updater to switch to version 1.27.1 and this issue will be corrected. You can swap back to 1.26 at any time if you wish using the same tool.
 
 ***
 
