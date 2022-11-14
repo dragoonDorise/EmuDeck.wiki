@@ -13,6 +13,7 @@ Compatibility List: https://compat.cemu.info/
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
       - [Updating and Launching Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
+      - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
       - ["Not Enough Space"](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#not-enough-space)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
@@ -131,6 +132,26 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * Once you put ROMs in place, you must refresh the list of games by right clicking in the Cemu UI and clicking `Refresh Games List`.
   * Your game will not show up in Cemu until you refresh. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
+
+***
+
+## How to Convert to WUA
+
+The WUA format is a compressed version of the loadline format. It contains your base game, DLC, and updates all in one single file. The WUA format is a lot less fuss than the other formats, requires no keys, and is the most friendly format for EmulationStation-DE.
+
+Here's how to convert to WUA:
+
+1. Open Cemu
+2. Click `Tools`, `Title Manager`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201561912-95b38755-1f00-405c-9f14-5d01fbbb5621.png" height="300"
+3. Either search for your ROM or find it in the list
+4. Select the ROM with the word `base` in the `Type` column
+5. Verify the pop-up prompt has your base game, your update, and your DLC files
+   1. You can either place these update and DLC files in `/Emulation/roms/wiiu/roms` temporarily or install them: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates
+6. Wait, it may take a while
+7. Right click in Cemu, and click `Refresh Game List` to refresh your file path in Cemu to the newly created WUA file
+
+**GIF:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/378de344c80bca61732515928cb5581086014b95/GIFs/How%20to%20Convert%20to%20WUA.gif" height="400">
 
 ***
 
