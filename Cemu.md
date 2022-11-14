@@ -32,7 +32,7 @@ Compatibility List: https://compat.cemu.info/
 
 * Place your ROMs in `/Emulation/roms/wiiu/roms`
   * Do not place your updates and DLC here, follow the instructions here: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates to install your DLC and updates 
-* It is highly recommended that you use decrypted ROMs (Loadline, WUA). 
+* It is highly recommended that you use decrypted ROMs (Loadline, WUA)
   * If you plan on using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `/Emulation/roms/wiiu`
 * After you have placed your ROMs in the folder above, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
 
