@@ -182,7 +182,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 * `/run/media/SDCARDNAME/Emulation/roms` 
   * **Note:** To locate this file path, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
   * **Note:** Your SD Card may be named: `mmcblk0p1`
-* In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/roms`
+* In Dolphin (file manager), click `Primary` on the left. Open `Emulation/roms`
 
 ***
 
@@ -204,7 +204,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 * `/run/media/SDCARDNAME/Emulation/bios` 
   * **Note:** To locate this file path, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
   * **Note:** Your SD Card may be named: `mmcblk0p1`
-* In Dolphin (file manager), click `Primary` on the left. Open `/Emulation/bios`
+* In Dolphin (file manager), click `Primary` on the left. Open `Emulation/bios`
 
 **IMPORTANT:** 
 
@@ -400,7 +400,7 @@ This screen verifies that you have the correct BIOS for the following systems:
 * Sega Saturn
 * Nintendo DS
 * Dreamcast
-  * Your Dreamcast BIOS must be placed in: `/Emulation/bios/dc`
+  * Your Dreamcast BIOS must be placed in: `Emulation/bios/dc`
 
 Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057997-920bb8ca-46db-4501-8d51-8dc49ae24aec.png" height="300">
 
