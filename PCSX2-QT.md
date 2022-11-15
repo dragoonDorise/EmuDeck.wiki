@@ -33,10 +33,10 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Config Location: `/home/deck/.config/PCSX2`
   * Contains: `cheats`, `cheats_ni`, `cheats_ws`, `gamesettings`, `inis`, `inputprofiles`, and `logs`
-* Storage Location: `/Emulation/storage/PCSX2`
+* Storage Location: `Emulation/storage/PCSX2`
   * Contains: `cache`, `covers`, `snaps`, and `textures`
-* ROM location: `/Emulation/roms/ps2/`
-* BIOS location: `/Emulation/bios/`  
+* ROM location: `Emulation/roms/ps2/`
+* BIOS location: `Emulation/bios/`  
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
 
@@ -45,7 +45,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 **Important Info:** Prior to version 0.17.6 of EmuDeck, we used the Flatpak version of PCSX2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -58,15 +58,15 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
 * Manual file replacement of `pcsx2-Qt.AppImage` 
-  * Refer to /Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage for instructions.
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 **Launching PCSX2 in Desktop Mode**
 
 * Launch `PCSX2-QT-EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `pcsx2-Qt.sh`
+* Launch the script from `Emulation/tools/launchers`, `pcsx2-Qt.sh`
 * Launch the AppImage in `/home/deck/Applications/pcsx2-Qt.AppImage`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
