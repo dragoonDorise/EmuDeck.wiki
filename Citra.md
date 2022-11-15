@@ -58,7 +58,7 @@ Updating this Emulator:
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching Dolphin in Desktop Mode**
+**Launching Citra in Desktop Mode**
 
 * Launch `Citra` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `/Emulation/tools/launchers`, `citra.sh`
