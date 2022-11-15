@@ -32,10 +32,10 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.libretro.RetroArch`
-* Storage: `/Emulation/storage/retroarch`
+* Storage: `Emulation/storage/retroarch`
   * Contains: `cheats`
 * ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
-* BIOS: `/Emulation/bios`
+* BIOS: `Emulation/bios`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
@@ -51,7 +51,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 **Launching Retroarch in Desktop Mode**
 
 * Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `retroarch.sh`
+* Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 **Updating Retroarch**
@@ -98,7 +98,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 **IMPORTANT:** 
-* Files go directly into the `/Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
+* Files go directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 * The chart can be scrolled horizontally. 
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart. 
