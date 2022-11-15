@@ -30,10 +30,10 @@ Compatibility List: https://compat.cemu.info/
 
 **Setting up Cemu Checklist**
 
-* Place your ROMs in `/Emulation/roms/wiiu/roms`
+* Place your ROMs in `Emulation/roms/wiiu/roms`
   * Do not place your updates and DLC here, follow the instructions here: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates to install your DLC and updates 
 * It is highly recommended that you use decrypted ROMs (Loadline, WUA)
-  * If you plan on using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `/Emulation/roms/wiiu`
+  * If you plan on using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
 * After you have placed your ROMs in the folder above, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
 
 ***
@@ -45,13 +45,13 @@ Compatibility List: https://compat.cemu.info/
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
    2. Which Cemu ROM Formats are encrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats 
-   3. `keys.txt` Location: `/Emulation/roms/wiiu`
+   3. `keys.txt` Location: `Emulation/roms/wiiu`
    4. If your ROM is NUS Format (a folder with .h3 and .app files), you will need to decrypt your ROM into the Loadline format (folder format with three subfolders - code, content, meta). Decryption methods cannot be discussed here or on the EmuDeck discord.
 2. Is your ROM decrypted?
     1. Which Cemu ROM Formats are decrypted?: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats
-    2. If your ROM is decrypted, place the ROM in `/Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
+    2. If your ROM is decrypted, place the ROM in `Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
 3. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
-   1. `keys.txt` Location: `/Emulation/roms/wiiu`
+   1. `keys.txt` Location: `Emulation/roms/wiiu`
 4. If you placed the `keys.txt` in the right place, and your ROM is still not working, does your `keys.txt` have the correct key for the ROM?
    1. Even if you placed a key for your game in `keys.txt`, you may still have the incorrect key. 
 5. Did you transfer your ROM from another computer and did you compare file sizes to ensure it transferred successfully? 
@@ -64,16 +64,16 @@ Compatibility List: https://compat.cemu.info/
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Executable Location (Cemu Script):  `/Emulation/tools/launchers/cemu.sh`
+* Executable Location (Cemu Script):  `Emulation/tools/launchers/cemu.sh`
   * Use `cemu.sh` to launch Cemu in desktop mode. 
-* Executable Location (Windows EXE): `/Emulation/roms/wiiu/cemu.exe`
+* Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
   * Do not launch Cemu in desktop mode with `cemu.exe`.
-* Cemu Configuration File: `/Emulation/roms/wiiu/settings.xml`
-* Persistent Storage: `/Emulation/roms/wiiu/mlc01/`
-* ROM Location: `/Emulation/roms/wiiu/roms` 
+* Cemu Configuration File: `Emulation/roms/wiiu/settings.xml`
+* Persistent Storage: `Emulation/roms/wiiu/mlc01/`
+* ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
   * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates for DLC and updates. 
-* `keys.txt` Location: `/Emulation/roms/wiiu`
+* `keys.txt` Location: `Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
 
@@ -112,7 +112,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 **Launching Cemu in Desktop Mode**
 
 * Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `cemu.sh`
+* Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
 
 
@@ -127,16 +127,16 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * WUA (requires Cemu 1.27.1 or higher) 
     * Decrypted, does not require `keys.txt`
 * WUX
-    * Encrypted, requires `keys.txt` in `/Emulation/roms/wiiu/`
+    * Encrypted, requires `keys.txt` in `Emulation/roms/wiiu/`
 * WUD 
-    * Encrypted, requires `keys.txt` in `/Emulation/roms/wiiu/`
+    * Encrypted, requires `keys.txt` in `Emulation/roms/wiiu/`
 * NUS
     * A folder with `.h3` and `.app` files
     * Encrypted, can be decrypted into a `Loadline (rpx)` folder. Decryption methods cannot be discussed here or on the EmuDeck discord.
 
 **IMPORTANT:**
 
-* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `/Emulation/roms/wiiu`
+* Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
   * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
 * Once you put ROMs in place, you must refresh the list of games by right clicking in the Cemu UI and clicking `Refresh Games List`.
   * Your game will not show up in Cemu until you refresh. 
@@ -158,7 +158,7 @@ Here's how to convert to WUA:
 3. Either search for your ROM or find it in the list
 4. Select the ROM with the word `base` in the `Type` column
 5. Verify the pop-up prompt has your base game, your update, and your DLC files
-   1. You can either place these update and DLC files in `/Emulation/roms/wiiu/roms` temporarily or install them: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates
+   1. You can either place these update and DLC files in `Emulation/roms/wiiu/roms` temporarily or install them: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates
 6. Wait, it may take a while
 7. Right click in Cemu, and click `Refresh Game List` to refresh your file path in Cemu to the newly created WUA file
 
@@ -171,7 +171,7 @@ Here's how to convert to WUA:
 
 ### Preface
 
-DLC and Updates must be installed using the title manager. They save to mlc01, in `/Emulation/roms/wiiu` folder.
+DLC and Updates must be installed using the title manager. They save to mlc01, in `Emulation/roms/wiiu` folder.
 
 **IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam Rom Manager.  
 
