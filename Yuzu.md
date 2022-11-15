@@ -24,6 +24,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
+      - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
 
 
@@ -150,6 +151,26 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters (Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve them). In `Power Tools`, it's recommended to turn SMT off. 
 
 **How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+
+***
+
+## How to Install Mods
+
+**Yuzu Mods:** https://yuzu-emu.org/wiki/switch-mods/
+**Yuzu Mod Instructions:** https://yuzu-emu.org/help/feature/game-modding/
+
+1. In Desktop Mode, open Yuzu
+2. Right click a game you intend on modding
+3. Click `Open Mod Data Location`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798674-bdc115fd-b6f9-465f-a9d3-39374e756a97.png" height="300">
+4. Place your mod folder in the opened folder
+   1. You may need to extract the mod first
+   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798900-ec578de7-de6f-45f7-b5a4-dfc2fd82b4c3.png" height="300">
+5. In Yuzu, right click the same game, open `Properties`, click the `Add-Ons` tab
+6. Check the box to the left of your mod(s)
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201799059-bd2e8a1a-0549-47ea-9d7b-1b5b75807f8d.png" height="300">
+
+***
 
 ## Special Characters 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
