@@ -22,7 +22,7 @@ Updating this Emulator:
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
       - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
-      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#installing-custom-textures)
+      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
 
 ***
 
@@ -131,7 +131,7 @@ In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `
 
 ***
 
-## Installing Custom Textures
+## How to Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 Here's how to install custom textures for Citra:
