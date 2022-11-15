@@ -3135,6 +3135,8 @@ ROM Hack Sources
   * If you plan on using Steam ROM Manager to add this ROM Hack to Steam, it may not have art yet on https://www.steamgriddb.com/. If it does not have art, create a page here: https://www.steamgriddb.com/ and locate some custom art for the ROM Hack so others can use it in the future as well. 
   * Not all ROM Hacks can be applied using the following method. For ROM Hacks that do not use the below method and do not have a Linux equivalent program to apply patches, you can either use Wine/Proton (through Lutris or Steam), or you can use a Windows computer to apply these patches and transfer over the patched ROM Hack. 
 
+**Tutorial**
+
 1. Locate a ROM Hack you would like to use and its associated game ROM
    1. Example: 
         * File 1: A clean ROM of Pokemon Emerald for the Nintendo Gameboy Advance
