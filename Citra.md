@@ -32,7 +32,7 @@ Compatibility List: https://citra-emu.org/game/
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
-* ROM location: `/Emulation/roms/3ds`
+* ROM location: `Emulation/roms/3ds` or `Emulation/roms/n3ds`
 * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
    * _Only necessary if the 3DS ROM is encrypted_
    * If the `sysdata` folder does not exist, create it. 
@@ -58,7 +58,7 @@ Compatibility List: https://citra-emu.org/game/
 **Launching Citra in Desktop Mode**
 
 * Launch `Citra` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `citra.sh`
+* Launch the script from `Emulation/tools/launchers`, `citra.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
@@ -75,7 +75,7 @@ Compatibility List: https://citra-emu.org/game/
 * .elf
 
 **IMPORTANT:** 
-* `.cia` can only be used if you install it through Citra. **Do not** place your `.cia` ROMs in either the `/Emulation/roms/3ds` or the `/Emulation/roms/n3ds` folders. The .cia file format **is not** compatible with Steam ROM Manager and EmulationStation-DE.
+* `.cia` can only be used if you install it through Citra. **Do not** place your `.cia` ROMs in either the `Emulation/roms/3ds` or the `Emulation/roms/n3ds` folders. The .cia file format **is not** compatible with Steam ROM Manager and EmulationStation-DE.
 
 ***
 
