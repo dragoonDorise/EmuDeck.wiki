@@ -3086,6 +3086,7 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 * Yuzu on portable mode (idk if docked loses somes frames)
 * accuracy on high, cpu on unsafe, 
 * make sure you have powertools and then use smt off
+  * How to install Power Tools: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 * use v1.0.0 of the game 
 
 **Recommended Mods**
@@ -3095,6 +3096,6 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 
 **How well does the game perform after these tweaks?**
 * This all equates to 60fps almost everywhere, I lose a couple of frames in Mabe Village and Animal Village but its not a big deal IMO.
-* Fixes the invisible chain chomp bug
+* Fixes the invisible Chain Chomp bug
 
 ***
