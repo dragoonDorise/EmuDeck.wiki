@@ -42,6 +42,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
 * Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+* Scraped Media Location: `/Emulation/tools/downloaded_media`
 * Config Location: `/home/deck/.emulationstation`
   * Contains: `collections`, `custom_systems`, `gamelists`, `scrapers`, `scripts`, and `themes`
 
