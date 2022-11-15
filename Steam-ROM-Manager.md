@@ -49,7 +49,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-* Executable Location: `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+* Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 * Config Location: `/home/deck/.config/steam-rom-manager`
 
 Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
@@ -71,7 +71,7 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 
 * Launch `Steam ROM Manager` through `Tools & stuff` in `EmuDeck`
 * Launch `Steam ROM Manager` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the AppImage in `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+* Launch the AppImage in `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 
 
 ***
