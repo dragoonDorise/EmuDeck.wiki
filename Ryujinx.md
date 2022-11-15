@@ -35,11 +35,11 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 * Executable Location: `/home/deck/Applications/publish/Ryujinx`
 * Config Location: `/home/deck/.config/Ryujinx/`
-* Storage: `/Emulation/storage/Ryujinx`
-  * It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `/Emulation/roms/switch`.
+* Storage: `Emulation/storage/Ryujinx`
+  * It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `Emulation/roms/switch`.
   * Contains: `games`
-* ROMs: `/Emulation/roms/switch/`
-* Keys: `/Emulation/bios/ryujinx/keys/`
+* ROMs: `Emulation/roms/switch/`
+* Keys: `Emulation/bios/ryujinx/keys/`
 * Firmware: Install through Ryujinx GUI
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
@@ -64,7 +64,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 **Launching Ryujinx in Desktop Mode**
 
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `/Emulation/tools/launchers`, `ryujinx.sh`
+2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
 3. Launch the binary in `/home/deck/Applications/publish/Ryujinx`
 4. Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
@@ -86,7 +86,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 ## DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `/Emulation/roms/switch`.
+It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `Emulation/roms/switch`.
 
 Do not keep your DLC / update files in the rom folder or Steam ROM Manager will try to parse and launch them.
 
