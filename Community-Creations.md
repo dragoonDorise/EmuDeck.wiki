@@ -3126,6 +3126,9 @@ ROM Hack Sources
 * ROMHacking: https://www.romhacking.net/
 * GBAtemp: https://gbatemp.net/
 * PokeCommunity: https://www.pokecommunity.com/
+* Metroid Construction: https://metroidconstruction.com/hacks.php
+* Sega Xtreme: https://segaxtreme.net/resources/categories/translations.9/
+* GameBanana: https://gamebanana.com/
 
 **IMPORTANT**: 
   * Everything can be done on the Steam Deck itself
