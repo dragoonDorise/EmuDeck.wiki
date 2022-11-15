@@ -38,7 +38,7 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -55,7 +55,7 @@ Updating this Emulator:
 
 * Launch `PPSSPP` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `ppsspp.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
