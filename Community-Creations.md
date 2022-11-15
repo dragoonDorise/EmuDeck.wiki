@@ -3089,10 +3089,12 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 * use v1.0.0 of the game 
 
 **Recommended Mods**
+* How to install mods: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods
 * This mod disables the blur effect which also increases some performance giving you some frames back https://cdn.discordapp.com/attachments/356187763139280896/798516893840965632/Blur_Removal.zip
 * the 60fps mod found here https://cdn.discordapp.com/attachments/356187763139280896/724250990928461834/Stable-60fps-v2.zip
 
 **How well does the game perform after these tweaks?**
 * This all equates to 60fps almost everywhere, I lose a couple of frames in Mabe Village and Animal Village but its not a big deal IMO.
+* Fixes the invisible chain chomp bug
 
 ***
