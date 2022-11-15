@@ -26,6 +26,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
       - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
+      - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-game-configurations)
 
 
 ***
@@ -206,3 +207,13 @@ Known **Cases**:
 If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs. 
 
 ***
+
+## Special Game Configurations
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+Some games will take additional setup, requiring mods or an extensive alteration of settings. The EmuDeck Community Creations page collects these configurations in one centralized location. 
+
+You can submit or view special game configurations here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch
+
+***
+
