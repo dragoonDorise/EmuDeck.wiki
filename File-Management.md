@@ -25,7 +25,7 @@
 
 ### Preface
 
-**Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam Rom Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
+**Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam ROM Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
 However, managing multi-track games requires a different process. You can create a playlist file (m3u) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
 
@@ -36,7 +36,7 @@ In addition to playlist files, Playstation 1 can use PBP files, which compresses
 **Important:** 
 
 * PCSX2 and Dolphin do not support m3u files. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam Rom Manager. 
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
 
@@ -84,10 +84,10 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
 **Supported Emulators/Tools**
 
 * Cemu (Swap out its EXE)
-  * Executable Location: `/Emulation/roms/wiiu/cemu.exe`
+  * Executable Location: `Emulation/roms/wiiu/cemu.exe`
   * Download Link: https://github.com/cemu-project/Cemu
 * EmulationStation-DE
-  * Executable Location: `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
+  * Executable Location: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
   * Download Link: https://gitlab.com/es-de/emulationstation-de/-/packages/
 * PCSX2-QT
   * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
@@ -96,7 +96,7 @@ Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmo
   * Executable Location: `/home/deck/Applications/publish/Ryujinx`
   * Download Link: https://github.com/Ryujinx/release-channel-master/releases
 * Steam ROM Manager
-  * Executable Location: `/Emulation/tools/srm/Steam-ROM-Manager.AppImage`
+  * Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
   * Download Link: https://github.com/SteamGridDB/steam-rom-manager/releases
 * Vita3K
   * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
