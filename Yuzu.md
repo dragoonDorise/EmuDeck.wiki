@@ -22,7 +22,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
-      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#gyro)
+      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
 
@@ -135,12 +135,12 @@ Combo hotkeys have been mapped for this emulator.
 
 ***
 
-## Gyro
+## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
 
-**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
 ***
 
