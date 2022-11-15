@@ -29,7 +29,7 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 # Getting Started with RPCS3
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
-In order to play a game on RPCS3, you need to install the firmware through the RPCS3 UI. In desktop mode, open RPCS3, either in the application menu or through its shortcut in `/Emulation/tools/launchers/rpcs3.sh`. In RPCS3, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
+In order to play a game on RPCS3, you need to install the firmware through the RPCS3 UI. In desktop mode, open RPCS3, either in the application menu or through its shortcut in `Emulation/tools/launchers/rpcs3.sh`. In RPCS3, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
 
 Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: https://wiki.rpcs3.net/index.php?title=Main_Page. 
 
@@ -39,9 +39,9 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
-* Storage Location: `/Emulation/storage/rpcs3`
+* Storage Location: `Emulation/storage/rpcs3`
   * Contains: `dev_hdd0` (contains `disc`, `game`, `home`, `photo`, and `savedata`)
-* ROM location: `/Emulation/roms/ps3`
+* ROM location: `Emulation/roms/ps3`
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
 
 **Note:** 
@@ -50,7 +50,7 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 * Your game will not show in the RPCS3 UI until you add it manually through the `Add Game` option under `File` in the top left. 
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de for instructions)
 
 ***
@@ -66,8 +66,8 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 **Launching RPCS3 in Desktop Mode**
 
 * Launch `RPCS3` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `rpcs3.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the script from `Emulation/tools/launchers`, `rpcs3.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -76,14 +76,14 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 
 * Folder Format: `/PS3_GAME/USRDIR/eboot.bin`
   * `.iso` files can be extracted into a folder (use PowerISO or PeaZip from the Discover Store to extract)
-  * Place the folder in `/Emulation/roms/ps3`
+  * Place the folder in `Emulation/roms/ps3`
   * **Visual Reference:** <img src="https://user-images.githubusercontent.com/1683513/197632719-71784143-e637-4dc8-81f4-d61c59d4f28c.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
-  * `.pkg` files are installed to: `/Emulation/storage/rpcs3/dev_hdd0/game/`
+  * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
 * Install `.rap` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.rap` files to the RPCS3 UI
-  * `.rap` files are installed to: `/Emulation/storage/rpcs3/dev_hdd0/game/`
+  * `.rap` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
 
 **Steam ROM Manager Parsers**
 
@@ -108,7 +108,7 @@ N/A
 1. In `Desktop Mode`, open RPCS3
 2. In the top left click, `File`, click `Add Game`, locate your game
 3. Right click your game, click `Create Shortcut`, click `Create Desktop Shortcut`
-4. On your desktop, you should see an icon for your game. Move this icon to `/Emulation/roms/ps3`
+4. On your desktop, you should see an icon for your game. Move this icon to `Emulation/roms/ps3`
 5. Right click the shortcut, click `Open with KWrite`
 6. Edit the Exec line using the following template (Asura's Wrath is being used as an example):
 
