@@ -3150,7 +3150,7 @@ ROM Hack Sources
 4. For the top field, `ROM File`, browse to your clean ROM
 5. For the bottom field, `Patch File`, browse to your patch
 6. Click `Apply Patch` 
-7. Save this newly patched ROM, rename it to match the ROM Hack, and place it in the respective system folder within `/Emulation/roms`
+7. Save this newly patched ROM, rename it to match the ROM Hack, and place it in the respective system folder within `Emulation/roms`
 
 
 
@@ -3170,12 +3170,12 @@ To submit an emulator for integration into EmuDeck, use the following template:
 
 Include the following configurations:
 
-* Create a .sh file for the emulator in `/Emulation/tools/launchers`
+* Create a .sh file for the emulator in `Emulation/tools/launchers`
 * Create a Steam ROM Manager Parser
 * Create an emulator function, to download the emulator and configure proper permissions
-* Create a storage directory, if necessary, in `/Emulation/storage`
-* Configure emulator saves location in `/Emulation/saves`
-  * If not doable, create a saves link in `/Emulation/saves`
+* Create a storage directory, if necessary, in `Emulation/storage`
+* Configure emulator saves location in `Emulation/saves`
+  * If not doable, create a saves link in `Emulation/saves`
 * Create a controller profile
 * Configure hotkeys
   * If not doable using Steam Deck buttons, create a Steam input profile mapping keyboard keys to Steam Deck buttons
