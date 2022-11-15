@@ -39,13 +39,13 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 * Config Location: `/home/deck/.mame`
-* Storage: `/Emulation/storage/mame`
+* Storage: `Emulation/storage/mame`
   * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
-* ROM location: `/Emulation/roms/arcade`
+* ROM location: `Emulation/roms/arcade`
 
 **Note:** 
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
-* `MAME [Standalone]` shares its `/Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam ROM Manager will cause duplicates in your App List. 
+* `MAME [Standalone]` shares its `Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam ROM Manager will cause duplicates in your App List. 
 
 ### Works With
 * Steam ROM Manager
@@ -64,7 +64,7 @@ Updating this Emulator:
 **Launching MAME in Desktop Mode**
 
 * Launch `MAME` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `mame.sh`
+* Launch the script from `Emulation/tools/launchers`, `mame.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
@@ -147,7 +147,7 @@ To understand how MAME works, look up the difference between merged and split RO
 
 EmuDeck installs both MAME (Standalone, installed as a flatpak), and Retroarch's MAME core. 
 
-In order to use MAME (Standalone), make sure your ROMs are in `/Emulation/roms/arcade`. 
+In order to use MAME (Standalone), make sure your ROMs are in `Emulation/roms/arcade`. 
 
 In order to use MAME (Standalone) for EmulationStation-DE, make sure you are selecting `MAME [Standalone]` in the `Alternative Emulators` menu.
 
