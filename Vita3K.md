@@ -38,7 +38,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de for instructions)
 
 ***
@@ -59,7 +59,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 * Launch `Vita3K EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
 * Launch the binary in `/home/deck/Applications/Vita3K/Vita3K`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -82,7 +82,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 2. Rename the folder to match the game ID (typically in this format: PCSEXXXXX, PCSAXXXXX)
 3. Place the game folder in `Emulation/roms/psvita/InstalledGames`
 4. Open Vita3K, and click the refresh button in the top right
-5. (optional) Parse the game in Steam Rom Manager
+5. (optional) Parse the game in Steam ROM Manager
 
 
 ## Updating and Launching Vita3K
@@ -96,7 +96,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ### Launching in Desktop Mode
 
 1. Launch `Vita3K EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam Rom Manager
+2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam ROM Manager
 3. Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
 4. Launch from `/home/deck/Applications/Vita3K/Vita3K`
 
