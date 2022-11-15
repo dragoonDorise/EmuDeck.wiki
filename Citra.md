@@ -45,7 +45,7 @@ Updating this Emulator:
 
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -62,7 +62,7 @@ Updating this Emulator:
 
 * Launch `Citra` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `/Emulation/tools/launchers`, `citra.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -147,12 +147,12 @@ Here's how to install custom textures for Citra:
 5. Put your texture files directly into this folder.
 6. Your texture pack should now be installed. 
 
-**IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from Steam Rom Manager or EmulationStation-DE. 
+**IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from Steam ROM Manager or EmulationStation-DE. 
 
 There are two workarounds:
 
 * Turn off `Preload Textures`. Turning off `Preload Textures` may negatively impact performance.
-* Turn on `Preload Textures` and launch your game directly from Citra instead of through Steam Rom Manager or EmulationStation-DE. 
+* Turn on `Preload Textures` and launch your game directly from Citra instead of through Steam ROM Manager or EmulationStation-DE. 
 
 For a visual on how to install custom textures, watch the following GIF:
 
