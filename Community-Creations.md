@@ -31,6 +31,12 @@
       2. [Yuzu (Nintendo Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch)
           1. [The Legend of Zelda: Link's Awakening](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#the-legend-of-zelda-links-awakening)
 
+3. [Tools and Utilities](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#tools-and-utilities)
+      1. [How to Set Up SyncThing](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-set-up-syncthing)
+      2. [How to Use ROM Hacks](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-use-rom-hacks)
+
+4. [How to Contribute to EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-contribute-to-emudeck)
+      1. [How to Submit an Emulator Package](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-submit-an-emulator-package)
 ***
 
 # Controller Configurations
@@ -3097,5 +3103,77 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 **How well does the game perform after these tweaks?**
 * This all equates to 60fps almost everywhere, I lose a couple of frames in Mabe Village and Animal Village but its not a big deal IMO.
 * Fixes the invisible Chain Chomp bug
+
+***
+
+# Tools and Utilities
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+***
+
+## How to Set Up SyncThing
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+Reddit Thread: https://www.reddit.com/r/EmuDeck/comments/yh1f7j/syncthing_cheat_sheet_when_using_emudecks_auto/
+
+***
+
+## How to Use ROM Hacks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+ROM Hack Sources
+
+* ROMHacking: https://www.romhacking.net/
+* GBAtemp: https://gbatemp.net/
+* PokeCommunity: https://www.pokecommunity.com/
+
+**IMPORTANT**: 
+  * Everything can be done on the Steam Deck itself
+  * If you plan on using Steam ROM Manager to add this ROM Hack to Steam, it may not have art yet on https://www.steamgriddb.com/. If it does not have art, create a page here: https://www.steamgriddb.com/ and locate some custom art for the ROM Hack so others can use it in the future as well. 
+  * Not all ROM Hacks can be applied using the following method. For ROM Hacks that do not use the below method and do not have a linux equivalent program to apply patches, you can either use Wine/Proton (through Lutris or Steam), or you can use a Windows computer to apply these patches and transfer over the patched ROM Hack. 
+
+1. Locate a ROM Hack you would like to use and its associated game ROM
+   1. Example: 
+        * File 1: A clean ROM of Pokemon Emerald for the Nintendo Gameboy Advance
+        * File 2: A ROM Hack that turns Pokemon Emerald into a roguelike: https://www.pokecommunity.com/showthread.php?t=479406
+   2. Your ROM Hack may end with one of the following file extensions: `IPS`, `UPS`, `APS`, `BPS`, `RUP`, `PPF`, `MOD`, `XDELTA`, `VCDIFF`
+2.  (Optional) Some ROM Hacks expect a specific hash, use https://www.romhacking.net/hash/, to check the hash of your ROM
+    1. You can check hashes in the Dolphin file manager as well in the properties menu of a file. 
+3. Open https://www.romhacking.net/patch/
+4. For the top field, `ROM File`, browse to your clean ROM
+5. For the bottom field, `Patch File`, browse to your patch
+6. Click `Apply Patch` 
+7. Save this newly patched ROM, rename it to match the ROM Hack, and place it in the respective system folder within `/Emulation/roms`
+
+
+
+***
+
+# How to Contribute to EmuDeck
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+***
+
+## How to Submit an Emulator Package
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+To submit an emulator for integration into EmuDeck, use the following template:
+
+**Create an issue and pull request to add an emulator to EmuDeck.**
+
+Include the following configurations:
+
+* Create a .sh file for the emulator in `/Emulation/tools/launchers`
+* Create a Steam ROM Manager Parser
+* Create an emulator function, to download the emulator and configure proper permissions
+* Create a storage directory, if necessary, in `/Emulation/storage`
+* Configure emulator saves location in `/Emulation/saves`
+  * If not doable, create a saves link in `/Emulation/saves`
+* Create a controller profile
+* Configure hotkeys
+  * If not doable using Steam Deck buttons, create a Steam input profile mapping keyboard keys to Steam Deck buttons
+* Create controller profiles for multiplayer
+
+For a list of standalone emulators that work on Steam Deck, refer to https://gist.github.com/rawdatafeel/9873683285d68025846424adfd5c4296. 
 
 ***
