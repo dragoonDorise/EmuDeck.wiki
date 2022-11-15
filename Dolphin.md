@@ -39,8 +39,8 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
-* ROM location (Gamecube): `/Emulation/roms/gc` or `/Emulation/roms/gamecube`
-* ROM location (Wii): `/Emulation/roms/wii`
+* ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
+* ROM location (Wii): `Emulation/roms/wii`
 * Dolphin does not need any additional BIOS files to run.
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
@@ -63,7 +63,7 @@ Updating this Emulator:
 
 * Launch `Dolphin Emulator` (Blue Dolphin Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
   * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756381-6fec2182-e673-465a-ac7b-76cc22598d6d.png" height="25"> 
-* Launch the script from `/Emulation/tools/launchers`, `dolphin-emu.sh`
+* Launch the script from `Emulation/tools/launchers`, `dolphin-emu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
