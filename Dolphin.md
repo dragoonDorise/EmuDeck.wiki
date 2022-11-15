@@ -20,7 +20,7 @@ Updating this Emulator:
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
 
 2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
-      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#gyro)
+      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
@@ -46,7 +46,7 @@ Updating this Emulator:
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -64,7 +64,7 @@ Updating this Emulator:
 * Launch `Dolphin Emulator` (Blue Dolphin Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
   * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756381-6fec2182-e673-465a-ac7b-76cc22598d6d.png" height="25"> 
 * Launch the script from `/Emulation/tools/launchers`, `dolphin-emu.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -122,12 +122,12 @@ Updating this Emulator:
 
 ***
 
-## Gyro
+## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
 
-**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
 
 ***
