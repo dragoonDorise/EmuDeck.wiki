@@ -36,15 +36,15 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
-* ROM location: `/Emulation/roms/xbox`
-* BIOS location: `/Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
+* ROM location: `Emulation/roms/xbox`
+* BIOS location: `Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
 * Required BIOS: `mcpx_1.0.bin` and modified retail BIOS 
   * Example: `"COMPLEX 4627" BIOS`, named `Complex_4627v1.03.bin` exactly 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -60,8 +60,8 @@ Updating this Emulator:
 **Launching Xemu in Desktop Mode**
 
 * Launch `xemu` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `xemu.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the script from `Emulation/tools/launchers`, `xemu.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
