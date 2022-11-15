@@ -32,7 +32,7 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.ppsspp.PPSSPP`
-* ROM location: `/Emulation/roms/psp`
+* ROM location: `Emulation/roms/psp`
 * PPSSPP does not require any additional BIOS or firmware
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
@@ -54,7 +54,7 @@ Updating this Emulator:
 **Launching PPSSPP in Desktop Mode**
 
 * Launch `PPSSPP` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `ppsspp.sh`
+* Launch the script from `Emulation/tools/launchers`, `ppsspp.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
 ***
