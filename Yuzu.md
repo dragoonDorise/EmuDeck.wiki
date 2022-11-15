@@ -49,16 +49,16 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
 * Config Location: `/home/deck/.local/share/yuzu/`
-* Persistent Storage: `/Emulation/storage/yuzu`
+* Persistent Storage: `Emulation/storage/yuzu`
   * Contains: `dump`, `load`, `nand`, `screenshots`, `sdmc`, and `tas`
-* ROMs: `/Emulation/roms/switch/`
-* Firmware: `/Emulation/bios/yuzu/firmware/`
-* Keys: `/Emulation/bios/yuzu/keys/`
+* ROMs: `Emulation/roms/switch/`
+* Firmware: `Emulation/bios/yuzu/firmware/`
+* Keys: `Emulation/bios/yuzu/keys/`
 
 **Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works with:
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -77,9 +77,9 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 **Launching Yuzu in Desktop Mode**
 
 * Launch `yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `yuzu.sh`
+* Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
 * Launch the AppImage in `/home/deck/Applications/Yuzu.AppImage`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
 **Important info:** Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
 
@@ -104,7 +104,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 
 Installing DLC and Updates are done through the Yuzu menu.
 
-Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them. They can be discarded once they are installed.
+Do not keep your DLC / update files in the rom folder or Steam ROM Manager will try to parse and launch them. They can be discarded once they are installed.
 
 
 ***
@@ -204,7 +204,7 @@ Known **Cases**:
 * `é` in `Pokémon`
 * `'` in `The Legend of Zelda: Link's Awakening`
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs. 
+If you used Steam ROM Manager previously, re-run Steam ROM Manager after renaming your ROMs. 
 
 ***
 
