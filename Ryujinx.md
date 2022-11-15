@@ -20,7 +20,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
-      - [Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#gyro)
+      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
@@ -45,7 +45,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -66,7 +66,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `/Emulation/tools/launchers`, `ryujinx.sh`
 3. Launch the binary in `/home/deck/Applications/publish/Ryujinx`
-4. Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
+4. Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
 ***
 
@@ -88,7 +88,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `/Emulation/roms/switch`.
 
-Do not keep your DLC / update files in the rom folder or Steam Rom Manager will try to parse and launch them.
+Do not keep your DLC / update files in the rom folder or Steam ROM Manager will try to parse and launch them.
 
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
@@ -102,12 +102,12 @@ N/A
 
 ***
 
-## Gyro
+## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
+Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
 
-**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-gyro
+**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
 ***
 
@@ -120,6 +120,6 @@ Known **Cases**:
 * `é` in `Pokémon`
 * `'` in `The Legend of Zelda: Link's Awakening`
 
-If you used Steam Rom Manager previously, re-run Steam Rom Manager after renaming your ROMs.
+If you used Steam ROM Manager previously, re-run Steam ROM Manager after renaming your ROMs.
 
 ***
