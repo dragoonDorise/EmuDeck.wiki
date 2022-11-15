@@ -163,6 +163,7 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 
 * Yuzu Mods: https://yuzu-emu.org/wiki/switch-mods/
   * This is not an exhaustive list of mods available for Yuzu
+  * Alternate link: https://github.com/yuzu-emu/yuzu/wiki/Switch-Mods
 * Yuzu Mod Instructions: https://yuzu-emu.org/help/feature/game-modding/
 * GameBanana Mods: https://gamebanana.com/
   * Search by game name
@@ -173,6 +174,10 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
       * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
 * SweetFX: http://sfx.thelazy.net/games/
   * Search by game name
+* theboy181
+  * 1: Github Collection: https://github.com/theboy181/switch-ptchtxt-mods
+  * 2: Github Collection: https://github.com/theboy181/switch-cheat-mods
+  * 3: theboy181's Discord: https://linktr.ee/theboy181
 
 1. In Desktop Mode, open Yuzu
 2. Right click a game you intend on modding
