@@ -202,6 +202,8 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 | Docked Mode  | `Start` + `DPAD Up`   |
 | GPU Accuracy | `Start` + `DPAD Down` |
 | Filter       | `Start` + `DPAD Left` |
+| Pause        | `Select` + `A`        |
+| Fast Forward | `Select` + `R2`       |
 
 ***
 
