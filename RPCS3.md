@@ -112,11 +112,11 @@ N/A
 5. Right click the shortcut, click `Open with KWrite`
 6. Edit the Exec line using the following template (Asura's Wrath is being used as an example):
 
-**Original Line:** `Exec="/app/bin/rpcs3" --no-gui "/run/media/[SDCARDNAME]/Emulation/roms/ps3/Asura's Wrath/PS3_GAME"`
+**Original Line:** `Exec="/app/bin/rpcs3" --no-gui`
 
-**Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "/run/media/[SDCARDNAME]/Emulation/roms/ps3/Asura's Wrath/PS3_GAME"`
+**Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui`
 
-**Note:** Your SD Card may be named: `mmcblk0p1`
+**Example (Using Asura's Wrath):** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "/run/media/[SDCARDNAME]/Emulation/roms/ps3/Asura's Wrath/PS3_GAME"`
 
 7. Your game should now show up in EmulationStation-DE and work
 
