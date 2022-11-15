@@ -3130,7 +3130,7 @@ ROM Hack Sources
 * Sega Xtreme: https://segaxtreme.net/resources/categories/translations.9/
 * GameBanana: https://gamebanana.com/
 
-**IMPORTANT**: 
+**IMPORTANT** 
   * Everything can be done on the Steam Deck itself
   * If you plan on using Steam ROM Manager to add this ROM Hack to Steam, it may not have art yet on https://www.steamgriddb.com/. If it does not have art, create a page here: https://www.steamgriddb.com/ and locate some custom art for the ROM Hack so others can use it in the future as well. 
   * Not all ROM Hacks can be applied using the following method. For ROM Hacks that do not use the below method and do not have a Linux equivalent program to apply patches, you can either use Wine/Proton (through Lutris or Steam), or you can use a Windows computer to apply these patches and transfer over the patched ROM Hack. 
