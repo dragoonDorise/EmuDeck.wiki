@@ -22,6 +22,7 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 
 2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-tips-and-tricks)
       - [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de)
+      - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#special-game-configurations)
 
 ***
 
@@ -124,6 +125,15 @@ Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 For a visual, watch the following GIF: 
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/bb022f3adf8e4772e2f1b9ffd2bf6389a057c77a/GIFs/How%20to%20Configure%20RPCS3%20For%20EmulationStation-DE.gif" height="400">
+
+***
+
+## Special Game Configurations
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+Some games will take additional setup, requiring mods or an extensive alteration of settings. The EmuDeck Community Creations page collects these configurations in one centralized location. 
+
+You can submit or view special game configurations here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#rpcs3-playstation-3
 
 ***
 
