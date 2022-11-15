@@ -159,9 +159,20 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 ## How to Install Mods
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-* **Yuzu Mods:** https://yuzu-emu.org/wiki/switch-mods/
+**Mod Resources**
+
+* Yuzu Mods: https://yuzu-emu.org/wiki/switch-mods/
   * This is not an exhaustive list of mods available for Yuzu
-* **Yuzu Mod Instructions:** https://yuzu-emu.org/help/feature/game-modding/
+* Yuzu Mod Instructions: https://yuzu-emu.org/help/feature/game-modding/
+* GameBanana Mods: https://gamebanana.com/
+  * Search by game name
+* Nexus Mods: https://www.nexusmods.com/
+  * Search by game name
+* GBAtemp: https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=56
+  * Use: https://gbatemp.net/search/?type=post to search
+      * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
+* SweetFX: http://sfx.thelazy.net/games/
+  * Search by game name
 
 1. In Desktop Mode, open Yuzu
 2. Right click a game you intend on modding
