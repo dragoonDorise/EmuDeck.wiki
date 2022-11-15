@@ -1004,7 +1004,9 @@ This section will go over how to share and post your Steam Input Layouts on this
 ### Nintendo 64 Controller
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Piximator, an EmuDeck community member, created a Steam Input profile for the NSO Nintendo 64 Controller, https://www.nintendo.com/store/products/nintendo-64-controller/. 
+Credit: `Piximator` 
+
+This Steam input profile is for the NSO Nintendo 64 Controller, https://www.nintendo.com/store/products/nintendo-64-controller/. 
 
 **Profile Name:** `nintendo switch online n64 controller.vdf`
 
@@ -3029,7 +3031,7 @@ Refer to the EmuDeck wiki on how to set up and configure RPCS3: https://github.c
 ### Metal Gear Solid 4
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-AwkwaBear, an EmuDeck community member, created the following guide on how to configure Metal Gear Solid 4 for RPCS3. 
+Credit: `AwkwaBear`
 
 **NOTE:** This guide is just to set up MGS4 and getting it ***RUNNING WITHOUT CRASHING*** on Steam Deck, much work is still needed to get it working with an optimized playable configuration free from audio issues and framerate hitching. This page is still a work in progress and will updated as better configuration options are determined
 
