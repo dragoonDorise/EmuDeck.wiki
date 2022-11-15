@@ -74,7 +74,7 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [Power Tools](https://github.com/NGnius/PowerTools) *Optional
 * [Retroarch](https://github.com/libretro/RetroArch/)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
-* [Steam Rom Manager](https://github.com/SteamGridDB/steam-rom-manager)
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
 **List of Standalone Emulators installed by EmuDeck**
 
@@ -252,13 +252,13 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for a list of hot
 ## If I install EmuDeck, will it clutter my Steam library?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to your Steam Deck. One tool that EmuDeck installs is "Steam Rom Manager", a tool that allows you to add ROMs as non-Steam game shortcuts to your library. You are not required to use Steam Rom Manager.
+No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to your Steam Deck. One tool that EmuDeck installs is "Steam ROM Manager", a tool that allows you to add ROMs as non-Steam game shortcuts to your library. You are not required to use Steam ROM Manager.
 
-EmuDeck also installs EmulationStation-DE, a front-end that manages all of your ROMs within a single app. You may choose to use either Steam Rom Manager, EmulationStation-DE, both, or neither of them. EmuDeck is simply a script, and how you choose to use its installed suite of tools and emulators is up to you. 
+EmuDeck also installs EmulationStation-DE, a front-end that manages all of your ROMs within a single app. You may choose to use either Steam ROM Manager, EmulationStation-DE, both, or neither of them. EmuDeck is simply a script, and how you choose to use its installed suite of tools and emulators is up to you. 
 
 **Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs.
 
-**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager for more information on Steam Rom Manager.
+**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager for more information on Steam ROM Manager.
 
 **Read:** https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE for more information on EmulationStation-DE.
 
@@ -274,9 +274,9 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 > * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
 > * The rest of the emulators can be updated within the EmuDeck Tools & Stuff Menu. Launch EmuDeck on your desktop, open the Tools & Stuff menu, and select Update Emulators & Tools.
 
-3) EmulationStation-DE or Steam Rom Manager:
+3) EmulationStation-DE or Steam ROM Manager:
 
-> * The EmuDeck Tool updater can update both of these as well. Steam Rom Manager will also autoupdate itself.
+> * The EmuDeck Tool updater can update both of these as well. Steam ROM Manager will also autoupdate itself.
 
 ## How do I choose which emulators to install?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
@@ -334,7 +334,7 @@ Screen 15: <img src="https://user-images.githubusercontent.com/108900299/1960461
 
 When you open EmuDeck again after successfully installing it, you will see a `Tools & Stuff` button at the bottom of the screen. 
 
-Emudeck Main Menu: <img src="https://user-images.githubusercontent.com/108900299/196046468-da7ce746-7554-4f88-b767-57a62ad191bc.png" height="300">
+EmuDeck Main Menu: <img src="https://user-images.githubusercontent.com/108900299/196046468-da7ce746-7554-4f88-b767-57a62ad191bc.png" height="300">
 
 Tools & Stuff Menu: <img src="https://user-images.githubusercontent.com/108900299/196046516-6ba6f3fb-3785-42c3-a1aa-9d8e02375b09.png" height="300">
 
@@ -464,7 +464,7 @@ In desktop mode, click the start menu, open Discover (an included flatpak store)
 
 On your other device, install Steam Link: https://store.steampowered.com/remoteplay#anywhere. You do not need to install any additional software on your Steam Deck. You should be able to connect as long as Steam is open on the Steam Deck. As a bonus, you should also be able to connect while the Steam Deck is in Game Mode.
 
-**Note:** If you are using Steam Rom Manager, it will close out of Steam and disconnect you from Steam Link. 
+**Note:** If you are using Steam ROM Manager, it will close out of Steam and disconnect you from Steam Link. 
 
 ***
 
@@ -574,10 +574,10 @@ _Note: If you haven't already, format your SD card in game mode._
    2. Open Dolphin (file manager), click Primary on the left.
    3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
        1. Your SD Card may be named: `mmcblk0p1`
-4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download it from Emudeck's website: http://www.emudeck.com/.
+4. Open `EmuDeck` on your desktop. If you don't have this shortcut, you can also re-download it from EmuDeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your SD card. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
-6. If you used Steam Rom Manager previously, re-run Steam Rom Manager to update the shortcuts for your games.
+6. If you used Steam ROM Manager previously, re-run Steam ROM Manager to update the shortcuts for your games.
 7. Your EmuDeck setup will now officially be transferred over to your SD card. 
 
 ***
@@ -591,7 +591,7 @@ _Note: If you haven't already, format your SD card in game mode._
        1. Your SD Card may be named: `mmcblk0p1`
 2. Locate the `/home/deck` folder, click paste.
    1. You will not see `deck` in the file path, this folder is the `home` folder for the user, `deck`.
-4. Open "Emudeck" on your desktop. If you don't have this shortcut, you can also re-download it from Emudeck's website: http://www.emudeck.com/.
+4. Open "EmuDeck" on your desktop. If you don't have this shortcut, you can also re-download it from EmuDeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your internal SSD. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
 7. Your EmuDeck setup will now officially be transferred over to your internal SSD. 
@@ -637,7 +637,7 @@ In addition to the above, you will also find Steam ROM Manager as a shortcut in 
 ## Help, I just opened Steam ROM Manager and I have no controls!
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-When you open Steam Rom Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
+When you open Steam ROM Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
 
 Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C Hub) or remote into your Steam Deck.
 
@@ -808,7 +808,7 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 
 ### Installing SteamDeckGyroDSU
 
-By default, Emudeck installs SteamDeckGyroDSU, in expert mode. If you ran Emudeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
+By default, EmuDeck installs SteamDeckGyroDSU, in expert mode. If you ran EmuDeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
 
 **Note:** Skip step 1-3 if you have already set a sudo password. 
 1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
