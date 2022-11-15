@@ -160,6 +160,7 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 **Yuzu Mods:** https://yuzu-emu.org/wiki/switch-mods/
+
 **Yuzu Mod Instructions:** https://yuzu-emu.org/help/feature/game-modding/
 
 1. In Desktop Mode, open Yuzu
