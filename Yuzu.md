@@ -39,6 +39,8 @@ If you play a Nintendo Switch game with Miis (example - Mario Kart 8 Deluxe), yo
 
 Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://yuzu-emu.org/help/quickstart/. 
 
+**Note:** If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
+
 ***
 
 ## Configuration:
@@ -155,6 +157,7 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 ***
 
 ## How to Install Mods
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 **Yuzu Mods:** https://yuzu-emu.org/wiki/switch-mods/
 **Yuzu Mod Instructions:** https://yuzu-emu.org/help/feature/game-modding/
