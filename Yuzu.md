@@ -172,6 +172,7 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 * GBAtemp: https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=56
   * Use https://gbatemp.net/search/?type=post to search
       * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
+      * To narrow search results, use the `Search titles only` toggle
 * SweetFX: http://sfx.thelazy.net/games/
   * Search by game name
 * theboy181
