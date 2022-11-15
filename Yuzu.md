@@ -169,6 +169,7 @@ In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `D
 5. In Yuzu, right click the same game, open `Properties`, click the `Add-Ons` tab
 6. Check the box to the left of your mod(s)
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201799059-bd2e8a1a-0549-47ea-9d7b-1b5b75807f8d.png" height="300">
+7. Your mod is now installed
 
 ***
 
