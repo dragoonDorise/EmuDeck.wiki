@@ -28,6 +28,26 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 # Getting Started with Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
+In order to play Nintendo Switch games on Ryujinx, you need a `prod.keys` file to decrypt your ROMs. You will need to continue to keep your `prod.keys` up to date as new Nintendo Switch firmware releases. 
+
+If you play a Nintendo Switch game with Miis (example - Mario Kart 8 Deluxe), you will need firmware files. 
+
+Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-%26-Configuration-Guide. 
+
+**Ryujinx Checklist**
+
+* Learn how to open Ryujinx in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx
+* Place the `prod.keys` file in `Emulation/bios/ryujinx/keys`
+* (Optional) Install firmware through the Ryujinx GUI
+  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064942-6fb4aa2b-1900-4085-b13e-8eed0c50c934.png" height="300">
+* Place Nintendo Switch ROMs in `Emulation/roms/switch`
+* Place updates and DLC files in `Emulation/storage/patchesAndDlc`
+  * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
+  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
+* If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
+
+
+
 ***
 
 ## Configuration:
