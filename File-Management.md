@@ -35,7 +35,7 @@ In addition to playlist files, Playstation 1 can use PBP files, which compresses
 
 **Important:** 
 
-* PCSX2 and Dolphin do not support m3u files. 
+* PCSX2 does not support m3u files. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
