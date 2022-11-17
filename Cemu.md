@@ -28,19 +28,21 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Setting up Cemu Checklist**
+**Disclaimer:** Cemu is shifting away from encrypted ROMs (WUX, NUS, WUD). It is strongly recommended you use decrypted ROMs (Loadline, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
+**Cemu Checklist**
+
+* Learn how to open Cemu in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu
 * Place your ROMs in `Emulation/roms/wiiu/roms`
   * Do not place your updates and DLC here, follow the instructions here: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates to install your DLC and updates 
-* It is highly recommended that you use decrypted ROMs (Loadline, WUA)
-  * If you plan on using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
-* After you have placed your ROMs in the folder above, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
+  * If you are using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
+  * After placing your ROMs, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
+* (Optional) Learn how to convert your decrypted Cemu ROMs to WUA: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua
+* **Important:** Do not turn on Proton for Cemu or any of your ROMs in Game Mode. 
 
 ***
 
 **Setting up Cemu Questionnaire**
-
-**Disclaimer:** Cemu is shifting away from encrypted ROMs (WUX, NUS, WUD). It is recommended you use decrypted ROMs (Loadline, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you intend on using an encrypted ROM, read the following questionnaire. 
 
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
