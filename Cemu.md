@@ -38,7 +38,7 @@ Compatibility List: https://compat.cemu.info/
   * If you are using encrypted ROMs (WUX, WUD, NUS), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
   * After placing your ROMs, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
 * (Optional) Learn how to convert your decrypted Cemu ROMs to WUA: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua
-* **Important:** Do not turn on Proton for Cemu or any of your ROMs in Game Mode. 
+* **Important:** Do not turn on Proton for Cemu or any of your ROMs in Game Mode
 
 ***
 
