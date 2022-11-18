@@ -76,7 +76,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ## How to Configure ScummVM to Work With Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-For Steam ROM Manager, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game name and rename the game folder to match that .scummvm file. 
+For Steam ROM Manager, once you place a compatible ScummVM game in `Emulation/roms/scummvm`, you need to both create a `.scummvm` file matching the game name and rename the game folder to match that `.scummvm` file. 
 
 **Instructions:**
 
