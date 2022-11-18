@@ -18,7 +18,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#file-formats)
 
 2. [ScummVM Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-tips-and-tricks)
-      - [How to Configure ScummVM to Work With Steam Rom Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)
+      - [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)
       - [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de)
 
 ***
@@ -32,13 +32,13 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.scummvm.ScummVM`
-* Game location: `/Emulation/roms/scummvm`
+* Game location: `Emulation/roms/scummvm`
 * ScummVM does not need any additional BIOS files or firmware to run. 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ### Works With
-* Steam Rom Manager (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager for instructions)
+* Steam ROM Manager (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager for instructions)
 * EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de for instructions)
 
 ***
@@ -63,8 +63,8 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 **Launching ScummVM in Desktop Mode**
 
 * Launch `ScummVM` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `scummvm.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+* Launch the script from `Emulation/tools/launchers`, `scummvm.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -73,19 +73,19 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 
 ***
 
-## How to Configure ScummVM to Work With Steam Rom Manager
+## How to Configure ScummVM to Work With Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-For Steam Rom Manager, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game name and rename the game folder to match that .scummvm file. 
+For Steam ROM Manager, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game name and rename the game folder to match that .scummvm file. 
 
 **Instructions:**
 
-1. In `/Emulation/roms/scummvm`, rename your game folder to `[gamename].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
+1. In `Emulation/roms/scummvm`, rename your game folder to `[gamename].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
 2. In the game folder, right click and create a new text file
 3. Name it `[gamename].scummvm`, matching the folder name exactly (No spaces, all lowercase including the file extension `.scummvm`)
 4. Save the text file
 5. Repeat for each ScummVM game
-6. Your game should now be compatible with Steam Rom Manager
+6. Your game should now be compatible with Steam ROM Manager
 
 **Note:** This method is not compatible with EmulationStation-DE.
 
@@ -94,12 +94,12 @@ For Steam Rom Manager, once you place a compatible ScummVM game in `/Emulation/r
 ## How to Configure ScummVM to Work With EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-For EmulationStation-DE, once you place a compatible ScummVM game in `/Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game's short name and rename the game folder to match that .scummvm file. 
+For EmulationStation-DE, once you place a compatible ScummVM game in `Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game's short name and rename the game folder to match that .scummvm file. 
 
 **Instructions:**
 
 1. Open https://www.scummvm.org/compatibility, and note the game's `short name` in the `ScummVM ID` column, after the colon. For example, Discworld's shortname is `dw`. Use the game's `short name` for these instructions
-1. In `/Emulation/roms/scummvm`, rename your game folder to `[shortname].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
+1. In `Emulation/roms/scummvm`, rename your game folder to `[shortname].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
 2. In the game folder, right click and create a new text file
 3. Name it `[shortname].scummvm`, matching the folder name exactly (No spaces, all lowercase including the file extension `.scummvm`)
 4. Save the text file
@@ -108,7 +108,7 @@ For EmulationStation-DE, once you place a compatible ScummVM game in `/Emulation
 
 **Note:** 
 
-* This method is compatible with Steam Rom Manager, but your ROMs may not be parsed  correctly. You may need to create exceptions to properly match your ROMs to their respective SteamGridDB entry. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager#how-to-fix-a-mismatched-entry for instructions.
+* This method is compatible with Steam ROM Manager, but your ROMs may not be parsed  correctly. You may need to create exceptions to properly match your ROMs to their respective SteamGridDB entry. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-fix-a-mismatched-entry for instructions.
 * Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scummvm, for additional detail. 
 
 
