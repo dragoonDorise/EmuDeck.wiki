@@ -157,6 +157,8 @@ Here's how to convert to WUA:
 * Cemu only supports WUA on 1.27 and above
   * You cannot convert ROMs to WUA on 1.26, the stable build of Cemu
 
+**Tutorial**
+
 1. Open Cemu
 2. Click `Tools`, `Title Manager`
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201561912-95b38755-1f00-405c-9f14-5d01fbbb5621.png" height="300">
