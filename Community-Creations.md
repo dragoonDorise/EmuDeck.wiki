@@ -3174,6 +3174,8 @@ Include the following configurations:
 * Create a Steam ROM Manager Parser
 * Create an emulator function, to download the emulator and configure proper permissions
 * Create a storage directory, if necessary, in `Emulation/storage`
+* Configure BIOS directory, if necessary, in `Emulation/bios`
+  * If not doable, create a BIOS link in `Emulation/bios`
 * Configure emulator saves location in `Emulation/saves`
   * If not doable, create a saves link in `Emulation/saves`
 * Create a controller profile
