@@ -18,7 +18,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
       - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
-      - [DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#dlc-and-updates)
+      - [How To Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-manage-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
@@ -43,9 +43,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 * (Optional) Install firmware through the Ryujinx GUI
   * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064942-6fb4aa2b-1900-4085-b13e-8eed0c50c934.png" height="300">
 * Place Nintendo Switch ROMs in `Emulation/roms/switch`
-* Place updates and DLC files in `Emulation/storage/patchesAndDlc`
-  * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
-  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
+* Learn how to manage your update and DLC files: https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx#how-to-manage-dlc-and-updates
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
 * (Optional) Learn how to navigate to your SD Card through Ryujinx: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
 
@@ -106,7 +104,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 
 ***
 
-## DLC and Updates
+## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
 * Place updates and DLC files in `Emulation/storage/patchesAndDlc`
