@@ -32,7 +32,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
-      - [How to Customize Artwork for your ROMS](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
+      - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
 
 
 
