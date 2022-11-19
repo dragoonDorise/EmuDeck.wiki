@@ -48,6 +48,9 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 * Learn how to save and generate an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list
 * Check if your ROMs are the correct file type: https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet#cheat-sheet-deluxe
 * Check if your ROMs are in the right folder: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
+* Learn how to troubleshoot why your games might not show up in your generated app list:
+  * https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
+  * https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager 
 * (Optional) Learn how to customize artwork for your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms
 
 
