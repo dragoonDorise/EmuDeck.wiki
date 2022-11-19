@@ -121,6 +121,7 @@ Your games may not show up for a few reasons:
 * Make sure your ROMs are in the correct file format. Refer to 
 [The EmuDeck Cheat Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQB2BrVAl7FMsUCs7m3byS5iKXYrAW5CUSPNY7_Ru_5QlbZvvJ5oPKxYdG_r0gaML_-Rflgrr_dsHfs/pubhtml) for the correct file format.
 * Make sure you know how to generate an App List, refer to https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, for further instructions. 
+* Steam ROM Manager's UI sometimes does not scale properly and the scrollbar on the right does not let you scroll down. However, you can either resize the window or scroll in the middle to see the rest of your generated app list. 
 
 
 ***
@@ -250,13 +251,21 @@ This setting removes all of your ROMs from your Steam library. It does not remov
 ## How to Customize Artwork for your ROMs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-* After generating an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, click `Select Type` in the top right and select which type of artwork you would like to choose for your ROM
+After generating an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, click `Select Type` in the top right and select which type of artwork you would like to choose for your ROM
+
+Visual Reference:  <img src="https://user-images.githubusercontent.com/108900299/202832612-b3e73dfd-235a-424a-a38a-c35be9733ec4.png" height="300">
+
+**Types of Art**
+
    * Grids: Grids appear as the poster art in your Steam library. When you open your library, you will see two types of grids for your game, a horizontal and vertical grid
        * Steam ROM Manager splits grids into Grids and Posters. In the context of Steam ROM Manager, Grids are horizontal and Posters are vertical
+       * Example Grid: <img src="https://user-images.githubusercontent.com/108900299/202833284-bdc62e34-5d72-4535-b415-0ee2b48123a4.png" height="300">
+       * Example Poster: <img src="https://user-images.githubusercontent.com/108900299/202833285-a45fd4ef-5676-454d-8528-7754b0a0cbda.png" height ="300">
    * Heroes: When you select a game, you will see a large piece of artwork on the top of the screen. This artwork is the hero art for your game
+       * Example Hero: <img src="https://user-images.githubusercontent.com/108900299/202833272-c0bd53fc-1ac8-467c-b734-26db2e121e16.png" height="300">
    * Logos: When you select a game, you will see a tiny piece of artwork above the game name. This artwork is the logo art for your game
+       * Example Logo: <img src="https://user-images.githubusercontent.com/108900299/202833280-20874f8b-eae6-4902-bb0b-f880bcc75626.png" height="300">
    * Icons: When you press the `Steam` button in game, the artwork in the top left screen on the Steam overlay is the icon for your game
-
-Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202832612-b3e73dfd-235a-424a-a38a-c35be9733ec4.png" height="300">
+       * Example Icon: <img src="https://user-images.githubusercontent.com/108900299/202833288-66850bb2-95d2-4baa-b9a0-3023801c16b4.png" height="300">
 
 ***
