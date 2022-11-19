@@ -3116,7 +3116,188 @@ Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.co
 ## How to Set Up SyncThing
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Reddit Thread: https://www.reddit.com/r/EmuDeck/comments/yh1f7j/syncthing_cheat_sheet_when_using_emudecks_auto/
+## How to Set Up SyncThing
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+[SyncThing](https://syncthing.net/) is a free self hosted "cloud" solution. There are limitations, the biggest here with the steam deck and the way EmuDeck moves/renames folders and the use of symlinks which is a “virtual file or folder” that can point to another. This is VERY nice, but due to the nature of differing filesystems, there is a reason SyncThing does not support this, and this tutorial avoids symlinks. Emudeck does make a few changes where syncing is not as straightforward as it could be, simply because the devs changed the default folder via the emulator. PCSX2 savestates and memcard folders are not only named differently from default but also moved from their default directory.
+ 
+On the PC/Mac end, you will want to setup SynctThing to the corresponding location which will differ for each user. Just use your head, and would be wise to copy the same `Ignore Patterns`
+
+Ryujinx and Yuzu, I find it easiest to share the entire `NAND` (Yuzu) / `User` (Ryujinx) so that the user ID is the same on your OTHER device, and if the save is locked to an ID, you still have access to it. This does mean, before setting up Syncthing, BACKUP BACKUP BACKUP! Choose your Syncthing `File Versioning` as desired. Some systems/games may save often (IE Nintendo Switch) causing more overhead or even problems with a file versioning choice. 
+
+**Steam Deck Syncthing paths and Ignore Patterns:**
+
+MAME SaveData:
+    
+    path="/home/deck/.mame"
+    Ignore Patterns
+    // DO NOT IGNORE
+    !/nvram
+    !/sta
+    // IGNORE
+    *
+    .DS_Store
+
+Flycast SaveData:
+    
+    path="/run/media/mmcblk0p1/Emulation/saves/flycast/saves"
+
+DuckStation MemCards:
+    
+    path="/run/media/mmcblk0p1/Emulation/saves/duckstation/saves"
+
+RetroArch SaveData: 
+    
+    path="/home/deck/.var/app/org.libretro.RetroArch/config/retroarch"
+    Ignore Patterns
+    // DO NOT IGNORE
+    !/states
+    !/saves
+    // IGNORE
+    *
+    .DS_Store
+
+Ryujinx SaveData:
+
+    path="/home/deck/.config/Ryujinx/bis/user/"
+
+RPCS3 SaveData:
+    
+    path="/run/media/mmcblk0p1/Emulation/saves/rpcs3/saves"
+
+Dolphin SaveData:
+
+    path="/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu
+    Ignore Patterns
+    // DO NOT IGNORE
+    !/GC
+    !/Wii
+    !/GBA
+    !/states
+    !/StateSaves
+    // IGNORE
+    *
+    .DS_Store
+
+PrimeHack SaveData:
+    
+    path="/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu"
+    Ignore Patterns
+    // DO NOT IGNORE
+    !/GC
+    !/Wii
+    !/GBA
+    !/states
+    !/StateSaves
+    // IGNORE
+    *
+    .DS_Store
+
+PPSSPP SaveData
+
+    path="/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP"
+    Ignore Patterns
+    // DO NOT IGNORE
+    !/PPSSPP_STATE
+    !/SAVEDATA
+    // IGNORE
+    *
+    .DS_Store
+
+Citra SaveData:
+
+    path="/home/deck/.var/app/org.citra_emu.citra/data/citra-emu"
+    Ignore Patterns:
+    // DO NOT IGNORE
+    !/cheats
+    !/nand
+    !/sdmc
+    !/sysdata
+    // IGNORE
+    *
+    .DS_Store
+
+PCSX2 SaveStates:
+
+    path="/run/media/mmcblk0p1/Emulation/saves/pcsx2/states"
+
+PCSX2 MemCards:
+
+    path="/run/media/mmcblk0p1/Emulation/saves/pcsx2/saves"
+
+Yuzu NAND:
+
+    path="/run/media/mmcblk0p1/Emulation/storage/yuzu/nand/"
+
+![Syncthing image](https://oomsgfx.com/misc/Posts%20on%20Forums/Computer/SD_Syncthing_Example.png)
+
+**Permissions:**
+
+Syncthing will need access to any folder in `~/.var`
+Install then open *FlatSeal* (A Permissions Editor with nice GUI, can be downloaded/installed via Discover in desktop mode)
+
+Open Flatseal and click on Synching GTK>Filesystem>Other Files
+`~/.var/app/io.github.shiion.primehack/data/dolphin-emu
+~/.var/app/org.citra_emu.citra/data/citra-emu
+~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu
+~/.var/app/org.libreto.RetroArch/config/retroarch
+~/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`
+
+Flatseal example via Steam Deck:
+
+![Flatseal image](https://oomsgfx.com/misc/Posts%20on%20Forums/Computer/syncthing-flatseal.png)
+
+**Start Syncthing Automatically:**
+
+Quit the Syncthing Daemon
+
+Open Konsole and type 
+
+    nano ~/.config/systemd/user/syncthing.service
+
+Input this text:
+    
+    [Unit]
+    Description=Syncthing
+
+    [Service]
+    Type=simple
+    ExecStart=flatpak run --command=syncthing me.kozec.syncthingtk
+    Restart=on-failure
+    RestartSec=1
+    SuccessExitStatus=3 4
+
+    [Install]
+    WantedBy=default.target
+
+Save by typing the key command: Control X and saving
+
+Continue in Konsole and type:
+
+    systemctl --user enable syncthing
+
+    systemctl --user start syncthing
+
+If you wish to disable Syncthing starting @ launch:
+   
+    systemctl --user stop syncthing
+
+    systemctl --user disable syncthing
+
+If you use Decky, change the syncthing GUI port so it does not conflict to port 8384
+![Syncthing Port](https://oomsgfx.com/misc/Posts%20on%20Forums/Computer/Syncthing%20Port%20Change.png)
+
+**or** run this command via Konsole:
+
+    systemctl --user stop syncthing
+
+    sed -i 's/<address>127\.0\.0\.1:8080<\/address>/<address>127.0.0.1:8384<\/address>/' ~/.var/app/me.kozec.syncthingtk/config/syncthing/config.xml
+
+    systemctl --user start syncthing
+
+
+Anyway, now with this, you have a roadmap to sync anything else that you desire! As to other non-console saves, remember some are not compatible between systems: lookup linux Tomb Raider vs Windows Tomb Raider. Now smack the devs heads for that one.
+Now if I can figure out a way to share prefixes between non-steam games so that I can sync C:Users/user/Appdata etc etc..... then all my non-steam games do not need individual Syncthing setup outside of a very convoluted Ignore Files list.
 
 ***
 
