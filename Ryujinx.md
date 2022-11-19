@@ -114,6 +114,8 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 
 **Note:** Do not keep your DLC / update files in the rom folder or Steam ROM Manager will try to parse and launch them.
 
+***
+
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
