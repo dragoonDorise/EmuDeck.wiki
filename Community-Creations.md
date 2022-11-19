@@ -3268,7 +3268,7 @@ Input this text:
     [Install]
     WantedBy=default.target
 
-Save by typing the key command: Control X and saving
+Save by typing the key command: Control O and pressing enter to confirm.
 
 Continue in Konsole and type:
 
