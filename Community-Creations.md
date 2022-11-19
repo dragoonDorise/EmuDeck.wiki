@@ -3237,11 +3237,11 @@ Syncthing will need access to any folder in `~/.var`
 Install then open *FlatSeal* (A Permissions Editor with nice GUI, can be downloaded/installed via Discover in desktop mode)
 
 Open Flatseal and click on Synching GTK>Filesystem>Other Files
-`~/.var/app/io.github.shiion.primehack/data/dolphin-emu
-~/.var/app/org.citra_emu.citra/data/citra-emu
-~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu
-~/.var/app/org.libreto.RetroArch/config/retroarch
-~/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`
+    ~/.var/app/io.github.shiion.primehack/data/dolphin-emu
+    ~/.var/app/org.citra_emu.citra/data/citra-emu
+    ~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu
+    ~/.var/app/org.libreto.RetroArch/config/retroarch
+    ~/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP
 
 Flatseal example via Steam Deck:
 
