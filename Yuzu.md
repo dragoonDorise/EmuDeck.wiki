@@ -2,7 +2,9 @@
 
 Website: https://yuzu-emu.org/
 
-Github: https://github.com/yuzu-emu/yuzu-mainline/releases
+Github: https://github.com/yuzu-emu/yuzu-mainline
+
+Github Releases: https://github.com/yuzu-emu/yuzu-mainline/releases
 
 Compatibility List: https://yuzu-emu.org/game/
 
