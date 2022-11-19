@@ -32,6 +32,9 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
+      - [How to Customize Artwork for your ROMS](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
+
+
 
 ***
 
@@ -43,6 +46,10 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 * Learn how to open Steam ROM Manager in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager
 * Learn how to use your Steam Deck controls while Steam ROM Manager is open: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls
 * Learn how to save and generate an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list
+* Check if your ROMs are the correct file type: https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet#cheat-sheet-deluxe
+* Check if your ROMs are in the right folder: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
+* (Optional) Learn how to customize artwork for your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms
+
 
 ***
 
@@ -236,3 +243,18 @@ This setting removes all of your ROMs from your Steam library. It does not remov
 5. All of your ROMs have now been removed from your Steam library (However, they are not deleted from your drive)
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/195199554-c1c05767-88cf-4049-b49a-b9993fcf3565.png" height="300">
+
+***
+
+## How to Customize Artwork for your ROMs
+
+* After generating an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, click `Select Type` in the top right and select which type of artwork you would like to choose for your ROM
+   * Grids: Grids appear as the poster art in your Steam library. When you open your library, you will see two types of grids for your game, a horizontal and vertical grid
+       * Steam ROM Manager splits grids into Grids and Posters. In the context of Steam ROM Manager, Grids are horizontal and Posters are vertical
+   * Heroes: When you select a game, you will see a large piece of artwork on the top of the screen. This artwork is the hero art for your game
+   * Logos: When you select a game, you will see a tiny piece of artwork above the game name. This artwork is the logo art for your game
+   * Icons: When you press the `Steam` button in game, the artwork in the top left screen on the Steam overlay is the icon for your game
+
+Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202832612-b3e73dfd-235a-424a-a38a-c35be9733ec4.png" height="300">
+
+***
