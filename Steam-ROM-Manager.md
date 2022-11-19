@@ -229,6 +229,7 @@ For a visual, watch the following GIF:
 
 
 ## How to Remove All Shortcuts From Your Steam Library
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 ### Preface
 
@@ -247,6 +248,7 @@ This setting removes all of your ROMs from your Steam library. It does not remov
 ***
 
 ## How to Customize Artwork for your ROMs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 * After generating an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list, click `Select Type` in the top right and select which type of artwork you would like to choose for your ROM
    * Grids: Grids appear as the poster art in your Steam library. When you open your library, you will see two types of grids for your game, a horizontal and vertical grid
