@@ -2,6 +2,8 @@
 
 Website: https://pcsx2.net/
 
+PCSX2-QT Releases: https://pcsx2.net/downloads/#nightly-anchor
+
 Compatibility List: https://github.com/PCSX2
 
 PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
