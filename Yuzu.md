@@ -19,7 +19,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
       - [Updating and Launching Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-and-launching-yuzu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
-      - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#installing-dlc-and-updates)
+      - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
@@ -48,7 +48,7 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 * Place the `prod.keys` file in `Emulation/bios/yuzu/keys`
 * (Optional) Place firmware files in `Emulation/bios/yuzu/firmware`
 * Place Nintendo Switch ROMs in `Emulation/roms/switch`
-* Learn how to install updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#installing-dlc-and-updates
+* Learn how to install updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
 * (Optional) Learn how to navigate to your SD Card through Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
 
@@ -109,7 +109,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 
 ***
 
-## Installing DLC and Updates
+## How to Install DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 Installing DLC and Updates are done through the Yuzu menu.
