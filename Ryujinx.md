@@ -47,6 +47,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
   * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
   * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
+* (Optional) Learn how to navigate to your SD Card through Ryujinx: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
 
 
 
