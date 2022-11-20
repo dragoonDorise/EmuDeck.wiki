@@ -10,7 +10,7 @@
 
 ### Non-English Language Guides
 
-* Spanish: https://www.youtube.com/watch?v=eZhHWwHmUnM
+* Spanish (By D0aTech): https://www.youtube.com/watch?v=eZhHWwHmUnM
 
 ***
 
