@@ -256,6 +256,8 @@ No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to y
 
 EmuDeck also installs EmulationStation-DE, a front-end that manages all of your ROMs within a single app. You may choose to use either Steam ROM Manager, EmulationStation-DE, both, or neither of them. EmuDeck is simply a script, and how you choose to use its installed suite of tools and emulators is up to you. 
 
+After you have installed EmuDeck, you can use Steam ROM Manager and select which parsers you would like to use. You can use the `Emulationstation-DE` parser and the `Emulators` parser to add EmulationStation-DE and EmuDeck's installed suite of emulators to your Steam library. Turning on other parsers will add the respective system's ROMs to your library. Learn how to generate and save an app list here: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list. 
+
 **Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs.
 
 **Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager for more information on Steam ROM Manager.
