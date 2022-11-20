@@ -8,6 +8,10 @@
   <a href="https://www.youtube.com/watch?v=rs9jDHIDKkU"><img src="https://user-images.githubusercontent.com/108900299/196098097-5244faf8-6931-4044-b92d-d591f037f564.png" height="300" alt="Steam Deck Emulation (EmuDeck) Guide"></a>
 </div>
 
+**Non-English Language Guides**
+
+Spanish: https://www.youtube.com/watch?v=eZhHWwHmUnM
+
 ***
 
 # What the *hell* is EmuDeck anyways?
