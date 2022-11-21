@@ -107,6 +107,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Help, I can only see one screen and the back paddles no longer work!
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
 **Note:** You can use Citra hotkeys by applying the Steam input profile: `EmuDeck - Citra 3DS`. 
 
