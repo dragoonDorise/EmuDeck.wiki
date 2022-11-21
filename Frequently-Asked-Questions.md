@@ -859,6 +859,7 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 
 ## Help, I can only see one screen and back paddles no longer work!
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
 **Note:** You can use Citra hotkeys by applying the Steam input profile: `EmuDeck - Citra 3DS`. 
 
 Citra recently released an update that adjusted how the `Layout Toggle` hotkey works. Pressing `L5` (the bottom left back bumper button) toggles Citra's layout between: `Top/Bottom Screen`, `Hybrid Big/Small Screen`, `Left/Right Screen`, `Split Top/Bottom Screen`. 
