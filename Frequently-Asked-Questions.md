@@ -23,8 +23,7 @@
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
-     - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
-     - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
@@ -38,6 +37,12 @@
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
 
+3. [Steam ROM Manager]
+     - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
+     - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+
+4. [Current Bugs and Issues]
+      - [Help, I can only see one screen and back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/citra#help-i-can-only-see-one-screen-and-back-paddles-no-longer-work)
 
 ***
 
@@ -623,27 +628,6 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 <img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
 
-***
-
-## Where Did Steam ROM Manager Go?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
-
-The latest EmuDeck update removed all of its shortcuts from your desktop except for EmuDeck itself. These shortcuts included: Steam ROM Manager, an Emulator Updater, and an uninstaller.
-
-The current update moves all of these icons directly into EmuDeck itself. After you run the new EmuDeck update for the first time, open it again, and you will find a `Tools & Stuff` button at the bottom. In this menu, you can open Steam ROM Manager as usual.
-
-In addition to the above, you will also find Steam ROM Manager as a shortcut in the bottom left menu, in desktop mode (Steam Deck icon). 
-
-***
-
-## Help, I just opened Steam ROM Manager and I have no controls!
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
-
-When you open Steam ROM Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
-
-Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C Hub) or remote into your Steam Deck.
-
-Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
 
 ***
 
@@ -838,5 +822,57 @@ By default, EmuDeck installs SteamDeckGyroDSU, in expert mode. If you ran EmuDec
 Use symlinks! 
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/60d68dadd56ab45cacadefafc1d5086647dd3c61/GIFs/How%20to%20Create%20a%20Symlink.gif" height="400">
+
+***
+
+# Steam ROM Manager
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
+
+## Where Did Steam ROM Manager Go?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+The latest EmuDeck update removed all of its shortcuts from your desktop except for EmuDeck itself. These shortcuts included: Steam ROM Manager, an Emulator Updater, and an uninstaller.
+
+The current update moves all of these icons directly into EmuDeck itself. After you run the new EmuDeck update for the first time, open it again, and you will find a `Tools & Stuff` button at the bottom. In this menu, you can open Steam ROM Manager as usual.
+
+In addition to the above, you will also find Steam ROM Manager as a shortcut in the bottom left menu, in desktop mode (Steam Deck icon). 
+
+***
+
+## Help, I just opened Steam ROM Manager and I have no controls!
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+When you open Steam ROM Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
+
+Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C Hub) or remote into your Steam Deck.
+
+Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
+
+***
+
+# Current Bugs and Issues
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
+
+## Help, I can only see one screen and back paddles no longer work!
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+**Note:** You can use Citra hotkeys by applying the Steam input profile: `EmuDeck - Citra 3DS`. 
+
+Citra recently released an update that adjusted how the `Layout Toggle` hotkey works. Pressing `L5` (the bottom left back bumper button) toggles Citra's layout between: `Top/Bottom Screen`, `Hybrid Big/Small Screen`, `Left/Right Screen`, `Split Top/Bottom Screen`. 
+
+`Split Top/Bottom Screen` splits your Citra window into two tabs. 
+
+If you find yourself stuck on the bottom tab, here's how to fix it:
+
+1. Press the `Steam` button
+2. Select the Top Tab
+   1. **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/202968813-3139f54d-c3c7-49e5-8b16-57bcdffe44e2.png" height="300">
+3. Press `L5` again to merge the two tabs
+4. After merging the tabs, toggling through L5 again will prioritize the bottom tab when `Split Top/Bottom Screen` mode is selected
+
+**GIF:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3071d97709874c6181578ead6ab293740636137e/GIFs/Help%20I%20can%20only%20see%20one%20screen%20and%20back%20paddles%20no%20longer%20work.gif" height="400">
 
 ***
