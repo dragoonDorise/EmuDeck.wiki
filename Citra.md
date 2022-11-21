@@ -15,7 +15,7 @@ Compatibility List: https://citra-emu.org/game/
       - [Updating and Launching Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#updating-and-launching-citra)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
-      - [Help, I can only see one screen and the back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/citra#help-i-can-only-see-one-screen-and-back-paddles-no-longer-work)
+      - [Help, I can only see one screen and the back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/citra#help-i-can-only-see-one-screen-and-the-back-paddles-no-longer-work)
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
