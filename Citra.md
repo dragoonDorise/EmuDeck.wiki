@@ -115,13 +115,13 @@ Citra recently released an update that adjusted how the `Layout Toggle` hotkey w
 
 `Split Top/Bottom Screen` splits your Citra window into two tabs. 
 
-If you find yourself stuck on the bottom tab, here's how to fix it:
+If you find yourself stuck on the bottom screen (top tab), here's how to fix it:
 
 1. Press the `Steam` button
 2. Select the Top Tab
    1. **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/202968813-3139f54d-c3c7-49e5-8b16-57bcdffe44e2.png" height="300">
 3. Press `L5` again to merge the two tabs
-4. After merging the tabs, toggling through L5 again will prioritize the bottom tab when `Split Top/Bottom Screen` mode is selected
+4. After merging the tabs, toggling through L5 again will prioritize the bottom tab (top screen) when `Split Top/Bottom Screen` mode is selected
 
 **GIF:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3071d97709874c6181578ead6ab293740636137e/GIFs/Help%20I%20can%20only%20see%20one%20screen%20and%20back%20paddles%20no%20longer%20work.gif" height="400">
 
