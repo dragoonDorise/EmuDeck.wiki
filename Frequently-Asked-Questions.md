@@ -279,11 +279,13 @@ After you have installed EmuDeck, you can use Steam ROM Manager and select which
 
 2) Emulators: 
 > * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
-> * The rest of the emulators can be updated within the EmuDeck Tools & Stuff Menu. Launch EmuDeck on your desktop, open the Tools & Stuff menu, and select Update Emulators & Tools.
+> * The rest of the emulators can be updated within the EmuDeck Tools & Stuff Menu. Launch EmuDeck on your desktop, open the Tools & Stuff menu, and select Update Emulators & Tools. There is currently no progress bar tracking the downloads. 
 
 3) EmulationStation-DE or Steam ROM Manager:
 
 > * The EmuDeck Tool updater can update both of these as well. Steam ROM Manager will also autoupdate itself.
+
+***
 
 ## How do I choose which emulators to install?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
