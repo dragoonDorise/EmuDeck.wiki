@@ -42,7 +42,7 @@
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
 4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
-      - [Help, I can only see one screen and back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/citra#help-i-can-only-see-one-screen-and-back-paddles-no-longer-work)
+      - [Help, I can only see one screen and the back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-can-only-see-one-screen-and-the-back-paddles-no-longer-work)
 
 ***
 
@@ -857,7 +857,7 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 
 ***
 
-## Help, I can only see one screen and back paddles no longer work!
+## Help, I can only see one screen and the back paddles no longer work!
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 **Note:** You can use Citra hotkeys by applying the Steam input profile: `EmuDeck - Citra 3DS`. 
