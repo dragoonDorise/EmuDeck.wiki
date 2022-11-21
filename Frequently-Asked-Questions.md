@@ -37,11 +37,11 @@
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
 
-3. [Steam ROM Manager]
+3. [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager)
      - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
-4. [Current Bugs and Issues]
+4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
       - [Help, I can only see one screen and back paddles no longer work!](https://github.com/dragoonDorise/EmuDeck/wiki/citra#help-i-can-only-see-one-screen-and-back-paddles-no-longer-work)
 
 ***
