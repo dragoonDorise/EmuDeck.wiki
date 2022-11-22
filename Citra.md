@@ -35,6 +35,7 @@ Compatibility List: https://citra-emu.org/game/
    * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
    * Encrypted ROMs can be decrypted. Decryption methods cannot be discussed here or on the EmuDeck Discord. 
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools
+* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro
 
 ***
 
@@ -146,7 +147,7 @@ If you find yourself stuck on the bottom screen (top tab), here's how to fix it:
 
 Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png height="400"> 
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
