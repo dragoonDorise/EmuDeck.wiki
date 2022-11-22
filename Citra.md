@@ -27,6 +27,16 @@ Compatibility List: https://citra-emu.org/game/
 # Getting Started with Citra
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
+**Citra Checklist**
+
+* Learn how to open Citra in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/citra#launching-and-updating-citra
+* Place your 3DS ROMs in `Emulation/roms/3ds` or `Emulation/roms/n3ds`
+   * Encrypted ROMs require an `aes_keys.txt` file
+   * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
+   * Encrypted ROMs can be decrypted. Decryption methods cannot be discussed here or on the EmuDeck Discord. 
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-storage-compression-tool
+* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools
+
 ***
 
 ## Configuration
@@ -135,7 +145,9 @@ If you find yourself stuck on the bottom screen (top tab), here's how to fix it:
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
-Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
+Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png height="400"> 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
