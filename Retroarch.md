@@ -26,6 +26,16 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 # Getting Started with Retroarch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
+**Retroarch Checklist**
+
+* Learn how to open Retroarch in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#launching-and-updating-retroarch-and-its-cores
+* Learn which Retroarch cores EmuDeck installs: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck
+* Learn which Retroarch cores require BIOS: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck
+  * Place BIOS in `Emulation/bios`
+  * When reading the libretro wiki, https://docs.libretro.com/, the system directory is interchangeable with `Emulation/bios`
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool
+
+
 ***
 
 ## Configuration
