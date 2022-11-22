@@ -27,13 +27,22 @@ Updating this Emulator:
 2. [Primehack Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-tips-and-tricks)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-optimize-storage-compression-tool)
-      - [Installing Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#installing-custom-textures)
+      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-install-custom-textures)
       - [How to Configure Primehack to work with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-configure-primehack-to-work-with-emulationstation-de)
 
 ***
 
 # Getting Started with Primehack
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+**Primehack Checklist**
+
+* Learn how to open Primehack in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/primehack#launching-and-updating-primehack
+* Place your Metroid Prime Trilogy (Wii) ROM in `Emulation/roms/primehacks`
+  * Gamecube versions can be used, but controls are not configured at this time
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-optimize-performance-power-tools
+* (Optional) Learn how to play Primehack through EmulationStation-DE: https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-configure-primehack-to-work-with-emulationstation-de
+
 
 ***
 
@@ -162,7 +171,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 
 ***
 
-## Installing Custom Textures
+## How to Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
 Here's how to install custom textures for Primehack: 
