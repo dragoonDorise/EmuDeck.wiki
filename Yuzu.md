@@ -51,6 +51,8 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 * Learn how to install updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
 * (Optional) Learn how to navigate to your SD Card through Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
+* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools
+* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro
 
 ***
 
@@ -152,7 +154,9 @@ Combo hotkeys have been mapped for this emulator.
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via Emudeck in custom mode, or it can be installed manually.
+Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
