@@ -33,6 +33,16 @@ Updating this Emulator:
 # Getting Started with Dolphin
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
+**Dolphin Checklist**
+
+* Learn how to open Dolphin in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#launching-and-updating-dolphin
+* Place your Wii ROMs in `Emulation/roms/wii`
+   * No BIOS are required for Wii ROMs
+* Place your Gamecube ROMs in `Emulation/roms/gc` or `Emulation/roms/gamecube`
+   * No BIOS are required for Gamecube ROMs
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool
+* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools
+
 ***
 
 ## Configuration
@@ -125,7 +135,9 @@ Updating this Emulator:
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
+Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png height="400"> 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
