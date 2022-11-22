@@ -34,7 +34,6 @@ Compatibility List: https://citra-emu.org/game/
    * Encrypted ROMs require an `aes_keys.txt` file
    * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
    * Encrypted ROMs can be decrypted. Decryption methods cannot be discussed here or on the EmuDeck Discord. 
-* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-storage-compression-tool
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools
 
 ***
