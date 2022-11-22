@@ -23,7 +23,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-perfomance-power-tools)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-performance-power-tools)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
