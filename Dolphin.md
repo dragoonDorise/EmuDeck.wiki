@@ -42,6 +42,7 @@ Updating this Emulator:
    * No BIOS are required for Gamecube ROMs
 * (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools
+* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-gyro
 
 ***
 
@@ -137,7 +138,7 @@ Updating this Emulator:
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png height="400"> 
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
 **How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
 
