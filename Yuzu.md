@@ -167,6 +167,10 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 
 In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters (Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve them). In `Power Tools`, it's recommended to turn SMT off. 
 
+Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
+
 **How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 ***
