@@ -23,6 +23,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-perfomance-power-tools)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
@@ -46,6 +47,8 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 * Learn how to manage your update and DLC files: https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx#how-to-manage-dlc-and-updates
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
 * (Optional) Learn how to navigate to your SD Card through Ryujinx: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
+* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-performance-power-tools
+* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro
 
 
 
@@ -130,9 +133,22 @@ N/A
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in custom mode, or it can be installed manually.
+Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
-**How to Install SteamDeckGyroDSU:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-steamdeckgyrodsu
+**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
+
+***
+
+## How to Optimize Performance (Power Tools)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+In some games on Ryujinx, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters (Some Nintendo Switch games will not perform well regardless and will require the Ryujinx team to improve them). In `Power Tools`, it's recommended to turn SMT off. 
+
+Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+**Visual Reference:** <[img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png](https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png)" height="400"> 
+
+**How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 ***
 
