@@ -173,14 +173,14 @@ PCSX2 will now give each game it's own separate memory card automatically.
 
 **Cheat Resources**
 
-This list is not comprehensive
+_This list is not comprehensive_
 
 * https://forums.pcsx2.net/Thread-Post-your-PCSX2-cheats-patches-here
 * https://gamehacking.org/system/ps2
 * https://forums.pcsx2.net/Thread-No-interlacing-codes
 * https://forums.pcsx2.net/Thread-Fixing-unplayable-games
 
-Cheat files have a `.pnach` file extension. Sometimes websites will provide the raw content of a cheats file. You can copy and paste these contents into a text file, and save the file as `<crc.pnach`. The website will usually provide the crc as an 8 character long alphanumerical string. You can find more information about PCSX2 cheats here: https://wiki.pcsx2.net/Game_cheats. 
+Cheat files have a `.pnach` file extension. Sometimes websites will provide the raw content of a cheats file. You can copy and paste these contents into a text file, and save the file as `<crc>.pnach`. The website will usually provide the crc as an 8 character long alphanumerical string. You can find more information about PCSX2 cheats here: https://wiki.pcsx2.net/Game_cheats. 
 
 **Tutorial**
 
