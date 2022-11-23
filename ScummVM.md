@@ -26,6 +26,14 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 # Getting Started with ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
+**ScummVM Checklist**
+
+* Learn how to open ScummVM in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-and-launching-scummvm
+* Place ScummVM ROMs in `Emulation/roms/scummvm`
+* (Optional) Learn how to configure ScummVM to work with Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager
+* (Optional) Learn how to configure ScummVM to work with EmulationStation-DE: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de
+
+
 ***
 
 ## Configuration
