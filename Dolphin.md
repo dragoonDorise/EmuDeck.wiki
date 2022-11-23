@@ -35,7 +35,7 @@ Updating this Emulator:
 
 **Dolphin Checklist**
 
-* Learn how to open Dolphin in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#launching-and-updating-dolphin
+* Learn how to open Dolphin in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#updating-and-launching-dolphin
 * Place your Wii ROMs in `Emulation/roms/wii`
    * No BIOS are required for Wii ROMs
 * Place your Gamecube ROMs in `Emulation/roms/gc` or `Emulation/roms/gamecube`
