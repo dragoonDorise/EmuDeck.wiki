@@ -22,6 +22,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
       - [Switch to Folder Memory Cards](#switch-to-folder-memory-cards)
+      - [How to use Cheats](#how-to-use-cheats)
 ***
 
 ## Getting Started with PCSX2
@@ -164,5 +165,28 @@ By default PCSX2 stores each memory card as a single file. This doesn't have any
 7. At the bottom of the window, ensure "Automatically manage saves based on running game" is checked
 
 PCSX2 will now give each game it's own separate memory card automatically.
+
+***
+
+## How to use Cheats
+[Back to the Top](#table-of-contents)
+
+**Cheat Resources**
+- This list is not comprehensive
+
+* https://forums.pcsx2.net/Thread-Post-your-PCSX2-cheats-patches-here
+* https://gamehacking.org/system/ps2
+* https://forums.pcsx2.net/Thread-No-interlacing-codes
+* https://forums.pcsx2.net/Thread-Fixing-unplayable-games
+
+Cheat files have a `.pnach` file extension. Sometimes websites will provide the raw content of a cheats file. You can copy and paste these contents into a text file, and save the file as `<crc.pnach`. The website will usually provide the crc as an 8 character long alphanumerical string. You can find more information about PCSX2 cheats here: https://wiki.pcsx2.net/Game_cheats. 
+
+**Tutorial**
+
+1. Place your cheat file, with a `.pnach` in `/home/deck/.config/PCSX2/cheats`
+2. Open PCSX2-QT
+3. Right click the game you are adding cheats for, click `Properties..`, click `Emulation` and check `Enable Cheats`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/203470189-f81311b4-912d-488a-b0c8-48eecf24c037.png" height="300">
+4. Repeat for each game
 
 ***
