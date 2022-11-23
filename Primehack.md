@@ -37,7 +37,7 @@ Updating this Emulator:
 
 **Primehack Checklist**
 
-* Learn how to open Primehack in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/primehack#launching-and-updating-primehack
+* Learn how to open Primehack in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/primehack#updating-and-launching-primehack
 * Place your Metroid Prime Trilogy (Wii) ROM in `Emulation/roms/primehacks`
   * Gamecube versions can be used, but controls are not configured at this time
   * No BIOS are required for Primehack
