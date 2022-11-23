@@ -23,13 +23,21 @@ Updating this Emulator:
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
 
 2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
-      - [Formatting ROMs in xiso Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#formatting-roms-in-xiso-format)
+      - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
 
 ***
 
 # Getting Started with Xemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
+**Xemu Checklist**
+
+* Learn how to open Xemu in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/xemu#updating-and-launching-xemu
+* Place Xbox ROMs in `Emulation/roms/xbox`
+* Place Xbox BIOS in `Emulation/bios`
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `Xbox`, `Xemu`, or any sort of folder here. Xemu will not be able to find your bios files if they are in a folder. 
+* Learn how to convert your Xbox ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format
+   * Xemu will only run XISO formatted ROMs
 ***
 
 ## Configuration
@@ -75,7 +83,7 @@ Updating this Emulator:
 
 ***
 
-## Formatting ROMs in xiso Format
+## HHow to Convert ROMs to XISO Format
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
 ### Method 1: Use XDVDMulleter (Windows)
