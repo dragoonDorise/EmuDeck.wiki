@@ -181,6 +181,8 @@ Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can 
 
 **Mod Resources**
 
+_This list is not comprehensive_
+
 * Yuzu Mods: https://yuzu-emu.org/wiki/switch-mods/
   * This is not an exhaustive list of mods available for Yuzu
   * Alternate link: https://github.com/yuzu-emu/yuzu/wiki/Switch-Mods
