@@ -37,6 +37,7 @@ Compatibility List: https://compat.cemu.info/
   * Do not place your updates and DLC here, follow the instructions here: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates to install your DLC and updates 
   * If you are using encrypted ROMs (WUX, WUD), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
   * After placing your ROMs, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
+* Learn the Cemu hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys
 * (Optional) Learn how to convert your decrypted Cemu ROMs to WUA: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua
 * **Important:** Do not turn on Proton for Cemu or any of your ROMs in Game Mode
 
