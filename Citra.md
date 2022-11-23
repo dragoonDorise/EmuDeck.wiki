@@ -29,7 +29,7 @@ Compatibility List: https://citra-emu.org/game/
 
 **Citra Checklist**
 
-* Learn how to open Citra in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/citra#launching-and-updating-citra
+* Learn how to open Citra in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/citra#updating-and-launching-citra
 * Place your 3DS ROMs in `Emulation/roms/3ds` or `Emulation/roms/n3ds`
    * Encrypted ROMs require an `aes_keys.txt` file
    * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
