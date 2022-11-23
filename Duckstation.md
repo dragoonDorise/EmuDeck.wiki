@@ -22,13 +22,23 @@ Updating this Emulator:
 
 2. [Duckstation Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-tips-and-tricks)
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-optimize-storage-compression-tool)
-      - [Managing Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#managing-multiple-discs)
+      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-manage-multiple-discs)
+
 
 ***
 
 
 # Getting Started with Duckstation
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+**Duckstation Checklist**
+
+* Learn how to open Duckstation in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#updating-and-launching-duckstation
+* Place PS1 ROMs in `Emulation/roms/psx`
+* Place PS1 BIOS in `Emulation/bios`
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-optimize-storage-compression-tool
+* (Optional) Learn how to manage multiple discs: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-manage-multiple-discs
 
 ***
 
@@ -143,7 +153,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 
 ***
 
-## Managing Multiple Discs
+## How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to manage multiple discs for DuckStation. 
