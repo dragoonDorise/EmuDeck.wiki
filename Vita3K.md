@@ -25,6 +25,20 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 # Getting Started with Vita3K
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
+In order to play a game on Vita3K, you need to install the firmware through the Vita3K UI. In desktop mode, open Vita3K, either in the application menu or through its shortcut in `Emulation/tools/launchers/vita3k.sh`. In Vita3K, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
+
+Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
+
+**Vita3K Checklist**
+
+* Learn how to open Vita3K in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k
+* Install firmware through the Vita3K GUI
+* Learn about the correct file formats for Vita3K: https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats
+* Place Vita3K Folder ROMs in `Emulation/roms/vita3k/ux0` or install Vita3K PKG files through the Vita3K GUI
+* (Optional) Learn how to configure Vita3K for EmulationStation-DE: https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de 
+* (Optional) Learn how to navigate to your SD Card through Vita3K: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
+
+
 ***
 
 ## Configuration
