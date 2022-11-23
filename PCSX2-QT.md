@@ -27,6 +27,16 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ## Getting Started with PCSX2
 [Back to the Top](#table-of-contents)
 
+**PCSX2 Checklist**
+
+* Learn how to open PCSX2 in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#updating-and-launching-duckstation
+* Place PS2 ROMs in `Emulation/roms/ps2`
+* Place PS2 BIOS in `Emulation/bios`
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#how-to-optimize-storage-compression-tool
+* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2#how-to-optimize-storage-compression-tool
+
+
 ***
 
 ## Configuration
