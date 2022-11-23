@@ -172,6 +172,7 @@ PCSX2 will now give each game it's own separate memory card automatically.
 [Back to the Top](#table-of-contents)
 
 **Cheat Resources**
+
 This list is not comprehensive
 
 * https://forums.pcsx2.net/Thread-Post-your-PCSX2-cheats-patches-here
