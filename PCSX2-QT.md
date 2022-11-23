@@ -32,7 +32,8 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 * Learn how to open PCSX2 in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2
 * Place PS2 ROMs in `Emulation/roms/ps2`
 * Place PS2 BIOS in `Emulation/bios`
-  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder
+* Learn the PCSX2 hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys
 * (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool
 
