@@ -35,13 +35,23 @@ Updating this Emulator:
 # Getting Started with MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
+**MAME Checklist**
+
+* Learn how to open MAME in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/mame#updating-and-launching-mame
+* Place MAME ROMs in `Emulation/roms/arcade`
+* (Optional) Place MAME BIOS in `Emulation/roms/arcade`
+* (Optional) Learn how to manage ROM Versions: https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions
+
+***
+
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
 * Config Location: `/home/deck/.mame`
 * Storage: `Emulation/storage/mame`
   * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
-* ROM location: `Emulation/roms/arcade`
+* ROM Location: `Emulation/roms/arcade`
+* BIOS Location: `Emulation/roms/arcade`
 
 **Note:** 
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
