@@ -28,7 +28,7 @@ Updating this Emulator:
 
 **PPSSPP Checklist**
 
-* Learn how to open PPSSPP in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#launching-and-updating-primehack
+* Learn how to open PPSSPP in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#updating-and-launching-primehack
 * Place your PSP ROMs in `Emulation/roms/psp`
   * No BIOS are required for PPSSPP
 
