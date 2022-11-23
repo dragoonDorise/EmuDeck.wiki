@@ -33,6 +33,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 * Learn which Retroarch cores require BIOS: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck
   * Place BIOS in `Emulation/bios`
   * When reading the libretro wiki, https://docs.libretro.com/, the system directory is interchangeable with `Emulation/bios`
+* Learn the Retroarch hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys
 * (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool
 
 
