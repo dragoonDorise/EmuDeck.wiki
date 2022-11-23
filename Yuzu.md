@@ -49,6 +49,7 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 * (Optional) Place firmware files in `Emulation/bios/yuzu/firmware`
 * Place Nintendo Switch ROMs in `Emulation/roms/switch`
 * Learn how to install updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates
+* Learn the Yuzu hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys
 * If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
 * (Optional) Learn how to navigate to your SD Card through Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools
