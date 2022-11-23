@@ -39,6 +39,7 @@ Updating this Emulator:
 
 * Learn how to open MAME in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/mame#updating-and-launching-mame
 * Place MAME ROMs in `Emulation/roms/arcade`
+* Learn the MAME hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys
 * (Optional) Place MAME BIOS in `Emulation/roms/arcade`
 * (Optional) Learn how to manage ROM Versions: https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions
 
