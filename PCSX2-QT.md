@@ -184,7 +184,7 @@ Cheat files have a `.pnach` file extension. Sometimes websites will provide the 
 
 **Tutorial**
 
-1. Place your cheat file, with a `.pnach` in `/home/deck/.config/PCSX2/cheats`
+1. Place your cheat file, with a `.pnach` file extension in `/home/deck/.config/PCSX2/cheats`
 2. Open PCSX2-QT
 3. Right click the game you are adding cheats for, click `Properties..`, click `Emulation` and check `Enable Cheats`
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/203470189-f81311b4-912d-488a-b0c8-48eecf24c037.png" height="300">
