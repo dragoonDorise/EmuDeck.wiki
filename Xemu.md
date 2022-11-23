@@ -83,7 +83,7 @@ Updating this Emulator:
 
 ***
 
-## HHow to Convert ROMs to XISO Format
+## How to Convert ROMs to XISO Format
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
 ### Method 1: Use XDVDMulleter (Windows)
