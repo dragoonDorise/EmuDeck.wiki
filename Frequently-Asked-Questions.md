@@ -603,6 +603,7 @@ _Note: If you haven't already, format your SD card in game mode._
 4. Open "EmuDeck" on your desktop. If you don't have this shortcut, you can also re-download it from EmuDeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, either in Custom or Easy Mode. Point it to your internal SSD. This installer will not delete any of your files. The EmuDeck installer is designed to be re-run.
+6. If you used Steam ROM Manager previously, re-run Steam ROM Manager to update the shortcuts for your games.
 7. Your EmuDeck setup will now officially be transferred over to your internal SSD. 
 
 ***
