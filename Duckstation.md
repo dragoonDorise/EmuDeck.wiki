@@ -157,6 +157,6 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ## How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to manage multiple discs for DuckStation. 
+Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs on how to manage multiple discs for DuckStation. 
 
 ***
