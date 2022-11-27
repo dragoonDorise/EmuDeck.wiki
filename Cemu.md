@@ -249,7 +249,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 * Xenoblade Chronicles X crashes on `1.27.1` with high frequency.
 * Cemu will fail to launch on versions `1.27.1` through `2.0-16` when there's no internet and Gyro is enabled.
-  * Cemu versions 2.0-17 and above will work offline with Gyro enabled. 
+  * Cemu versions `2.0-17` and above will work offline with Gyro enabled. 
 * The Legend of Zelda: Twilight Princess HD's missing UI graphics are fixed in `2.0.4`, but this version brings some performance regressions in other games. 
 
 ***
