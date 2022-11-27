@@ -149,6 +149,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Convert to WUA
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 The WUA format is a compressed version of the Loadiine format. It contains your base game, DLC, and updates all in one single file. The WUA format is a lot less fuss than the other formats, requires no keys, and is the most friendly format for EmulationStation-DE.
 
