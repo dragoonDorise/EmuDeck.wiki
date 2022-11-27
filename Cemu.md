@@ -82,7 +82,7 @@ Compatibility List: https://compat.cemu.info/
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
 
 ### Works With
-* Steam Rom Manager
+* Steam ROM Manager
 * EmulationStation-DE
 
 ***
@@ -92,7 +92,7 @@ Compatibility List: https://compat.cemu.info/
 
 **IMPORTANT:**
 
-There is outdated info on the internet that indicates you need to set Proton on Cemu or on games added for this console by Steam Rom Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on Cemu or Cemu games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
+There is outdated info on the internet that indicates you need to set Proton on Cemu or on games added for this console by Steam ROM Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on Cemu or Cemu games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
 **Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.**
 
@@ -117,7 +117,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 * Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `cemu.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager` 
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
 
 ## File Formats
@@ -182,7 +182,7 @@ Here's how to convert to WUA:
 
 DLC and Updates must be installed using the title manager. They save to mlc01, in `Emulation/roms/wiiu` folder.
 
-**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam Rom Manager.  
+**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
 
 ***
 
@@ -194,7 +194,7 @@ DLC and Updates must be installed using the title manager. They save to mlc01, i
 3. Click `/` and either navigate to your SD card, `/run/media/mmcblk0p1` or to your home folder `/home/deck`
 4. Select the parent folder (named `<Game Name: Update ###>` or `<Game Name: DLC Y>`) of your update or DLC
 5. On the right, you will see `code`, `content`, and `meta`
-6. Select `meta`, and click `OK` in the bottom right
+6. Select `meta`, and click `Open` in the bottom right
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201563629-e619e6d7-af95-4778-8ed5-e6cea5f7fa3d.png" height="300">
 7. Wait a moment, and your DLC or update will be successfully installed. Repeat for each DLC or update
 
