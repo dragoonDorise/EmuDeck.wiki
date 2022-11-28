@@ -266,7 +266,7 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
         3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
    3. Create a controller profile in the Dolphin GUI
         1. Tutorial: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles
-2. (Optional) Place it in either the Gamecube or the Wii Profile folder
+2. (Optional) Place your controller profile in either the Gamecube or the Wii Profile folder
    1. Skip this step if you are using an EmuDeck included layout or a profile you created in the Dolphin GUI
    2. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
    3. Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
