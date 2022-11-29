@@ -3026,7 +3026,7 @@ You can view the community database here: https://docs.google.com/spreadsheets/d
 ## RPCS3 (Playstation 3)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Refer to the EmuDeck wiki on how to set up and configure RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3.
+How to set up and configure RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3.
 
 ***
 
@@ -3083,7 +3083,7 @@ You can find the guide here: https://github.com/dragoonDorise/EmuDeck/wiki/Metal
 ## Yuzu (Nintendo Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Refer to the EmuDeck wiki on how to set up and configure Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
+How to set up and configure Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
 
 ***
 
