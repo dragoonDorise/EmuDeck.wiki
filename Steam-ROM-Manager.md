@@ -101,6 +101,8 @@ Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C
 
 Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
 
+***
+
 ## "Please shutdown Steam if it is running"
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
