@@ -92,13 +92,13 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Toggle Runahead    | `Select` + `DPad Up`    |
 | Toggle FPS Display | `Select` + `X`          |
 | Screenshot         | `Select` + `B`          |
-| Toggle Screen Layout (Nintendo DS) | `R2`                    |
-
+| Toggle Screen Layout (NDS) | `R2`    |
+| Blow Mic  (NDS)    | `L2`                    |
 **Note:** 
 
 * For a list of which systems use these hotkeys, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck
 * Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
-
+* The `Blow Mic` hotkey only blows white noise. It cannot be used to speak into the Steam Deck microphone. The white noise may not be strong enough to progress in some games. 
 
 ***
 
