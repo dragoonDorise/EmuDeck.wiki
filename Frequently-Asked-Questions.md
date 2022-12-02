@@ -622,6 +622,7 @@ EmuDeck comes with Steam Input Profiles for the following emulators:
   * The Steam Input Profile is necessary to switch screens
 * Citra
   * The Steam Input Profile is necessary to switch screens
+* PPSSPP
 
 ### Changing Steam Input Profiles
 
