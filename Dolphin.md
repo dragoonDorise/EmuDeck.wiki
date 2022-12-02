@@ -214,7 +214,7 @@ For a visual, watch the following GIF:
 
 ***
 
-***How to Create Dolphin Controller Profiles***
+**Tutorial**
 
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
 2. 
@@ -227,23 +227,10 @@ For a visual, watch the following GIF:
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016662-edbef7c2-5e3e-4280-8efb-d1a9eda9df59.png" height="300">
    2. I named my profile `EXAMPLE`.
 6. Close out of the `Controller Settings` menu. 
-7. Right click the game you would like to use this controller profile for, and click `Properties`.
-8. On the `Game Config` tab, press the `Editor` sub-tab. 
-9. Under `User Config`, enter a controller profile using the following template: 
-
-**Wii:**
-``` 
-[Controls] 
-WiimoteProfile1 = [Name of Profile]
-```
-**Gamecube:**
-```
-[Controls] 
-PadProfile1 = [Name of Profile]
-```
-**Example (using the profile name I set in Step 5):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
-
-10. Exit out, and your game should now be using this profile. 
+7. To use this profile, choose one of the following methods:
+   1. Set it for a specific game: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis
+   2. Select the profile in game, by tilting the joystick `Left Stick` `Left` or `Right` until your profile name appears in the top left. 
+      1. View the full list of Dolphin hotkeys here: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys
 
 ***
 
