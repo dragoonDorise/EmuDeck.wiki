@@ -229,7 +229,7 @@ For a visual, watch the following GIF:
 6. Close out of the `Controller Settings` menu. 
 7. To use this profile, choose one of the following methods:
    1. Set it for a specific game: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis
-   2. Select the profile in game, by tilting the joystick `Left Stick` `Left` or `Right` until your profile name appears in the top left. 
+   2. Select the profile in game, by tilting the `Left Joystick`, `Left` or `Right` until your profile name appears in the top left. 
       1. View the full list of Dolphin hotkeys here: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys
 
 ***
