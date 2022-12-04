@@ -89,10 +89,10 @@ For Steam ROM Manager, once you place a compatible ScummVM game in `Emulation/ro
 **Instructions:**
 
 1. In `Emulation/roms/scummvm`, rename your game folder to `[gamename].scummvm` 
-  1. No spaces, all lowercase including the file extension `.scummvm`
-  2. Use https://www.steamgriddb.com/ to find the game name
+   1. All lowercase including the file extension `.scummvm`
+   2. Use https://www.scummvm.org/compatibility to find the game name
 2. In the game folder, right click and create a new text file
-3. Name it `[gamename].scummvm`, matching the folder name exactly (No spaces, all lowercase including the file extension `.scummvm`)
+3. Name it `[gamename].scummvm`, matching the folder name exactly
 4. Save the text file
 5. Repeat for each ScummVM game
 6. Your game should now be compatible with Steam ROM Manager
