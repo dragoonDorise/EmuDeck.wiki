@@ -82,7 +82,7 @@ Compatibility List: https://citra-emu.org/game/
 * .3dsx 
 * .app 
 * .axf 
-* .cii 
+* .cci 
 * .cxi 
 * .elf
 
