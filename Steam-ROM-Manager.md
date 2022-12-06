@@ -106,7 +106,9 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 ## "Please shutdown Steam if it is running"
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-This message is a warning to confirm that you have closed Steam. If Steam is already closed, you may proceed with generating your App List.
+This message is a warning to confirm that you have closed Steam. EmuDeck's shortcut for Steam ROM Manager closes out of Steam for you. You may ignore this warning if you are opening through the applications launcher in the bottom left of the taskbar or through the EmuDeck GUI. 
+
+If you are opening Steam ROM Manager directly (not through an EmuDeck created shortcut), you will need to verify Steam is closed. 
 
 ***
 
