@@ -184,7 +184,7 @@ Here's how to install custom textures for Citra:
 5. Put your texture files directly into this folder.
 6. Your texture pack should now be installed. 
 
-**IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from Steam ROM Manager or EmulationStation-DE. 
+**IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from a shortcut made by Steam ROM Manager or EmulationStation-DE. 
 
 There are two workarounds:
 
