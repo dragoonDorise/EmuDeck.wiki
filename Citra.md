@@ -189,7 +189,7 @@ Here's how to install custom textures for Citra:
 There are two workarounds:
 
 * Turn off `Preload Textures`. Turning off `Preload Textures` may negatively impact performance.
-* Turn on `Preload Textures` and launch your game directly from Citra instead of through Steam ROM Manager or EmulationStation-DE. 
+* Turn on `Preload Textures` and launch your game directly from Citra instead of through a shortcut made by Steam ROM Manager or EmulationStation-DE. 
 
 For a visual on how to install custom textures, watch the following GIF:
 
