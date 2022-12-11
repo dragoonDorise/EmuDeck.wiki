@@ -149,7 +149,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-In some games on Dolphin, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
+In some games on Dolphin, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. 
 
 **Recommended Settings**
 * Power Tools: Turn SMT off
