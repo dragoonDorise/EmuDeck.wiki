@@ -123,10 +123,9 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](#table-of-contents)
 
-In some games on PCSX2, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. 
-
 **Recommended Settings**
 * Power Tools: Turn SMT off     
+  * Open the `QAM` ("..." button), select the `Socket` icon, turn off SMT
   * Some Playstation 2 games will not perform well regardless and will require the PCSX2 team to improve compatibility
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
