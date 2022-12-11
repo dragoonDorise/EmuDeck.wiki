@@ -152,10 +152,9 @@ Updating this Emulator:
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
-Primehack may stutter on the Steam Deck. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. In `Power Tools`, it's recommended to turn SMT off. 
-
 **Recommended Settings**
 * Power Tools: Turn SMT off. 
+  * Open the `QAM` ("..." button), select the `Socket` icon, turn off SMT
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
   * Toggle per game profiles 
