@@ -142,10 +142,9 @@ Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-In some games on Ryujinx, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters.
-
 **Recommended Settings**
-* Power Tools: Turn SMT off     
+* Power Tools: Turn SMT off 
+  * Open the `QAM` ("..." button), select the `Socket` icon, turn off SMT    
   * Some Nintendo Switch games will not perform well regardless and will require the Ryujinx team to improve compatibility 
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
