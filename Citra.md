@@ -160,10 +160,12 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 In some games on Citra, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can negate these stutters. 
 
 **Recommended Settings**
-* Power Tools: Turn SMT off. 
-  * If turning SMT off on its own does not help, you can also try lowering the thread count to 2. It may or may not help.        
-  * Some 3DS games will not perform well regardless and will require the 3DS team to improve compatibility. 
+* Power Tools: Turn SMT off
+  * If turning SMT off does not help, you can also try lowering the thread count to 2. It's generally recommended to not turn the thread count this low, and further testing needs to be conducted     
+  * Some 3DS games will not perform well regardless and will require the 3DS team to improve compatibility
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
+  * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
+  * Toggle per game profiles
 
 Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
