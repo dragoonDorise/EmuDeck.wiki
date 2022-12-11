@@ -166,11 +166,10 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-In some games on Yuzu, you may notice stuttering. `Power Tools`, a plugin for `Decky Loader`, can sometimes negate these stutters.
-
 **Recommended Settings**
 * Power Tools: Turn SMT off     
-  * Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve compatibility. 
+  * Open the `QAM` ("..." button), select the `Socket` icon, turn off SMT
+  * Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve compatibility 
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
   * Toggle per game profiles
