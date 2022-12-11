@@ -290,7 +290,7 @@ When you launch some games, it prompts for a controller selection: `Wii U Gamepa
 ## Breath of the Wild Optimization
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-1. After you have added the rom to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh. You should now see Breath of the Wild in your game list
+1. After you have added the ROM to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh You should now see Breath of the Wild in your game list
 2. Right click, click "Edit graphic packs"
 3. Open the Mods drop down list
 4. Toggle on FPS++
