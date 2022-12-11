@@ -139,13 +139,14 @@ Your games may not show up for a few reasons:
 Primarily with the Playstation 2 parser, turning on `Remove (...) and [...] brackets` will trim the ROM name and cause Steam ROM Manager to deem multiple discs of the same game as the same file. When you generate an app list, only one of your discs will show up. 
 
 To fix this, do one of the following solutions:
-* Turn off `Remove (...) and [...] brackets` in the respective parser
-   * **Visual Reference (Using Playstation 2 as an example):**  <img src="https://user-images.githubusercontent.com/108900299/201766872-18a0a927-95bb-43c6-bbac-2ef771b2bd85.png" height="300">
 * Remove the () in the file name
   * Open the respective folder with the ROMs, and rename each disc to remove the ()
   * Example: 
       * Original File Name: `Xenosaga: Episode 2 (Disc 1)` and `Xenosaga: Episode 2 (Disc 2)`
       * Updated File Name: `Xenosaga: Episode 2 Disc 1` and `Xenosaga: Episode 2 Disc 2`
+* Turn off `Remove (...) and [...] brackets` in the respective parser
+   * Visual Reference (Using Playstation 2 as an example):**  <img src="https://user-images.githubusercontent.com/108900299/206884232-b2b1ed76-6310-4586-8c75-b15c643e3f6a.png" height="300">
+   * **Note:** With this setting off, Steam ROM Manager will include any content in the parantheses of the file name when parsing ROMs. This means that if you include region names or any other information in parantheses, your ROM will include this information in a generated app list
 
 ***
 
