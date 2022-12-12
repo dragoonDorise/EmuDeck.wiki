@@ -152,6 +152,16 @@ Updating this Emulator:
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
+**Prerequisites**
+
+* Decky Loader and Power Tools
+  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
+     * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
+  *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+
+***
+
 **Recommended Settings**
 * Power Tools: Turn SMT off. 
   * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS`, turn off `SMT`
@@ -163,12 +173,6 @@ Updating this Emulator:
       * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
   * Toggle per game profiles
       * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
-
-Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
-
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
-
-**Step by Step Instructions on how to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 ***
 
