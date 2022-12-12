@@ -160,6 +160,9 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
       * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
   * Toggle per game profiles
       * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
+* **IMPORTANT:** Some Gamecube or Wii games will not perform well regardless and will require the Dolphin team to improve compatibility
+  * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
+  * Check the Dolphin Compatibility list: https://dolphin-emu.org/compat/
 
 Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
