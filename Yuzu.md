@@ -166,6 +166,16 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
+**Prerequisites**
+
+* Decky Loader and Power Tools
+  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
+     * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
+  *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
+
+***
+
 **Recommended Settings**
 * Power Tools: Turn SMT off     
   * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS`, turn off `SMT`
@@ -180,12 +190,6 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 * **IMPORTANT:** Some Nintendo Switch games will not perform well regardless and will require the Yuzu team to improve compatibility 
   * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
   * Check the Yuzu Compatibility List: https://yuzu-emu.org/game/
-
-Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
-
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
-
-**How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
 
 ***
 
