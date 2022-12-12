@@ -159,11 +159,17 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 
 **Recommended Settings**
 * Power Tools: Turn SMT off
-  * Open the `QAM` ("..." button), select the `Socket` icon, turn off SMT   
+  * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS` turn off `SMT`
+  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160535-d57e2ecf-c4dc-499a-9682-16183000aff7.png" height="200">
   * Some 3DS games will not perform well regardless and will require the 3DS team to improve compatibility
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
   * Toggle per game profiles
+  * Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
+  * Visual Reference 2: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
+
+ 
+  
 
 Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
