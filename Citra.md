@@ -167,9 +167,8 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
   * Visual Reference 1: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
   * Visual Reference 2: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
 * **IMPORTANT:** Some 3DS games will not perform well regardless and will require the 3DS team to improve compatibility
+  * Check the Citra Compatibility list: https://citra-emu.org/game/
  
-  
-
 Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
