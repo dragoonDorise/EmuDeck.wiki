@@ -126,7 +126,9 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 **Recommended Settings**
 * Power Tools: Turn SMT off     
   * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS`, turn off `SMT`
-  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160535-d57e2ecf-c4dc-499a-9682-16183000aff7.png" height="200">
+      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160535-d57e2ecf-c4dc-499a-9682-16183000aff7.png" height="200">
+  * (Optional) Use the `Persistent` toggle to set these settings on a per-game basis
+      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207163585-3e3cb3a0-486e-4bf5-bbcd-b44e2f431b28.png" height="200">
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
   * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
   * Toggle per game profiles
