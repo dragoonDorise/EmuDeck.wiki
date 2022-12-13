@@ -3051,7 +3051,10 @@ I believe trying to patch the file using the built in RPCS3 patch manager will n
    - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches#Using_game_patches
    - https://wiki.rpcs3.net/index.php?title=Help:Game_Patches/Canary
    - Link to premade manual patch: https://github.com/agasbarro36/MGS4-RPCS3-Manual-Patch
-3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead of the usual Linux one.
+3. When the instructions say "Save the file in relevant location:" you need to navigate to save it in the flatpack location instead of the usual Linux one. _**NOTE: ~/.VAR is a hidden directory and you need to click show hidden files in dolphin file explorer to see it. **_
+<img src="https://user-images.githubusercontent.com/19947797/207243548-ad1eb95d-3608-442a-a8de-c1008087541f.png" height="400">
+
+
    - The location is: `~/.var/app/net.rpcs3.RPCS3/config/rpcs3/patches`
 4. Open RPCS3 Navigate to the Patch Manager (Select Manage > Game Patches) and tick the checkbox corresponding to the patches you wish to apply.
    - Select Metal Gear solid 4: Guns of the Patriots in the game list and click the tab to expand
@@ -3065,6 +3068,11 @@ I believe trying to patch the file using the built in RPCS3 patch manager will n
 <img src="https://user-images.githubusercontent.com/19947797/196624586-81718981-902d-43f1-8a4d-28d5a718a79b.png" height="400">
 
 5. Apply and Save your patch settings then run the game
+
+6. Here are the current GPU settings I have tested but are still yet to be optimized 
+![GPU settings](https://user-images.githubusercontent.com/19947797/207242116-712babf0-ad8f-46a8-8d21-2dd24e08fc77.png)
+
+
 
 ***
 
