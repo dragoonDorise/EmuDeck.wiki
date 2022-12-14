@@ -42,7 +42,7 @@
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
 4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
-     - [I installed SteamDeckGyroDSU, but it's not working](#I-installed-SteamDeckGyroDSU-but-its-not-working)
+     - [I installed SteamDeckGyroDSU, but it's not working!](#I-installed-SteamDeckGyroDSU-but-its-not-working)
 
 ***
 
@@ -861,7 +861,7 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 
 ***
 
-## I installed SteamDeckGyroDSU, but it's not working 
+## I installed SteamDeckGyroDSU, but it's not working!
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 Installing SteamDeckGyroDSU through EmuDeck is currently broken.
