@@ -120,6 +120,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
+***
 
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
