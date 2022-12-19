@@ -877,7 +877,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 4. A page with the hotkeys for that system will pop up on your screen
    1. Visual Reference (Using Citra as an example): <img src="https://user-images.githubusercontent.com/108900299/208507849-e9426d2b-ab3d-4e95-b7fc-be4fa880fec4.png" height="300">
 
-**Tips:** 
+**Tips** 
 
 * Some systems have multiple tabs for hotkeys. For example, Dolphin has a `Hotkeys` tab and a `Hotkeys - Expert` tab. 
 
