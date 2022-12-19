@@ -35,7 +35,7 @@ Compatibility List: https://compat.cemu.info/
 
 * Learn how to open Cemu in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu
 * Place your ROMs in `Emulation/roms/wiiu/roms`
-  * Do not place your updates and DLC here, 
+  * Do not place your updates and DLC here 
   * If you are using encrypted ROMs (WUX, WUD), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
   * After placing your ROMs, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
 * Learn how to manage your updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates
