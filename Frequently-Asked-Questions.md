@@ -861,7 +861,7 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 ## How do I use DeckyControls?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-In the `EmuDeck Holiday Update`, `DeckyControls` was added to the `Tools & Stuff` Page. DeckyControls is a plugin for Decky Loader, which allows you to view EmuDeck's hotkeys in game mode. 
+In the `EmuDeck Holiday Update`, `DeckyControls` was added to the `Tools & Stuff` Page. DeckyControls is a plugin for Decky Loader, which allows you to view EmuDeck's hotkeys in Game Mode. 
 
 Installation Page: <img src="https://user-images.githubusercontent.com/108900299/208507103-f8311344-a12d-4927-a2b4-8ca84d0a5c6b.png" height="300">
 
