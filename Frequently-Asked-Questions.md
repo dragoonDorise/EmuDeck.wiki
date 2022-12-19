@@ -37,7 +37,7 @@
      - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
-     - [How do I use DeckyControls?](#how-do-i-use-decky-controls)
+     - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
 
 3. [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager)
      - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
