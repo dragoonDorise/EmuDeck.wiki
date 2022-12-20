@@ -36,11 +36,16 @@
 
 **Front:**
 
-<img src="https://user-images.githubusercontent.com/108900299/195712504-be9d0114-f376-47f9-b23c-d525d05e141b.png" height="400">
+<img src="https://user-images.githubusercontent.com/108900299/208781446-a65f52f0-2071-4d61-9830-9e56de92b5fb.png" height="400">
+
+
 
 **Back and Top:** 
 
-<img src="https://user-images.githubusercontent.com/108900299/195712399-79832195-ac3f-443d-8267-c5d67a9cbccf.png" height="400">
+<img src="https://user-images.githubusercontent.com/108900299/208781519-b3e91fc3-1a71-4aa4-90f2-a49afa727280.png" height="400">
+
+
+***
 
 ## How to Select A Steam Input Profile
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
