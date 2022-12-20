@@ -112,6 +112,8 @@ BIOS will be searched through 3 folders:
 | Save State       | `Select` + `R1`    |
 | Exit Emulator    | `Select` + `Start` |
 
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
 ***
 
 # MAME Tips and Tricks
