@@ -102,6 +102,8 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 | Toggle Screen Layout (NDS) | `R2`    |
 | Blow Mic  (NDS)    | `L2`                    |
 
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
 **Note:** 
 
 * Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
