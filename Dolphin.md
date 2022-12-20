@@ -126,6 +126,8 @@ Updating this Emulator:
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
 
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
 ***
 
 # Dolphin Tips and Tricks
