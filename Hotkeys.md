@@ -282,6 +282,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 | Exit                        | `Select` + `Start`     |
 | Pause/Unpause Emulation     | `Select` + `A`         |
 | Fast Forward                | `Select` + `R2`        |
+| Slow Motion                 | `Select` + `L2`        |
 | Load State                  | `Select` + `L1`        |
 | Save State                  | `Select` + `R1`        |
 | Next Save Slot              | `Start` + `R1`         |
