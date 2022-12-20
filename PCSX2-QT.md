@@ -105,6 +105,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 | Exit                        | `Select` + `Start`     |
 | Pause/Unpause Emulation     | `Select` + `A`         |
 | Fast Forward                | `Select` + `R2`        |
+| Slow Motion                 | `Select` + `L2`        |
 | Load State                  | `Select` + `L1`        |
 | Save State                  | `Select` + `R1`        |
 | Next Save Slot              | `Start` + `R1`         |
@@ -114,6 +115,8 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 | Decrease Upscale Multiplier | `Start` + `DPad Down`  |
 | Cycle Aspect Ratio          | `Start` + `DPad Right` |
 | Toggle Software Rendering   | `Start` + `DPad Left`  |
+
+Steam Deck Button Layout: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
 
