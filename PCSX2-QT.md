@@ -116,7 +116,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 | Cycle Aspect Ratio          | `Start` + `DPad Right` |
 | Toggle Software Rendering   | `Start` + `DPad Left`  |
 
-Steam Deck Button Layout: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
 
