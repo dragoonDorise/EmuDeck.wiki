@@ -663,10 +663,9 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 Sometimes after installing EmuDeck, you may notice an emulator's configurations were not set properly or you tweaked something on accident and you do not remember the default settings. In the latest update of EmuDeck, there is a `Guides` section that allows you to pick which emulator you would like to reset. 
 
+You can reset an emulator's configurations in the `Emulator Guides` page. 
+
 **Tutorial**
-
-Before following the below steps, make sure you are on at least 2.0 of EmuDeck.
-
 
 1. Open EmuDeck on your desktop.
 2. Click the `Tools & stuff` button at the bottom of the screen.
