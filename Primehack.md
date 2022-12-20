@@ -144,6 +144,8 @@ Updating this Emulator:
 | Decrease IR         | `Start` + `DPAD Down`  |
 | Graphics Toggle     | `Start` + `L3`         |
 
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
 # Primehack Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
