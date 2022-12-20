@@ -91,8 +91,9 @@ PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input pr
 | Next Save Slot | Left Trackpad Radial Menu |
 | Fast Forward   | Left Trackpad Radial Menu |
 
-
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
 
