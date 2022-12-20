@@ -137,6 +137,8 @@ Combo hotkeys have been mapped for this emulator.
 | Pause        | `Select` + `A`        |
 | Fast Forward | `Select` + `R2`       |
 
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
 ***
 
 ## Known Issues
