@@ -17,6 +17,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 1. [Getting started with Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
       - [Updating and Launching Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager)
+      - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
@@ -83,6 +84,26 @@ Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), 
 * Launch `Steam ROM Manager` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the AppImage in `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 
+***
+
+## How to Reset Steam ROM Manager
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+Sometimes after installing EmuDeck, Steam ROM Manager may not be configured correctly and you will be missing EmuDeck's pre-created parsers. Or you may have tinkered with Steam ROM Manager and want to reset it back to EmuDeck's defaults.
+
+You can reset Steam ROM Manager's configurations in the `Emulator Guides` page. 
+
+**Tutorial**
+
+1. Open EmuDeck on your desktop.
+2. Click the `Tools & stuff` button at the bottom of the screen.
+3. Click the `Emulator Guides` button.
+4. Select Steam ROM Manager in the drop-down menu.
+5. Click `Reset configuration`, wait a moment.
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/208750160-f3b7650a-ea38-4a27-a0a8-4b9598cb1077.png" height="200">
+6. Steam ROM Manager has been reset.
+
+A backup of your original Steam ROM Manager configurations is automatically created after resetting. You can find this backup in `/home/deck/.config/steam-rom-manager/userData`. The backup file is named: `userConfigurations.json.bak`. 
 
 ***
 
