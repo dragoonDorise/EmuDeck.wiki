@@ -27,6 +27,7 @@ Updating this Emulator:
       - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
       - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
+      - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
 
 ***
 
@@ -291,5 +292,36 @@ PadProfile1 = [Selected Profile Name]
 **Example (using `EXAMPLE` profile):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
 
 7. Exit out, and your game should now be using the selected profile
+
+***
+
+## How to Use Riivolution Patches
+
+**Riivolution Resources**
+
+_This list is not comprehensive_
+
+* Mario Kart Wii Patches: https://wiki.tockdom.com/wiki/Main_Page
+
+**Tutorial**
+
+1. Place your Riivolution patch in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Riivolution/`
+   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.   
+2. Open the Dolphin Emulator 
+3. Right click the base game and select `Start with Riivolution patches...`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005481-c5f7922b-e5b4-4f94-96ab-e3f281648f5d.png" height="300">
+4. Click `Open Riivolution XML...` and select a Riivolution patch
+5. Click `Save as Preset...`
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005702-5af85a1e-52cb-4e6a-999b-5a5210acfecc.png" height="300">
+6. Name the preset with a `.json` file extension
+   1. The name of the preset itself does not matter
+   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
+7. Open Steam ROM Manager
+8. Select the `Nintendo Wii - Dolphin` Parser on the left
+9. Under `User's Glob`, add a `|` at the end, inside of the parentheses,  and add `.json` to the list of file extensions
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
+10. Generate and save an app list
+   1. Verify that your Riivolution patch is in the app list
+11. Return to Game Mode and your Riivolution patch should now be playable
 
 ***
