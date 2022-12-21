@@ -297,12 +297,6 @@ PadProfile1 = [Selected Profile Name]
 
 ## How to Use Riivolution Patches
 
-**Riivolution Resources**
-
-_This list is not comprehensive_
-
-* Mario Kart Wii Patches: https://wiki.tockdom.com/wiki/Main_Page
-
 **Tutorial**
 
 1. Place your Riivolution patch in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Riivolution/`
