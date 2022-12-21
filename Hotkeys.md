@@ -13,7 +13,7 @@
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
       - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
-      - [CEMU (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
+      - [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
       - [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#yuzu-switch)
       - [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ryujinx-switch)
       - [PPSSPP (Playstation Portable)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ppsspp-playstation-portable)
@@ -178,12 +178,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## CEMU (Wii U)
+## Cemu (Wii U)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-CEMU comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
+Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-|  Hotkey                 | CEMU           |
+|  Hotkey                 | Cemu           |
 |-------------------------|----------------|
 |  Toggle Screens         | `R4`    |
 |  Swap Screens           | `R5`    |
