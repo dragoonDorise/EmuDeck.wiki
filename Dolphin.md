@@ -318,7 +318,7 @@ _This list is not comprehensive_
    2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
 7. Open Steam ROM Manager
 8. Select the `Nintendo Wii - Dolphin` Parser on the left
-9. Under `User's Glob`, add a `|` at the end, inside of the parentheses,  and add `.json` to the list of file extensions
+9. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
 10. Generate and save an app list
    1. Verify that your Riivolution patch is in the app list
