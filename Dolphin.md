@@ -116,7 +116,7 @@ Updating this Emulator:
 | Previous Save Slot           | `Start` + `L1`                      |
 | Shake Wiimote                | `L2`                                |
 | Shake Nunchuck               | `R2`                                |
-| Tilt                         | `L2` + Move `Left Stick`            |
+| Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
 | Attach Wiimote               | `Select` + `Left Stick Down`        |
 | Next Input Profile Select    | `Select` + `Left Stick Right`       |
