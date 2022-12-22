@@ -62,8 +62,10 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 * Executable Location: `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 * Config Location: `/home/deck/.config/steam-rom-manager`
+* Art Location: `/home/deck/.steam/steam/userdata/<steamuseridnumber>/config/grid`
 
-Note: `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
+Note: 
+* `~/.config` and `~/.steam` are invisible folders by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ***
 
