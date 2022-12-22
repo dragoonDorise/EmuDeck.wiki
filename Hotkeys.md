@@ -141,6 +141,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Previous Save Slot           | `Start` + `L1`                      |
 | Shake Wiimote                | `L2`                                |
 | Shake Nunchuck               | `R2`                                |
+| Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
 | Attach Wiimote               | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
