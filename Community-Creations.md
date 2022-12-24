@@ -8,13 +8,14 @@
       1. [Steam Input](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input)
           1. [Sharing Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-steam-input-layouts)
           2. [Downloading Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-steam-input-layouts)
-          3. [Steam Input Layout 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-1)
-          4. [Nintendo 64 Controller](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#nintendo-64-controller)
-          3. [EmuDeck MelonDS Trackpad](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#emudeck-melonds-trackpad)
-          3. [Steam Input Layout 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-4)
-          3. [Steam Input Layout 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-5)
-          3. [Steam Input Layout 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-6)
-          3. [Steam Input Layout 7](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-7)
+          3. [How to use Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-use-steam-input-layouts)
+          4. [Steam Input Layout 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-1)
+          5. [Nintendo 64 Controller](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#nintendo-64-controller)
+          6. [EmuDeck MelonDS Trackpad](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#emudeck-melonds-trackpad)
+          7. [Steam Input Layout 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-4)
+          8. [Steam Input Layout 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-5)
+          9. [Steam Input Layout 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-6)
+          10. [Steam Input Layout 7](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-7)
       2. [Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin)
           1. [Sharing Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles)
           2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
@@ -139,6 +140,18 @@ This section will go over how to share and post your Steam Input Layouts on this
 
 ***
 
+### How to use Steam Input Layouts
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+In Game Mode, single click the game you would like to change the Steam Input Profile for, and click the `Controller Icon` on the right of the screen. Click the layout (whatever name it is currently set to) at the top, and you will see a drop-down menu. When playing a PSX, PSP, 3DS, or Wii U Game, switch to the respective Steam Input Profile.
+
+For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an example):
+
+<img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
+
+
+
+***
 ### Steam Input Layout 1
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
