@@ -315,7 +315,7 @@ PadProfile1 = [Selected Profile Name]
 8. Open Steam ROM Manager
 9. Select the `Nintendo Wii - Dolphin` Parser on the left
 10. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
+    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
 11. Generate and save an app list
    1. Verify that your Riivolution patch is in the app list
 12. Return to Game Mode and your Riivolution patch should now be playable
