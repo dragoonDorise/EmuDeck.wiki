@@ -311,12 +311,15 @@ PadProfile1 = [Selected Profile Name]
 6. Name the preset with a `.json` file extension
    1. The name of the preset itself does not matter
    2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
-7. Open Steam ROM Manager
-8. Select the `Nintendo Wii - Dolphin` Parser on the left
-9. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
+7. Save your preset file with a `.json` file extension to `Emulation/roms/wii`
+8. Open Steam ROM Manager
+9. Select the `Nintendo Wii - Dolphin` Parser on the left
+10. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
-10. Generate and save an app list
+11. Generate and save an app list
    1. Verify that your Riivolution patch is in the app list
-11. Return to Game Mode and your Riivolution patch should now be playable
+12. Return to Game Mode and your Riivolution patch should now be playable
+
+**Note:** Some Riivolution patches may require additional steps. Read any attached instructions or the associated website for further help. 
 
 ***
