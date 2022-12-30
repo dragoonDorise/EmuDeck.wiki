@@ -157,6 +157,8 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ## How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs on how to manage multiple discs for DuckStation. 
+M3U files can be used to manage multiple discs for Duckstation. When the time comes to switch discs, use the Left Trackpad Touch Menu Hotkey. A full list of hotkeys and a tutorial on how to use Steam Input profiles can be found here: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys. 
+
+Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs. 
 
 ***
