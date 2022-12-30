@@ -23,7 +23,7 @@
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
-
+     - [How to verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
 
 
 
@@ -38,6 +38,7 @@
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
      - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
+     
 
 3. [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager)
      - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
@@ -45,6 +46,8 @@
 
 4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
      - [I installed SteamDeckGyroDSU, but it's not working!](#I-installed-SteamDeckGyroDSU-but-its-not-working)
+
+5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
 
 ***
 
@@ -647,6 +650,31 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ***
 
+## How to Verify ROMs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Sometimes, data loss or corruption can occur when you transfer ROMs to your Steam Deck. You can verify that the ROM successfully transferred by checking its MD5 Checksum. An MD5 Checksum is a 32-character hexadecimal number that is computed on a file. If the MD5 checksum on both the file on the Steam Deck and the original PC is an exact match, the file transferred successfully. If they do not match, the file is potentially corrupt. You will need to correct or adjust how you transfer files. 
+
+**Tutorial**
+
+**On the Steam Deck**
+
+1. Right click the ROM
+2. Click Properties
+   1. <img src="https://user-images.githubusercontent.com/108900299/210105434-0ed44a57-c686-462b-afe9-a5ea52faeab3.png" height="300">
+3. Click the Checksums tab
+4. Click `Calculate` to the right of `MD5`
+   1. Wait, it may take a few moments
+   2. <img src="https://user-images.githubusercontent.com/108900299/210106031-f77bd8ef-c0ab-44df-8603-75a502f81934.png" height="300">
+
+**On the non-Steam Deck PC**
+
+* **Windows:** https://github.com/gurnec/HashCheck/releases
+* **Mac:** https://ss64.com/osx/md5.html
+* **Linux (Commandline):** https://man7.org/linux/man-pages/man1/md5sum.1.html
+
+***
+
 # EmuDeck Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
@@ -924,3 +952,36 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 * [Ryujinx (Switch)](https://ryujinx.org/)
 
 ***
+
+# Common Words and Acronyms
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+**Common Acronyms**
+
+* ROM 
+  * A software image of read-only memory, of a game cartridge, used in emulation. Commonly used for ISOs as well. 
+* BIOS
+> BIOS is actually an acronym standing for Basic Input/Output System. It is a term used to refer to the set of computer instructions that are built into the system which initialises the hardware when it's switched on.
+
+> At a very basic level, emulators 'pretend' to be the system that they are emulating. In order to do this, they must still "initialise" the fake hardware so that the Operating System/Program (in this case, the game you're playing) - can still access stuff like the buttons, speakers and the screen in order to make things happen.
+
+> The emulator acts as a go-between: it accepts the game's commands to the original hardware, translates it into something your current hardware can interpret, and back again. For example: play a sound or music, draw a character to screen, or accept your input from pressing buttons. 
+* SRM 
+  * Steam ROM Manager, https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager
+
+
+**Common Words**
+
+* Log
+  * A log file is a computer-generated data file. When you install EmuDeck, a log is automatically created recording any errors, or problems that may have occurred during the install. The log contains important information about network connection, and the list of functions by EmuDeck that were successfully completed. 
+* MD5
+> MD5 works by taking pieces of the original file(the number of pieces overall is not important), applying mathematical functions to it, and adding the result to the hash. When all of the blocks have been processed, your final hash is the result.
+
+> Because of the design of MD5, a change in any block, no matter how small, is propogated to the other blocks during the hashing process. So even a single bit change is going to effect the hash.
+
+> MD5 does have some rare occasions where two different files produce the same hash. However, these occasions(called collisions) are very very rare. 
+
+Sources
+* https://en.wiktionary.org/wiki/ROM
+* https://gaming.stackexchange.com/questions/264229/what-does-a-bios-file-do-in-an-emulator-like-myboy
+* https://old.reddit.com/r/explainlikeimfive/comments/pend0/eli5_checksums_md5_files/
