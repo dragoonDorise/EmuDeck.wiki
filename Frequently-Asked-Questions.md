@@ -959,7 +959,8 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 **Common Words**
 
 * Log
-  * A log file is a computer-generated data file. When you install EmuDeck, a log is automatically created recording any errors, or problems that may have occurred during the install. The log contains important information about network connection, and the list of functions by EmuDeck that were successfully completed. 
+  * A log file is a computer-generated data file. When you install EmuDeck, a log is automatically created recording general information about the install, errors, or any problems that may have occurred during the install. The log contains important information about each pieces of the EmuDeck install. The EmuDeck log can be found here: `/home/deck/emudeck/emudeck.log`
+
 * MD5
 > MD5 works by taking pieces of the original file(the number of pieces overall is not important), applying mathematical functions to it, and adding the result to the hash. When all of the blocks have been processed, your final hash is the result.
 
