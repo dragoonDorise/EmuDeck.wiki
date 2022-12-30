@@ -989,3 +989,5 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 * https://en.wiktionary.org/wiki/ROM
 * https://gaming.stackexchange.com/questions/264229/what-does-a-bios-file-do-in-an-emulator-like-myboy
 * https://old.reddit.com/r/explainlikeimfive/comments/pend0/eli5_checksums_md5_files/
+
+***
