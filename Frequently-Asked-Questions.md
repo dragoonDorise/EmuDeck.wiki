@@ -956,6 +956,19 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 # Common Words and Acronyms
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+**Common Words**
+
+* Log
+  * A log file is a computer-generated data file. When you install EmuDeck, a log is automatically created recording any errors, or problems that may have occurred during the install. The log contains important information about network connection, and the list of functions by EmuDeck that were successfully completed. 
+* MD5
+> MD5 works by taking pieces of the original file(the number of pieces overall is not important), applying mathematical functions to it, and adding the result to the hash. When all of the blocks have been processed, your final hash is the result.
+
+> Because of the design of MD5, a change in any block, no matter how small, is propogated to the other blocks during the hashing process. So even a single bit change is going to effect the hash.
+
+> MD5 does have some rare occasions where two different files produce the same hash. However, these occasions(called collisions) are very very rare. 
+
+***
+
 **Common Acronyms**
 
 * ROM 
@@ -969,19 +982,10 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 * SRM 
   * Steam ROM Manager, https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager
 
+***
 
-**Common Words**
+**Sources**
 
-* Log
-  * A log file is a computer-generated data file. When you install EmuDeck, a log is automatically created recording any errors, or problems that may have occurred during the install. The log contains important information about network connection, and the list of functions by EmuDeck that were successfully completed. 
-* MD5
-> MD5 works by taking pieces of the original file(the number of pieces overall is not important), applying mathematical functions to it, and adding the result to the hash. When all of the blocks have been processed, your final hash is the result.
-
-> Because of the design of MD5, a change in any block, no matter how small, is propogated to the other blocks during the hashing process. So even a single bit change is going to effect the hash.
-
-> MD5 does have some rare occasions where two different files produce the same hash. However, these occasions(called collisions) are very very rare. 
-
-Sources
 * https://en.wiktionary.org/wiki/ROM
 * https://gaming.stackexchange.com/questions/264229/what-does-a-bios-file-do-in-an-emulator-like-myboy
 * https://old.reddit.com/r/explainlikeimfive/comments/pend0/eli5_checksums_md5_files/
