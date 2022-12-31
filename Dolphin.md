@@ -58,8 +58,6 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
 * ROM location (Wii): `Emulation/roms/wii`
-* Gamecube BIOS (Optional): home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC/USA/IPL.bin
-  * After placing the `IPL.bin` here, you will need to open the Dolphin emulator open the `Configuration` settings. Click the `Gamecube ` tab uncheck `Skip Main Menu`
   * No BIOS are required to play Gamecube or Wii ROMs
 * Dolphin does not need any additional BIOS files to run
 * Saves (Wii):
@@ -74,6 +72,8 @@ Updating this Emulator:
 * Savestates (Gamecube):
   * Symlink: `Emulation/saves/dolphin/`
   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
+* Gamecube BIOS (Optional): home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC/USA/IPL.bin
+  * After placing the `IPL.bin` here, you will need to open the Dolphin emulator open the `Configuration` settings. Click the `Gamecube ` tab uncheck `Skip Main Menu`
 * Wii Menu (Optional): Open the Dolphin emulator, click `Tools` at the top, click `Perform System Update`, select a Region
   * To use: Click `Tools`, click `Load Wii System Menu...`
   * The Wii Menu is not required to play Wii ROMs
