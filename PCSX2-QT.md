@@ -55,6 +55,8 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 * BIOS location: `Emulation/bios/`  
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
+* Saves: `Emulation/saves/pcsx2/saves`
+* Savestates `Emulation/saves/pcsx2/states`
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
