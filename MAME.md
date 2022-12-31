@@ -53,6 +53,9 @@ Updating this Emulator:
   * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
 * ROM Location: `Emulation/roms/arcade`
 * BIOS Location: `Emulation/roms/arcade`
+* Saves: `Emulation/saves/MAME/saves`
+* Savestates: `Emulation/saves/MAME/states`
+
 
 **Note:** 
 * `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
