@@ -671,7 +671,7 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
 
 * **Windows:** https://github.com/gurnec/HashCheck/releases
 * **Mac:** https://ss64.com/osx/md5.html
-* **Linux (Commandline):** https://man7.org/linux/man-pages/man1/md5sum.1.html
+* **Linux (Command-line):** https://man7.org/linux/man-pages/man1/md5sum.1.html
 
 ***
 
