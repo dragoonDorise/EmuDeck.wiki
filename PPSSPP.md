@@ -20,7 +20,7 @@ Updating this Emulator:
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys)
 
 2. [PPSSPP Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-tips-and-tricks)
-
+      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-install-custom-textures)
 ***
 
 # Getting Started with PPSSPP
@@ -105,5 +105,26 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 # PPSSPP Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+
+
+***
+
+## How to Install Custom Textures
+
+**Texture Pack Sources**
+
+_This list is not exhaustive_
+
+* https://forums.ppsspp.org/forumdisplay.php?fid=36
+
+1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
+   1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
+2. Create a `TEXTURES` folder here, casing matters
+3. In the `TEXTURES` folder, create a folder matching your Game ID
+   1. To find your Game ID, open PPSSPP, click the `Games` tab, click the `Gear` icon, Toggle `Show ID`
+   2. <img src="https://user-images.githubusercontent.com/108900299/210125694-441118ba-2f32-4843-bc7f-48def75e9b09.png" height="300">
+   3. Note down the Game ID to the right of your game
+4. Place the texture files and folders directly in this newly created folder
+   1. Example (Using Kingdom Hearts: Birth by Sleep): <img src="https://user-images.githubusercontent.com/108900299/210125679-ee345b47-33d3-4bf1-bf15-49bcbc2e97bb.png" height="300">
 
 ***
