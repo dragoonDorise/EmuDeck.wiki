@@ -41,6 +41,12 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.ppsspp.PPSSPP`
 * ROM location: `Emulation/roms/psp`
 * PPSSPP does not require any additional BIOS or firmware
+* Saves: 
+   * Symlink: `Emulation/saves/ppsspp/saves`
+   * Target: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/SAVEDATA`
+* Savestates:
+   * Symlink: `Emulation/saves/ppsspp/states/`
+   * Target: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/PPSSPP_STATE`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
