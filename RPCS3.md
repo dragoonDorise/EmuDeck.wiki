@@ -41,7 +41,9 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 * Place PS3 Folder ROMs in `Emulation/roms/ps3` or install PS3 PKG files through the RPCS3 GUI
 * (Optional) Learn how to configure RPCS3 for EmulationStation-DE: https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de 
 * (Optional) Learn how to navigate to your SD Card through RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
-
+* Saves: 
+   * Symlink: `Emulation/saves/rpcs3/saves`
+   * Target: `Emulation/storage/rpcs3/dev_hdd0/home/00000001/savedata`
 
 ***
 
