@@ -48,7 +48,13 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
   * Contains: `cheats`
 * ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
 * BIOS: `Emulation/bios`
-
+* Saves: 
+    * Symlink: `Emulation/saves/retroarch/saves`
+    * Target Location: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/saves/`
+* Save States:
+    * Symlink: `Emulation/saves/retroarch/states`
+    * Target Location: /home/deck/.var/app/org.libretro.RetroArch/config/retroarch/states/`
+   
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
 ### Works With
