@@ -321,7 +321,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 4. Click `Controller`
 5. To the right of each Controller (`Controller 2` through `Controller 4`), select the respective `Deck #` profile (Deck 2 for player 2 and so on)
 
-<img src=https://user-images.githubusercontent.com/108900299/210124625-e758ef22-7d71-42c4-b18b-8535853d38d9.png" height="300">
+<img src="https://user-images.githubusercontent.com/108900299/210124625-e758ef22-7d71-42c4-b18b-8535853d38d9.png" height="300">
 
 ***
 
