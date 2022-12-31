@@ -24,11 +24,14 @@ Updating this Emulator:
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool)
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-manage-multiple-discs)
+      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-multiplayer)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
       - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
       - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
+      - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-game-settings-on-a-per-game-basis)
       - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
+      - [How to Configure Wiimotes](#how-to-configure-wiimotes)
 
 ***
 
@@ -204,6 +207,18 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 
 ***
 
+## How to Configure Multiplayer
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+1. Open the Dolphin emulator
+2. Open the `Controller` settings
+3. For each controller you are using: 
+   1. Gamecube: To the right of each Port # under `Gamecube Controllers`, enable `Standard Controller`
+      1. <img src="https://user-images.githubusercontent.com/108900299/210123946-d7c6a1e8-2cff-420d-b51b-0650327d4525.png" height="300">
+   2. Wii: To the right of each Port # under `Wii Remotes`, enable `Emulated Wii Remote`
+      1. <img src="https://user-images.githubusercontent.com/108900299/210123969-b8bd7928-ef20-4f8f-a5bf-00285f4d2e8f.png" height="300">
+
+***
 ## How To Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
@@ -307,7 +322,23 @@ PadProfile1 = [Selected Profile Name]
 
 ***
 
+## How to Set Game Settings On a Per-Game Basis
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+1. In Desktop Mode, Open the Dolphin emulator
+2. Right click a game
+3. Click `Properties`
+4. Click the `Editor` tab
+5. Under `User Config`, add your configurations, use: https://wiki.dolphin-emu.org/index.php?title=GameINI for a full list
+   1. You also need to include the headers. For example, any settings under the `[Core]` section need to include `[Core]` preceding the respective setting(s)
+
+Example, to use OpenGL for only Super Paper Mario:
+
+<img src="https://user-images.githubusercontent.com/108900299/210124198-a64c005b-74fe-402d-93b3-dd501e814f15.png" height="300">
+
+***
 ## How to Use Riivolution Patches
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 **Tutorial**
 
@@ -332,5 +363,35 @@ PadProfile1 = [Selected Profile Name]
 12. Return to Game Mode and your Riivolution patch should now be playable
 
 **Note:** Some Riivolution patches may require additional steps. Read any attached instructions or the associated website for further help. 
+
+***
+
+# How to Configure Wiimotes
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+**How to Set up Wiimotes**
+
+1. In Desktop Mode, open Dolphin 
+1. Open the controller settings
+3. Under `Wii Remotes`, check `Continuous Scanning`
+   1. <img src="https://user-images.githubusercontent.com/108900299/210124015-a93aa70c-ee64-419c-b0e9-9f37a496c839.png" height="300">
+4. Return to Game Mode
+5. Open a Wii game, and press `1` and `2` on the Wiimote at the same time
+
+**Note:** Do not pair the Wiimote to the Steam Deck
+
+**How to Configure the Mayflash Wireless Sensor DolphinBar**
+
+1. Back up `/home/deck/.local/share/Steam/config/config.vdf`
+2. Right click `config.vdf`, click `Open with Kate`
+3. Add the following to the end of the file and save
+```    
+"controller_blacklist"        "57e/0306,57e/0306,57e/0306,57e/0306"
+    "SteamOSScreenUnderscanEnabled"        "1"
+}
+```
+4. Make sure `Real Wiimote` is toggled on the Mayflash DolphinBar
+
+**For Further Reading:** https://dolphin-emu.org/docs/guides/configuring-controllers/
 
 ***
