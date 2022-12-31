@@ -48,7 +48,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
   * Contains: `cheats`
 * ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
 * BIOS: `Emulation/bios`
-* Saves: 
+* Saves:
     * Symlink: `Emulation/saves/retroarch/saves`
     * Target Location: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/saves/`
 * Save States:
