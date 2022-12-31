@@ -65,6 +65,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 * ROMs: `Emulation/roms/switch/`
 * Keys: `Emulation/bios/ryujinx/keys/`
 * Firmware: Install through Ryujinx GUI
+* Saves: `Emulation/saves/ryujinx/`
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
