@@ -53,7 +53,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
     * Target Location: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/saves/`
 * Save States:
     * Symlink: `Emulation/saves/retroarch/states`
-    * Target Location: /home/deck/.var/app/org.libretro.RetroArch/config/retroarch/states/`
+    * Target Location: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/states/`
    
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
