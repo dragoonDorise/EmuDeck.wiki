@@ -58,6 +58,18 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
 * ROM location (Wii): `Emulation/roms/wii`
+* Saves (Wii)
+  * Symlink: `Emulation/saves/dolphin/Wii/`
+  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Wii`
+* Saves (Gamecube)
+  * Symlink: `Emulation/saves/dolphin/GC/`
+  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC`
+* Savestates (Wii)
+  * Symlink: `Emulation/saves/dolphin/`
+  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
+* Savestates (Gamecube)
+  * Symlink: `Emulation/saves/dolphin/`
+  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
 * Dolphin does not need any additional BIOS files to run.
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
