@@ -981,7 +981,9 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 
 > The emulator acts as a go-between: it accepts the game's commands to the original hardware, translates it into something your current hardware can interpret, and back again. For example: play a sound or music, draw a character to screen, or accept your input from pressing buttons. 
 * SRM 
-  * Steam ROM Manager, https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager
+  * Steam ROM Manager, https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager and https://github.com/SteamGridDB/steam-rom-manager
+* ES-DE
+  * EmulationStation-DE, https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE and https://es-de.org/
 
 ***
 
