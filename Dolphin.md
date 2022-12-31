@@ -42,9 +42,9 @@ Updating this Emulator:
 
 * Learn how to open Dolphin in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#updating-and-launching-dolphin
 * Place your Wii ROMs in `Emulation/roms/wii`
-   * No BIOS are required for Wii ROMs
+  * No BIOS are required for Wii ROMs
 * Place your Gamecube ROMs in `Emulation/roms/gc` or `Emulation/roms/gamecube`
-   * No BIOS are required for Gamecube ROMs
+  * No BIOS are required for Gamecube ROMs
 * Learn the Dolphin hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys
 * (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool
 * (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools
@@ -58,6 +58,10 @@ Updating this Emulator:
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
 * ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
 * ROM location (Wii): `Emulation/roms/wii`
+* Gamecube BIOS (Optional): home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC/USA/IPL.bin
+  * After placing the `IPL.bin` here, you will need to open the Dolphin emulator open the `Configuration` settings. Click the `Gamecube ` tab uncheck `Skip Main Menu`
+  * No BIOS are required to play Gamecube or Wii ROMs
+* Dolphin does not need any additional BIOS files to run
 * Saves (Wii):
   * Symlink: `Emulation/saves/dolphin/Wii/`
   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Wii`
@@ -70,7 +74,11 @@ Updating this Emulator:
 * Savestates (Gamecube):
   * Symlink: `Emulation/saves/dolphin/`
   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
-* Dolphin does not need any additional BIOS files to run.
+* Wii Menu (Optional): Open the Dolphin emulator, click `Tools` at the top, click `Perform System Update`, select a Region
+  * To use: Click `Tools`, click `Load Wii System Menu...`
+  * The Wii Menu is not required to play Wii ROMs
+  * For further reading: https://wiki.dolphin-emu.org/index.php?title=Wii_Menu
+
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
