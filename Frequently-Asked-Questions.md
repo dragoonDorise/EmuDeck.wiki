@@ -669,7 +669,9 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
 
 **On the non-Steam Deck PC**
 
-* **Windows:** https://github.com/gurnec/HashCheck/releases
+* **Windows:** 
+   * Download: https://github.com/gurnec/HashCheck/releases
+   * Instructions: https://steemit.com/utopian-io/@wangwenjing/how-to-use-hashcheck-in-windows
 * **Mac:** https://ss64.com/osx/md5.html
 * **Linux (Command-line):** https://man7.org/linux/man-pages/man1/md5sum.1.html
 
