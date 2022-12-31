@@ -47,6 +47,12 @@ Compatibility List: https://citra-emu.org/game/
 * `aes_keys.txt` location: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sysdata/` 
    * _Only necessary if the 3DS ROM is encrypted_
    * If the `sysdata` folder does not exist, create it. 
+* Saves Location:
+   * Symlink: `Emulation/saves/citra/saves`
+   * Target: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/sdmc`
+* Savestates Location:
+   * Symlink: `Emulation/saves/citra/states/`
+   * Target: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/states`
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
