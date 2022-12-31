@@ -51,6 +51,9 @@ Updating this Emulator:
 * BIOS location: `Emulation/bios` 
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
 * Required BIOS (Example set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
+* Saves: `Emulation/saves/duckstation/saves`
+* Savestates: `Emulation/saves/duckstation/states`
+
 
 **Note:** 
 
