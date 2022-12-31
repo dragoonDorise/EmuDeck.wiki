@@ -26,6 +26,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
+      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-multiplayer)
       - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
       - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-game-configurations)
@@ -67,6 +68,9 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 * ROMs: `Emulation/roms/switch/`
 * Firmware: `Emulation/bios/yuzu/firmware/`
 * Keys: `Emulation/bios/yuzu/keys/`
+* Saves:
+  * Symlink: `Emulation/saves/yuzu/`
+  * Target: `Emulation/storage/yuzu/nand/user/save/`
 
 **Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
@@ -195,6 +199,14 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 
 ***
 
+## How to Configure Multiplayer
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+Multiplayer for Yuzu is configured out of the box, no additional configuration is needed. 
+
+You may need to set the `Controller Order` in the Steam QAM (`...` button). 
+
+***
 ## How to Install Mods
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
