@@ -21,6 +21,7 @@ Compatibility List: https://compat.cemu.info/
 2. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-optimize-performance-power-tools)
+      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-multiplayer)
       - [Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#wii-u-pro-controller-configuration)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
@@ -81,6 +82,9 @@ Compatibility List: https://compat.cemu.info/
 * `keys.txt` Location: `Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
+* Saves Location:
+   * Symlink:  `Emulation/saves/Cemu/saves/`
+   * Target: `Emulation/roms/wiiu/mlc01/usr/save`
 
 ### Works With
 * Steam ROM Manager
@@ -305,6 +309,19 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 * **IMPORTANT:** Some Wii U games will not perform well regardless and will require the Cemu team to improve compatibility
   * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
   * Check the Cemu Compatibility List: https://compat.cemu.info/
+
+***
+
+## How to Configure Multiplayer
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+1. Open Cemu
+2. It's recommended you enable multiplayer on a per-game basis. Turning on additional controllers can disable single player controls in a handful of games
+3. Right click a game, click `Edit Game Profile`
+4. Click `Controller`
+5. To the right of each Controller (`Controller 2` through `Controller 4`), select the respective `Deck #` profile (Deck 2 for player 2 and so on)
+
+<img src=https://user-images.githubusercontent.com/108900299/210124625-e758ef22-7d71-42c4-b18b-8535853d38d9.png" height="300">
 
 ***
 
