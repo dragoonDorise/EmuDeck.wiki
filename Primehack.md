@@ -54,6 +54,13 @@ Updating this Emulator:
 
 * Config Location: `/home/deck/.var/app/io.github.shiiion.primehack`
 * ROM location: `Emulation/roms/primehacks`
+* Saves
+  * Symlink: `/run/media/mmcblk0p1/Emulation/saves/primehack/Wii`
+  * Target: `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Wii`
+* Save States
+  * Symlink: `/run/media/mmcblk0p1/Emulation/saves/primehack/Savestates`
+  * Target: `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/StateSaves/`
+
 * Primehack does not need any additional BIOS files to run.
 
 **Note:** 
