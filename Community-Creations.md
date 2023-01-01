@@ -3325,7 +3325,9 @@ Now if I can figure out a way to share prefixes between non-steam games so that 
 ## How to Use ROM Hacks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-ROM Hack Sources
+**ROM Hack Sources**
+
+_This list is not exhaustive_
 
 * ROMHacking: https://www.romhacking.net/
 * GBAtemp: https://gbatemp.net/
@@ -3347,7 +3349,11 @@ ROM Hack Sources
         * File 2: A ROM Hack that turns Pokemon Emerald into a roguelike: https://www.pokecommunity.com/showthread.php?t=479406
    2. Your ROM Hack may end with one of the following file extensions: `IPS`, `UPS`, `APS`, `BPS`, `RUP`, `PPF`, `MOD`, `XDELTA`, `VCDIFF`
 2.  (Optional) Some ROM Hacks expect a specific hash, use https://www.romhacking.net/hash/, to check the hash of your ROM
-    1. You can check hashes in the Dolphin file manager as well in the properties menu of a file. 
+    1. You can also check hashes in the Dolphin file manager on the Steam Deck by doing the following: 
+          1. Right click the ROM
+          2. Click Properties
+          3. Click the Checksums tab
+          4. Click `Calculate` to the right of `MD5`
 3. Open https://www.romhacking.net/patch/
 4. For the top field, `ROM File`, browse to your clean ROM
 5. For the bottom field, `Patch File`, browse to your patch
