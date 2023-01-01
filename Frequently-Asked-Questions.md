@@ -5,6 +5,8 @@
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
+     - [How are the various emulators and tools installed?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-are-the-various-emulators-and-tools-installed)
+     - [How do I open the various emulators and tools in desktop mode?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-open-the-various-emulators-and-tools-in-desktop-mode)
      - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-wont-emudeck-download)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
      - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
@@ -115,6 +117,192 @@ You can pick and choose which emulators or tools you want to install through `Cu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMs, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD.
+
+***
+
+## How are the various emulators and tools installed?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and EXE (through Proton).
+
+**Note:**
+
+* Flatpaks can also be updated and managed through Discover. 
+* AppImages, Binaries, and Cemu can be updated through the `Tools and Updater` section of the EmuDeck application. 
+
+Here's a full list breaking down each type:
+
+***
+
+### AppImage
+
+**Tools**
+
+* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager) 
+
+**Emulators**
+
+* [PCSX2](https://pcsx2.net/)
+* [Yuzu](https://yuzu-emu.org/)
+
+***
+
+### Flatpak
+
+**Emulators**
+
+* [Citra](https://citra-emu.org/)
+* [Dolphin](https://dolphin-emu.org/)
+* [Duckstation](https://www.duckstation.org/)
+* [MAME](https://www.mamedev.org/)
+* [PPSSPP](https://www.ppsspp.org/)
+* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [RPCS3](https://rpcs3.net/)
+* [Retroarch](https://github.com/libretro/RetroArch/)
+* [ScummVM](https://www.scummvm.org/)
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
+* [Xemu](https://xemu.app/)
+
+***
+
+### EXE (Through Proton)
+
+**Emulators**
+
+* [Cemu](https://cemu.info/)
+
+***
+
+### Binary
+
+**Emulators**
+
+* [Ryujinx](https://ryujinx.org/) *Optional
+* [Vita3K](https://vita3k.org/)
+
+***
+
+### Other
+
+**Tools**
+
+* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
+* [Power Tools](https://github.com/NGnius/PowerTools) *Optional
+* [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
+
+***
+
+## How do I open the various emulators and tools in desktop mode?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and EXE (through Proton).
+
+**Note:**
+
+* Flatpaks can also be updated and managed through Discover. 
+* AppImages, Binaries, and Cemu can be updated through the `Tools and Updater` section of the EmuDeck application. 
+
+Here's how to open everything in Desktop Mode:
+
+***
+
+### Through the Applications Launcher
+
+In Desktop Mode, click the `Steam` icon in the bottom left, and locate your application in the list. 
+
+Here's which applications can be opened this way:
+
+* [Cemu](https://cemu.info/)
+  * EXE (Through Proton)
+* [Citra](https://citra-emu.org/)
+  * Flatpak
+* [Dolphin](https://dolphin-emu.org/)
+  * Flatpak
+* [Duckstation](https://www.duckstation.org/)
+  * Flatpak
+* [MAME](https://www.mamedev.org/)
+  * Flatpak
+* [PCSX2](https://pcsx2.net/)
+  * AppImage
+* [PPSSPP](https://www.ppsspp.org/)
+  * Flatpak
+* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+  * Flatpak
+* [RPCS3](https://rpcs3.net/)
+  * Flatpak
+* [Ryujinx](https://ryujinx.org/)
+  * Binary
+* [ScummVM](https://www.scummvm.org/)
+  * Flatpak
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
+  * AppImage
+* [Vita3K](https://vita3k.org/)
+  * Binary
+* [Yuzu](https://yuzu-emu.org/)
+  * AppImage
+* [Xemu](https://xemu.app/)
+  * Flatpak
+
+***
+
+## Through opening the executable
+
+**Location 1**
+
+In Desktop Mode, open `/home/deck/Applications` and locate your application in this folder.
+
+Here's which applications can be opened this way:
+
+* [EmuDeck](https://www.emudeck.com/)
+  * AppImage
+* [PCSX2](https://pcsx2.net/)
+  * AppImage
+* [Ryujinx](https://ryujinx.org/)
+  * `/home/deck/Applications/publish/Ryujinx`
+  * Binary
+* [Vita3K](https://vita3k.org/)
+  * `/home/deck/Applicaitons/Vita3K/Vita3K`
+  * Binary
+* [Yuzu](https://yuzu-emu.org/)
+  * AppImage
+
+**Location 2**
+
+In Desktop Mode, open `Emulation/tools` and locate your application in this folder.
+
+Here's which applications can be opened this way:
+
+* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
+  * AppImage
+* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
+  * `Emulation/tools/srm/Steam-ROM_Manager.AppImage`
+  * AppImage
+
+***
+
+### Through the Application's Shortcut
+
+In Desktop Mode, open `Emulation/tools/launchers` and locate your application in this folder.
+
+Here's which applications can be opened this way:
+
+* [Cemu](https://cemu.info/)
+* [Citra](https://citra-emu.org/)
+* [Dolphin](https://dolphin-emu.org/)
+* [Duckstation](https://www.duckstation.org/)
+* [MAME](https://www.mamedev.org/)
+* [PCSX2](https://pcsx2.net/)
+* [PPSSPP](https://www.ppsspp.org/)
+* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [Retroarch](https://github.com/libretro/RetroArch/)
+* [RPCS3](https://rpcs3.net/)
+* [Ryujinx](https://ryujinx.org/)
+* [ScummVM](https://www.scummvm.org/)
+* [Vita3K](https://vita3k.org/)
+* [Yuzu](https://yuzu-emu.org/)
+* [Xemu](https://xemu.app/)
+
 
 ***
 
