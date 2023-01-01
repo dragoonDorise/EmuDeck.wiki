@@ -161,7 +161,6 @@ Here's a full list breaking down each type:
 * [RPCS3](https://rpcs3.net/)
 * [Retroarch](https://github.com/libretro/RetroArch/)
 * [ScummVM](https://www.scummvm.org/)
-* [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
 * [Xemu](https://xemu.app/)
 
 ***
