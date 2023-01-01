@@ -5,7 +5,7 @@
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
-     - [How are the various emulators and tools installed?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-are-the-various-emulators-and-tools-installed)
+     - [How are the various emulators and tools installed or downloaded?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-are-the-various-emulators-and-tools-installed-or-downloaded)
      - [How do I open the various emulators and tools in desktop mode?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-open-the-various-emulators-and-tools-in-desktop-mode)
      - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-wont-emudeck-download)
      - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
@@ -120,7 +120,7 @@ When you install EmuDeck, EmuDeck prompts for an install location, either the SD
 
 ***
 
-## How are the various emulators and tools installed?
+## How are the various emulators and tools installed or downloaded?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and EXE (through Proton).
