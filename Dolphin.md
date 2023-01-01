@@ -382,7 +382,12 @@ Example, to use OpenGL for only Super Paper Mario:
    1. Verify that your Riivolution patch is in the app list
 12. Return to Game Mode and your Riivolution patch should now be playable
 
-**Note:** Some Riivolution patches may require additional steps. Read any attached instructions or the associated website for further help. 
+
+**Keep in Mind**
+
+* Some Riivolution patches may require additional steps. Read any attached instructions or the associated website for further help. 
+* If a Riivolution patch includes extra content, the `root` directory generally means: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/`. Place any additional content from the patch here. This does not apply to all Riivolution patches, read any attached instructions or the associated website for further help. 
+* Linux is case sensitive. If a patch includes extra content and Dolphin is not identifying it, you may want to rename the folder to all capital letters. This does not apply to all Riivolution patches, read any attached instructions or the associated website for further help. 
 
 ***
 
