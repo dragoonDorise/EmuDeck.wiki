@@ -3347,7 +3347,7 @@ _This list is not exhaustive_
    1. Example: 
         * File 1: A clean ROM of Pokemon Emerald for the Nintendo Gameboy Advance
         * File 2: A ROM Hack that turns Pokemon Emerald into a roguelike: https://www.pokecommunity.com/showthread.php?t=479406
-   2. Your ROM Hack may end with one of the following file extensions: `IPS`, `UPS`, `APS`, `BPS`, `RUP`, `PPF`, `MOD`, `XDELTA`, `VCDIFF`
+   2. Your ROM Hack patch file may end with one of the following file extensions: `IPS`, `UPS`, `APS`, `BPS`, `RUP`, `PPF`, `MOD`, `XDELTA`, `VCDIFF`
 2.  (Optional) Some ROM Hacks expect a specific hash, use https://www.romhacking.net/hash/, to check the hash of your ROM
     1. You can also check hashes in the Dolphin file manager on the Steam Deck by doing the following: 
           1. Right click the ROM
