@@ -1,6 +1,6 @@
 # Homebrew Games, retro gaming with a twist.
 
-This is a collection of free non commercial games. If you are an author of an included game and you no longer want EmuDeck to bundle it, please contact us on our [Discord](https://discord.gg/b9F7GpXtFP).
+This is a collection of free non commercial games. If you are an author of an included game and you no longer the game to be bundled with, please contact us on our [Discord](https://discord.gg/b9F7GpXtFP).
 
 And if want us to add your games contact us too!
 
