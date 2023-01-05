@@ -46,9 +46,9 @@ Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
 
 * Config Location: `/home/deck/Applications/Vita3K`
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
-* Storage Location: `/Emulation/storage/Vita3K`
+* Storage Location: `Emulation/storage/Vita3K`
   * Contains: `ux0`
-* ROM location: `/Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `/Emulation/storage/Vita3K/uxo/app`)
+* ROM location: `Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `Emulation/storage/Vita3K/uxo/app`)
 * Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
 
 ### Works With
@@ -71,7 +71,7 @@ Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
 **Launching Vita3K in Desktop Mode**
 
 * Launch `Vita3K EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
+* Launch the script from `Emulation/tools/launchers`, `vita3k.sh`
 * Launch the binary in `/home/deck/Applications/Vita3K/Vita3K`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
@@ -111,7 +111,7 @@ Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
 
 1. Launch `Vita3K EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam ROM Manager
-3. Launch the script from `/Emulation/tools/launchers`, `vita3k.sh`
+3. Launch the script from `Emulation/tools/launchers`, `vita3k.sh`
 4. Launch from `/home/deck/Applications/Vita3K/Vita3K`
 
 ***
@@ -125,7 +125,7 @@ Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
 1. Open Vita3K, and note down the Game ID next to the game name. 
-1. In `/Emulation/roms/psvita`, right click, `Create New - Text File`. 
+1. In `Emulation/roms/psvita`, right click, `Create New - Text File`. 
 2. Name it `[gamename].psvita`.
    1. The name of the file is primarily for scraping purposes. 
 3. Edit and paste the game ID's title id on a single line.
