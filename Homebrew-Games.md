@@ -43,7 +43,7 @@ And if you want your games added to EmuDeck, please contact us!
    1. Refer to the chart for a list of which systems include `Homebrew Games`: https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#list-of-homebrew-games
 3. Select a game
 
-Enabling `Homebrew Games` will add a `Homebrew` folder to several systems in `Emulation/roms`. Steam ROM Manager is automatically configured to not search for these games. You will need to use EmulationStation-DE to play EmuDeck's collection of `Homebrew Games`. You can add EmulationStation-DE to Steam by using the `EmulationStation-DE` parser in Steam ROM Manager.
+Enabling `Homebrew Games` will add a `Homebrew` folder for several systems in `Emulation/roms`. Steam ROM Manager is automatically configured to not search for these games. You will need to use EmulationStation-DE to play EmuDeck's collection of `Homebrew Games`. You can add EmulationStation-DE to Steam by using the `EmulationStation-DE` parser in Steam ROM Manager.
 
 ***
 
