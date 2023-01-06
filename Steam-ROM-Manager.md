@@ -223,9 +223,8 @@ If the above does not work, you can create an exception in Steam ROM Manager. On
 
 **Extracted Title:** 
 
-Pick one of the below methods to find your extracted title
+To find your extracted title:
 
-* Generate an app list, hover over your mismatched game, and note the text in the tooltip/pop-up box. This information can also be found in the event log. Place that title in the **Extracted Title** field. 
 * Select the game's parser (Example: if it's a PS2 game, select the `Sony Playstation 2 - PCSX2` Parser). Click `Test Parser` at the bottom. You will see a list of your games on this page. Look for the `Extracted Title` for the game you are correcting. Place that title in the **Extracted Title** field.
 
 **New Display Title:** The name you want it to show
