@@ -217,9 +217,27 @@ For a visual, watch the following GIF:
 ## How to Fix a Mismatched Entry
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one! If it exists, make sure your ROM file name matches the SteamGridDB entry as closely as possible. Edit your ROM file in your ROM folder directly to match the SteamGridDB entry. 
+### Preface
 
-If the above does not work, you can create an exception in Steam ROM Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
+When you generate an app list in Steam ROM Manager, your ROMs are matched to an existing entry on [SteamGridDB](https://www.steamgriddb.com/). If your ROM does not have a SteamGridDB entry, you can request a page by following the instructions here: https://www.steamgriddb.com/faq. Make sure to upload art to your newly created SteamGridDB page. 
+
+Sometimes, when you generate your app list in Steam ROM Manager, your ROM does not match properly to a game title and either uses incorrect art or does not display art at all. You can solve this issue two ways: editing the file name or by creating an exception in Steam ROM Manager. Follow the steps below to properly match your ROM to its respective page on SteamGridDB. 
+
+***
+
+### Step One: Correct the File Name
+
+First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one by following the instructions here: https://www.steamgriddb.com/faq. If it exists, make sure your ROM file name matches the SteamGridDB entry as closely as possible. 
+
+Open your ROM folder, edit your ROM file name in your ROM folder directly to match the SteamGridDB entry. 
+
+If your ROM is still not matching correctly, proceed to `Step 2: Create An Exception in Steam ROM Manager` below. 
+
+***
+
+### Step Two: Create An Exception in Steam ROM Manager
+
+If correcting the file name does not work, you can create an exception in Steam ROM Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
 **Extracted Title:** 
 
