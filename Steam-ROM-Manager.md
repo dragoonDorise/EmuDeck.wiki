@@ -229,7 +229,7 @@ Sometimes, when you generate your app list in Steam ROM Manager, your ROM does n
 
 First, check https://www.steamgriddb.com/ to see if your game has an entry. If it is missing, create one by following the instructions here: https://www.steamgriddb.com/faq. If it exists, make sure your ROM file name matches the SteamGridDB entry as closely as possible. 
 
-Open your ROM folder, edit your ROM file name in your ROM folder directly to match the SteamGridDB entry. 
+Open your ROM folder, edit the ROM file name in your ROM folder directly to match the SteamGridDB entry. 
 
 If your ROM is still not matching correctly, proceed to `Step 2: Create An Exception in Steam ROM Manager` below. 
 
