@@ -684,7 +684,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 ***
 
-### Method 1: Use WinSCP, Filezilla, or the terminal
+### Method 1: SSH
 
 **Tutorials (Pick one)**
 
@@ -705,14 +705,14 @@ Do one of the following options to disable `sshd` (not necessary until after you
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
    1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
 3. In Konsole, type `sudo systemctl enable --now sshd` to both start and permanently enable the service
-4. In Konsole, type `ip addr`, jot down the `V4` number
+4. In Konsole, type `ip addr | grep inet | grep wlan0`, jot down the `###.###.##.##` number in front of `inet`
 
 **On the Non-Steam Deck PC**
 
 1. Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck)
 2. Setup a connection to your deck using the following format: 
 
-**IP Address / Host Name** =  `steamdeck` or the `V4` number you received in `Step 4`
+**IP Address / Host Name** =  `steamdeck` or the `###.###.##.##` number you received in `Step 4`
 
 **port**= `22`
 
@@ -736,7 +736,19 @@ Use a flash drive or a removable storage device that can be read on both Windows
 
 ### Method 3: Use AnyDesk
 
-Install Anydesk from Discover (Shopping Bag icon) in desktop mode. Install AnyDesk on your other PC from the website: https://anydesk.com/. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
+**Steam Deck**
+
+1. Install Anydesk from Discover (Shopping Bag icon) in desktop mode
+2. Install Flatseal from Discover (Shopping Bag icon) in desktop mode
+3. Open Flatseal
+4. Under `Filesystem`, toggle `All system files, filesystem=host`
+   1. <img src="https://user-images.githubusercontent.com/108900299/211130727-6ccad2e8-2092-4d7c-a83d-2ecdc97555d1.png" height="300">
+
+**Non-Steam Deck PC**
+
+1. Install AnyDesk on your other PC from the website: https://anydesk.com/ 
+2. Connect to your Steam Deck
+3. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
 
 ***
 
