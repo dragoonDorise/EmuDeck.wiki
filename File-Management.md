@@ -27,7 +27,7 @@
 
 **Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam ROM Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
-However, managing multi-track games requires a different process. You can create a playlist file (m3u) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
+However, managing multi-track games requires a different process. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
 
 This section will go over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on their respective pages. 
 
@@ -35,27 +35,30 @@ In addition to playlist files, Playstation 1 can use PBP files, which compresses
 
 **Important:** 
 
-* PCSX2 does not support m3u files. 
+* PCSX2 does not support M3U files. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
 
 ***
 
-### Method 1: Creating an m3u file
+### Method 1: Create an M3U File
 
-When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An m3u file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
+When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An M3U file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
-Fortunately these m3u files are easy to create. 
+Fortunately these M3U files are easy to create. 
 
 **Here's How:**
 
-1. In your ROM folder, right click, click `Create New Text File`.
+1. In your ROM folder, right click, click `Create New Text File`
 2. Name it `[gamename].m3u`
-3. Right click the text file, click `Open with Kwrite`
-4. Place `gamename (Disc #).cue` or ` gamename (Disc #).chd` on each line for each disc. 
-5. Save and close out of the text file. 
-6. Open your games from now on, using this newly created m3u file. 
+3. Right click the text file, click `Open with Kate`
+4. Place the full file name of each ROM disc on a separate line
+   1. Example (Using D2 for the Dreamcast)
+      1. Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
+      2. M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
+5. Save and close out of the text file
+6. Open your games from now on, using this newly created M3U file 
 
 Watch the following GIF for a visual: 
 
@@ -63,7 +66,7 @@ Watch the following GIF for a visual:
 
 ***
 
-### Method 2: Creating a PBP file (for PSX only)
+### Method 2: Create a PBP file (for PSX only)
 
 For Playstation 1 specifically, you can convert your multi-disc games to a single `.pbp` file.
 
