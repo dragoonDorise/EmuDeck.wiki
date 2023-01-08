@@ -53,7 +53,7 @@ Fortunately these M3U files are easy to create.
 1. In your ROM folder, right click, click `Create New Text File`
 2. Name it `[gamename].m3u`
 3. Right click the text file, click `Open with Kate`
-4. Place the full file name of each ROM disc on a separate line
+4. Place the full file name of each ROM disc including the file extension on a separate line
    1. Example (Using D2 for the Dreamcast)
       1. Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
       2. M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
