@@ -51,3 +51,13 @@ Github: https://github.com/Rosalie241/RMG
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
 ***
+
+Section on texture packs when I have some time
+
+Go to the GLideN64 settings -> texture enhancement tab -> enable 'use texture pack' & 'use file storage instead of memory cache' -> go to the 'texture pack path' (and make sure it's a full path and not a partial one, this has been fixed and will be included in the next release) -> 
+then download that zip & extract the MARIOKART64 directory to the 'texture pack path'
+
+
+Should I enable use file storage instead of memory cache by default for EmuDeck? 
+
+Most texture packs are HTS so maybe, but if a user wants to use a HTC texture pack they'll have to turn it off
