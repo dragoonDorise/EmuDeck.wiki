@@ -17,7 +17,8 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 1. [Getting Started with Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#getting-started-with-yuzu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
-      - [Updating and Launching Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-and-launching-yuzu)
+      - [How to Update Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-update-yuzu)
+      - [How to Launch Yuzu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-launch-yuzu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
       - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
@@ -80,10 +81,10 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 
 ***
 
-## Updating and Launching Yuzu
+## How to Update Yuzu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-**Updating Yuzu**
+**How to Update Yuzu**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
@@ -91,16 +92,21 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching Yuzu in Desktop Mode**
+**IMPORTANT:** Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
+
+If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
+
+***
+
+## How to Launch Yuzu in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+**How to Launch Yuzu in Desktop Mode**
 
 * Launch `yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
 * Launch the AppImage in `/home/deck/Applications/Yuzu.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
-
-**Important info:** Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
-
-If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
 
 ***
 
