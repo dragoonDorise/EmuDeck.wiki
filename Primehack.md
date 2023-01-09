@@ -19,7 +19,8 @@ Updating this Emulator:
 
 1. [Getting Started with Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#getting-started-with-primehack)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuration)
-      - [Updating and Launching Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#updating-and-launching-primehack)
+      - [How to Update Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-update-primehack)
+      - [How to Launch Primehack in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#how-to-launch-primehack-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#file-formats)
       - [Controls](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#controls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#hotkeys)
@@ -73,20 +74,26 @@ Updating this Emulator:
 
 ***
 
-## Updating and Launching Primehack
+## How to Update Primehack
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
-**Updating Primehack**
+**How to Update Primehack**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching Primehack in Desktop Mode**
+***
+
+## How to Launch Primehack in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+
+**How to Launch Primehack in Desktop Mode**
 
 * Launch `Dolphin Emulator` (Metroid Prime Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
   * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756130-4040ed75-0041-481a-9e26-87e913a6c6e2.png" height="25">
 * Launch the script from `Emulation/tools/launchers`, `primehack.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
