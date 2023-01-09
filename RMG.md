@@ -8,8 +8,8 @@ Github: https://github.com/Rosalie241/RMG
 
 1. [Getting Started with RMG](#getting-started-with-rmg)
       - [Configuration](#configuration)
-      - [Updating MelonDS](#updating-rmg)
-      - [How to Launch MelonDS in Desktop Mode](#how-to-launch-rmg-in-desktop-mode)
+      - [How to Update RMG](#how-to-update-rmg)
+      - [How to Launch RMG in Desktop Mode](#how-to-launch-rmg-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
 
@@ -27,7 +27,7 @@ Github: https://github.com/Rosalie241/RMG
 
 ***
 
-## Updating RMG
+## How to Update RMG
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
 ***
