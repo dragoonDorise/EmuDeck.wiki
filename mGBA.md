@@ -12,7 +12,7 @@ Github: https://github.com/mgba-emu/mgba
 
 1. [Getting Started with mGBA](#getting-started-with-mgba)
       - [Configuration](#configuration)
-      - [Updating mGBA](#updating-mgba)
+      - [How to Update mGBA](#how-to-update-mgba)
       - [How to Launch mGBA in Desktop Mode](#how-to-launch-mgba-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
@@ -31,7 +31,7 @@ Github: https://github.com/mgba-emu/mgba
 
 ***
 
-## Updating mGBA
+## How to Update mGBA
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
 
 ***
