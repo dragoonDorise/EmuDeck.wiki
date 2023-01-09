@@ -15,7 +15,8 @@ Updating this Emulator:
 
 1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
-      - [Updating and Launching Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#updating-and-launching-dolphin)
+      - [How to Update Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-update-dolphin)
+      - [How to Launch Dolphin in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-launch-dolphin-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
 
@@ -88,20 +89,26 @@ Updating this Emulator:
 
 ***
 
-## Updating and Launching Dolphin
+## How to Update Dolphin
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-**Updating Dolphin**
+**How to Update Dolphin**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching Dolphin in Desktop Mode**
+***
+
+## How to Launch Dolphin in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+**How to Launch Dolphin in Desktop Mode**
 
 * Launch `Dolphin Emulator` (Blue Dolphin Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
   * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756381-6fec2182-e673-465a-ac7b-76cc22598d6d.png" height="25"> 
 * Launch the script from `Emulation/tools/launchers`, `dolphin-emu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
