@@ -16,7 +16,8 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 1. [Getting Started with Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#getting-started-with-ryujinx)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
-      - [Updating and Launching Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx)
+      - [How to Update Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-update-ryujinx)
+      - [How to Launch Ryujinx in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-launch-ryujinx-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#file-formats)
       - [How To Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-manage-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#hotkeys)
@@ -78,7 +79,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 ## Updating and Launching Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-**Updating Ryujinx**
+**How to Update Ryujinx**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
@@ -86,7 +87,12 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching Ryujinx in Desktop Mode**
+***
+
+## How to Launch Ryujinx in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+**How to Launch Ryujinx in Desktop Mode**
 
 1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
