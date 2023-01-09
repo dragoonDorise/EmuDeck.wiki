@@ -11,7 +11,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 # Table of Contents
 
-1. [Getting Started with PPSSPP](#getting-started-with-melonds)
+1. [Getting Started with MelonDS](#getting-started-with-melonds)
       - [Configuration](#configuration)
       - [Updating MelonDS](#updating-melonds)
       - [How to Launch MelonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
