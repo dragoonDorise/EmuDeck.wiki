@@ -76,7 +76,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 
 ***
 
-## Updating and Launching Ryujinx
+## How to Update Ryujinx
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
 **How to Update Ryujinx**
