@@ -11,7 +11,8 @@ Compatibility List: https://compat.cemu.info/
 1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
-      - [Updating and Launching Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu)
+      - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-update-cemu)
+      - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
       - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
@@ -107,10 +108,10 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 ***
 
-## Updating and Launching Cemu
+## How to Update Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Updating Cemu**
+**How to Update Cemu**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install on your desktop
@@ -118,7 +119,12 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching Cemu in Desktop Mode**
+***
+
+## How to Launch Cemu in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+**How to Launch Cemu in Desktop Mode**
 
 * Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `cemu.sh`
