@@ -14,7 +14,8 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 1. [Getting Started with Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
-      - [Launching and Updating Retroarch and its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#launching-and-updating-retroarch-and-its-cores)
+      - [How to Update Retroarch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
+      - [How to Launch Retroarch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
@@ -63,21 +64,15 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
-## Launching and Updating Retroarch and its Cores
+## How to Update Retroarch And Its Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-**Launching Retroarch in Desktop Mode**
-
-* Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-* Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
-
-**Updating Retroarch**
+### How to Update Retroarch
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Updating Retroarch Cores**
+### How to Update Retroarch Cores
 
 1. Open `Retroarch`
 2. Open the `Main Menu`
@@ -85,6 +80,16 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 4. Select `Update Installed Cores`
 
 **Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/ce5601424c16b85d3a2a92b3266374d0793eb73e/GIFs/How%20to%20Update%20Retroarch%20Cores.gif" height="300">
+
+***
+
+## How to Launch Retroarch in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+* Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+
 
 ***
 
