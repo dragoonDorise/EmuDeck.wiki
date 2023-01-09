@@ -231,7 +231,7 @@ First, check https://www.steamgriddb.com/ to see if your game has an entry. If i
 
 Open your ROM folder, edit the ROM file name in your ROM folder directly to match the SteamGridDB entry. 
 
-If your ROM is still not matching correctly, proceed to `Step 2: Create An Exception in Steam ROM Manager` below. 
+If your ROM is still not matching correctly, proceed to `Step Two: Create An Exception in Steam ROM Manager` below. 
 
 ***
 
