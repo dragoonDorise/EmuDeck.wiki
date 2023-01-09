@@ -12,7 +12,8 @@ Compatibility List: https://citra-emu.org/game/
 
 1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
-      - [Updating and Launching Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#updating-and-launching-citra)
+      - [How to Update Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-update-citra)
+      - [How to Launch Citra in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-launch-citra-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
@@ -56,27 +57,31 @@ Compatibility List: https://citra-emu.org/game/
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
-
-
 ### Works With
 * Steam ROM Manager
 * EmulationStation-DE
 
 ***
 
-## Updating and Launching Citra
+## How to Update Citra
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
-**Updating Citra**
+**How to Update Citra**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching Citra in Desktop Mode**
+
+***
+
+## How to Launch Citra in Desktop Mode
+
+**How to Launch Citra in Desktop Mode**
 
 * Launch `Citra` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `citra.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
