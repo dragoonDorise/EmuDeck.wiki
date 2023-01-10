@@ -389,13 +389,14 @@ Example, to use OpenGL for only Super Paper Mario:
    1. The name of the preset itself does not matter
    2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
 7. Save your preset file with a `.json` file extension to `Emulation/roms/wii`
-8. Open Steam ROM Manager
-9. Select the `Nintendo Wii - Dolphin` Parser on the left
-10. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
-    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
-11. Generate and save an app list
+8. Your Riivolution patch should now be playable as a stand-alone game
+
+**Optional - Steam ROM Manager**
+
+1. Open Steam ROM Manager
+2. Generate and save an app list
    1. Verify that your Riivolution patch is in the app list
-12. Return to Game Mode and your Riivolution patch should now be playable
+3. Return to Game Mode and your Riivolution patch should now be playable
 
 
 **Keep in Mind**
