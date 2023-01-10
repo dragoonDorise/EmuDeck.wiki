@@ -3007,6 +3007,8 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 Credit: `Jigs`
 
+***
+
 **Tweaked Settings**
 
 * Right bumper is duck
@@ -3016,7 +3018,15 @@ Credit: `Jigs`
 * The right trackpad acts as a mouse for the wii pointer (you have to change this in Steam Input as well, by turning the trackpad into a mouse)
 * The right trackpad click acts as secondary 'A' button
 
-Download: https://cdn.discordapp.com/attachments/977206955871440966/977207020220448808/wiigalaxy.ini
+***
+
+**Optional**
+
+* Attach profile to Super Mario Galaxy 1 and 2 specifically: <img src="https://user-images.githubusercontent.com/108900299/211655773-8b315ecd-c203-4c95-be0a-09355f7d6d51.png" height="400">
+
+***
+
+**Download:** https://cdn.discordapp.com/attachments/977206955871440966/977207020220448808/wiigalaxy.ini
 
 ***
 
