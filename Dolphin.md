@@ -149,15 +149,23 @@ Updating this Emulator:
 | Shake Nunchuck               | `R2`                                |
 | Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
-| Attach Wiimote               | `Select` + `Left Stick Down`        |
-| Next Input Profile Select    | `Select` + `Left Stick Right`       |
-| Previous Input Profile Select| `Select` + `Left Stick Left`        |
+| Attach/Detach Wiimote        | `Select` + `Left Stick Down`        |
+| Next Wii Profile Select      | `Select` + `Left Stick Right`       |
+| Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
 | Previous Game Profile Select | `Select` + `Left Stick Down`        |
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`              |
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
+
+**List of Wii Profiles Included with EmuDeck**
+
+* Wiimote with Nunchuck
+* Wiimote with Nunchuck and Touchpad Support
+* Wiimote with No Attachment
+* Wiimote with No Attachment and Touchpad Support
+* Wii Classic Controller
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
