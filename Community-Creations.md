@@ -22,7 +22,7 @@
           3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
           4. [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
           5. [Wiimote Motion Controls With No Attachment](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-no-attachment)
-          6. [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
+          6. [Super Mario Galaxy 1 and 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#super-mario-galaxy-1-and-2)
           7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
           8. [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-6)
 
@@ -3002,10 +3002,21 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 ***
 
-### Dolphin Config 4
+### Super Mario Galaxy 1 and 2
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-Replace this with your controller config and a brief description. 
+Credit: `Jigs`
+
+**Tweaked settings**
+
+* Right bumper is duck
+* Right trigger acts as secondary 'B' button, and does things like shooting star bits
+* Clicking the right analog stick centers the camera
+* Holding the left trigger activates "holding the wiimote up right", and turns the left analog stick into tilt controls.
+* The right trackpad acts as a mouse for the wii pointer (you have to change this in Steam Input as well, by turning the trackpad into a mouse)
+* The right trackpad click acts as secondary 'A' button
+
+Download: https://cdn.discordapp.com/attachments/977206955871440966/977207020220448808/wiigalaxy.ini
 
 ***
 
