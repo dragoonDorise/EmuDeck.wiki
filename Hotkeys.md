@@ -131,6 +131,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ## Dolphin (Gamecube and Wii)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
 | Menu                         | N/A                                 |
@@ -158,9 +159,9 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 **List of Wii Profiles Included with EmuDeck**
 
 * Wiimote with Nunchuck
-* Wiimote with Nunchuck and Touchpad support
-* Wiimote with no attachment
-* Wiimote with no attachment and Touchpad support
+* Wiimote with Nunchuck and Touchpad Support
+* Wiimote with No Attachment
+* Wiimote with No Attachment and Touchpad Support
 * Wii Classic Controller
 
 ***
