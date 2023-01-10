@@ -3007,7 +3007,7 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 
 Credit: `Jigs`
 
-**Tweaked settings**
+**Tweaked Settings**
 
 * Right bumper is duck
 * Right trigger acts as secondary 'B' button, and does things like shooting star bits
