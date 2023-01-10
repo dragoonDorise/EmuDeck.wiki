@@ -40,6 +40,8 @@ Updating this Emulator:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
 * Config Location: `/home/deck/.var/app/org.ppsspp.PPSSPP`
+* Memstick Location: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`
+   * The `PSP` folder at the end of this path is equivalent to the `Memstick` folder 
 * ROM location: `Emulation/roms/psp`
 * PPSSPP does not require any additional BIOS or firmware
 * Saves: 
