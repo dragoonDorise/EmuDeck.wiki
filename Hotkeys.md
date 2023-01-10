@@ -145,7 +145,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Shake Nunchuck               | `R2`                                |
 | Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
-| Attach Wiimote               | `Select` + `Left Stick Down`        |
+| Attach/Detach Wiimote        | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
@@ -154,6 +154,14 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
+
+**List of Wii Profiles Included with EmuDeck**
+
+* Wiimote with Nunchuck
+* Wiimote with Nunchuck and Touchpad support
+* Wiimote with no attachment
+* Wiimote with no attachment and Touchpad support
+* Wii Classic Controller
 
 ***
 
