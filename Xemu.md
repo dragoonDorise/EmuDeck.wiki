@@ -86,6 +86,8 @@ Updating this Emulator:
 ## How to Convert ROMs to XISO Format
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
+***
+
 ### Method 1: Use XDVDMulleter (Windows)
 
 Link: https://archive.org/details/xdvdmulleterv10.2beta
@@ -93,7 +95,10 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 ![1](https://user-images.githubusercontent.com/108900299/194170038-5b4f69ed-853c-4332-b9c5-00b43679b449.png)
 ![2](https://user-images.githubusercontent.com/108900299/194170057-95e650e2-7dfb-4dcc-99b8-f4e6b5aaf689.png)
 ![3](https://user-images.githubusercontent.com/108900299/194170067-4062edeb-cafc-4606-88db-7f091030606e.png)
- 
+
+
+***
+
 ### Method 2: extract-iso (Windows)
 
 Link: https://github.com/XboxDev/extract-xiso
@@ -110,6 +115,8 @@ Link: https://github.com/XboxDev/extract-xiso
 8. Run `extract-xiso -r game-redump.iso` 
 
 Xemu's Tutorial: https://xemu.app/docs/disc-images/
+
+***
 
 ### Method 3: extract-iso (Linux)
 
