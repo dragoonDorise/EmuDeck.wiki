@@ -404,7 +404,7 @@ Example, to use OpenGL for only Super Paper Mario:
 
 * Some Riivolution patches may require additional steps. Read any attached instructions or the associated website for further help. 
 * If a Riivolution patch includes extra content, the `root` directory generally means: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/`. Place any additional content from the patch here. This does not apply to all Riivolution patches, read any attached instructions or the associated website for further help. 
-* Linux is case sensitive. If a patch includes extra content and Dolphin is not identifying it, you may want to rename the folder to all capital letters. This does not apply to all Riivolution patches, read any attached instructions or the associated website for further help. 
+* Linux is case sensitive. If a patch includes extra content and Dolphin is not identifying it, you may want to read the included XML files and folders to look for any casing mismatches. This does not apply to all Riivolution patches, read any attached instructions or the associated website for further help. 
 
 ***
 
