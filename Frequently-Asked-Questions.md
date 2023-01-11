@@ -30,6 +30,7 @@
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
+     - [How to Debug](how-to-debug)
      - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
      - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
      - [How do I navigate to my SD Card through an emulator's menu?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
@@ -880,6 +881,40 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ***
+
+## How to Debug
+
+### Method 1: Steam Shortcuts
+
+***
+
+**Retrieving the Steam Shortcut**
+
+1. In `Desktop Mode`, open `Steam`
+2. Select the game you are debugging
+3. Click the `Gear` icon
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884337-3f4acde0-11ff-423b-9cc4-7dbea5fa34de.png" height="300">
+4. Click `Properties`
+5. Copy the `Target` field entirely
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884586-beead5d9-b1c6-4b5a-9408-33488aa6812b.png" height="300">
+6. Open `Kate`
+7. Paste the `Target` field here
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884734-a98d6a0e-d1ac-4c5c-b1d1-9d25f135354b.png" height="300">
+
+**Using the Steam Shortcut**
+
+Pick one of the below:
+
+* Take a photo of the shortcut in `Kate`, using your phone or however you usually take photos, and share it with the person providing you support
+  * You can zoom in to make it easier to read
+* Paste the command into `Konsole` and Google the error outputted by the command
+  * If you are using RetroArch, add a `-v` before the `-L` in the shortcut
+  * Example: 
+  * Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+  * Debugging Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -v -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+  * Pasting the shortcut into `Kate` will make it easier to edit the shortcut for debugging purposes
+
+*** 
 
 ## How do I find .var, .config, or any folder with a period in front?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
