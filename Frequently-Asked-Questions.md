@@ -923,7 +923,7 @@ Let's run through a few support examples.
 
 ### Part 2: Steam Shortcuts
 
-Testing shortcuts created by Steam ROM Manager in a terminal can provide you with output information. This information may be valuable in debugging specifically what's wrong with your ROM, in the case of corruption/file error,or some sort of setting gone awry in the emulator. 
+Testing shortcuts created by Steam ROM Manager in a terminal can provide you with output information. This information may be valuable in debugging specifically what's wrong with your ROM, in the case of corruption/file error, or some sort of setting gone awry in the emulator. 
 
 ***
 
@@ -952,6 +952,27 @@ Pick one of the below:
   * Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
   * Debugging Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -v -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
   * Pasting the shortcut into `Kate` will make it easier to edit the shortcut for debugging purposes
+
+***
+
+### Part 3: Resetting Configurations
+
+A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. 
+
+To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck, click the `Tools & Stuff` button at the bottom of the screen, and open the `Emulator Guides` page. 
+
+**Tutorial**
+
+1. Open EmuDeck on your desktop.
+2. Click the `Tools & stuff` button at the bottom of the screen.
+3. Click the `Emulator Guides` button.
+4. Select which emulator configurations you would like to reset in the drop-down menu.
+5. Click `Reset configuration`, wait a moment.
+   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
+6. Your selected emulator has been reset.
+
+**GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
+
 
 *** 
 
