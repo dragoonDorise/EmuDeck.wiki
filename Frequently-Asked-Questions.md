@@ -30,7 +30,7 @@
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
-     - [How to Debug](how-to-debug)
+     - [How to Debug](#how-to-debug)
      - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
      - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
      - [How do I navigate to my SD Card through an emulator's menu?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
@@ -883,6 +883,7 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
 ***
 
 ## How to Debug
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ### Method 1: Steam Shortcuts
 
