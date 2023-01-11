@@ -885,7 +885,45 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
 ## How to Debug
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-### Method 1: Steam Shortcuts
+### Part 1: Understanding What You're Using
+
+**EmuDeck**
+
+EmuDeck is the installer. It installs "stuff" for you, including emulators, EmulationStation-DE, Steam ROM Manager, and a few other tools. 
+
+**Front-Ends**
+
+EmulationStation-DE and Steam are the two primary front-ends that you can use to launch your ROMs. Steam ROM Manager adds your ROMs to Steam, or you can launch your ROMs entirely from EmulationStation-DE. EmulationStation-DE and the shortcuts created by Steam ROM Manager in Steam are not typically directly related to the settings configured in the emulators. 
+
+For example, if you are running a Gamecube game through a shortcut created by Steam ROM Manager or EmulationStation-DE, you are still using the Dolphin emulator to run that Gamecube game. You are not running the Gamecube game through Steam, EmulationStation-DE, or EmuDeck. Steam (through Steam ROM Manager created shortcuts) and EmulationStation-DE are two front-ends that launch your game for you, but, have little to no relation to the actual execution of the game. That is all dependent on the emulator being launched by these two front-ends.
+
+Let's run through a few support examples.
+
+**Incomplete Information**
+
+* "I am using EmuDeck to launch my games"
+    * Remember, EmuDeck is only an installer. Once it finishes installing its suite of emulators and tools, it has no bearing on the actual launching of the ROM or the emulator
+
+* "I am using EmulationStation-DE to launch my games"
+   * The front-end can be helpful information to include and should be included when you're requesting support or understanding how to debug your game. However, you also need to understand what EmulationStation-DE is specifically launching, to then open your game. If you are playing a Gamecube game, EmulationStation-DE is launching the Dolphin emulator to play that Gamecube game. 
+   * If you understand what emulator your ROM is using, then you can try opening that emulator on its own to see if the emulator can provide additional feedback on what may be wrong with the ROM. 
+
+**Somewhat Complete Information**
+
+* "I am using EmulationStation-DE to launch my games. I am trying to open a Gamecube game (Dolphin emulator), Super Mario Sunshine, through EmulationStation-DE, but it is not launching."
+   * This provides a lot more information, but to fully debug what's going on, you will want to try launching your ROM through the emulator, in addition to the front-end. You can either use Steam ROM Manager to add emulators to Game Mode or you can launch emulators in Desktop Mode (make sure to hold the start button to switch between modes) and test your ROM from the emulator directly. For the most part, emulators can provide important error messages that can alert you to what's specifically wrong with your ROM.
+
+**Complete Information**
+
+* "I am using EmulationStation-DE to launch my games. I am trying to open a Gamecube game (Dolphin emulator), Super Mario Sunshine, through EmulationStation-DE, but it is not launching. I tried opening Dolphin, in Desktop Mode, to play my ROM and Dolphin said my ROM was corrupt."
+   * This rounds out working through each aspect of what you are using to launch your ROM and provides you with information that can be used to debug what's going on. In some cases, you may not have set the emulator up fully (in the case of Yuzu, Ryujinx, and RPCS3), and need to read through documentation to fully set up the emulator before you can start playing. 
+
+
+***
+
+### Part 2: Steam Shortcuts
+
+Testing shortcuts created by Steam ROM Manager in a terminal can provide you with output information. This information may be valuable in debugging specifically what's wrong with your ROM, in the case of corruption/file error,or some sort of setting gone awry in the emulator. 
 
 ***
 
