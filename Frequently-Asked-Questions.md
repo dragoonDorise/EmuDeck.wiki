@@ -955,9 +955,9 @@ Pick one of the below:
 
 ***
 
-### Part 3: Resetting Configurations
+### Part 3: Reset Configurations
 
-A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. 
+A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. Uninstalling EmuDeck is almost never required to debug. 
 
 To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck, click the `Tools & Stuff` button at the bottom of the screen, and open the `Emulator Guides` page. 
 
