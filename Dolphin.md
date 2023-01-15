@@ -371,6 +371,11 @@ Example, to use OpenGL for only Super Paper Mario:
 
 <img src="https://user-images.githubusercontent.com/108900299/210124198-a64c005b-74fe-402d-93b3-dd501e814f15.png" height="300">
 
+**Example Use Cases**
+
+* Setting Aspect Ratio on a per game basis
+* Setting OpenGL on a per game basis
+
 ***
 ## How to Use Riivolution Patches
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
