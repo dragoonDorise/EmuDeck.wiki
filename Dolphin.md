@@ -371,7 +371,9 @@ Example, to use OpenGL for only Super Paper Mario:
 
 <img src="https://user-images.githubusercontent.com/108900299/210124198-a64c005b-74fe-402d-93b3-dd501e814f15.png" height="300">
 
-**Example Use Cases**
+***
+
+**Example Use Cases for Custom Game Settings**
 
 * Setting Aspect Ratio on a per game basis
 * Setting OpenGL on a per game basis
