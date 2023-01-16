@@ -1263,13 +1263,14 @@ Testing shortcuts created by Steam ROM Manager in a terminal can provide you wit
 1. In `Desktop Mode`, open `Steam`
 2. Select the game you are debugging
 3. Click the `Gear` icon
-   1. <img src="https://user-images.githubusercontent.com/108900299/211884337-3f4acde0-11ff-423b-9cc4-7dbea5fa34de.png" height="300">
+   1. <img src="https://user-images.githubusercontent.com/108900299/212619919-ec4c720a-64bc-47fe-8265-3447e1e7c735.png" height="300">
 4. Click `Properties`
-5. Copy the `Target` field entirely
-   1. <img src="https://user-images.githubusercontent.com/108900299/211884586-beead5d9-b1c6-4b5a-9408-33488aa6812b.png" height="300">
-6. Open `Kate`
-7. Paste the `Target` field here
-   1. <img src="https://user-images.githubusercontent.com/108900299/211884734-a98d6a0e-d1ac-4c5c-b1d1-9d25f135354b.png" height="300">
+5. Copy the `Target`, `Start In`, and `Launch Options` fields entirely
+   1. The `Launch Options` field may be blank, skip it if it the box is empty
+   1. <img src="https://user-images.githubusercontent.com/108900299/212620245-87056dcf-0e1d-462a-a58b-adfd57739e09.png" height="300">
+6. Click the `Steam` icon in the bottom left to open the Applications Launcher, Open `Kate`
+7. Paste the Target`, `Start In`, and `Launch Options` fields here
+   1. <img src="https://user-images.githubusercontent.com/108900299/212620438-2758b7b5-6a82-40a5-a7ae-441347028fd1.png" height="300">
 
 **Using the Steam Shortcut**
 
@@ -1283,7 +1284,7 @@ Pick one of the below:
 
 **If You Are Debugging On Your Own**
 
-1. Paste the command into `Konsole` and  
+1. Paste the command into `Konsole`  
    - If you are using RetroArch, add a `-v` before the `-L` in the shortcut
    - Example: 
    - Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
