@@ -52,7 +52,7 @@
 5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
 
 6. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
-     - [Understanding What You're Using](#understanding-what-you're-using)
+     - [Understanding What You're Using](#understanding-what-youre-using)
      - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
      - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
 
