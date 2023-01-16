@@ -112,7 +112,6 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 | Save State                  | `Select` + `R1`        |
 | Next Save Slot              | `Start` + `R1`         |
 | Previous Save Slot          | `Start` + `L1`         |
-| Full Screen                 | `Select` + `R3`        |
 | Increase Upscale Multiplier | `Start` + `DPad Up`    |
 | Decrease Upscale Multiplier | `Start` + `DPad Down`  |
 | Cycle Aspect Ratio          | `Start` + `DPad Right` |
