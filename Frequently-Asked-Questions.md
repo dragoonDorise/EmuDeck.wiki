@@ -52,7 +52,7 @@
 5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
 
 6. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
-     - [Understanding What You're Using](#understanding-what-youre-using)
+     - [Understanding What You Are Using](#understanding-what-you-are-using)
      - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
      - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
 
@@ -1206,7 +1206,7 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 
 ***
 
-## Understanding What You're Using
+## Understanding What You Are Using
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 ### EmuDeck
