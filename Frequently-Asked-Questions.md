@@ -30,7 +30,6 @@
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
-     - [How to Debug](#how-to-debug)
      - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
      - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
      - [How do I navigate to my SD Card through an emulator's menu?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
@@ -51,6 +50,11 @@
      - [I installed SteamDeckGyroDSU, but it's not working!](#I-installed-SteamDeckGyroDSU-but-its-not-working)
 
 5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
+
+6. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
+     - [Understanding What You're Using](#understanding-what-you're-using)
+     - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
+     - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
 
 ***
 
@@ -1288,5 +1292,118 @@ You do not need to configure any settings. SteamDeckGyroDSU is fully configured 
 * https://en.wiktionary.org/wiki/ROM
 * https://gaming.stackexchange.com/questions/264229/what-does-a-bios-file-do-in-an-emulator-like-myboy
 * https://old.reddit.com/r/explainlikeimfive/comments/pend0/eli5_checksums_md5_files/
+
+***
+
+# How to Debug
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+***
+
+## Understanding What You're Using
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+### EmuDeck
+
+EmuDeck is the installer. It installs "stuff" for you, including emulators, EmulationStation-DE, Steam ROM Manager, and a few other tools. 
+
+### Front-Ends
+
+EmulationStation-DE and Steam are the two primary front-ends that you can use to launch your ROMs. Steam ROM Manager adds your ROMs to Steam, or you can launch your ROMs entirely from EmulationStation-DE. EmulationStation-DE and the shortcuts created by Steam ROM Manager in Steam are not typically directly related to the settings configured in the emulators. 
+
+For example, if you are running a Gamecube game through a shortcut created by Steam ROM Manager or EmulationStation-DE, you are still using the Dolphin emulator to run that Gamecube game. You are not running the Gamecube game through Steam, EmulationStation-DE, or EmuDeck. Steam (through Steam ROM Manager created shortcuts) and EmulationStation-DE are two front-ends that launch your game for you, but, have little to no relation to the actual execution of the game. That is all dependent on the emulator being launched by these two front-ends.
+
+### Emulators
+
+Using a front-end like Steam shortcuts created by Steam ROM Manager or EmulationStation-DE means you are launching an emulator. If you have issues while in game, typically you want to debug what is going on with the emulator.
+
+For a full list of emulators installed by EmuDeck and their associated websites: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install
+
+Let's run through a few examples.
+
+### Examples
+
+**Debugging Using Incomplete Information**
+
+* "I am using EmuDeck to launch my games."
+    * Remember, EmuDeck is only an installer. Once it finishes installing its suite of emulators and tools, it has no bearing on the actual launching of the ROM or the emulator.
+
+* "I am using EmulationStation-DE to launch my games."
+   * The front-end can be helpful information to include and should be included when you're requesting support or understanding how to debug your game. However, you also need to understand what EmulationStation-DE is specifically launching, to then open your game. If you are playing a Gamecube game, EmulationStation-DE is launching the Dolphin emulator to play that Gamecube game. 
+   * If you understand what emulator your ROM is using, then you can try opening that emulator on its own to see if the emulator can provide additional feedback on what may be wrong with the ROM. 
+
+**Debugging Using Somewhat Complete Information**
+
+* "I am using EmulationStation-DE to launch my games. I am trying to open a Gamecube game (Dolphin emulator), Super Mario Sunshine, through EmulationStation-DE, but it is not launching."
+   * This provides a lot more information, but to fully debug what's going on, you will want to try launching your ROM through the emulator, in addition to the front-end. You can either use Steam ROM Manager to add emulators to Game Mode or you can launch emulators in Desktop Mode (make sure to hold the start button to switch between modes) and test your ROM from the emulator directly. For the most part, emulators can provide important error messages that can alert you to what's specifically wrong with your ROM.
+
+** Debugging Using Complete Information**
+
+* "I am using EmulationStation-DE to launch my games. I am trying to open a Gamecube game (Dolphin emulator), Super Mario Sunshine, through EmulationStation-DE, but it is not launching. I tried opening Dolphin, in Desktop Mode, to play my ROM and Dolphin said my ROM was corrupt."
+   * This rounds out working through each aspect of what you are using to launch your ROM and provides you with information that can be used to debug what's going on. In some cases, you may not have set the emulator up fully (in the case of Yuzu, Ryujinx, and RPCS3), and need to read through documentation to fully set up the emulator before you can start playing. 
+
+
+***
+
+## Debugging Using Steam Shortcuts
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+Testing shortcuts created by Steam ROM Manager in a terminal can provide you with output information. This information may be valuable in debugging specifically what's wrong with your ROM, in the case of corruption/file error, or some sort of setting gone awry in the emulator. 
+
+***
+
+**Retrieving the Steam Shortcut**
+
+1. In `Desktop Mode`, open `Steam`
+2. Select the game you are debugging
+3. Click the `Gear` icon
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884337-3f4acde0-11ff-423b-9cc4-7dbea5fa34de.png" height="300">
+4. Click `Properties`
+5. Copy the `Target` field entirely
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884586-beead5d9-b1c6-4b5a-9408-33488aa6812b.png" height="300">
+6. Open `Kate`
+7. Paste the `Target` field here
+   1. <img src="https://user-images.githubusercontent.com/108900299/211884734-a98d6a0e-d1ac-4c5c-b1d1-9d25f135354b.png" height="300">
+
+**Using the Steam Shortcut**
+
+Pick one of the below:
+
+**If You Are Receiving Support through EmuDeck's Discord or Subreddit**
+
+1. Take a photo of the shortcut in `Kate`, using your phone or however you usually take photos
+  * You can zoom in to make it easier to read
+2.  Share it with the person providing you support
+
+**If You Are Debugging On Your Own**
+
+1. Paste the command into `Konsole` and  
+  * If you are using RetroArch, add a `-v` before the `-L` in the shortcut
+  * Example: 
+  * Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+  * Debugging Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -v -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+  * Pasting the shortcut into `Kate` will make it easier to edit the shortcut for debugging purposes
+2. Read the error, and see if it is providing valuable information. If it is an error code or something you do not understand, Google the error outputted
+
+***
+
+## Debugging by Resetting Configurations
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. Uninstalling EmuDeck is almost never required to debug. 
+
+To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck, click the `Tools & Stuff` button at the bottom of the screen, and open the `Emulator Guides` page. 
+
+**Tutorial**
+
+1. Open EmuDeck on your desktop.
+2. Click the `Tools & stuff` button at the bottom of the screen.
+3. Click the `Emulator Guides` button.
+4. Select which emulator configurations you would like to reset in the drop-down menu.
+5. Click `Reset configuration`, wait a moment.
+   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
+6. Your selected emulator has been reset.
+
+**GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
 
 ***
