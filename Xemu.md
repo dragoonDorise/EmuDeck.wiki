@@ -21,6 +21,8 @@ Updating this Emulator:
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
       - [Updating and Launching Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#updating-and-launching-xemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
+      - ["The guest has not initialized the display"](#the-guest-has-not-initialized-the-display)
+      - ["Please insert an Xbox disc"](#please-insert-an-xbox-disc)
 
 2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
       - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
@@ -76,7 +78,26 @@ Updating this Emulator:
 ## File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
-* .iso (xiso formatted) 
+* .iso (xiso formatted)
+   * How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
+
+***
+
+## "The guest has not initialized the display"
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
+This is likely due to a mismatch of MCPX and BIOS images, or a corrupt MCPX boot ROM.
+
+***
+
+## "Please insert an Xbox disc"
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
+Try restarting xemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
+
+How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
+
+***
 
 # Xemu Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
