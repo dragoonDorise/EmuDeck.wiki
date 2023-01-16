@@ -1278,17 +1278,17 @@ Pick one of the below:
 **If You Are Receiving Support through EmuDeck's Discord or Subreddit**
 
 1. Take a photo of the shortcut in `Kate`, using your phone or however you usually take photos
-  * You can zoom in to make it easier to read
+   - You can zoom in to make it easier to read
 2.  Share it with the person providing you support
 
 **If You Are Debugging On Your Own**
 
 1. Paste the command into `Konsole` and  
-  * If you are using RetroArch, add a `-v` before the `-L` in the shortcut
-  * Example: 
-  * Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
-  * Debugging Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -v -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
-  * Pasting the shortcut into `Kate` will make it easier to edit the shortcut for debugging purposes
+   - If you are using RetroArch, add a `-v` before the `-L` in the shortcut
+   - Example: 
+   - Original Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+   - Debugging Shortcut: `"/usr/bin/flatpak" run org.libretro.RetroArch -v -L /gambatte_libretro.so "/run/media/mmcblk0p1/Emulation/roms/gb/Super Mario Land (World) (Rev 1).gb"`
+   - Pasting the shortcut into `Kate` will make it easier to edit the shortcut for debugging purposes
 2. Read the error, and see if it is providing valuable information. If it is an error code or something you do not understand, Google the error outputted
 
 ***
