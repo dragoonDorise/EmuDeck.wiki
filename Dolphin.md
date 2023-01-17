@@ -339,17 +339,18 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
 3. Open the Dolphin emulator
 4. Right click the game you would like to use this controller profile for, and click `Properties`
 5. On the `Game Config` tab, press the `Editor` sub-tab
-6. Under `User Config`, enter a controller profile using the following template: 
+6. Under `User Config`, enter a controller profile using the following template:
+   - For `SelectedProfileName`, only type the name of the profile, not the file path to the profile
 
 **Wii:**
 ``` 
 [Controls] 
-WiimoteProfile1 = [Selected Profile Name]
+WiimoteProfile1 = SelectedProfileName
 ```
 **Gamecube:**
 ```
 [Controls] 
-PadProfile1 = [Selected Profile Name]
+PadProfile1 = SelectedProfileName
 ```
 **Example (using `EXAMPLE` profile):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
 
