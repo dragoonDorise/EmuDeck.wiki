@@ -357,7 +357,7 @@ PadProfile1 = SelectedProfileName
 
 7. Exit out, and your game should now be using the selected profile
 
-For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
+For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki Page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
 
 ***
 
@@ -397,7 +397,7 @@ WiimoteSource2 = 0
 WiimoteSource3 = 0
 ```
 
-For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
+For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki Page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
 
 ***
 
