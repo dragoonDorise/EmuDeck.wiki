@@ -87,7 +87,7 @@ These hotkeys only work in Game Mode and can be used for any Steam or Non-Steam 
 
 Hold the `Steam` button to view the list on your Steam Deck as well.
 
-The `Steam` button in the chart below is interchangeable with the `...` (QAM) button. For example, to "Force Game Shutdown", you can either hold `Steam` and the `B` button or hold the `...` and the `B` button. 
+The `Steam` button in the chart below is interchangeable with the `...` (QAM) button. For example, to "Force Game Shutdown", you can either hold `Steam` and the `B` button or hold `...` and the `B` button. 
 
 | Global                     | Hotkeys                            |
 |----------------------------|------------------------------------|
