@@ -102,7 +102,7 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 | Trackpad Mouse             | `Steam` + `Right Trackpad`         |
 | Left Mouse Click           | `Steam` + `Right Trackpad` (Click) |
 | Increase Screen Brightness | `Steam` + `Left Stick Up`          |
-| Decrease Screen Brightness | `Steam` + `Left Stick down`        |
+| Decrease Screen Brightness | `Steam` + `Left Stick Down`        |
 | Enter Key                  | `Steam` + `DPad Right`             |
 | Tab Key                    | `Steam` + `DPad Down`              |
 | Escape Key                 | `Steam` + `DPad Left`              |
