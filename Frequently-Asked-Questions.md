@@ -1268,7 +1268,7 @@ Testing shortcuts created by Steam ROM Manager in a terminal can provide you wit
 5. Copy the `Target`, `Start In`, and `Launch Options` fields entirely
    1. The `Launch Options` field may be blank, skip it if it the box is empty
    1. <img src="https://user-images.githubusercontent.com/108900299/212620245-87056dcf-0e1d-462a-a58b-adfd57739e09.png" height="300">
-6. Click the `Steam` icon in the bottom left to open the Applications Launcher, Open `Kate`
+6. In the taskbar, click the `Steam` icon in the bottom left to open the Applications Launcher, open `Kate`, or a text editor of your choice
 7. Paste the `Target`, `Start In`, and `Launch Options` fields here
    1. <img src="https://user-images.githubusercontent.com/108900299/212620438-2758b7b5-6a82-40a5-a7ae-441347028fd1.png" height="300">
 
