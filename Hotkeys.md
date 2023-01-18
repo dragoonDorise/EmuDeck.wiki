@@ -9,6 +9,7 @@
       - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
 
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
+      - [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
@@ -76,6 +77,32 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 # Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+***
+
+## Global
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+These hotkeys only work in Game Mode and can be used for any Steam or Non-Steam game. 
+
+Hold the `Steam` button to view the list on your Steam Deck as well.
+
+| Global                     | Hotkeys                            |
+|----------------------------|------------------------------------|
+| Force Game Shutdown        | `Steam` + `B` (Long Press)         |
+| Show Keyboard              | `Steam` + `X`                      |
+| Toggle Magnifier           | `Steam` + `L1`                     |
+| Take Screenshot            | `Steam` + `R1`                     |
+| Right Mouse Click          | `Steam` + `L2`                     |
+| Left Mouse Click           | `Steam` + `R2`                     |
+| Joystick Mouse             | `Steam` + `Right Joystick`         |
+| Trackpad Mouse             | `Steam` + `Right Trackpad`         |
+| Left Mouse Click           | `Steam` + `Right Trackpad` (Click) |
+| Increase Screen Brightness | `Steam` + `Left Stick Up`          |
+| Decrease Screen Brightness | `Steam` + `Left Stick down`        |
+| Enter Key                  | `Steam` + `DPad Right`             |
+| Tab Key                    | `Steam` + `DPad Down`              |
+| Escape Key                 | `Steam` + `DPad Left`              |
 
 ***
 
