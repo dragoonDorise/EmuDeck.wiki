@@ -371,6 +371,7 @@ For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki 
 5. Under `User Config`, enter the following
 
 ```
+[Controls]
 PadType0 = 6
 PadProfile1 = GC_base
 WiimoteSource0 = 0
