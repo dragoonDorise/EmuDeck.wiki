@@ -30,6 +30,7 @@ Updating this Emulator:
       - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
       - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
       - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
+      - [How to Configure Wii Games To Use A Gamecube Controller](#how-to-configure-wii-games-to-use-a-gamecube-controller)
       - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-game-settings-on-a-per-game-basis)
       - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
       - [How to Configure Wiimotes](#how-to-configure-wiimotes)
@@ -355,6 +356,48 @@ PadProfile1 = SelectedProfileName
 **Example (using `EXAMPLE` profile):** <img src="https://user-images.githubusercontent.com/108900299/196016424-9ae19f25-3366-4963-bb30-4b3148718961.png" height="300">
 
 7. Exit out, and your game should now be using the selected profile
+
+For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
+
+***
+
+## How to Configure Wii Games To Use A Gamecube Controller
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+1. Right click a Wii game
+2. Click `Properties`
+3. Click the `Game Config` tab
+4. Click the `Editor` tab
+5. Under `User Config`, enter the following
+
+```
+PadType0 = 6
+PadProfile1 = GC_base
+WiimoteSource0 = 0
+```
+<img src="https://user-images.githubusercontent.com/108900299/213080943-80187386-77db-4918-b8d8-74a648b2f422.png" height="300">
+
+6. Click OK and your Wii game should now be using a Gamecube controller profile
+
+
+**Multiplayer**
+
+Use the following template:
+
+```
+[Controls]
+PadType0 = 6
+PadType1 = 6
+PadType2 = 6
+PadType3 = 6
+PadProfile1 = GC_base
+WiimoteSource0 = 0
+WiimoteSource1 = 0
+WiimoteSource2 = 0
+WiimoteSource3 = 0
+```
+
+For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki page: https://wiki.dolphin-emu.org/index.php?title=GameINI_(Controller_Settings)
 
 ***
 
