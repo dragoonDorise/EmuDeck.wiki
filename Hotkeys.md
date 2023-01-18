@@ -91,6 +91,7 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 
 | Global                     | Hotkeys                            |
 |----------------------------|------------------------------------|
+| View Global Hotkey List    | Hold `Steam`                       |
 | Force Game Shutdown        | `Steam` + `B` (Long Press)         |
 | Show Keyboard              | `Steam` + `X`                      |
 | Toggle Magnifier           | `Steam` + `L1`                     |
