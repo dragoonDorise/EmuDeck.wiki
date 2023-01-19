@@ -25,7 +25,8 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       1. [Flycast](#flycast)
           1. [How to Install Custom Textures](#how-to-install-custom-textures)
       2. [Retroarch Core Name #2 Here](#retroarch-core-name-2-here)
-          1. [Section Name Here](#section-name-here)
+          1. [Section Name #1 Here](#section-name-1-here)
+          2. [Section Name #2 Here](#section-name-2-here)
 
 ***
 
