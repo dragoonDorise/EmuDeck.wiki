@@ -154,9 +154,13 @@ Combo hotkeys have been mapped for this emulator.
 ## Known Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-* Some versions of yuzu may crash with Pokemon Legends Arceus. Known good for this game: Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
 * Files with special characters in the name will not launch from steam. (é in Pokémon, especially) rename your roms if they have this character.
-
+* Pokemon Legends Arceus may have some crashes in recent versions of Yuzu.
+     * Recommended Versions: 
+         * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
+* Shin Megami Tensei V may have some performance regressions in recent versions of Yuzu. 
+     * Recommended Versions: 
+         * Mainline 1069: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1069
 ***
 
 # Yuzu Tips and Tricks
