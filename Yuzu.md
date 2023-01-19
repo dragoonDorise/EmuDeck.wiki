@@ -155,12 +155,18 @@ Combo hotkeys have been mapped for this emulator.
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 * Files with special characters in the name will not launch from steam. (é in Pokémon, especially) rename your roms if they have this character.
-* Pokemon Legends Arceus may have some crashes in recent versions of Yuzu.
+* Yuzu Mainline 1296 merged YFC 1.5. Recent versions of Yuzu may have some stability issues or regressions. 
      * Recommended Versions: 
-         * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
+         * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
+     * Date added to this page: January 19th, 2023
 * Shin Megami Tensei V may have some performance regressions in recent versions of Yuzu. 
      * Recommended Versions: 
          * Mainline 1069: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1069
+     * Date added to this page: January 19th, 2023
+* Pokemon Legends Arceus may have some crashes in recent versions of Yuzu.
+     * Recommended Versions: 
+         * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
+
 ***
 
 # Yuzu Tips and Tricks
