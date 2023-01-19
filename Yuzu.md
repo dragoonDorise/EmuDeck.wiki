@@ -154,7 +154,10 @@ Combo hotkeys have been mapped for this emulator.
 ## Known Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-* Files with special characters in the name will not launch from steam. (é in Pokémon, especially) rename your roms if they have this character.
+* Files with special characters in the name will not launch from shortcuts created by Steam ROM Manager in Steam or EmulationStation-DE. Rename your ROMs if they have this character.
+     * Known Cases: 
+         * `é` in Pokémon
+         * `'` in Link's Awakening
 * Yuzu Mainline 1296 merged YFC 1.5. Recent versions of Yuzu may have some stability issues or regressions. 
      * Recommended Versions: 
          * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
