@@ -154,7 +154,7 @@ Combo hotkeys have been mapped for this emulator.
 ## Known Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
-* Files with special characters in the name will not launch from shortcuts created by Steam ROM Manager in Steam or EmulationStation-DE. Rename your ROMs if they have this character.
+* Files with special characters in the name will not launch from shortcuts created by Steam ROM Manager in Steam or EmulationStation-DE. Rename your ROMs if they contain any of the following characters.
      * Known Cases: 
          * `é` in Pokémon
          * `'` in Link's Awakening
