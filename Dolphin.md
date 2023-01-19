@@ -146,8 +146,8 @@ Updating this Emulator:
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
 | Previous Save Slot           | `Start` + `L1`                      |
-| Shake Wiimote                | `L2`                                |
-| Shake Nunchuck               | `R2`                                |
+| Shake Nunchuck               | `L2`                                |
+| Shake Wiimote                | `L1`                                |
 | Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
 | Attach/Detach Wiimote        | `Select` + `Left Stick Down`        |
