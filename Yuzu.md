@@ -166,6 +166,9 @@ Combo hotkeys have been mapped for this emulator.
 * Pokemon Legends Arceus may have some crashes in recent versions of Yuzu.
      * Recommended Versions: 
          * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
+     * Date added to this page: Jun 16, 2022
+
+
 
 ***
 
