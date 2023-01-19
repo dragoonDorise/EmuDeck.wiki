@@ -21,6 +21,11 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
       - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
+3. [Retroarch Cores](#retroarch-cores)
+      1. [Retroarch Core Name #1 Here](#retroarch-core-name-1-here)
+          1. [Section Name Here](#section-name-here)
+      2. [Retroarch Core Name #2 Here](#retroarch-core-name-2-here)
+          1. [Section Name Here](#section-name-here)
 
 ***
 
