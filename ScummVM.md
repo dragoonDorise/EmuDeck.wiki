@@ -14,7 +14,8 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 
 1. [Getting Started with ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#getting-started-with-scummvm)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#configuration)
-      - [Updating and Launching ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-and-launching-scummvm)
+      - [How to Update ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-update-scummvm)
+      - [How to Launch ScummVM in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-launch-scummvm-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#file-formats)
 
 2. [ScummVM Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-tips-and-tricks)
@@ -25,14 +26,6 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 
 # Getting Started with ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
-
-**ScummVM Checklist**
-
-* Learn how to open ScummVM in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#updating-and-launching-scummvm
-* Place ScummVM ROMs in `Emulation/roms/scummvm`
-* (Optional) Learn how to configure ScummVM to work with Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager
-* (Optional) Learn how to configure ScummVM to work with EmulationStation-DE: https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de
-
 
 ***
 
@@ -61,19 +54,26 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 
 ***
 
-## Updating and Launching ScummVM
+## How to Update ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-**Updating ScummVM**
+**How to Update ScummVM**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching ScummVM in Desktop Mode**
+***
+
+## How to Launch ScummVM in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+
+**How to Launch ScummVM in Desktop Mode**
 
 * Launch `ScummVM` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `scummvm.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
+
 
 ***
 
