@@ -20,7 +20,8 @@ Updating this Emulator:
 
 1. [Getting Started with MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#getting-started-with-mame)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#configuration)
-      - [Updating and Launching MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#updating-and-launching-mame)
+      - [How to Update MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-update-mame)
+      - [How to Launch MAME in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-launch-mame-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/mame#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys)
 
@@ -34,14 +35,6 @@ Updating this Emulator:
 
 # Getting Started with MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
-
-**MAME Checklist**
-
-* Learn how to open MAME in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/mame#updating-and-launching-mame
-* Place MAME ROMs in `Emulation/roms/arcade`
-* Learn the MAME hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys
-* (Optional) Place MAME BIOS in `Emulation/roms/arcade`
-* (Optional) Learn how to manage ROM Versions: https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions
 
 ***
 
@@ -67,19 +60,26 @@ Updating this Emulator:
 
 ***
 
-## Updating and Launching MAME
+## How to Update MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
-**Updating MAME**
+**How to Update MAME**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching MAME in Desktop Mode**
+
+***
+
+## How to Launch MAME in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
+
+**How to Launch MAME in Desktop Mode**
 
 * Launch `MAME` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `mame.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
