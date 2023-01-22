@@ -9,6 +9,7 @@ Compatibility List: https://compat.cemu.info/
 # Table of Contents
 
 1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
+      - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#setting-up-cemu-questionnaire)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
       - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-update-cemu)
@@ -31,21 +32,12 @@ Compatibility List: https://compat.cemu.info/
 # Getting started with Cemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-**Disclaimer:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
-
-**Cemu Checklist**
-
-* Learn how to open Cemu in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#updating-and-launching-cemu
-* Place your ROMs in `Emulation/roms/wiiu/roms`
-  * Do not place your updates and DLC here 
-  * If you are using encrypted ROMs (WUX, WUD), place your keys in `keys.txt`, in `Emulation/roms/wiiu`
-  * After placing your ROMs, open Cemu in desktop mode, click in the white space, and click `Refresh Games List`
-* Learn how to manage your updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates
-* Learn the Cemu hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys
-* (Optional) Learn how to convert your decrypted Cemu ROMs to WUA: https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua
-* **Important:** Do not turn on Proton for Cemu or any of your ROMs in Game Mode
+**IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
 ***
+
+## Setting up Cemu Questionnaire
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 **Setting up Cemu Questionnaire**
 
