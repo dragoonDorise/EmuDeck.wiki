@@ -16,7 +16,8 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 
 1. [Getting Started with RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#getting-started-with-rpcs3)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
-      - [Updating and Launching RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#updating-and-launching-rpcs3)
+      - [How to Update RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-update-rpcs3)
+      - [How to Launch RPCS3 in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-update-rpcs3)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#hotkeys)
 
@@ -54,19 +55,25 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 
 ***
 
-## Updating and Launching RPCS3
+## How to Update RPCS3
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
-**Updating RPCS3**
+**How to Update RPCS3**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching RPCS3 in Desktop Mode**
+***
+
+## How to Launch RPCS3 in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
+
+**How to Launch RPCS3 in Desktop Mode**
 
 * Launch `RPCS3` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `rpcs3.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
