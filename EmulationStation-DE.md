@@ -23,7 +23,8 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
-      - [Updating and Launching EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#updating-and-launching-emulationstation-de)
+      - [How to Update EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-update-emulationstation-de)
+      - [How to Launch EmulationStation-DE in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-launch-emulationstation-de-in-desktop-mode)
       - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
@@ -52,10 +53,10 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 
 ***
 
-## Updating and Launching EmulationStation-DE
+## How to Update EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-**Updating EmulationStation-DE**
+**How to Update EmulationStation-DE**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
@@ -63,7 +64,12 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching EmulationStation-DE in Desktop Mode**
+***
+
+## How to Launch EmulationStation-DE in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+**How to Launch EmulationStation-DE in Desktop Mode**
 
 * Launch the AppImage in `/Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
 * Launch EmulationStation-DE from `Steam` after adding it via the `EmulationStationDE` parser in `Steam Rom Manager`
