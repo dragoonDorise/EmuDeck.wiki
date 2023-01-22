@@ -31,16 +31,6 @@ Updating this Emulator:
 # Getting Started with Duckstation
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
-**Duckstation Checklist**
-
-* Learn how to open Duckstation in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#updating-and-launching-duckstation
-* Place PS1 ROMs in `Emulation/roms/psx`
-* Place PS1 BIOS in `Emulation/bios`
-  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
-* Learn the Duckstation hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys
-* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-optimize-storage-compression-tool
-* (Optional) Learn how to manage multiple discs: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-manage-multiple-discs
-
 ***
 
 ## Configuration
