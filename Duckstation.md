@@ -15,7 +15,8 @@ Updating this Emulator:
 
 1. [Getting Started with Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#getting-started-with-duckstation)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuration)
-      - [Updating and Launching Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#updating-and-launching-duckstation)
+      - [How to Update Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-update-duckstation)
+      - [How to Launch Duckstation in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#how-to-launch-duckstation-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#file-formats)
       - [Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuring-duckstation-to-work-alongside-retroarchs-beetle-hw-psx-core)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys)
@@ -40,7 +41,7 @@ Updating this Emulator:
 * ROM location: `Emulation/roms/psx`
 * BIOS location: `Emulation/bios` 
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your bios files if they are in a folder. 
-* Required BIOS (Example set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
+  * Required BIOS (Example set, one per region - US, Europe, Japan): `scph5500.bin`, `scph5501.bin`, `scph5502.bin `
 * Saves: `Emulation/saves/duckstation/saves`
 * Savestates: `Emulation/saves/duckstation/states`
 
@@ -56,15 +57,19 @@ Updating this Emulator:
 
 ***
 
-## Updating and Launching Duckstation
+## How to Update Duckstation
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
-**Updating Duckstation**
+**How to Update Duckstation**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-**Launching Duckstation in Desktop Mode**
+
+## How to Launch Duckstation in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+
+**How to Launch Duckstation in Desktop Mode**
 
 * Launch `DuckStation` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `duckstation.sh`
