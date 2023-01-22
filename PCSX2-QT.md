@@ -30,17 +30,6 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ## Getting Started with PCSX2
 [Back to the Top](#table-of-contents)
 
-**PCSX2 Checklist**
-
-* Learn how to open PCSX2 in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#updating-and-launching-pcsx2
-* Place PS2 ROMs in `Emulation/roms/ps2`
-* Place PS2 BIOS in `Emulation/bios`
-  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder
-* Learn the PCSX2 hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#hotkeys
-* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool
-* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#how-to-optimize-storage-compression-tool
-
-
 ***
 
 ## Configuration
@@ -54,7 +43,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 * ROM location: `Emulation/roms/ps2/`
 * BIOS location: `Emulation/bios/`  
   * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
-* Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
+  * Required BIOS (Example Set): `SCPH-70004_BIOS_V12_EUR_200.BIN`, `SCPH-70004_BIOS_V12_EUR_200.EROM`, `SCPH-70004_BIOS_V12_EUR_200.ROM1`, `SCPH-70004_BIOS_V12_EUR_200.ROM2`
 * Saves: `Emulation/saves/pcsx2/saves`
 * Savestates `Emulation/saves/pcsx2/states`
 
