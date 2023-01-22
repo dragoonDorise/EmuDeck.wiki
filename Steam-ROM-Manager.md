@@ -16,7 +16,8 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 1. [Getting started with Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
-      - [Updating and Launching Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager)
+      - [How to Update Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-update-steam-rom-manager)
+      - [How to Launch Steam ROM Manager in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode)
       - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
@@ -42,18 +43,6 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 # Getting started with Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-**Steam ROM Manager Checklist**
-
-* Learn how to open Steam ROM Manager in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#updating-and-launching-steam-rom-manager
-* Learn how to use your Steam Deck controls while Steam ROM Manager is open: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls
-* Learn how to save and generate an app list: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list
-* Check if your ROMs are the correct file type: https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet#cheat-sheet-deluxe
-* Check if your ROMs are in the right folder: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
-* Learn how to troubleshoot why your games might not show up in your generated app list:
-  * https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
-  * https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager 
-* (Optional) Learn how to customize artwork for your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms
-
 
 ***
 
@@ -69,10 +58,10 @@ Note:
 
 ***
 
-## Updating and Launching Steam ROM Manager
+## How to Update Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-**Updating Steam ROM Manager**
+**How to Update Steam ROM Manager**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
@@ -80,7 +69,13 @@ Note:
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching Steam ROM Manager in Desktop Mode**
+
+***
+
+## How to Launch Steam ROM Manager in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+**How to Launch Steam ROM Manager in Desktop Mode**
 
 * Launch `Steam ROM Manager` through `Tools & stuff` in `EmuDeck`
 * Launch `Steam ROM Manager` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
