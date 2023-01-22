@@ -4,8 +4,8 @@ This is a collection of free non-commercial games.
 
 Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if: 
 
-* If you are an author of an included game and you no longer want the game to be bundled with EmuDeck
-* If you want your games added to EmuDeck
+* You created an included game and you no longer want the game to be bundled with EmuDeck
+* You want your games to be bundled with EmuDeck
 
 ***
 
