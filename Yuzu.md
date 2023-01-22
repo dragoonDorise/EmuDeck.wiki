@@ -44,18 +44,6 @@ If you play a Nintendo Switch game with Miis (example - Mario Kart 8 Deluxe), yo
 
 Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://yuzu-emu.org/help/quickstart/. 
 
-**Yuzu Checklist**
-
-* Learn how to open Yuzu in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#updating-and-launching-yuzu
-* Place the `prod.keys` file in `Emulation/bios/yuzu/keys`
-* (Optional) Place firmware files in `Emulation/bios/yuzu/firmware`
-* Place Nintendo Switch ROMs in `Emulation/roms/switch`
-* Learn how to install updates and DLC: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates
-* Learn the Yuzu hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys
-* If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
-* (Optional) Learn how to navigate to your SD Card through Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
-* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools
-* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro
 
 ***
 
