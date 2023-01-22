@@ -16,7 +16,8 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 1. [Getting Started with PCSX2](#getting-started-with-pcsx2)
       - [Configuration](#configuration)
-      - [Updating and Launching PCSX2](#updating-and-launching-pcsx2)
+      - [How to Update PCSX2](#how-to-update-pcsx2)
+      - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
 
@@ -57,10 +58,10 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 ***
 
-## Updating and Launching PCSX2
+## How to Update PCSX2
 [Back to the Top](#table-of-contents)
 
-**Updating PCSX2**
+**How to Update PCSX2**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Run through the `EmuDeck` install
@@ -68,12 +69,19 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
-**Launching PCSX2 in Desktop Mode**
+
+***
+
+## How to Launch PCSX2 in Desktop Mode
+[Back to the Top](#table-of-contents)
+
+**How to Launch PCSX2 in Desktop Mode**
 
 * Launch `PCSX2-QT-EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `pcsx2-Qt.sh`
 * Launch the AppImage in `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+
 
 ***
 
