@@ -40,18 +40,6 @@ Updating this Emulator:
 # Getting Started with Dolphin
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-**Dolphin Checklist**
-
-* Learn how to open Dolphin in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#updating-and-launching-dolphin
-* Place your Wii ROMs in `Emulation/roms/wii`
-  * No BIOS are required for Wii ROMs
-* Place your Gamecube ROMs in `Emulation/roms/gc` or `Emulation/roms/gamecube`
-  * No BIOS are required for Gamecube ROMs
-* Learn the Dolphin hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys
-* (Optional) Learn how to optimize storage: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool
-* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools
-* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-gyro
-
 ***
 
 ## Configuration
