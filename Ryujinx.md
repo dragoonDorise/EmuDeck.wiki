@@ -38,21 +38,6 @@ If you play a Nintendo Switch game with Miis (example - Mario Kart 8 Deluxe), yo
 
 Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-%26-Configuration-Guide. 
 
-**Ryujinx Checklist**
-
-* Learn how to open Ryujinx in Desktop Mode: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#updating-and-launching-ryujinx
-* Place the `prod.keys` file in `Emulation/bios/ryujinx/keys`
-* (Optional) Install firmware through the Ryujinx GUI
-  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064942-6fb4aa2b-1900-4085-b13e-8eed0c50c934.png" height="300">
-* Place Nintendo Switch ROMs in `Emulation/roms/switch`
-* Learn how to manage your update and DLC files: https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx#how-to-manage-dlc-and-updates
-* If you intend on using Steam ROM Manager or EmulationStation-DE, make sure your ROM does not have any special characters. Check here for a list of special characters that can cause issues: https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters. 
-* (Optional) Learn how to navigate to your SD Card through Ryujinx: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu
-* (Optional) Learn how to optimize performance: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-performance-power-tools
-* (Optional) Learn how to configure Gyro: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro
-
-
-
 ***
 
 ## Configuration:
