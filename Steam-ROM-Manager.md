@@ -197,7 +197,7 @@ Here's a quick rundown:
 ### Tutorial
 
 1. Open `Steam ROM Manager`
-   1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#updating-and-launching-steam-rom-manager on how to open Steam ROM Manager in desktop mode. 
+   1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode on how to open Steam ROM Manager in desktop mode. 
 2. Choose which parsers you would like to use (Active parsers are indicated with a green toggle)
 3. Click `Preview`
 4. Click `Generate App list`
