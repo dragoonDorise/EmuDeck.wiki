@@ -39,6 +39,8 @@ Compatibility List: https://compat.cemu.info/
 ## Setting up Cemu Questionnaire
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
+**IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you use decrypted ROMs, you do not need the following questionnaire. 
+
 **Setting up Cemu Questionnaire**
 
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
@@ -62,6 +64,8 @@ Compatibility List: https://compat.cemu.info/
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+
+**IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
 * Executable Location (Cemu Script):  `Emulation/tools/launchers/cemu.sh`
   * Use `cemu.sh` to launch Cemu in desktop mode. 
