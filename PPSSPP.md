@@ -146,6 +146,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ## How to Install Custom Textures
 
+**Preface** 
+
+The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder to manage its contents. Instead, the Memstick folder is located here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`. 
+
+***
+
 **Texture Pack Sources**
 
 _This list is not exhaustive_
@@ -170,6 +176,12 @@ _This list is not exhaustive_
 
 ## How to Use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+
+**Preface** 
+
+The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder to manage its contents. Instead, the Memstick folder is located here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`. 
+
+***
 
 **Cheat Sources**
 
