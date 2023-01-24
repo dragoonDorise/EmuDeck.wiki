@@ -198,6 +198,8 @@ _This list is not exhaustive_
    1. <img src="https://user-images.githubusercontent.com/108900299/214387170-31a93120-5b6f-47e0-ade8-b5078676530f.png" height="300">
 7. Return to game and your cheat(s) should now be enabled
 
+***
+
 ### How to use Cheat Codes
 
 1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
