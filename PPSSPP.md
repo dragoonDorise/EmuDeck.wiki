@@ -171,7 +171,7 @@ _This list is not exhaustive_
 ## How to Use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
-**Cheat Database Sources**
+**Cheat Sources**
 
 _This list is not exhaustive_
 
