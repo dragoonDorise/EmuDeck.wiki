@@ -232,8 +232,9 @@ _This list is not exhaustive_
    1. Global Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#global
    2. PPSSPP Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys
    3. <img src="https://user-images.githubusercontent.com/108900299/214387780-baab0bf4-2ed8-4632-9a46-091faccb5900.png" height="300">
-6. Scroll down the list of cheats and enable the cheat(s) you added to the `.ini` file
+6. Select `Cheats` on the right
+7. scroll down the list of cheats and enable the cheat(s) you added to the `.ini` file
    1. <img src="https://user-images.githubusercontent.com/108900299/214390274-8832ce4e-50d9-4844-8d39-35f1d233a4c6.png" height="300">
-7. Return to game and your cheat(s) should now be enabled
+8. Return to game and your cheat(s) should now be enabled
 
 ***
