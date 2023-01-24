@@ -192,10 +192,9 @@ _This list is not exhaustive_
 5. In Game Mode, open a game and either press the `Escape Key` hotkey: `Steam` + `DPad Left` or use the `PPSSPP Steam Input Profile` to open the Quick Menu
    1. Global Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#global
    2. PPSSPP Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys
-   3. <img src="https://user-images.githubusercontent.com/108900299/214386240-5cc0309c-dd93-43a3-a14e-a38e1ff210f6.png" height="300">
+   3. <img src="https://user-images.githubusercontent.com/108900299/214387780-baab0bf4-2ed8-4632-9a46-091faccb5900.png" height="300">
 6. Select `Import from cheat.db`, and check the cheats you would like to enable
    1. <img src="https://user-images.githubusercontent.com/108900299/214387170-31a93120-5b6f-47e0-ade8-b5078676530f.png" height="300">
 7. Return to game and your cheat(s) should now be enabled
-
 
 ***
