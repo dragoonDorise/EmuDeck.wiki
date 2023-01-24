@@ -176,10 +176,11 @@ _This list is not exhaustive_
 _This list is not exhaustive_
 
 * https://forums.ppsspp.org/showthread.php?tid=11961
+* https://forums.ppsspp.org/showthread.php?tid=22800
 
 ***
 
-**How to Use Cheats**
+### How to Use a cheats.db file
 
 1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
    1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
@@ -195,6 +196,30 @@ _This list is not exhaustive_
    3. <img src="https://user-images.githubusercontent.com/108900299/214387780-baab0bf4-2ed8-4632-9a46-091faccb5900.png" height="300">
 6. Select `Import from cheat.db`, and check the cheats you would like to enable
    1. <img src="https://user-images.githubusercontent.com/108900299/214387170-31a93120-5b6f-47e0-ade8-b5078676530f.png" height="300">
+7. Return to game and your cheat(s) should now be enabled
+
+### How to use Cheat Codes
+
+1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
+   1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
+2. Create a `Cheats` folder here, casing matters
+   1. If one exists, skip this step
+3. Locate your Game ID
+   1. To find your Game ID, open PPSSPP, click the `Games` tab, click the `Gear` icon, Toggle `Show ID`
+   2. <img src="https://user-images.githubusercontent.com/108900299/210125694-441118ba-2f32-4843-bc7f-48def75e9b09.png" height="300">
+   3. Note down the Game ID to the right of your game
+4. In the `Cheats` folder, create a file matching your Game ID with an `.ini` file extension
+   1. Skip this step if an `.ini` file already exists matching your Game ID
+   2. Example (Using Grand Theft Auto: Liberty City Stories - `ULUS10160.ini`): <img src="https://user-images.githubusercontent.com/108900299/214389912-556cf061-e426-4384-8a7a-6d048e603a49.png" height="300">
+5. Open the `.ini` file and add your cheat to the bottom of the file
+   1. Example (Using a 60 FPS cheat for Grand Theft Auto: Liberty City Stories): <img src="https://user-images.githubusercontent.com/108900299/214389761-989b1891-25c9-408f-9ccd-e8b6f4df4ab3.png" height="300">
+6. Save and close out of the `.ini` file
+5. In Game Mode, open a game and either press the `Escape Key` hotkey: `Steam` + `DPad Left` or use the `PPSSPP Steam Input Profile` to open the Quick Menu
+   1. Global Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#global
+   2. PPSSPP Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys
+   3. <img src="https://user-images.githubusercontent.com/108900299/214387780-baab0bf4-2ed8-4632-9a46-091faccb5900.png" height="300">
+6. Scroll down the list of cheats and enable the cheat(s) you added to the `.ini` file
+   1. <img src="https://user-images.githubusercontent.com/108900299/214390274-8832ce4e-50d9-4844-8d39-35f1d233a4c6.png" height="300">
 7. Return to game and your cheat(s) should now be enabled
 
 ***
