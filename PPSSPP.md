@@ -192,7 +192,7 @@ _This list is not exhaustive_
 
 ***
 
-### How to Use a cheats.db file
+### How to Use a cheats.db File
 
 1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
    1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
