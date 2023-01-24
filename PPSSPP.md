@@ -149,6 +149,10 @@ _This list is not exhaustive_
 
 * https://forums.ppsspp.org/forumdisplay.php?fid=36
 
+***
+
+**How to Install Custom Textures**
+
 1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
    1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
 2. Create a `TEXTURES` folder here, casing matters
