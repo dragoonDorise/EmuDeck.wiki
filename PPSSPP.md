@@ -18,6 +18,7 @@ Updating this Emulator:
       - [How to Update PPSSPP](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-update-ppsspp)
       - [How to Launch PPSSPP in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-launch-ppsspp-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#file-formats)
+      - [How to Manage DLC](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-manage-dlc)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys)
 
 2. [PPSSPP Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-tips-and-tricks)
@@ -83,6 +84,35 @@ Updating this Emulator:
 * .iso 
 * .pbp 
 * .prx
+
+***
+
+## How to Manage DLC
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+
+**Preface** 
+
+The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder to manage its contents. Instead, the Memstick folder is located here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`. 
+
+**How to Manage DLC**
+
+1. In the Memstick folder, create two folders: `GAME` and `SAVEDATA`
+   1. <img src="https://user-images.githubusercontent.com/108900299/214207497-a46f9090-28bc-4f5f-874c-967296afd97d.png" height="300">
+2. Determine which type of DLC you have
+   1. DLC Type 1: `GAME` DLC
+      1. If the DLC folder includes `PARAM.PBP`, you have `GAME` DLC
+   2. DLC Type 2: `SAVEDATA` DLC
+      1. If the DLC folder includes `PARAM.PBP`, you have `SAVEDATA` DLC
+3. Place the DLC into the matching folder
+      1. `GAME` DLC are placed here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/GAME` 
+          1. Example (for the game `Persona 2: Innocent Sin`): <img src="https://user-images.githubusercontent.com/108900299/214209149-e59da495-7ccd-496e-b56f-ffd968482eee.png" height="300">
+      2. `SAVEDATA` DLC are placed here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/SAVEDATA`
+          1. Example (for the game `EXIT`): <img src="https://user-images.githubusercontent.com/108900299/214208821-bd0a8751-4be7-425c-82a2-dd29a72f9af7.png" height="300">
+
+**IMPORTANT**
+
+* Some DLC content cannot be accessed until finishing the game
+* Some DLC content can be accessed in different or hidden parts of the settings menu
 
 ***
 
