@@ -102,7 +102,7 @@ The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder t
    1. DLC Type 1: `GAME` DLC
       1. If the DLC folder includes `PARAM.PBP`, you have `GAME` DLC
    2. DLC Type 2: `SAVEDATA` DLC
-      1. If the DLC folder includes `PARAM.PBP`, you have `SAVEDATA` DLC
+      1. If the DLC folder includes `PARAM.SFO`, you have `SAVEDATA` DLC
 3. Place the DLC into the matching folder
       1. `GAME` DLC are placed here: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/GAME` 
           1. Example (for the game `Persona 2: Innocent Sin`): <img src="https://user-images.githubusercontent.com/108900299/214209149-e59da495-7ccd-496e-b56f-ffd968482eee.png" height="300">
