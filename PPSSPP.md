@@ -23,6 +23,8 @@ Updating this Emulator:
 
 2. [PPSSPP Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-tips-and-tricks)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-install-custom-textures)
+      - [How to Use Cheats](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#how-to-use-cheats)
+
 ***
 
 # Getting Started with PPSSPP
@@ -98,6 +100,7 @@ The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder t
 
 1. In the Memstick folder, create two folders: `GAME` and `SAVEDATA`
    1. <img src="https://user-images.githubusercontent.com/108900299/214207497-a46f9090-28bc-4f5f-874c-967296afd97d.png" height="300">
+   2. If these folders exist, skip this step
 2. Determine which type of DLC you have
    1. DLC Type 1: `GAME` DLC
       1. If the DLC folder includes `PARAM.PBP`, you have `GAME` DLC
@@ -162,5 +165,38 @@ _This list is not exhaustive_
    3. Note down the Game ID to the right of your game
 4. Place the texture folder (containing the texture files) directly in this newly created folder
    1. Example (Using Kingdom Hearts: Birth by Sleep): <img src="https://user-images.githubusercontent.com/108900299/210125679-ee345b47-33d3-4bf1-bf15-49bcbc2e97bb.png" height="300">
+
+***
+
+## How to Use Cheats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+
+**Cheat Database Sources**
+
+_This list is not exhaustive_
+
+* https://forums.ppsspp.org/showthread.php?tid=11961
+
+***
+
+**How to Use Cheats**
+
+1. In Desktop Mode, open `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/`
+   1. `~/.var` is an invisible folder by default, click the `Hamburger` menu in the top right of the file explorer, click `Show Hidden Files`
+2. Create a `Cheats` folder here, casing matters
+   1. If one exists, skip this step
+3. Place a `cheat.db` file in this folder
+   1. <img src="https://user-images.githubusercontent.com/108900299/214385915-9016e2ca-02fd-4e20-9331-5ff9d4e632da.png" height="300">
+4. Open PPSSPP, click `Settings`, select `System`, scroll down and check `Enable cheats`
+   1. <img src="https://user-images.githubusercontent.com/108900299/214386240-5cc0309c-dd93-43a3-a14e-a38e1ff210f6.png" height="300">
+5. In Game Mode, open a game and either press the `Escape Key` hotkey: `Steam` + `DPad Left` or use the `PPSSPP Steam Input Profile` to open the Quick Menu
+   1. Global hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#global
+   2. PPSSPP Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys
+   3. <img src="https://user-images.githubusercontent.com/108900299/214386240-5cc0309c-dd93-43a3-a14e-a38e1ff210f6.png" height="300">
+![image](https://user-images.githubusercontent.com/108900299/214386790-3689f2c0-6775-4365-8016-24db7c169cec.png)
+6. Select `Import from cheat.db`, and check the cheats you would like to enable
+   1. <img src="https://user-images.githubusercontent.com/108900299/214387170-31a93120-5b6f-47e0-ade8-b5078676530f.png" height="300">
+7. Return to game and your cheat(s) should now be enabled
+
 
 ***
