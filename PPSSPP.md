@@ -160,7 +160,7 @@ _This list is not exhaustive_
    1. To find your Game ID, open PPSSPP, click the `Games` tab, click the `Gear` icon, Toggle `Show ID`
    2. <img src="https://user-images.githubusercontent.com/108900299/210125694-441118ba-2f32-4843-bc7f-48def75e9b09.png" height="300">
    3. Note down the Game ID to the right of your game
-4. Place the texture files and folders directly in this newly created folder
+4. Place the texture folder (containing the texture files) directly in this newly created folder
    1. Example (Using Kingdom Hearts: Birth by Sleep): <img src="https://user-images.githubusercontent.com/108900299/210125679-ee345b47-33d3-4bf1-bf15-49bcbc2e97bb.png" height="300">
 
 ***
