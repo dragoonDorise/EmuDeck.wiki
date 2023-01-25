@@ -89,10 +89,10 @@ For Steam ROM Manager, once you place a compatible ScummVM game in `Emulation/ro
 
 **Instructions:**
 
-1. In `Emulation/roms/scummvm`, rename your game folder to `[gamename].scummvm` 
-   1. Use https://www.scummvm.org/compatibility to find the game name
+1. In `Emulation/roms/scummvm`, rename your game folder to `gamename.scummvm` 
+   1. Use https://www.scummvm.org/compatibility to find the `Game Full Name` so it can properly match to art in Steam ROM Manager
 2. In the game folder, right click and create a new text file
-3. Name it `[gamename].scummvm`, matching the folder name exactly
+3. Name it `gamename.scummvm`, matching the folder name exactly
 4. Save the text file
 5. Repeat for each ScummVM game
 6. Your game should now be compatible with Steam ROM Manager
@@ -110,13 +110,19 @@ For EmulationStation-DE, once you place a compatible ScummVM game in `Emulation/
 
 **Instructions:**
 
-1. Open https://www.scummvm.org/compatibility, and note the game's `short name` in the `ScummVM ID` column, after the colon. For example, Discworld's shortname is `dw`. Use the game's `short name` for these instructions
-1. In `Emulation/roms/scummvm`, rename your game folder to `[shortname].scummvm` (No spaces, all lowercase including the file extension `.scummvm`)
-2. In the game folder, right click and create a new text file
-3. Name it `[shortname].scummvm`, matching the folder name exactly (No spaces, all lowercase including the file extension `.scummvm`)
-4. Save the text file
-5. Repeat for each ScummVM game
-6. Your game should now be compatible with EmulationStation-DE
+1. Open https://www.scummvm.org/compatibility, and note the game's `Short Name` in the `ScummVM ID` column, after the colon 
+   1. Use the game's `Short Name` for these instructions
+   2. Eexample: Discworld's shortname is `dw`
+2. In `Emulation/roms/scummvm`, rename your game folder to `shortname.scummvm`
+   1. No spaces, all lowercase including the file extension `.scummvm`
+   2. Example: `dw.scummvm`
+3. In the game folder, right click and create a new text file
+4. Name it `shortname.scummvm`, matching the folder name exactly
+   1. No spaces, all lowercase including the file extension `.scummvm`
+   2. Example: `dw.scummvm`, matching Sub-Step 2 in Step 2
+5. Save the text file
+6. Repeat for each ScummVM game
+7. Your game should now be compatible with EmulationStation-DE
 
 **Note:** 
 
