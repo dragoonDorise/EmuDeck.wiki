@@ -277,5 +277,10 @@ Some games will take additional setup, requiring mods or an extensive alteration
 
 You can submit or view special game configurations here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch
 
+**Current List of Special Game Configurations**
+
+* The Legend of Zelda: Link's Awakening
+
+
 ***
 
