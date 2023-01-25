@@ -14,7 +14,8 @@ Github: https://github.com/Rosalie241/RMG
       - [Hotkeys](#hotkeys)
 
 2. [RMG Tips and Tricks](#rmg-tips-and-tricks)
-
+      - [How to Install Custom Textures](#how-to-install-custom-textures)
+ 
 ***
 
 # Getting Started with RMG
@@ -105,6 +106,11 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
 ***
+
+## How to Install Custom Textures
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
+
+Coming Soon:tm:
 
 Section on texture packs when I have some time
 
