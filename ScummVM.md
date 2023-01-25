@@ -85,19 +85,15 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ## How to Configure ScummVM to Work With Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
-For Steam ROM Manager, once you place a compatible ScummVM game in `Emulation/roms/scummvm`, you need to both create a `.scummvm` file matching the game name and rename the game folder to match that `.scummvm` file. 
-
-**Instructions:**
+**Tutorial:**
 
 1. In `Emulation/roms/scummvm`, rename your game folder to `gamename.scummvm` 
    1. Use https://www.scummvm.org/compatibility to find the `Game Full Name` so it can properly match to art in Steam ROM Manager
-2. In the game folder, right click and create a new text file
-3. Name it `gamename.scummvm`, matching the folder name exactly
-4. Save the text file
-5. Repeat for each ScummVM game
-6. Your game should now be compatible with Steam ROM Manager
+   2. Example: `Discworld.ScummVM` or `Beneath a Steel Sky.scummvm`
+2. Repeat for each ScummVM game
+3. Your game should now be compatible with Steam ROM Manager
 
-Example: <img src="https://user-images.githubusercontent.com/108900299/205513756-17f59783-62ca-4643-81aa-738770668f52.png" height="300">
+Example: <img src="https://user-images.githubusercontent.com/108900299/214456005-4a3e705d-51aa-4b05-b468-65ed63d30e5e.png" height="300">
 
 **Note:** This method is not compatible with EmulationStation-DE. Read https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM#how-to-configure-scummvm-to-work-with-emulationstation-de, on how to configure ROMs to work with both Steam ROM Manager and EmulationStation-DE. 
 
