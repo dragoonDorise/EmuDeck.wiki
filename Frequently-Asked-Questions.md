@@ -47,7 +47,6 @@
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
 4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
-     - [I installed SteamDeckGyroDSU, but it's not working!](#I-installed-SteamDeckGyroDSU-but-its-not-working)
 
 5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
 
@@ -1129,33 +1128,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 # Current Bugs and Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
-***
-
-## I installed SteamDeckGyroDSU, but it's not working!
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
-
-Installing SteamDeckGyroDSU through EmuDeck is currently broken.
-
-You can install it manually by following these steps:
-
-**Note:** Skip step 1-2 if you have already set a sudo password. 
-
-1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
-3. Enter `bash <(curl -sL https://github.com/kmicki/SteamDeckGyroDSU/raw/master/pkg/update.sh)` into Konsole
-    1. This command is from: https://github.com/kmicki/SteamDeckGyroDSU
-    2. Do not follow any of the steps under `Configuring Cemu` on the above page
-4. Enter your password you created in Step 1-2
-5. Restart your Steam Deck
-   1. Switching back to Game Mode is not equivalent to a restart
-
-You do not need to configure any settings. SteamDeckGyroDSU is fully configured for the following systems:
-
-* [Dolphin (Gamecube and Wii)](https://dolphin-emu.org/)
-* [Citra (3DS)](https://citra-emu.org/)
-* [Cemu (Wii U)](https://cemu.info/)
-* [Yuzu (Switch)](https://yuzu-emu.org/) 
-* [Ryujinx (Switch)](https://ryujinx.org/)
+No known bugs at the moment!
 
 ***
 
