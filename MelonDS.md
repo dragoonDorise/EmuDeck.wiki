@@ -21,6 +21,8 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
       - [Hotkeys](#hotkeys)
 
 2. [MelonDS Tips and Tricks](#melonds-tips-and-tricks)
+      - [How to Use Cheats](#how-to-use-cheats)
+
 
 ***
 
@@ -92,3 +94,8 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
 ***
+
+## How to Use Cheats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+
+Coming Soon:tm:
