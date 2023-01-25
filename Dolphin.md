@@ -410,6 +410,7 @@ Example, to use OpenGL for only Super Paper Mario:
 
 * Setting Aspect Ratio on a per game basis
 * Setting OpenGL on a per game basis
+* Setting Widescreen Hacks on a per game basis
 
 ***
 ## How to Use Riivolution Patches
