@@ -18,6 +18,8 @@ Github: https://github.com/mgba-emu/mgba
       - [Hotkeys](#hotkeys)
 
 2. [mGBA Tips and Tricks](#mgba-tips-and-tricks)
+      - [How to Use the Gyro Sensor](#how-to-use-the-gyro-sensor)
+
 
 ***
 
@@ -116,3 +118,8 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 
 ***
+
+## How to Use the Gyro Sensor
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+
+Coming Soon:tm:
