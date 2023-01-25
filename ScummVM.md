@@ -93,7 +93,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 2. Repeat for each ScummVM game
 3. Your game should now be compatible with Steam ROM Manager
 
-Example: <img src="https://user-images.githubusercontent.com/108900299/214456005-4a3e705d-51aa-4b05-b468-65ed63d30e5e.png" height="300">
+Example: <img src="https://user-images.githubusercontent.com/108900299/214456141-c58df2c4-679f-41e3-ac68-f7c850567f9e.png" height="300">
 
 **Note:** This method is not compatible with EmulationStation-DE. Read https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM#how-to-configure-scummvm-to-work-with-emulationstation-de, on how to configure ROMs to work with both Steam ROM Manager and EmulationStation-DE. 
 
