@@ -24,7 +24,7 @@ Compatibility List: https://compat.cemu.info/
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-multiplayer)
-      - [Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#wii-u-pro-controller-configuration)
+      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-use-wii-u-pro-controller-configuration)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
 ***
@@ -327,7 +327,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 
 ***
 
-## Wii U Pro Controller Configuration
+## How to Use the Wii U Pro Controller Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 Some games may require use of the Pro Controller or you may choose to use the Pro Controller layout. 
