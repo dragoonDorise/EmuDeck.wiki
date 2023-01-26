@@ -24,7 +24,7 @@ Compatibility List: https://compat.cemu.info/
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-multiplayer)
-      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-use-wii-u-pro-controller-configuration)
+      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-use-the-wii-u-pro-controller-configuration)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
 
 ***
