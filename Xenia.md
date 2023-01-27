@@ -22,7 +22,7 @@ Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
       - [How to Launch Xenia in Desktop Mode](#how-to-launch-xenia-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
-      - [Tested Working Games](#tested-working-games)
+      - [EmuDeck Compatibility List](#emudeck-compatibility-list)
 
 2. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
 
@@ -93,10 +93,12 @@ N/A
 
 *** 
 
-## Tested Working Games
+## EmuDeck Compatibility List
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
 
 Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. 
+
+This compatibility list primarily comes from the EmuDeck Discord. If you have any additions, either edit this page or send a message in the xenia channel. 
 
 ### Playable Games
 
