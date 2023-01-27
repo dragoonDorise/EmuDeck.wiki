@@ -46,7 +46,8 @@ Xenia can be installed on the Beta version of EmuDeck, on the `Emulators Guide` 
 * Executable Location (Windows EXE): `Emulation/roms/xbox360/xenia_canary.exe`
   * Do not launch Xenia in desktop mode with `xenia_canary.exe`
 * Config Location: `Emulation/roms/xbox360`
-* ROM Location: `Emulation/roms/xbox360`
+* ROM Location: `Emulation/roms/xbox360/roms`
+  * Note the second `roms` folder in the path 
 * Saves: `Emulation/roms/xbox360/content`
 
 ### Works With
