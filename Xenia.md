@@ -47,7 +47,7 @@ Xenia can be installed on the Beta version of EmuDeck, on the `Emulators Guide` 
   * Do not launch Xenia in desktop mode with `xenia_canary.exe`
 * Config Location: `Emulation/roms/xbox360`
 * ROM Location: `Emulation/roms/xbox360`
-* Saves: `Emulation/saves/xbox360/content`
+* Saves: `Emulation/roms/xbox360/content`
 
 ### Works With
 * Steam ROM Manager
