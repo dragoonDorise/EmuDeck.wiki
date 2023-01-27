@@ -93,7 +93,7 @@ N/A
 ## Tested Working Games
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
 
-Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. 
+Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. 
 
 ### Playable Games
 
