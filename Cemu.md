@@ -330,19 +330,22 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ## How to Use the Wii U Pro Controller Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-Some games may require use of the Pro Controller or you may choose to use the Pro Controller layout. 
+In some some games, the initial screen will prompt for a controller configuration: `Wii U Gamepad` or `Wii U Pro Controller`. 
 
-When you launch some games, it prompts for a controller selection: `Wii U Gamepad` or `Wii U Pro Controller`. In order to use the `Wii U Pro Controller` layout, you need to change the controller profile in Cemu. Make sure to change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
+For example: <img src="https://user-images.githubusercontent.com/108900299/214977370-2e0fece0-4166-45ea-b373-5599b4d2b7ca.png" height="400">
+
+If you prefer to use the `Wii U Pro Controller` layout, you need to change the controller profile in Cemu. Make sure to change controller profiles on a per-game basis so it is persistent on EmuDeck updates.
 
 **Tutorial**
 
 1. Right click the game, click `Edit game profile`
 2. Click the `Controller` tab
 3. Change the profile to `Deck`
+   1. **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
 4. Exit and launch a game
 5. Choose the `Wii U Pro Controller` layout when the game prompts you to choose a controller layout
 
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
+
 
 ***
 
