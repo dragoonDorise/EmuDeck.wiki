@@ -243,6 +243,25 @@ _This list is not comprehensive_
   * 2: Github Collection: https://github.com/theboy181/switch-cheat-mods
   * 3: theboy181's Discord: https://linktr.ee/theboy181
 
+***
+
+**Preface**
+
+Read Yuzu's instructions on how to install mods here: https://yuzu-emu.org/help/feature/game-modding/
+
+The important part to keep in mind is the folder structure of a mod. It should generally look like the following:
+
+```
+mod_directory
+  - exefs
+  - romfs
+  - romfs_ext
+```
+
+***
+
+**Tutorial**
+
 1. In Desktop Mode, open Yuzu
 2. Right click a game you intend on modding
 3. Click `Open Mod Data Location`
