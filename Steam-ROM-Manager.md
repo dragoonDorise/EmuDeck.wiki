@@ -22,6 +22,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 
 2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+      - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
       - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
       - [Why are my games not showing up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
@@ -121,12 +122,47 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 
 ***
 
+## Why does Steam ROM Manager have no parsers?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+
+If you recently installed EmuDeck for the first time and Steam ROM Manager is empty, that means you did not select Steam ROM Manager's configurations to be set up in the installation of EmuDeck. 
+
+For reference, de-selecting Steam ROM Manager on this screen will prevent EmuDeck from properly setting it up: <img src="https://user-images.githubusercontent.com/108900299/215012989-21a56a91-a66f-4074-860a-30bd56508938.png" height="300">
+
+***
+
+You can fix this by choosing one of the following Methods:
+
+**Method 1: Reset Steam ROM Manager**
+
+1. Open EmuDeck on your desktop.
+2. Click the `Tools & stuff` button at the bottom of the screen.
+3. Click the `Emulator Guides` button.
+4. Select Steam ROM Manager in the drop-down menu.
+5. Click `Reset configuration`, wait a moment.
+   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/208750160-f3b7650a-ea38-4a27-a0a8-4b9598cb1077.png" height="200">
+6. Steam ROM Manager has been reset.
+
+***
+
+**Method 2: Custom Update**
+
+* Open EmuDeck on your desktop and run through a `Custom Update`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Update emulator configurations` screen. Any de-selected icons will not be set up by EmuDeck
+   * **You do not need to uninstall EmuDeck to do this method**
+
+
+
+
+***
+
 ## "Please shutdown Steam if it is running"
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
 This message is a warning to confirm that you have closed Steam. EmuDeck's shortcut for Steam ROM Manager closes out of Steam for you. You may ignore this warning if you are opening through the applications launcher in the bottom left of the taskbar or through the EmuDeck GUI. 
 
-If you are opening Steam ROM Manager directly (not through an EmuDeck created shortcut), you will need to verify Steam is closed. 
+If you are trying to generate an app list and no ROMs are displaying in the app list, read this section: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager
+
+Running Steam ROM Manager external to EmuDeck's script will not exit out of Steam for you. You will need to verify Steam is closed, if you do not use EmuDeck's script. You do not have to worry about this if you are running Steam ROM Manager from its shortcut in the Applications Launcher or the button in the EmuDeck application. 
 
 ***
 
