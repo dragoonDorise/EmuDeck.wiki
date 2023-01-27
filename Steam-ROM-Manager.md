@@ -131,9 +131,9 @@ For reference, de-selecting Steam ROM Manager on this screen will prevent EmuDec
 
 ***
 
-You can fix this by choosing one of the following Methods:
+**You can fix this by choosing one of the following methods:**
 
-**Method 1: Reset Steam ROM Manager**
+### Method 1: Reset Steam ROM Manager
 
 1. Open EmuDeck on your desktop.
 2. Click the `Tools & stuff` button at the bottom of the screen.
@@ -145,7 +145,7 @@ You can fix this by choosing one of the following Methods:
 
 ***
 
-**Method 2: Custom Update**
+### Method 2: Custom Update
 
 * Open EmuDeck on your desktop and run through a `Custom Update`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Update emulator configurations` screen. Any de-selected icons will not be set up by EmuDeck
    * **You do not need to uninstall EmuDeck to do this method**
