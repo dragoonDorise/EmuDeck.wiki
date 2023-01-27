@@ -48,7 +48,7 @@ Xenia can be installed on the Beta version of EmuDeck, on the `Emulators Guide` 
 * Config Location: `Emulation/roms/xbox360`
 * ROM Location: `Emulation/roms/xbox360/roms`
   * Note the second `roms` folder in the path 
-* Saves: `Emulation/roms/xbox360/content`
+* Saves Location: `Emulation/roms/xbox360/content`
 
 ### Works With
 * Steam ROM Manager
