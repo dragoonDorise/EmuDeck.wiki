@@ -58,6 +58,8 @@ Xenia can be installed on the Beta version of EmuDeck, on the `Emulators Guide` 
 
 ## How to Update Xenia
 
+**How to Update Xenia**
+
 * Run `Update Emulators & Tools` in `EmuDeck`
 * Manual file replacement of `xenia_canary.exe` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
