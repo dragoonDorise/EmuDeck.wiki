@@ -1,0 +1,117 @@
+# Xenia is an Xbox 360 Emulator. 
+
+Website: https://xenia.jp/
+
+Github: https://github.com/xenia-project/xenia
+
+Compatibility List: https://github.com/xenia-project/game-compatibility/issues
+
+Xenia's FAQ: https://github.com/xenia-project/xenia/wiki/faq
+
+Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
+
+**IMPORTANT:** Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
+
+***
+
+# Table of Contents
+
+1. [Getting Started with Xenia](#getting-started-with-xenia)
+      - [Configuration](#configuration)
+      - [How to Update Xenia](#how-to-update-xenia)
+      - [How to Launch Xenia in Desktop Mode](#how-to-launch-xenia-in-desktop-mode)
+      - [File Formats](#file-formats)
+      - [Hotkeys](#hotkeys)
+      - [Tested Working Games](#tested-working-games)
+
+2. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
+
+
+***
+
+# Getting Started with Xenia
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+Xenia can be installed on the Beta version of EmuDeck, on the `Emulators Guide` page in the `Tools & Stuff` section. 
+
+**IMPORTANT:** Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
+
+***
+
+## Configuration
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+* Executable Location (Xenia Script): `Emulation/tools/launchers/xenia.sh`
+  * Use `xenia.sh` to launch Xenia in desktop mode.
+* Executable Location (Windows EXE): `Emulation/roms/xbox360/xenia_canary.exe`
+  * Do not launch Xenia in desktop mode with `xenia_canary.exe`
+* Config Location: `Emulation/roms/xbox360`
+* ROM Location: `Emulation/roms/xbox360`
+* Saves: `Emulation/saves/xbox360/content`
+
+### Works With
+* Steam ROM Manager
+* EmulationStation-DE
+  * Support coming soon:tm:
+
+***
+
+## How to Update Xenia
+
+* Run `Update Emulators & Tools` in `EmuDeck`
+* Manual file replacement of `xenia_canary.exe` 
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
+
+***
+
+## How to Launch Xenia in Desktop Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+**How to Launch Xenia in Desktop Mode**
+
+* Launch `xenia EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `xenia.sh`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
+
+***
+
+## File Formats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+* .iso
+* .xex
+
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+N/A
+
+*** 
+
+## Tested Working Games
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+Currently, Xbox Live Arcade gams have the highest compatibility on Linux/SteamOS. 
+
+**A full list of tested games and their compatibility on SteamOS:**
+
+### Playable Games
+
+* GoldenEye 007 (XBLA)
+  * Works, runs well
+* Banjo Kazooie (XBLA)
+  * Works, runs well
+
+### Non-Playable Games
+
+* Game 1
+  * Describe specifically what happens when you try to play it?
+
+***
+
+# Xenia Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+
+***
