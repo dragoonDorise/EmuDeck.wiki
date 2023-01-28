@@ -105,11 +105,14 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
 
 * GoldenEye 007 (XBLA)
   * Works, runs well
+  * Tested Date: `Unknown`
   * This is specifically referring to: https://arstechnica.com/gaming/2021/02/ex-rare-devs-open-up-about-the-canceled-goldeneye-007-remake-for-xbox-360/
 * Banjo Kazooie (XBLA)
   * Works, runs well
+  * Tested Date: `Unknown`
 * Alien Hominid HD (XBLA)
   * Works, runs well
+  * Tested Date: `Unknown`
 
 ### Non-Playable Games
 
