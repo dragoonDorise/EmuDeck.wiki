@@ -107,8 +107,16 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
   * Works, runs well
 * Banjo Kazooie (XBLA)
   * Works, runs well
+* Alien Hominid HD (XBLA)
+  * Works, runs well
 
 ### Non-Playable Games
+
+* Perfect Dark (XBLA)
+  * Major z fighting issues and missing graphics
+* Forza Horizon 1
+  * Does not boot
+
 
 * Game 1
   * Describe specifically what happens when you try to play it?
