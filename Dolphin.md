@@ -34,6 +34,7 @@ Updating this Emulator:
       - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-game-settings-on-a-per-game-basis)
       - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
       - [How to Configure Wiimotes](#how-to-configure-wiimotes)
+      - [How to Use a Mayflash DolphinBar in Game Mode](#how-to-use-a-mayflash-dolphinbar-in-game-mode)
 
 ***
 
@@ -462,7 +463,7 @@ Example, to use OpenGL for only Super Paper Mario:
 # How to Configure Wiimotes
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-**How to Set up Wiimotes**
+**How to Configure Wiimotes**
 
 1. In Desktop Mode, open Dolphin 
 1. Open the controller settings
@@ -475,9 +476,16 @@ Example, to use OpenGL for only Super Paper Mario:
 
 * Do not pair the Wiimote to the Steam Deck
 
+**For Further Reading:** https://dolphin-emu.org/docs/guides/configuring-controllers/
+
 ***
 
-**How to Configure the Mayflash Wireless Sensor DolphinBar for Game Mode**
+## How to Use a Mayflash DolphinBar in Game Mode
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+
+**Preface:** To use the Mayflash DolphinBar, you need to blacklist it from Steam to properly allow it to work with Dolphin in Game Mode.
+
+**How to Use a Mayflash DolphinBar in Game Mode**
 
 1. Back up `/home/deck/.local/share/Steam/config/config.vdf`
 2. Right click `config.vdf`, click `Open with Kate`
@@ -488,7 +496,5 @@ Example, to use OpenGL for only Super Paper Mario:
 }
 ```
 4. Make sure `Real Wiimote` is toggled on the Mayflash DolphinBar
-
-**For Further Reading:** https://dolphin-emu.org/docs/guides/configuring-controllers/
 
 ***
