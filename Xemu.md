@@ -22,10 +22,12 @@ Updating this Emulator:
       - [How to Update Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-update-xemu)
       - [How to Launch Xemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-update-xemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
+
+2. [Common Error Messages](#common-error-messages)
       - ["The guest has not initialized the display"](#the-guest-has-not-initialized-the-display)
       - ["Please insert an Xbox disc"](#please-insert-an-xbox-disc)
 
-2. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
+3. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
       - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
 
 ***
@@ -80,6 +82,11 @@ Updating this Emulator:
 
 * .iso (xiso formatted)
    * How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
+
+***
+
+# Common Error Messages
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
 ***
 
