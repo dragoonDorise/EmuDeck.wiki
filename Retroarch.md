@@ -293,6 +293,7 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ***
 
 ## Mupen64Plus-Next
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 **Mupen64Plus-Next is a Nintendo 64 Core in Retroarch.**
 
