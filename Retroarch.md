@@ -20,11 +20,18 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
-      - [How to Change Shaders in Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders-in-retroarch)
+      - [How to Change Shaders](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders)
+      - [How to Change Controller Layouts on a Per Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-layouts-on-a-per-game-basis)
+      - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
+
 3. [Retroarch Cores](#retroarch-cores)
       1. [Flycast](#flycast)
-          1. [How to Install Custom Textures](#how-to-install-custom-textures)
-      2. [Neko Project II Kai](#neko-project-ii-kai)
+          1. [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
+      2. [MelonDS](#melonds)
+          1. [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
+      3. [Mupen64Plus-Next](#mupen64Plus-next)
+          1. [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
+      4. [Neko Project II Kai](#neko-project-ii-kai)
           1. [Configuring controls](#configuring-controls)
           2. [Section Name #2 Here](#section-name-2-here)
 
@@ -196,7 +203,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 
 ***
 
-## How to Change Shaders in Retroarch
+## How to Change Shaders
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
@@ -221,6 +228,25 @@ As you get lower in this list it takes precedence, so if you do nothing but set 
 
 ***
 
+## How to Change Controller Layouts on a Per Game Basis
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Coming soon:tm:
+
+Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+
+*** 
+
+## How to Change Controller Layouts for a System
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Coming soon:tm:
+
+Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+
+
+***
+
 # Retroarch Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
@@ -229,17 +255,63 @@ As you get lower in this list it takes precedence, so if you do nothing but set 
 ## Flycast
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
+**Flycast is a Dreamcast Core in Retroarch.**
+
 ***
 
-### How to Install Custom Textures
+### How to Install Custom Textures For Flycast
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Flycast, soon:tm:
+Coming soon:tm:
+
+Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+
+***
+
+## MelonDS
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+**MelonDS is a Nintendo DS Core in Retroarch.**
+
+***
+
+### How to Use the Trackpad for the Touch Screen
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+**Description:** This allows you to use one of the trackpads as a touch screen for a Nintendo DS game. 
+
+**Retroarch**
+
+1) Press both `L3` and `R3` while playing a DS game
+2) `Quick Menu` > `Core Options` > `Screen` > `Touch Mode` > change from `Touch` to `Mouse`
+3) `Quick Menu` > `Manage Core Options` > `Save Content Directory Options`
+
+**Steam Input**
+
+1. Change one of your trackpads to a mouse and either use the `B` button or `Left Click` as the click option
+
+***
+
+## Mupen64Plus-Next
+
+**Mupen64Plus-Next is a Nintendo 64 Core in Retroarch.**
+
+***
+
+### How to Install Custom Textures for Mupen64Plus-Next
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Coming soon:tm:
+
+Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+
 
 ***
 
 ## Neko Project II Kai
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+**Neko Project II Kai is a NEC PC-98 Core in Retroarch.**
 
 ***
 
