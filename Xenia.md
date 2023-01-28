@@ -118,8 +118,10 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
 
 * Perfect Dark (XBLA)
   * Major z fighting issues and missing graphics
+  * Tested Date: `Unknown`
 * Forza Horizon 1
   * Does not boot
+  * Tested Date: `Unknown`
 
 
 ***
