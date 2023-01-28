@@ -20,14 +20,21 @@
 
 ### The Full Package
 
-[Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
-
+**Read the below bullet points before looking at the chart**
 
 **IMPORTANT:** 
 * BIOS files go directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 * The chart can be scrolled horizontally. 
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart. 
+* If you are on a computer, use `CTRL + F` or `CMD` + `F` to search the chart. 
+   * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
+
+***
+
+**Chart**
+
+[Jump to the Bottom](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#end)
 
 | System                    | Folder Name             | Emulator                       | File Format                                                                                                                                                                                                             | BIOS Files                                                                                                                                                                                                                                          |
 |---------------------------|-------------------------|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -103,11 +110,19 @@
 
 ### Only Retroarch!
 
+**Read the below bullet points before looking at the chart**
+
 **IMPORTANT:** 
 * BIOS files go directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 * The chart can be scrolled horizontally. 
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart. 
+* If you are on a computer, use `CTRL + F` or `CMD` + `F` to search the chart. 
+   * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
+
+***
+
+**Chart**
 
 | Console/System            | Folder Name             | Retroarch Core (Click for Libretro Article)                                                                               | File Types                                                                                                                                                                                                              | BIOS Files                                                                                                                                                                                          |
 |---------------------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -165,12 +180,19 @@
 
 ### Only the Standalones! 
 
-**IMPORTANT:** 
+**Read the below bullet points before looking at the chart**
 
+**IMPORTANT:** 
 * BIOS files go directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the chart below.
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system.
 * The chart can be scrolled horizontally. 
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart. 
+* If you are on a computer, use `CTRL + F` or `CMD` + `F` to search the chart. 
+   * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
+
+***
+
+**Chart**
 
 | System                    | Folder Name    | Emulator                  | File Format                                                                                                                     | BIOS Files                                                                                                                                                                                                                                       |
 |---------------------------|----------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
