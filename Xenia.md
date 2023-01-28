@@ -121,7 +121,7 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
   * Tested Date: `Unknown`
 * Forza Horizon 1
   * Does not boot
-  * Tested Date: `Unknown`
+  * Tested Date: `September 3rd, 2022`
 
 
 ***
