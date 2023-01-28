@@ -472,7 +472,7 @@ Example, to use OpenGL for only Super Paper Mario:
 4. Return to Game Mode
 5. Open a Wii game, and press `1` and `2` on the Wiimote at the same time
 
-**IMPORTANT:** 
+**IMPORTANT** 
 
 * Do not pair the Wiimote to the Steam Deck
 
