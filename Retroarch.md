@@ -218,3 +218,33 @@ As you get lower in this list it takes precedence, so if you do nothing but set 
 
 
 ***
+
+# Retroarch Cores
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+***
+
+## Flycast
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+***
+
+### How to Install Custom Textures
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Flycast, soon:tm:
+
+***
+
+## Neko Project II Kai
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+***
+
+### Configuring controls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Neko Project II Kai, soon:tm:
+
+***
+
