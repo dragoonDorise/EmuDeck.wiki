@@ -436,9 +436,12 @@ Example, to use OpenGL for only Super Paper Mario:
 **Optional - Steam ROM Manager**
 
 1. Open Steam ROM Manager
-2. Generate and save an app list
+2. Select the `Nintendo Wii - Dolphin` Parser on the left
+3. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
+    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
+4. Generate and save an app list
    1. Verify that your Riivolution patch is in the app list
-3. Return to Game Mode and your Riivolution patch should now be playable
+5. Return to Game Mode and your Riivolution patch should now be playable
 
 ***
 
