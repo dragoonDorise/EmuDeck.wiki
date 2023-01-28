@@ -118,9 +118,6 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
   * Does not boot
 
 
-* Game 1
-  * Describe specifically what happens when you try to play it?
-
 ***
 
 # Xenia Tips and Tricks
