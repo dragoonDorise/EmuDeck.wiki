@@ -701,7 +701,7 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 ***
 
-**Tutorial 1**
+### Tutorial 1: Text
 
 **On the Steam Deck**
 
@@ -711,22 +711,58 @@ Do one of the following options to disable `sshd` (not necessary until after you
 3. In Konsole, type `sudo systemctl enable --now sshd` to both start and permanently enable the service
 4. In Konsole, type `ip addr | grep inet | grep wlan0`, jot down the `###.###.##.##` number in front of `inet`
 
+***
+
 **On the Non-Steam Deck PC**
 
-1. Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck)
-2. Setup a connection to your deck using the following format: 
-
-**IP Address / Host Name** =  `steamdeck` or the `###.###.##.##` number you received in `Step 4`
-
-**port**= `22`
-
-**username**= `deck`
-
-**password**= whatever you set in `Step 2`
+Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck)
 
 ***
 
-**Tutorial 2**
+**Filezilla**
+
+1. Install FileZilla: https://filezilla-project.org/ on your non-Steam Deck PC
+   * No additional program is needed on the Steam Deck
+2. Click the icon in the top left
+   * <img src="https://user-images.githubusercontent.com/108900299/215377386-9b8309b2-b928-436f-8c17-d0364fbfc1be.png" height="300">
+3. Click `New Site`, give it a memorable name
+4. Use the following template: 
+   * Protocol: `SFTP - SSH File Transfer Protocol`
+   * Host: `steamdeck` or the `###.###.##.##` number you received in `Step 4` in the `On the Steam Deck` section
+   * Port: Either blank or `22`
+   * Logon Type: Normal
+   * User: `deck`
+   * Password: The password you set in `Step 2` in the `On the Steam Deck` section
+   * <img src="https://user-images.githubusercontent.com/108900299/215377846-c56b35ba-6549-4f8a-a37b-f14418cd8504.png" height="300">
+5. Click `Connect`
+6. (Optional) To browse to your SD Card, click the `..` at the top two times, select the `run` folder, `media`, `mmcblk0p1`
+7. Drag files between the two windows or use the context menu (`Right Click`) to transfer files
+
+***
+
+**WinSCP**
+
+1. Install WINSCP: https://winscp.net/eng/index.php on your non-Steam Deck PC
+   * No additional program is needed on the Steam Deck
+2. Open WinSCP and you should be prompted with WinSCP's address book
+   * <img src="https://user-images.githubusercontent.com/108900299/215378920-f87386d9-1641-4fa1-9991-5a8237daeb6b.png" height="300">
+   * You can also re-open this interface by clicking `New Session` in the top left
+3. On the right side of the screen, use the following template: 
+   * File Protocol: `SFTP`
+   * Host Name: `steamdeck` or the `###.###.##.##` number you received in `Step 4` in the `On the Steam Deck` section
+   * Port number: `22` or blank
+   * User name: `deck` 
+   * Password: The password you set in `Step 2` in the `On the Steam Deck` section
+   * <img src="https://user-images.githubusercontent.com/108900299/215379408-cda464b4-f62e-417a-b615-5b05b57c6806.png" height="300">
+4. Click `Save` under the `User name` box and give the site name a memorable name
+   * <img src="https://user-images.githubusercontent.com/108900299/215379673-81f61afa-7f15-450b-bf2f-1ad0f2bb5c63.png" height="300">
+5. Click `Login`
+6. (Optional) To browse to your SD Card, click the `..` at the top two times, select the `run` folder, `media`, `mmcblk0p1`
+7. Drag files between the two windows or use the context menu (`Right Click`) to transfer files
+
+***
+
+### Tutorial 2: Video
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
