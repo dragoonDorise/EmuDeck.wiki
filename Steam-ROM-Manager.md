@@ -169,7 +169,19 @@ Running Steam ROM Manager external to EmuDeck's script will not exit out of Stea
 ## Large ROM Collections 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
 
-If you have a large ROM collection (generally over 1,000 ROMs, but keep in mind that using all parsers will mean that every ROM will show up in your Steam library), it is recommended you use ES-DE for some of your larger sets. Do not turn on all of the parsers in Steam ROM Manager, instead pick smaller sets that you would like to appear in your Steam library. 
+If you have a large ROM collection, generally over 1,000 ROMs, it is recommended you use EmulationStation-DE for some of your larger sets. 
+
+Do not turn on all of the parsers in Steam ROM Manager, instead pick smaller sets that you would like to appear in your Steam library. Keep in mind that using all parsers will mean that every ROM will show up in your Steam library.
+
+To use EmulationStation-DE, it's recommended to only turn on the `EmulationStation-DE` and the `Emulators` parser in Steam ROM Manager. These will allow you to manage EmulationStation-DE (to launch your ROMs) and emulators (to do any additional configurations) in Game Mode. 
+
+***
+
+**Known Issues With Large ROM Collections in Game Mode**
+
+* Lagging menus and scrolling while browsing games
+* Unexpected behavior with collections and games displaying in Game Mode
+* Unexpected bugs
 
 ***
 
