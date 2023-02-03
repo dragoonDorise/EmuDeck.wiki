@@ -815,8 +815,7 @@ However, you may decide to buy an SD Card and want to move that install location
 
 ***
 
-
-**Transferring from the Internal SSD to SD Card**
+### Transferring from the Internal SSD to SD Card
 
 _Note: If you haven't already, format your SD card in game mode._
 1. Switch to Desktop Mode.
@@ -840,7 +839,8 @@ _Note: If you haven't already, format your SD card in game mode._
 
 ***
 
-**Transferring from SD Card to the Internal SSD**
+### Transferring from SD Card to the Internal SSD
+
 1. Switch to desktop mode.
 2. Open the SD card, right click the `Emulation` folder, click cut. 
    1. To locate this file path, either: 
