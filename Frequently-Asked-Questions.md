@@ -688,6 +688,26 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 ***
 
+### Method 0: DeckMTP
+
+Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
+
+DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC. (MacOS Users may need the Android File Transfer App to be able to transfer files to MTP devices.)
+
+### Tutorial: Text
+
+**On the Steam Deck**
+
+1. Boot to desktop mode and open `Konsole`
+2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
+   1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
+3. Install decky-loader, by typing the following into Konsole:
+`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+Then press enter, then type in the account password you just set, and enter once more. Wait for a short while, while decky-loader gets installed. Then shut down the Steam Deck and boot it up again. Do a real shut down at this point, don't just boot back to game mode. Once the Steam Deck is running again, pressing the (...) button while in game mode will bring up the Steam overlay menu that now has one new icon at the bottom, looking like a cable plug - that is decky-loader, once in the decky-loader plugin, there is an icon in the top right that brings you to the decky-loader store.
+4. Once in the decky-loader store, download and install DeckMTP.
+
+***
+
 ### Method 1: SSH
 
 **Tutorials (Pick one)**
