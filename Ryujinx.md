@@ -192,7 +192,7 @@ _This list is not comprehensive_
 
 Read Ryujinx's instructions on how to install mods here: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide/87dc34d49facc69bb1b4fde45e1f10b520171671#managing-mods
 
-The important part to keep in mind is the folder structure of a mod. It should generally look like the following:
+The folder structure of a mod is important. It should generally look like the following:
 
 ```
 mod_directory
