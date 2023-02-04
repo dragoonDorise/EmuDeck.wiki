@@ -24,9 +24,9 @@
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
-     - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile)
+     - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile) 
      - [How to verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
-
+     - [Why is my emulator or game muted?](#why-is-my-emulator-or-game-muted)
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
@@ -913,6 +913,27 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
    * Instructions: https://steemit.com/utopian-io/@wangwenjing/how-to-use-hashcheck-in-windows
 * **Mac:** https://ss64.com/osx/md5.html
 * **Linux (Command-line):** https://man7.org/linux/man-pages/man1/md5sum.1.html
+
+***
+
+## Why is my emulator or game muted?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
+
+There is no one known reason why an emulator or ROM (run through an emulator) can accidentally be muted. However, the fix is simple.
+
+**Tutorial**
+
+1. In Desktop Mode, open the emulator
+   * Example: If you are playing a PS2 ROM, open PCSX2
+2. Either temporarily turn off the `Start in Fullscreen` feature or make sure you have a way to use `Alt` + `Tab`
+   * You can bind `Alt` + `Tab` to a back bumper, plug in a keyboard, or use Anydesk to switch out of the emulator
+3. Launch a game
+4. In the taskbar, press the audio icon, select the `Applications` tab, in the list, you should see your emulator with a muted speaker icon
+   * <img src="https://user-images.githubusercontent.com/108900299/216749000-600e9792-4f15-449f-9eaf-aba6bc0c6465.png" height="300">
+5. Click the speaker icon to unmute the emulator
+   * Make sure to turn fullscreen back on if you turned it off
+6. This fix applies to any game you launch through that emulator
+
 
 ***
 
