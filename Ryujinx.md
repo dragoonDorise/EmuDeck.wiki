@@ -25,6 +25,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 2. [Ryujinx Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-optimize-performance-power-tools)
+      - [How to Install Mods](#how-to-install-mods)
       - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#special-characters)
 
 ***
@@ -158,6 +159,61 @@ Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 * **IMPORTANT:** Some Nintendo Switch games will not perform well regardless and will require the Ryujinx team to improve compatibility 
   * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
   * Check the Ryujinx Compatibility List: https://github.com/Ryujinx/Ryujinx-Games-List/issues
+
+***
+
+## How to Install Mods
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+
+**Mod Resources**
+
+_This list is not comprehensive_
+
+* Ryujinx's Discord
+  * https://ryujinx.org/
+* GameBanana Mods: https://gamebanana.com/
+  * Search by game name
+* Nexus Mods: https://www.nexusmods.com/
+  * Search by game name
+* GBAtemp: https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=56
+  * Use https://gbatemp.net/search/?type=post to search
+      * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
+      * To narrow search results, use the `Search titles only` toggle
+* SweetFX: http://sfx.thelazy.net/games/
+  * Search by game name
+* theboy181
+  * 1: Github Collection: https://github.com/theboy181/switch-ptchtxt-mods
+  * 2: Github Collection: https://github.com/theboy181/switch-cheat-mods
+  * 3: theboy181's Discord: https://linktr.ee/theboy181
+
+***
+
+**Preface**
+
+Read Ryujinx's instructions on how to install mods here: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide/87dc34d49facc69bb1b4fde45e1f10b520171671#managing-mods
+
+The important part to keep in mind is the folder structure of a mod. It should generally look like the following:
+
+```
+mod_directory
+  - exefs
+  - romfs
+  - romfs_ext
+```
+
+***
+
+**Tutorial**
+
+1. In Desktop Mode, open Ryujinx
+2. Right click a game you intend on modding
+3. Click `Open Mod Data Location`
+   1. <img src="https://user-images.githubusercontent.com/108900299/216734189-2a54fdcf-2720-41de-9dbd-3126f6ab4009.png" height="300">
+4. Place your mod folder in the opened folder
+   1. You may need to extract the mod first
+   2. <img src="https://user-images.githubusercontent.com/108900299/216734205-c48b06a7-bfed-4e1c-9f3a-e02e9bac93e7.png" height="300">
+5. Your mod is now installed
+
 
 ***
 
