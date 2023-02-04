@@ -708,6 +708,9 @@ DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected a
 Then press enter, then type in the account password you just set, and enter once more. Wait for a short while, while decky-loader gets installed. Then shut down the Steam Deck and boot it up again. Do a real shut down at this point, don't just boot back to game mode. Once the Steam Deck is running again, pressing the (...) button while in game mode will bring up the Steam overlay menu that now has one new icon at the bottom, looking like a cable plug - that is decky-loader, once in the decky-loader plugin, there is an icon in the top right that brings you to the decky-loader store.
 
 4. Once in the decky-loader store, download and install DeckMTP.
+5. As a last step, watch the youtube video listed above on how to change one setting in the Steam Decks bios, and you are done.
+
+Plugging your Steam deck into a PC via USB should now make it show up as a drive.
 
 ***
 
