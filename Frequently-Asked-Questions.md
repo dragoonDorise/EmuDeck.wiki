@@ -701,7 +701,7 @@ DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected a
 1. Boot to desktop mode and open `Konsole`
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
    1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
-3. Install decky-loader, by typing the following into Konsole:
+3. Install decky-loader, by typing the following into Konsole as one long line:
 
 `curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
 
