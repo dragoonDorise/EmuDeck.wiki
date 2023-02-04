@@ -692,7 +692,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 
-DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC. (MacOS Users may need the Android File Transfer App to be able to transfer files to MTP devices.)
+DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS Users may need the Android File Transfer App to be able to transfer files to MTP devices.)
 
 ### Tutorial: Installing DeckMTP
 
