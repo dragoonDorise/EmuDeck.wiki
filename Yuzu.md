@@ -249,7 +249,7 @@ _This list is not comprehensive_
 
 Read Yuzu's instructions on how to install mods here: https://yuzu-emu.org/help/feature/game-modding/
 
-The important part to keep in mind is the folder structure of a mod. It should generally look like the following:
+The folder structure of a mod is important. It should generally look like the following:
 
 ```
 mod_directory
