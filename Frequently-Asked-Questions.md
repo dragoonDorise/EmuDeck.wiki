@@ -688,32 +688,6 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 ***
 
-### Method 0: DeckMTP
-
-Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
-
-DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
-
-### Tutorial: Installing DeckMTP
-
-**On the Steam Deck**
-
-1. Boot to desktop mode and open `Konsole`
-2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
-   1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
-3. Install decky-loader, by typing the following into Konsole as one long line:
-
-`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
-
-Then press enter, then type in the account password you just set, and enter once more. Wait for a short while, while decky-loader gets installed. Then shut down the Steam Deck and boot it up again. Do a real shut down at this point, don't just boot back to game mode. Once the Steam Deck is running again, pressing the (...) button while in game mode will bring up the Steam overlay menu that now has one new icon at the bottom, looking like a cable plug - that is decky-loader, once in the decky-loader plugin, there is an icon in the top right that brings you to the decky-loader store.
-
-4. Once in the decky-loader store, download and install DeckMTP.
-5. As a last step, watch the youtube video listed above on how to change one setting in the Steam Decks bios, and you are done.
-
-Plugging your Steam Deck into a PC via USB should now make it show up as a drive.
-
-***
-
 ### Method 1: SSH
 
 **Tutorials (Pick one)**
@@ -794,13 +768,42 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 ***
 
-### Method 2: Flash drive or removable storage device
+
+***
+
+### Method 2: DeckMTP
+
+Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
+
+DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
+
+### Tutorial: Installing DeckMTP
+
+**On the Steam Deck**
+
+1. Boot to desktop mode and open `Konsole`
+2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
+   1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
+3. Install decky-loader, by typing the following into Konsole as one long line:
+
+`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+
+Then press enter, then type in the account password you just set, and enter once more. Wait for a short while, while decky-loader gets installed. Then shut down the Steam Deck and boot it up again. Do a real shut down at this point, don't just boot back to game mode. Once the Steam Deck is running again, pressing the (...) button while in game mode will bring up the Steam overlay menu that now has one new icon at the bottom, looking like a cable plug - that is decky-loader, once in the decky-loader plugin, there is an icon in the top right that brings you to the decky-loader store.
+
+4. Once in the decky-loader store, download and install DeckMTP.
+5. As a last step, watch the youtube video listed above on how to change one setting in the Steam Decks bios, and you are done.
+
+Plugging your Steam Deck into a PC via USB should now make it show up as a drive.
+
+***
+
+### Method 3: Flash drive or removable storage device
 
 Use a flash drive or a removable storage device that can be read on both Windows and Linux. You may need either a USB C adapter or a USB C Hub. 
 
 ***
 
-### Method 3: Use AnyDesk
+### Method 4: Use AnyDesk
 
 **Steam Deck**
 
@@ -818,7 +821,7 @@ Use a flash drive or a removable storage device that can be read on both Windows
 
 ***
 
-### Method 4: SMB Shares
+### Method 5: SMB Shares
 
 Pick a tutorial: 
 
