@@ -710,7 +710,7 @@ Then press enter, then type in the account password you just set, and enter once
 4. Once in the decky-loader store, download and install DeckMTP.
 5. As a last step, watch the youtube video listed above on how to change one setting in the Steam Decks bios, and you are done.
 
-Plugging your Steam deck into a PC via USB should now make it show up as a drive.
+Plugging your Steam Deck into a PC via USB should now make it show up as a drive.
 
 ***
 
