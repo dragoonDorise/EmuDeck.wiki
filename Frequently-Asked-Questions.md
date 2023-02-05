@@ -777,7 +777,9 @@ Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 
 For further reading: https://github.com/dafta/DeckMTP
 
-DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
+DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
+
+<img src="https://user-images.githubusercontent.com/108900299/216796388-fa7c565d-3e5a-4d6a-948f-8c6a67acfe3c.png" height="400">
 
 **Installing DeckMTP**
 
