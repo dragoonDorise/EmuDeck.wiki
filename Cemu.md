@@ -341,10 +341,10 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 1. Right click the game, click `Edit game profile`
 2. Click the `Controller` tab
 3. Change the profile to `Deck`
-   1. **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
-4. Exit and launch a game
-5. Choose the `Wii U Pro Controller` layout when the game prompts you to choose a controller layout
-
+   1. <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
+4. When you launch a game, either one of the following two things will happen: 
+    * Some games will prompt you to choose a controller layout, select the `Wii U Pro Controller` layout
+    * Some games will automatically switch to the Pro Controller configuration after selecting it in the Cemu controller settings 
 
 
 ***
