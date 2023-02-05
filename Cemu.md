@@ -342,7 +342,7 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 2. Click the `Controller` tab
 3. Change the profile to `Deck`
    1. <img src="https://user-images.githubusercontent.com/108900299/194134513-a4cd2bd3-aa54-4fd3-9d39-2afedd13016b.png" height="300">
-4. When you launch a game, either one of the following two things will happen: 
+4. When you launch a game, one of the following two things will happen: 
     * Some games will prompt you to choose a controller layout, select the `Wii U Pro Controller`
     * Some games will automatically switch to the `Wii U Pro Controller` configuration
 
