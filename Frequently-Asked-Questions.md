@@ -774,26 +774,43 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 ### Method 2: DeckMTP
 
 Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
+For further reading: https://github.com/dafta/DeckMTP
 
 DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
 
-### Tutorial: Installing DeckMTP
-
-**On the Steam Deck**
+**Installing DeckMTP**
 
 1. Boot to desktop mode and open `Konsole`
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
-   1. Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
-3. Install decky-loader, by typing the following into Konsole as one long line:
+   * Your password will be invisible. Press enter when you've finished, you will be prompted to type it once again as confirmation
+3. Install Decky Loader by choosing one of the two following ways:
+   * Install through the EmuDeck application
+   * Install from the DeckyLoader Github: https://github.com/SteamDeckHomebrew/decky-loader
+        * Press the big `Download` button at the top
+4. Restart the Steam Deck
+5. In Game Mode, press the QAM (`...`) button
+6. Press the `Socket` icon at the bottom of the list
+   * <img src="https://user-images.githubusercontent.com/108900299/216795951-4fffeb0e-a832-4b23-ad53-2f198f72426c.png" height="300">
+7. In the top right, press the `Store` icon
+   * <img src="https://user-images.githubusercontent.com/108900299/216795961-456cda9d-557b-4300-aec5-642ae2ef579b.png" height="300">
+8. Install DeckMTP
+   * <img src="https://user-images.githubusercontent.com/108900299/216795999-0777edee-9e92-4d6c-b74a-267367f23bd2.png" height="300">
 
-`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+**Setting up DeckMTP**
 
-Then press enter, then type in the account password you just set, and enter once more. Wait for a short while, while decky-loader gets installed. Then shut down the Steam Deck and boot it up again. Do a real shut down at this point, don't just boot back to game mode. Once the Steam Deck is running again, pressing the (...) button while in game mode will bring up the Steam overlay menu that now has one new icon at the bottom, looking like a cable plug - that is decky-loader, once in the decky-loader plugin, there is an icon in the top right that brings you to the decky-loader store.
+DeckMTP requires enabling DRD. 
 
-4. Once in the decky-loader store, download and install DeckMTP.
-5. As a last step, watch the youtube video listed above on how to change one setting in the Steam Decks bios, and you are done.
+For a Youtube Video, watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 
-Plugging your Steam Deck into a PC via USB should now make it show up as a drive.
+1. To enable DRD, shut down your Steam Deck
+2. Enter the BIOS by holding Volume Up and Power until you hear a beep
+3. Select Setup Utility
+4. Select Advanced
+5. Select USB Configuration
+6. Select USB Dual-Role Device
+7. Select DRD instead of the existing XHCI
+8. Plugging your Steam Deck into a PC via USB should now make it show up as a drive
+
 
 ***
 
