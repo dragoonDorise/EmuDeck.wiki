@@ -773,6 +773,8 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 ### Method 2: DeckMTP
 
+**Preface**
+
 Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 
 For further reading: https://github.com/dafta/DeckMTP
@@ -780,6 +782,8 @@ For further reading: https://github.com/dafta/DeckMTP
 DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
 
 <img src="https://user-images.githubusercontent.com/108900299/216796388-fa7c565d-3e5a-4d6a-948f-8c6a67acfe3c.png" height="400">
+
+***
 
 **Installing DeckMTP**
 
@@ -798,6 +802,8 @@ DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a 
    * <img src="https://user-images.githubusercontent.com/108900299/216795961-456cda9d-557b-4300-aec5-642ae2ef579b.png" height="300">
 8. Install DeckMTP
    * <img src="https://user-images.githubusercontent.com/108900299/216795999-0777edee-9e92-4d6c-b74a-267367f23bd2.png" height="300">
+
+***
 
 **Setting up DeckMTP**
 
