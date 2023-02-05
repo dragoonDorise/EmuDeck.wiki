@@ -774,6 +774,7 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 ### Method 2: DeckMTP
 
 Watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
+
 For further reading: https://github.com/dafta/DeckMTP
 
 DeckMTP is a decky-loader Plugin that allows for the Steck Deck to be detected as a MTP drive (similar to a USB drive), once directly plugged into a PC via USB. (MacOS users may need the Android File Transfer App to be able to transfer files to MTP devices.)
