@@ -690,7 +690,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 - [Method 1: SSH](#method-1-ssh)
     - [Tutorial 1: Text](#tutorial-1-text)
-    - [Tutorial 2: Video](#tutorial-1-video)
+    - [Tutorial 2: Video](#tutorial-2-video)
 - [Method 2: DeckMTP](#method-2-deckmtp)
 - [Method 3: Removable Storage Device ](#method-3-removable-storage-device)
 - [Method 4: Anydesk](#method-4-anydesk)
