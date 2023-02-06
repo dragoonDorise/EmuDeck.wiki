@@ -686,9 +686,20 @@ In desktop mode, click the start menu, open Discover (an included flatpak store)
 
 By default, Steam Deck formats your SD card in ext4 format, which is not readable on Windows without additional tinkering. Use one of the following methods to transfer files to your Steam Deck.
 
+### List of File Transfer Methods
+
+- [Method 1: SSH](#method-1-ssh)
+    - [Tutorial 1: Text](#tutorial-1-text)
+    - [Tutorial 2: Video](#tutorial-1-video)
+- [Method 2: DeckMTP](#method-2-deckmtp)
+- [Method 3: Removable Storage Device ](#method-3-removable-storage-device)
+- [Method 4: Anydesk](#method-4-anydesk)
+- [Method 5: SMB Shares](#method-5-smb-shares)
+
 ***
 
 ### Method 1: SSH
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 **Tutorials (Pick one)**
 
@@ -702,6 +713,7 @@ Do one of the following options to disable `sshd` (not necessary until after you
 ***
 
 ### Tutorial 1: Text
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 **On the Steam Deck**
 
@@ -763,6 +775,7 @@ Install Filezilla or WinSCP on your computer (No additional program is needed on
 ***
 
 ### Tutorial 2: Video
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
@@ -772,6 +785,7 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 ***
 
 ### Method 2: DeckMTP
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 **Preface**
 
@@ -823,13 +837,15 @@ For a Youtube Video, watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 
 ***
 
-### Method 3: Flash drive or removable storage device
+### Method 3: Removable Storage Device
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 Use a flash drive or a removable storage device that can be read on both Windows and Linux. You may need either a USB C adapter or a USB C Hub. 
 
 ***
 
-### Method 4: Use AnyDesk
+### Method 4: AnyDesk
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 **Steam Deck**
 
@@ -848,6 +864,7 @@ Use a flash drive or a removable storage device that can be read on both Windows
 ***
 
 ### Method 5: SMB Shares
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
 Pick a tutorial: 
 
