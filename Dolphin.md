@@ -33,7 +33,7 @@ Updating this Emulator:
       - [How to Configure Wii Games To Use A Gamecube Controller](#how-to-configure-wii-games-to-use-a-gamecube-controller)
       - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-game-settings-on-a-per-game-basis)
       - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
-      - [How to Configure Wiimotes](#how-to-configure-wiimotes)
+      - [How to Configure Real Wiimotes](#how-to-configure-real-wiimotes)
       - [How to Use a Mayflash DolphinBar in Game Mode](#how-to-use-a-mayflash-dolphinbar-in-game-mode)
 
 ***
@@ -477,7 +477,7 @@ Example, to use OpenGL for only Super Paper Mario:
 
 ***
 
-# How to Configure Wiimotes
+## How to Configure Real Wiimotes
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
 **How to Configure Wiimotes**
