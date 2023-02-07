@@ -480,7 +480,7 @@ Example, to use OpenGL for only Super Paper Mario:
 ## How to Configure Real Wiimotes
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
-**How to Configure Wiimotes**
+**How to Configure Real Wiimotes**
 
 1. In Desktop Mode, open Dolphin 
 1. Open the controller settings
@@ -512,6 +512,6 @@ Example, to use OpenGL for only Super Paper Mario:
     "SteamOSScreenUnderscanEnabled"        "1"
 }
 ```
-4. Make sure `Real Wiimote` is toggled on the Mayflash DolphinBar
+4. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
 
 ***
