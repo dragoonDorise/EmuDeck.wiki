@@ -245,6 +245,10 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 ## How to Configure Multiplayer
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
 
+EmuDeck configures multiplayer out of the box. You do not need to configure the controls. However, to properly setup multiplayer, you will need to enable the additional ports.
+
+**Tutorial**
+
 1. Open the Dolphin emulator
 2. Open the `Controller` settings
 3. For each controller you are using: 
