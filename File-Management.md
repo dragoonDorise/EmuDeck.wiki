@@ -64,7 +64,7 @@ Fortunately these M3U files are easy to create.
              * How to hide discs in Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager
     * EmulationStation-DE:
         * EmulationStation-DE will display all of your discs in addition to the M3U file. You can either hide the discs and only display the M3U or use one of EmulationStation-DE's workarounds to only display the M3U
-             * How to hide discs or learn about EmulationStation-DE's workaround: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
+             * How to hide discs or learn about EmulationStation-DE's workarounds: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
 
 
 Watch the following GIF for a visual: 
