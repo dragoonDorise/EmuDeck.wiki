@@ -107,7 +107,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
   * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
   * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
 
-**Note:** Do not keep your DLC / update files in the rom folder or Steam ROM Manager will try to parse and launch them.
+**Note:** Do not keep your DLC / update files in the ROM folder or Steam ROM Manager will try to parse and launch them.
 
 ***
 
