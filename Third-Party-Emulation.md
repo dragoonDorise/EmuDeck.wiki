@@ -11,7 +11,7 @@ The guides on this page are not officially supported by EmuDeck. Most require so
       - [Super Mario 64 Plus](#super-mario-64-plus)
       - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
       - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
-      - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#open-goal-jak-and-dexter-the-precursor-legacy)
+      - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
 
 2. [Emulators](#emulators)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
