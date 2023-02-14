@@ -25,24 +25,17 @@
 
 ### Preface
 
-**Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam ROM Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
+**Quick Note:** To reduce the amount of files to manage, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, open the EmuDeck application on your desktop and run the `Compression Tool`. If you run the compression tool and you ran Steam ROM Manager previously, you will need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
-However, managing multi-track games requires a different process. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. You can view the hotkeys for the various quick-menus here: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys. 
+Compressing your ROMs makes managing multi-track games a lot simpler. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, treat the M3U file as the game (instead of the individual discs) and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. You can view the hotkeys for the various quick-menus here: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys.
 
-This section will go over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on their respective pages. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
+**Important** 
 
-In addition to playlist files, Playstation 1 can use PBP files, which compresses multiple discs into one file. For instructions, jump to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
-
-**Important:** 
-
-* PCSX2 does not support M3U files. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
-
+* PCSX2 does not support M3U files
 
 ***
 
-### Method 1: Create an M3U File
+### How to Create an M3U File
 
 When it comes time to switch discs, various emulators have an option or a button to switch from one disc to the next. An M3U file allow you to manage ROMS with multiple discs and continue playing without any hiccup. 
 
@@ -71,15 +64,6 @@ Watch the following GIF for a visual:
 
 <img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="400">
 
-***
-
-### Method 2: Create a PBP file (for PSX only)
-
-For Playstation 1 specifically, you can convert your multi-disc games to a single `.pbp` file.
-
-Refer to this Reddit guide for instructions: https://www.reddit.com/r/miniSNESmods/comments/7nx6z3/guide_how_to_convert_psx_multiple_discs_game_in/
-
-**Caveat:** PBP is  a lossy compression of audio and video tracks
 
 ***
 
