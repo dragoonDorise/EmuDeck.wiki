@@ -54,11 +54,18 @@ Fortunately these M3U files are easy to create.
 2. Name it `[gamename].m3u`
 3. Right click the text file, click `Open with Kate`
 4. Place the full file name of each ROM disc including the file extension on a separate line
-   1. Example (Using D2 for the Dreamcast):
-      1. Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
-      2. M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
+   * Example (Using D2 for the Dreamcast):
+      * Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
+      * M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
 5. Save and close out of the text file
-6. Open your games from now on, using this newly created M3U file 
+6. From now on, you can treat the M3U as the game file, and play the respective ROM discs by running the newly created M3U file through one of EmuDeck's included front-ends: shortcuts created by Steam ROM Manager or EmulationStation-DE, or by running the emulator directly
+   * Steam ROM Manager:
+        * Steam ROM Manager will still parse all of your discs in addition to the M3U file. To solve this, you can hide each disc entry, and only allow Steam ROM Manager to parse the M3U file
+             * How to hide discs in Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager
+    * EmulationStation-DE:
+        * EmulationStation-DE will display all of your discs in addition to the M3U file. You can either hide the discs and only display the M3U or use one of EmulationStation-DE's workarounds to only display the M3U
+             * How to hide discs or learn about EmulationStation-DE's workaround: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
+
 
 Watch the following GIF for a visual: 
 
