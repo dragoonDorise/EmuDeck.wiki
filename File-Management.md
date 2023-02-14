@@ -27,9 +27,9 @@
 
 **Quick Note:** To reduce the amount of files for a single game, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, run the `Compression Tool` on your desktop, and simply wait. If you run the compression tool and you ran Steam ROM Manager previously, you need to re-run Steam ROM Manager after compression to update your shortcuts. 
 
-However, managing multi-track games requires a different process. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. 
+However, managing multi-track games requires a different process. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, use it to launch your game and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. You can view the hotkeys for the various quick-menus here: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys. 
 
-This section will go over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on their respective pages. 
+This section will go over how to create a playlist file, but guides to manage those within Steam ROM Manager and EmulationStation-DE can be found on their respective pages. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager, on how to hide multiple disc entries in Steam ROM Manager. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs, on how to manage multiple disc entries in EmulationStation-DE.
 
 In addition to playlist files, Playstation 1 can use PBP files, which compresses multiple discs into one file. For instructions, jump to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-2-creating-a-pbp-file-for-psx-only. 
 
