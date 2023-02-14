@@ -29,6 +29,11 @@ Updating this Emulator:
 
 3. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
       - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
+          - [Method 1: Use XDVDMulleter (Windows)](#method-1-use-xdvdmulleter-windows)
+          - [Method 2: extract-iso (Windows)](#method-2-extract-iso-windows)
+          - [Method 3: extract-iso (Linux)](#method-3-extract-iso-linux)
+          - [Method 4: extract-iso (Mac)](#method-4-extract-iso-mac)
+          - [Method 5: dd](#method-5-dd-linux)
 
 ***
 
