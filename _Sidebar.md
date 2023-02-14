@@ -23,3 +23,4 @@
 * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
 * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
 * [Community Creations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations)
+* [Third Party Emulation](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation)
