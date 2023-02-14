@@ -114,9 +114,19 @@ How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wik
 ## How to Convert ROMs to XISO Format
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
 
+### List of Methods
+
+- [Method 1: Use XDVDMulleter (Windows)](#method-1-use-xdvdmulleter-windows)
+- [Method 2: extract-iso (Windows)](#method-2-extract-iso-windows)
+- [Method 3: extract-iso (Linux)](#method-2-extract-iso-linux)
+- [Method 3: extract-iso (Mac)](#method-2-extract-iso-mac)
+- [Method 5: dd](#method-5-linux)
+
+
 ***
 
 ### Method 1: Use XDVDMulleter (Windows)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Link: https://archive.org/details/xdvdmulleterv10.2beta
 
@@ -128,6 +138,7 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 ***
 
 ### Method 2: extract-iso (Windows)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Link: https://github.com/XboxDev/extract-xiso
 
@@ -147,6 +158,7 @@ Xemu's Tutorial: https://xemu.app/docs/disc-images/
 ***
 
 ### Method 3: extract-iso (Linux)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Note: Cannot be *built* on the Steam Deck, but can be built elsewhere and copied. Then, it is usable on Steam Deck.
 
@@ -178,6 +190,7 @@ make
 ***
 
 ### Method 4: extract-iso (Mac)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 1. ⁠Open terminal
 2. In terminal type the following: `Xcode-select --install`
@@ -190,6 +203,7 @@ make
 ***
 
 ### Method 5: dd (Linux)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 **Note:** May not work on Steam Deck, needs testing.
 
