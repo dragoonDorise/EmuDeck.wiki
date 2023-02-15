@@ -81,6 +81,7 @@ Coming Soon:tm:
 ***
 
 ### Super Smash Bros: Project+
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
 Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
 
