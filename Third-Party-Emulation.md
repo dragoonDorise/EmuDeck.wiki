@@ -16,6 +16,7 @@ The guides on this page are not officially supported by EmuDeck. Most require so
 2. [Emulators](#emulators)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
       - [Model 2 Emulator](#model-2-emulator)
+      - [Super Smash Bros: Project+](#super-smash-bros-project+)
       - [WideGB](#widegb)
 
 ***
@@ -76,6 +77,12 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
 Coming Soon:tm:
+
+***
+
+### Super Smash Bros: Project+
+
+Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
 
 ***
 
