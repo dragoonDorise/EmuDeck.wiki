@@ -16,7 +16,7 @@ The guides on this page are not officially supported by EmuDeck. Most require so
 2. [Emulators](#emulators)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
       - [Model 2 Emulator](#model-2-emulator)
-      - [Super Smash Bros: Project+](#super-smash-bros-project+)
+      - [Super Smash Bros: Project+](#super-smash-bros-project)
       - [WideGB](#widegb)
 
 ***
