@@ -103,7 +103,7 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 ## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-* Place updates and DLC files in `Emulation/storage/patchesAndDlc`
+* Place updates and DLC files in `Emulation/storage/ryujinx/patchesAndDlc`
   * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
   * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
 
