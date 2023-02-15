@@ -49,7 +49,6 @@ Updating this Emulator:
 * Save States:
   * Symlink: `Emulation/saves/primehack/Savestates`
   * Target: `/home/deck/.var/app/io.github.shiiion.primehack/data/dolphin-emu/StateSaves/`
-
 * Primehack does not need any additional BIOS files to run.
 
 **Note:** 
