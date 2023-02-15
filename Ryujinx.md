@@ -103,11 +103,19 @@ Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firm
 ## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
-* Place updates and DLC files in `Emulation/storage/ryujinx/patchesAndDlc`
-  * After placing updates and DLC files in this folder, open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC` to ensure that Ryujinx is detecting these files properly
-  * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/202064994-68ff1a71-010d-41d9-8b29-7d851ae78db8.png" height="300">
+1. Place updates and DLC files in `Emulation/storage/ryujinx/patchesAndDlc`
+2. Open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC`
+   * <img src="https://user-images.githubusercontent.com/108900299/219142644-504c87d3-16a0-44a1-9a18-61c34439120e.png" height="300">
+3. Select `Add`, and navigate to `Emulation/storage/ryujinx/patchesAndDlc`, and select your Update or DLC
+   * You can select more than one at a time if you are adding a batch of DLCs
+   * Optionally, you can right click the `patchesAndDlc` folder and click `Add to Bookmarks` so it is easier to navigate to in the future
+4. After selecting the Update or DLC, select it in the Ryujinx menu, and click save
+   * Updates: <img src="https://user-images.githubusercontent.com/108900299/219143655-a4d669ef-c51b-4dde-93d8-e1cd611d7ed3.png" height="300">
+   * DLC: <img src="https://user-images.githubusercontent.com/108900299/219144575-1a3cbe4c-4639-4638-977e-09a700f2dd8d.png" height="300">
+5. Updates will be reflected under the ROM name in the game list, DLC will automatically be applied in-game
+   * <img src="https://user-images.githubusercontent.com/108900299/219145134-32c7e4f5-2ad0-4686-a7b1-27ebd49b565a.png" height="300">
 
-**Note:** Do not keep your DLC / update files in the ROM folder or Steam ROM Manager will try to parse and launch them.
+**IMPORTANT:** Do not keep your DLC and Update Files in the ROM folder. Steam ROM Manager will try to parse them and the Steam shortcuts created will not work.
 
 ***
 
