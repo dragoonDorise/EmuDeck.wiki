@@ -124,8 +124,9 @@ The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder t
 
 PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-| Hotkey         | PPSSPP               |
-|----------------|----------------------|
+| Hotkey         | PPSSPP                    |
+|----------------|---------------------------|
+| Quick Menu     | `Steam` + `DPad Left`     |
 | Quick Menu     | Left Trackpad Radial Menu |
 | Save State     | Left Trackpad Radial Menu |
 | Load State     | Left Trackpad Radial Menu |
