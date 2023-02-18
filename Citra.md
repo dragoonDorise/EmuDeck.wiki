@@ -21,6 +21,9 @@ Compatibility List: https://citra-emu.org/game/
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
+      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
+      - [How to Configure Bottom Screen as PiP](#how-to-configure-bottom-screen-as-pip)
+      - [How to Configure Bottom Screen With Opacity](#how-to-configure-bottom-screen-with-opacity)
 
 ***
 
@@ -193,4 +196,70 @@ For a visual on how to install custom textures, watch the following GIF:
 
 ***
 
+## How to Configure Bottom Screen as PiP
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
+Credit: `NexLevel`
+
+Citra allows you to configure the bottom screen as a sort of PiP (Picture in Picture) overlay on the top screen, by editing the qt-config file. 
+
+**Here's How**
+
+(Add specific steps)
+
+1.
+
+qt-config: 
+
+```
+[Layout]
+custom_top_bottom=784
+custom_top_left=0
+custom_top_right=1280
+custom_top_top=16
+custom_bottom_bottom=800
+custom_bottom_left=520
+custom_bottom_right=760
+custom_bottom_top=620
+custom_second_layer_opacity=33
+custom_layout=true
+layout_option=1
+layout_option\default=false
+```
+
+***
+
+## How to Configure Bottom Screen With Opacity
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+
+Credit: `NexLevel`
+
+A recent update of Citra allows the ability to set the opacity on the bottom screen. In combination with setting the bottom screen as a PiP overlay: [link], you can create a Citra layout that looks like the following: 
+
+**Example 1:** <img src="https://user-images.githubusercontent.com/108900299/219829080-3e871ada-cde0-44b5-9781-0294a9a9fc7b.png" height="300">
+
+**Example 2:** <img src="https://user-images.githubusercontent.com/108900299/219829095-8fe0e1e9-aa15-4750-b917-899373ce10e7.png" height="300">
+ 
+**Here's How**
+
+(Add specific steps)
+
+qt-config: 
+
+```
+[Layout]
+custom_top_bottom=784
+custom_top_left=0
+custom_top_right=1280
+custom_top_top=16
+custom_bottom_bottom=800
+custom_bottom_left=520
+custom_bottom_right=760
+custom_bottom_top=620
+custom_second_layer_opacity=33
+custom_layout=true
+layout_option=1
+layout_option\default=false
+```
+
+***
