@@ -227,6 +227,10 @@ layout_option=1
 layout_option\default=false
 ```
 
+```
+yup you can move up the screen a bit. if you want to keep the same 5:3 aspect ratio, set custom_top_top=0 and custom_top_bottom=768
+```
+
 ***
 
 ## How to Configure Bottom Screen With Opacity
@@ -260,6 +264,10 @@ custom_second_layer_opacity=33
 custom_layout=true
 layout_option=1
 layout_option\default=false
+```
+
+```
+here is my layout config as shown in the screenshots. the opacity can be any integer between 1-100. be sure to remove the default=true lines
 ```
 
 ***
