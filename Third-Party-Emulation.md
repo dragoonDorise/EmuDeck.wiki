@@ -115,7 +115,7 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
    * Leave everything else as is
 7. Click `Save` in the top right
 8. In Lutris, select your Model 2 shortcut, and click `Play` in the bottom left, wait, it'll take a moment while it creates a Wine prefix
-9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option under the `Emulator` dropdown menu in the top left 
+9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option on the right side of the GUI
 
 ### Configuration
 
