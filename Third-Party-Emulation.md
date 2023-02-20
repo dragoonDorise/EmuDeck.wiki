@@ -117,12 +117,6 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 8. In Lutris, select your Model 2 shortcut, and click `Play` in the bottom left, wait, it'll take a moment while it creates a Wine prefix
 9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option on the right side of the GUI
 
-### Configuration
-
-1. Download: ,to `/home/deck/games/Lutris/Games/Model2`
-2. Right click, click `Extract > Extract archive here`
-3. Check `Apply to All`, and click `Overwrite`
-
 ### How to add Model 2 to Steam
 
 1. Open Lutris
