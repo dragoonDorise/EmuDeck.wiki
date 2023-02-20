@@ -140,7 +140,7 @@ Prerequisites:
 
 1. Download `EmulationStation-DE-2.0.0-beta-2023-02-20-x64_SteamDeck.AppImage` from: https://es-de.org/#Download
    * The version number may look different depending on when you are reading this
-2. In `Emulation/tools`, delete `EmulationStation-DE-x64_SteamDeck.AppImage
+2. In `Emulation/tools`, delete `EmulationStation-DE-x64_SteamDeck.AppImage`
 3. Move the AppImage you downloaded in Step 1 to `Emulation/tools`
 4. Rename it to `EmulationStation-DE-x64_SteamDeck.AppImage`
 5. Right click `EmulationStation-DE-x64_SteamDeck.AppImage`, click `Properties`, click `Permissions`, click `Is Executable`
