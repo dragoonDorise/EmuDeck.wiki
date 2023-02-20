@@ -83,10 +83,7 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 1. In `/home/deck/Games`, create a `Lutris` folder
 2. In `/home/deck/Games/Lutris`, create two folders, `Games` and `Prefixes`
 3. In `/home/deck/Games/Lutris/Games`, create a `Model2` folder
-3. In `/home/deck/Games/Lutris/Games/Model2`, create a `ROMs` folder
-5. In `/home/deck/Games/Lutris/Prefixes`, create a `Model2` folder
-
-Finished Product: ![image](https://user-images.githubusercontent.com/108900299/220197474-1ce963cf-61be-42ee-9bec-d159a6a1988d.png)
+4. In `/home/deck/Games/Lutris/Prefixes`, create a `Model2` folder
 
 ### Setting up Lutris
 
