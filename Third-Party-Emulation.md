@@ -76,7 +76,62 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 ### Model 2 Emulator
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Coming Soon:tm:
+**Note:** The following folder locations are recommendations. You can choose a different folder location.
+
+## Setting up Lutris Folders
+
+1. In `/home/deck/Games`, create a `Lutris` folder
+2. In `/home/deck/Games/Lutris`, create two folders, `Games` and `Prefixes`
+3. In `/home/deck/Games/Lutris/Games`, create a `Model2` folder
+3. In `/home/deck/Games/Lutris/Games/Model2`, create a `ROMs` folder
+5. In `/home/deck/Games/Lutris/Prefixes`, create a `Model2` folder
+
+Finished Product: ![image](https://user-images.githubusercontent.com/108900299/220197474-1ce963cf-61be-42ee-9bec-d159a6a1988d.png)
+
+## Setting up Lutris
+
+1. Open Discover, and install Lutris
+2. Open Lutris, click the icon to the right of the `Wine` button under `Runners` on the left 
+3. Install `lutris-GE-Proton7-35`
+
+## Setting up Model 2
+
+1. Download the Model 2 emulator from here: https://drive.google.com/file/d/17o91RALo-0G_wjNZq3NM8VewuIE5nhPZ/view?usp=sharing, place it in `/home/deck/Games/Lutris/Games/Model2`
+2. Right click `Model2.zip`, click `Extract > Extract archive here`
+
+## Adding Model 2 to Lutris
+
+1. Open Lutris
+2. Click the `+` icon in the top left
+3. Click `Add locally installed game`
+4. `Game info` Tab:
+   * Name: `Model 2`
+   * Runner: `Wine (Runs Windows games)`
+5. `Game options` Tab
+   * Executable: `/home/deck/Games/Lutris/Games/Model2/Sega Model 2 UI.exe`
+   * Arguments: Leave blank
+   * Working directory: Leave blank
+   * Wine prefix: `/home/deck/Games/Lutris/Prefixes/Model2`
+   * Prefix architecture: `Auto (default)`
+6. `Runner options` tab
+   * `Wine Version`: `lutris-GE-Proton7-35`
+   * Leave everything else as is
+7. Click `Save` in the top right
+8. In Lutris, select your Model 2 shortcut, and click `Play` in the bottom left, wait, it'll take a moment while it creates a Wine prefix
+9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option under the `Emulator` dropdown menu in the top left 
+
+## Configuration
+
+1. Download: ,to `/home/deck/games/Lutris/Games/Model2`
+2. Right click, click `Extract > Extract archive here`
+3. Check `Apply to All`, and click `Overwrite`
+
+## How to add Model 2 to Steam
+
+1. Open Lutris
+2. Right click `Model 2`
+3. Click `Create Steam shortcut`
+
 
 ***
 
