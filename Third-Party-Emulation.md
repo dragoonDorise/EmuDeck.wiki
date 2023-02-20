@@ -78,7 +78,7 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 **Note:** The following folder locations are recommendations. You can choose a different folder location.
 
-## Setting up Lutris Folders
+### Setting up Lutris Folders
 
 1. In `/home/deck/Games`, create a `Lutris` folder
 2. In `/home/deck/Games/Lutris`, create two folders, `Games` and `Prefixes`
@@ -88,18 +88,18 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 Finished Product: ![image](https://user-images.githubusercontent.com/108900299/220197474-1ce963cf-61be-42ee-9bec-d159a6a1988d.png)
 
-## Setting up Lutris
+### Setting up Lutris
 
 1. Open Discover, and install Lutris
 2. Open Lutris, click the icon to the right of the `Wine` button under `Runners` on the left 
 3. Install `lutris-GE-Proton7-35`
 
-## Setting up Model 2
+### Setting up Model 2
 
 1. Download the Model 2 emulator from here: https://drive.google.com/file/d/17o91RALo-0G_wjNZq3NM8VewuIE5nhPZ/view?usp=sharing, place it in `/home/deck/Games/Lutris/Games/Model2`
 2. Right click `Model2.zip`, click `Extract > Extract archive here`
 
-## Adding Model 2 to Lutris
+### Adding Model 2 to Lutris
 
 1. Open Lutris
 2. Click the `+` icon in the top left
@@ -120,13 +120,13 @@ Finished Product: ![image](https://user-images.githubusercontent.com/108900299/2
 8. In Lutris, select your Model 2 shortcut, and click `Play` in the bottom left, wait, it'll take a moment while it creates a Wine prefix
 9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option under the `Emulator` dropdown menu in the top left 
 
-## Configuration
+### Configuration
 
 1. Download: ,to `/home/deck/games/Lutris/Games/Model2`
 2. Right click, click `Extract > Extract archive here`
 3. Check `Apply to All`, and click `Overwrite`
 
-## How to add Model 2 to Steam
+### How to add Model 2 to Steam
 
 1. Open Lutris
 2. Right click `Model 2`
