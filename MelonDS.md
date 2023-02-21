@@ -22,7 +22,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 2. [MelonDS Tips and Tricks](#melonds-tips-and-tricks)
       - [How to Use Cheats](#how-to-use-cheats)
-      - [How to Set up DSIWare])#how-to-set-up-dsi-ware)
+      - [How to Set up DSIWare](#how-to-set-up-dsi-ware)
 
 ***
 
