@@ -116,3 +116,5 @@ Coming Soon:tm:
 9. Select your 00000000.app as the Executable, then for Metadata select "Download from NUS"
 10. At the main screen, select File -> Boot Firmware
 11. Select your newly-installed DSiWare game and start playing
+
+***
