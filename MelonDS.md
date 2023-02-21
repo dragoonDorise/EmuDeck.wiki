@@ -39,7 +39,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 * ROM Location: `Emulation/roms/nds`
 * BIOS Location: `Emulation/bios`
    * Required BIOS (Nintendo DS): `bios7.bin`, `bios9.bin`, `firmware.bin`
-   * Optional BIOS (DSI): `dsi_bios9.bin`, `dsi_bios7.bin`, `dsi_firmware.bin`, `dsi_nand.bin`
+   * Optional BIOS (Nintendo DSI): `dsi_bios9.bin`, `dsi_bios7.bin`, `dsi_firmware.bin`, `dsi_nand.bin`
 * Saves: `Emulation/saves/melonds/saves`
 * Savestates: `Emulation/saves/melonds/states`
 * Cheats Location: `Emulation/storage/melonds/cheats`
