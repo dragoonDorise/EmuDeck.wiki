@@ -22,7 +22,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 2. [MelonDS Tips and Tricks](#melonds-tips-and-tricks)
       - [How to Use Cheats](#how-to-use-cheats)
-
+      - [How to Set up DSIWare])#how-to-set-up-dsi-ware)
 
 ***
 
@@ -99,3 +99,20 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
 Coming Soon:tm:
+
+***
+
+## How to Set Up DSIWare
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+
+1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS.
+2. Download the latest 0.9.5 version of melonDS
+3. Download or dump the DSi BIOS (USA)
+4. Open melonDS. At the main screen, select Config -> Emu Settings
+5. In General: Console type -> DSi (experimental)
+6. In DSi-mode: Point the ARM9 BIOS, ARM7 BIOS, Firmware, and NAND to the files you acquired
+7. At the main screen, select System -> Manage DSi titles
+8. In DSi Title Manager: Import title
+9. Select your 00000000.app as the Executable, then for Metadata select "Download from NUS"
+10. At the main screen, select File -> Boot Firmware
+11. Select your newly-installed DSiWare game and start playing
