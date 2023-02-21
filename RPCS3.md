@@ -85,7 +85,6 @@ Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
 * Folder Format: `/PS3_GAME/USRDIR/eboot.bin`
-  * `.iso` files can be extracted into a folder (use PowerISO or PeaZip from the Discover Store to extract)
   * Place the folder in `Emulation/roms/ps3`
   * **Visual Reference:** <img src="https://user-images.githubusercontent.com/1683513/197632719-71784143-e637-4dc8-81f4-d61c59d4f28c.png" height="300">
 * Install `.pkg` files directly through the RPCS3 UI
