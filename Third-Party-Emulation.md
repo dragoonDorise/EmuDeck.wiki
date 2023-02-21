@@ -94,7 +94,7 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 ### Setting up Model 2
 
-1. Download the Model 2 emulator from here: https://drive.google.com/file/d/165XXJ06C4Kko_GobGow-oLt98i354c-t/view?usp=sharing, place it in `/home/deck/Games/Lutris/Games`
+1. Download the Model 2 emulator from here: https://www.mediafire.com/file/luw7g37xsvzklvu/Model2.zip/file, place it in `/home/deck/Games/Lutris/Games`
 2. Right click `Model2.zip`, click `Extract > Extract archive here`
 
 ### Adding Model 2 to Lutris
