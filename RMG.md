@@ -111,9 +111,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
-**Needs proofreading/testing**
-
-Before installing a texture pack, you will need to determine if it is HTC, HTS, or PNG. This can usually be confirmed by checking the file extension of one of the files within the texture pack or reading the attached documentation. Follow the respective section below for installing texture packs.
+Before installing a texture pack, you will need to determine if it is HTC, HTS, or PNG. This can usually be confirmed by checking the file extension or reading the attached documentation. Follow the respective section below for installing texture packs.
 
 ### HTC
 
@@ -124,7 +122,17 @@ Before installing a texture pack, you will need to determine if it is HTC, HTS, 
    * <img src="https://user-images.githubusercontent.com/108900299/220504844-73ad1aae-9525-4e07-aa46-a47bcf953a8e.png" height="300">
    * This setting is unchecked by default
 5. Open the `Emulation/storage/RMG/cache` folder
-6. Place your texture pack folder directly into this folder
+6. Place your texture pack file directly into this folder
+
+### HTS
+
+1. Open RMG
+2. Click `Settings` at the top, select `Graphics`
+3. Click the `Texture enhancement` tab
+4. Check `Use file storage instead of memory cache`
+   * <img src="https://user-images.githubusercontent.com/108900299/220504446-d29fc261-9194-43ee-ba19-2c15562ac716.png" height="300">
+5. Open the `Emulation/storage/RMG/cache` folder
+6. Place your texture pack file directly into this folder
 
 ### PNG
 
@@ -136,15 +144,6 @@ Before installing a texture pack, you will need to determine if it is HTC, HTS, 
    * This setting is unchecked by default
 5. Open the `Emulation/storage/RMG/HiResTextures` folder
 6. Place your texture pack folder directly into this folder
-
-### HTS
-
-1. Open RMG
-2. Click `Settings` at the top, select `Graphics`
-3. Click the `Texture enhancement` tab
-4. Check `Use file storage instead of memory cache`
-   * <img src="https://user-images.githubusercontent.com/108900299/220504446-d29fc261-9194-43ee-ba19-2c15562ac716.png" height="300">
-5. Open the `Emulation/storage/RMG/cache` folder
-6. Place your texture pack folder directly into this folder
    
+
 ***
