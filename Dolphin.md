@@ -125,6 +125,7 @@ Updating this Emulator:
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
+
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
 | Menu                         | N/A                                 |
@@ -135,11 +136,11 @@ Updating this Emulator:
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
 | Previous Save Slot           | `Start` + `L1`                      |
-| Shake Nunchuck               | `L2`                                |
+| Shake Nunchuk                | `L2`                                |
 | Shake Wiimote                | `L1`                                |
 | Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
-| Attach/Detach Wiimote        | `Select` + `Left Stick Down`        |
+| Attach/Detach Nunchuk        | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
@@ -148,11 +149,18 @@ Updating this Emulator:
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
+| Unlock FPS*                  | `Start` +  `R2`                     |
+| Increase Emulator Speed*     | `Select` + `R2`                     |
+| Decrease Emulator Speed*     | `Select` + `L2`                     |
+
+**IMPORTANT**
+
+* A `*` next to the hotkey means it is only mapped in the EmuDeck Beta
 
 **List of Wii Profiles Included with EmuDeck**
 
-* Wiimote with Nunchuck
-* Wiimote with Nunchuck and Touchpad Support
+* Wiimote with Nunchuk
+* Wiimote with Nunchuk and Touchpad Support
 * Wiimote with No Attachment
 * Wiimote with No Attachment and Touchpad Support
 * Wii Classic Controller
