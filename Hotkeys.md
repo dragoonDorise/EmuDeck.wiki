@@ -195,8 +195,8 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 
 **List of Wii Profiles Included with EmuDeck**
 
-* Wiimote with Nunchuck
-* Wiimote with Nunchuck and Touchpad Support
+* Wiimote with Nunchuk
+* Wiimote with Nunchuk and Touchpad Support
 * Wiimote with No Attachment
 * Wiimote with No Attachment and Touchpad Support
 * Wii Classic Controller
