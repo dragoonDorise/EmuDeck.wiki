@@ -26,6 +26,7 @@ Github: https://github.com/Rosalie241/RMG
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/com.github.Rosalie241.RMG`
 * Nintendo 64 ROM Location: `Emulation/roms/n64`
 * Nintendo 64DD ROM Location: `Emulation/roms/n64dd`
