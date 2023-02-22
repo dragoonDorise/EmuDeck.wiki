@@ -118,6 +118,10 @@ Rosalie — Today at 1:33 AM
 You can
 Open the graphics settings while in-game and it'll save to the per game profile
 
+HTS & HTC are cache formats
+PNG is the 'source' of the texture packs before it's converted to a cache file
+
+
 ### HTC
 
 1. Open RMG
