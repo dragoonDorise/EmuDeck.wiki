@@ -136,10 +136,12 @@ Before installing a texture pack, you will need to determine if it is HTC, HTS, 
 
 ### PNG
 
+This section goes over enabling `file storage instead of memory cache` in RMG's settings. This is optional, but recommended. 
+
 1. Open RMG
 2. Click `Settings` at the top, select `Graphics`
 3. Click the `Texture enhancement` tab
-4. (Optional but recommended) Check `Use file storage instead of memory cache`
+4. Check `Use file storage instead of memory cache`
    * <img src="https://user-images.githubusercontent.com/108900299/220504446-d29fc261-9194-43ee-ba19-2c15562ac716.png" height="300">
 5. Open the `Emulation/storage/RMG/HiResTextures` folder
 6. Place your texture pack folder directly into this folder
