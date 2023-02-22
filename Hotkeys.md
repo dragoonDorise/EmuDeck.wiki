@@ -172,11 +172,11 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
 | Previous Save Slot           | `Start` + `L1`                      |
-| Shake Nunchuck               | `L2`                                |
+| Shake Nunchuk                | `L2`                                |
 | Shake Wiimote                | `L1`                                |
 | Tilt Wiimote                 | `L2` + Move `Left Stick`            |
 | Sideways Toggle              | `Select` + `R3`                     |
-| Attach/Detach Wiimote        | `Select` + `Left Stick Down`        |
+| Attach/Detach Nunchuk        | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
 | Next Game Profile Select     | `Select` + `Left Stick Up`          |
