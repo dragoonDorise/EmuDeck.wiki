@@ -137,9 +137,10 @@ Watch the following GIF for a visual:
 
 ### Method 1:  Directories interpreted as files (Recommended)
 
-1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
-2. Place all of your bin/cue or chd files with the m3u file in a folder. 
-3. Rename the folder to match the m3u file exactly. 
+1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file`
+2. Place all of your disc files with the M3U file in a folder
+3. Rename the folder to match the M3U file exactly including the file extension `.m3u`
+   * Example: <img src="https://user-images.githubusercontent.com/108900299/220529984-3a333b70-ad70-4815-8490-45236414cd9a.png" height="300">
 
 **Note:** 
 
