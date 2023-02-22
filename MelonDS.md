@@ -101,21 +101,21 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 **Note:** MelonDS does not currently support importing cheats from a database file.
 
-### Enabling Cheats in MelonDS
+### How to Enable Cheats in MelonDS
 
 1. Open MelonDS
 2. Click `System` at the top
 3. Check `Enable cheats`
     * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
 
-### Downloading the Cheats Database
+### How to Download the Cheats Database
 
 1. Open https://db.universal-team.net/ds/ndsi-cheat-databases, right click `cheats.xml`, and click `Save As`
 2. Place it in `Emulation/storage/melonds/cheats`
     * This folder placement is optional, you may place it wherever you want
 3. To view, right click `cheats.xml`, open with a text editor of your choice
 
-### Using the Cheats Database
+### How to Use the Cheats Database
 
 **Note:** It's recommended you do this in Desktop mode so you can easily copy from the cheats database into MelonDS. After adding cheats, you can use MelonDS in Game Mode. 
 
