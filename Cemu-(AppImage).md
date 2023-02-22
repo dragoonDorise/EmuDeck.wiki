@@ -16,7 +16,7 @@ Compatibility List: https://compat.cemu.info/
       - [How to Launch Cemu in Desktop Mode](#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](#file-formats)
       - [How to Convert to WUA](#how-to-convert-to-wua)
-      - [How to Install DLC and Updates]#how-to-install-dlc-and-updates)
+      - [How to Install DLC and Updates](#how-to-install-dlc-and-updates)
       - [Hotkeys](#hotkeys)
       - [Known Issues](#known-issues)
 
