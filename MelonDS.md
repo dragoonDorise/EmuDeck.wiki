@@ -36,6 +36,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 
 * Config Location: `/home/deck/.var/app/net.kuribo64.melonDS`
+* Type of Emulator: Flatpak
 * ROM Location: `Emulation/roms/nds`
 * BIOS Location: `Emulation/bios`
    * Required BIOS (Nintendo DS): `bios7.bin`, `bios9.bin`, `firmware.bin`
