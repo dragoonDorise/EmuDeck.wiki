@@ -119,7 +119,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 **Note:** It's recommended you do this in Desktop mode so you can easily copy from the cheats database into MelonDS. After adding cheats, you can use MelonDS in Game Mode. 
 
-1. Open the `cheats.xml` you downloaded from the `Downloading the Cheats Database` section
+1. Open the `cheats.xml` you downloaded from the `How to Download the Cheats Database` section
 2. `CTRL` + `F` the game you are adding cheats to
 3. Copy the blocks of alphanumerical strings between the two `<codes> <codes>` for your respective cheat
    * Example: <img src="https://user-images.githubusercontent.com/108900299/220517493-9305654f-660e-4845-8210-ea1da61ce2b2.png" height="300">
