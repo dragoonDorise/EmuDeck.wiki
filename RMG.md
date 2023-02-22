@@ -123,7 +123,7 @@ Before installing a texture pack, you will need to determine if it is HTC, HTS, 
 4. Make sure `Use file storage instead of memory cache` is unchecked
    * <img src="https://user-images.githubusercontent.com/108900299/220504844-73ad1aae-9525-4e07-aa46-a47bcf953a8e.png" height="300">
    * This setting is unchecked by default
-5. Open the `Emulation/storage/RMG/HiResTextures` folder
+5. Open the `Emulation/storage/RMG/cache` folder
 6. Place your texture pack folder directly into this folder
 
 ### PNG
