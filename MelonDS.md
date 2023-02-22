@@ -105,7 +105,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 1. Open https://db.universal-team.net/ds/ndsi-cheat-databases, right click `cheats.xml`, and click `Save As`
 2. Place it in `Emulation/storage/melonds/cheats`
-   * This folder placement is optional, you may place it wherever you want
+    * This folder placement is optional, you may place it wherever you want
 3. Right click, open with a text editor of your choice
 
 ### Enabling Cheats in MelonDS
@@ -113,7 +113,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 1. Open MelonDS
 2. Click `System` at the top
 3. Check `Enable cheats`
-   * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
 
 ### Using the Cheats Database
 
@@ -129,11 +129,11 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 8. Create a `New Category`
 9. Click `New AR Code`
 10. Match the name of the AR Code to the cheat you located in Step 3
-   * The name is flexible, you may name it whatever you would like
+    * The name is flexible, you may name it whatever you would like
 11. Paste the code you copied from Step 3, it will appear as red text
 13. Format the cheat so there are two blocks of code per line
-   * Original: <img src="https://user-images.githubusercontent.com/108900299/220517044-dc4c547b-7a13-4a42-aa34-c3f36786c320.png" height ="300">
-   * Corrected: <img src="https://user-images.githubusercontent.com/108900299/220516960-47147c37-d914-4ced-9893-f5b9c9e47781.png" height="300">
+    * Original: <img src="https://user-images.githubusercontent.com/108900299/220517044-dc4c547b-7a13-4a42-aa34-c3f36786c320.png" height ="300">
+    * Corrected: <img src="https://user-images.githubusercontent.com/108900299/220516960-47147c37-d914-4ced-9893-f5b9c9e47781.png" height="300">
 14. Some cheats are automatically activated, others will require a button combo. Look at the `cheats.xml` file to see if a button combo is required to activate your cheat
 
 ***
