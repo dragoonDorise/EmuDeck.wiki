@@ -99,7 +99,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 ## How to Use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-**Note:** MelonDS not currently support importing cheats from a database.
+**Note:** MelonDS does not currently support importing cheats from a database file.
 
 ### Downloading the Cheats Database
 
