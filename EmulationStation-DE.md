@@ -151,7 +151,10 @@ Watch the following GIF for a visual:
 ### Method 2: Create an m3u file and hide each of the disc entries in EmulationStation-DE
 
 1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
-2. In EmulationStation-DE, press select on a disc entry, press `EDIT THIS GAME'S METADATA`, scroll down, toggle on `Hidden`, press `save`, `apply`.
-3. Repeat for each disc entry. 
+2. In EmulationStation-DE, press `Start`, `Other Settings`, toggle `Show Hidden Files and Folders` off
+   * <img src="https://user-images.githubusercontent.com/108900299/220524817-c303138a-34e6-403d-aa3a-fec8e9861ff3.png" height="300">
+3. For each disc entry, press select, press `Edit This Game's Metadata`, scroll down, toggle on `Hidden`, press `Save`, `Apply`
+3. Repeat for each disc entry
+
 
 ***
