@@ -99,7 +99,42 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 ## How to Use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-Coming Soon:tm:
+**Note:** MelonDS not currently support importing cheats from a database.
+
+### Downloading the Cheats Database
+
+1. Open https://db.universal-team.net/ds/ndsi-cheat-databases, right click `cheats.xml`, and click `Save As`
+2. Place it in `Emulation/storage/melonds/cheats`
+   * This folder placement is optional, you may place it wherever you want
+3. Right click, open with a text editor of your choice
+
+### Enabling Cheats in MelonDS
+
+1. Open MelonDS
+2. Click `System` at the top
+3. Check `Enable cheats`
+   * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
+
+### Using the Cheats Database
+
+**Note:** It's recommended you do this in Desktop mode so you can easily copy from the cheats database into MelonDS. After adding cheats, you can use MelonDS in Game Mode. 
+
+1. Open the `cheats.xml` you downloaded from the `Downloading the Cheats Database`
+2. `CTRL` + `F` the game
+3. Copy the blocks of alphanumerical strings between the two `<codes> <codes>` for your respective cheat
+4. Open MelonDS
+5. Open a ROM
+6. Click `System` at the top
+7. Click `Setup cheat codes`
+8. Create a `New Category`
+9. Click `New AR Code`
+10. Match the name of the AR Code to the cheat you located in Step 3
+   * The name is flexible, you may name it whatever you would like
+11. Paste the code you copied from Step 3, it will appear as red text
+13. Format the cheat so there are two blocks of code per line
+   * Original: <img src="https://user-images.githubusercontent.com/108900299/220517044-dc4c547b-7a13-4a42-aa34-c3f36786c320.png" height ="300">
+   * Corrected: <img src="https://user-images.githubusercontent.com/108900299/220516960-47147c37-d914-4ced-9893-f5b9c9e47781.png" height="300">
+14. Some cheats are automatically activated, others will require a button combo. Look at the `cheats.xml` file to see if a button combo is required to activate your cheat
 
 ***
 
