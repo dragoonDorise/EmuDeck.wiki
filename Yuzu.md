@@ -51,7 +51,8 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
-* Config Location: `/home/deck/.local/share/yuzu/`
+* Config Location: `/home/deck/.config/yuzu/`
+* Default storage Location: `/home/deck/.share/local/yuzu/`
 * Persistent Storage: `Emulation/storage/yuzu`
   * Contains: `dump`, `load`, `nand`, `screenshots`, `sdmc`, and `tas`
 * ROMs: `Emulation/roms/switch/`
