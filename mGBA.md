@@ -19,6 +19,8 @@ Github: https://github.com/mgba-emu/mgba
 
 2. [mGBA Tips and Tricks](#mgba-tips-and-tricks)
       - [How to Use the Gyro Sensor](#how-to-use-the-gyro-sensor)
+      - [How to Use the Tilt Sensor](#how-to-use-the-tilt-sensor)
+
 
 
 ***
@@ -31,6 +33,7 @@ Github: https://github.com/mgba-emu/mgba
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
 
+* Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/mGBA.AppImage`
 * Config Location: `/home/deck/.config/mgba`
 * Gameboy Advance ROM location: `Emulation/roms/gba`
@@ -122,4 +125,66 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Use the Gyro Sensor
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
 
-Coming Soon:tm:
+**Supported Games**
+
+* WarioWare: Twisted! 
+
+**Note:** Yoshi Topsy-Turvy and Kirby Tilt 'n' Tumble use the tilt sensor instead. Read: https://github.com/dragoonDorise/EmuDeck/wiki/mgba#how-to-use-the-tilt-sensor for instructions. 
+
+### How to Configure mGBA
+
+1. Open `/home/deck/.config/mgba
+   * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `View hidden files`
+2. Right click `config.ini`, click `Open with Kate` or a text editor of your choice
+3. Under `gba.input-profile.03000000de280000ff11000001000000`, use the following template:
+```
+tiltAxisY=4
+gyroAxisX=3
+gyroAxisZ=3
+gyroSensitivity=2.2e+09
+tiltAxisX=2
+gyroAxisY=1
+```
+4. Save the file and exit out
+5. Open mGBA
+6. Click `Tools` at the top
+7. Click `Game Pak sensors...`
+8. Set the sensitivity in the bottom right to `34`
+
+### How to Configure Steam Input
+
+1. In Game Mode, select the `WarioWare: Twisted!` ROM or the mGBA emulator
+2. Click the `Controller` icon
+3. Change the layout to `EmuDeck - mGBA`
+4. Click `Edit Layout`
+5. Select `Gyro` on the left
+6. Gyro Behavior: `As Joystick`
+7. Click the `Gear` icon
+8. Use the following template: 
+```
+Gyro Output Scale: 60
+Gyro Enable Button: Select a behavior of your choice
+Minimum Joystick X Output Value: 1
+Minimum Joystick Y Output Value: 1
+```
+9. Back out, and select `Joysticks` on the left
+10. Click the `Gear` icon to the right of `Right Joystick Behavior`
+11. Set `Deadzone Type` to `Default`
+
+
+***
+
+## How to Use the Tilt Sensor
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+
+**Supported Games**
+
+* Yoshi Topsy-Turvy 
+* Kirby Tilt 'n' Tumble
+
+
+**Note:** For WarioWare: Twisted!, use the gyro sensor instead. Read: https://github.com/dragoonDorise/EmuDeck/wiki/mgba#how-to-use-the-gyro-sensor for instructions. 
+
+Coming soon:tm:
+
+***
