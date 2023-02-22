@@ -115,8 +115,6 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 Before installing a texture pack, you will need to determine if it is HTC, HTS, or PNG. This can usually be confirmed by checking the file extension of one of the files within the texture pack or reading the attached documentation. Follow the respective section below for installing texture packs.
 
-**Note:** You will need to be using the GLideN64 video plugin. ParaLLEl and angrylion do not support texture packs. 
-
 ### HTC
 
 1. Open RMG
