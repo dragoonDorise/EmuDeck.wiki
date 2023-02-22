@@ -135,7 +135,7 @@ Watch the following GIF for a visual:
 
 ***
 
-### Method 1:  Directories interpreted as files
+### Method 1:  Directories interpreted as files (Recommended)
 
 1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#method-1-creating-an-m3u-file on how to create an m3u file.
 2. Place all of your bin/cue or chd files with the m3u file in a folder. 
