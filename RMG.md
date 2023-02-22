@@ -113,6 +113,11 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 Before installing a texture pack, you will need to determine if it is HTC, HTS, or PNG. This can usually be confirmed by checking the file extension or reading the attached documentation. Follow the respective section below for installing texture packs.
 
+One last question, there's no way to disable/enable that on a per game basis right?
+Rosalie — Today at 1:33 AM
+You can
+Open the graphics settings while in-game and it'll save to the per game profile
+
 ### HTC
 
 1. Open RMG
