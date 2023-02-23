@@ -23,6 +23,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [How to Change Shaders](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders)
       - [How to Change Controller Layouts on a Per Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-layouts-on-a-per-game-basis)
       - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
+      - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-set-game-settings-on-a-per-game-basis)
 
 3. [Retroarch Cores](#retroarch-cores)
       1. [Flycast](#flycast)
@@ -248,6 +249,8 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 
 ***
 
+## How to Set Game Settings On a Per-Game Basis
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 # Retroarch Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
