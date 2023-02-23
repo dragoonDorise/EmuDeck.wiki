@@ -20,7 +20,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
-      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-manage-multiple-discs)
+      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-manage-multiple-discs)
       - [How to Change Shaders](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders)
       - [How to Change Controller Layouts on a Per Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-layouts-on-a-per-game-basis)
       - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
