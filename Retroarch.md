@@ -29,14 +29,14 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 3. [Retroarch Cores](#retroarch-cores)
       1. [Flycast](#flycast)
-          1. [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
+          * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
       2. [MelonDS](#melonds)
-          1. [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
+          * [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
       3. [Mupen64Plus-Next](#mupen64Plus-next)
-          1. [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
+          * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
       4. [Neko Project II Kai](#neko-project-ii-kai)
-          1. [Configuring controls](#configuring-controls)
-          2. [Section Name #2 Here](#section-name-2-here)
+          * [Configuring controls](#configuring-controls)
+          * [Section Name #2 Here](#section-name-2-here)
 
 ***
 
