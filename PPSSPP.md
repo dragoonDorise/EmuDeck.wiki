@@ -117,6 +117,23 @@ The PPSSPP Flatpak (installed by EmuDeck) does not use a named Memstick folder t
 * Some DLC content cannot be accessed until finishing the game
 * Some DLC content can be accessed in different or hidden parts of the settings menu
 
+#### Rock Band Unplugged DLC and Music Management
+
+Rock Band Unplugged requires additional configuration to enable DLC and additional music tracks properly.
+
+**How to Configure the Memstick Folder for Rock Band Unplugged**
+
+* Folder: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/GAME`
+   * Create a `GAME` folder if one does not exist already
+   * Place DLC folder (to enable additional music tracks) in this folder
+* Folder: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/seplugins`
+   * Create a `seplugins` folder if one does not exist already
+   * Place plugin contents directly into this folder
+* File: `game.txt`, placed in `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP/seplugins`
+   * Create a `game.txt` file and place in this folder
+   * Contents of the `game.txt` file: `ms0:/seplugins/nploader.prx 1`
+
+
 ***
 
 ## Hotkeys
