@@ -102,7 +102,6 @@ Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamO
 This compatibility list primarily comes from the EmuDeck Discord. If you have any additions, either edit this page or send a message in the Xenia channel. 
 
 ### Playable Games
-
 * GoldenEye 007 (XBLA)
   * Works, runs well
   * Tested Date: `Unknown`
@@ -113,6 +112,12 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
 * Alien Hominid HD (XBLA)
   * Works, runs well
   * Tested Date: `Unknown`
+* Feeding Frenzy (XBLA)
+  * Runs perfectly under Vulkan, graphical glitches when using DirectX12
+  * Tested Date: `February 24th, 2023`
+* Geometry Wars Evolved (XBLA)
+  * Runs perfectly under Vulkan
+  * Tested Date: `February 24th, 2023`
 
 ### Non-Playable Games
 
