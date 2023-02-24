@@ -121,6 +121,9 @@ This compatibility list primarily comes from the EmuDeck Discord. If you have an
 
 ### Non-Playable Games
 
+* Rayman Legends (DISC GAME)
+  * Crashes on Vulkan, Runs very smooth on DX12 with heavy artifacts on top and middle of screen
+  * Tested Date `February 24th, 2023`
 * Perfect Dark (XBLA)
   * Major z fighting issues and missing graphics
   * Tested Date: `Unknown`
