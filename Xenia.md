@@ -101,7 +101,7 @@ Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamO
 
 This compatibility list primarily comes from the EmuDeck Discord. If you have any additions, either edit this page or send a message in the Xenia channel. 
 
-This section should be used in tandem with the EmuDeck community compatibility list: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform. If you add a game to this section, please consider adding it to the community compatibility list as well. 
+This section should be used in tandem with the EmuDeck community compatibility list: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform. If you add a game to this section, consider adding it to the community compatibility list as well. 
 
 ### Playable Games
 * GoldenEye 007 (XBLA)
