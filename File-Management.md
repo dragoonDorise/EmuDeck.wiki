@@ -76,7 +76,18 @@ Watch the following GIF for a visual:
 ## How to Swap out AppImages and Binaries
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
 
-**Supported Emulators/Tools**
+#### Preface
+
+Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the emulator in `/home/deck/Applications`. 
+
+Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
+
+Your ROMs launch using a script created by EmuDeck, which look for the corresponding emulator, depending on how it is installed. In the case of PCSX2 and Yuzu, the script looks for two things: 
+
+* The most recently downloaded version in `/home/deck/Applications`, based on the file date.
+* The emulator name at the beginning of the file. Anything after the emulator name is ignored. `pcsx2-Qt` in the case of PCSX2 and `Yuzu` in the case of Yuzu. For example, if the latest version of `Yuzu` is `1351` and you would like to downgrade to `1349`. You could name the `Yuzu.AppImage` file `Yuzu-1349.AppImage`, and EmuDeck's script will ignore the `-1349` in the file name, allowing you to record which versions of Yuzu you are using. 
+
+#### List of Supported Emulators and Tools
 
 * Cemu (Swap out its EXE)
   * Executable Location: `Emulation/roms/wiiu/cemu.exe`
@@ -99,17 +110,19 @@ Watch the following GIF for a visual:
   * Executable Location: `/home/deck/Applications/yuzu.AppImage`
   * Download Link: https://github.com/yuzu-emu/yuzu-mainline/releases
 
-Sometimes, when an emulator updates, there can be regressions for certain games or bugs that break the emulator temporarily. You can downgrade to a previous version by replacing the files in `/home/deck/Applications`. Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
+#### How to Swap Out Emulators
 
-You do not have to match the original name to Yuzu, which may help with keeping track of which versions you have installed. As long as your replaced file retains the original emulator's name, you can add whatever string of characters after the emulator name. For example, `Yuzu1180.AppImage`, allows you to record your current version number and still works properly with EmuDeck's integrations. 
-
-**Here's How:**
-
-1. Download the version of the emulator you would like to use, from the list above. 
-2. Open the respective emulator location, using the list above.
-3. Rename or delete the original emulator file.
-   1. Rename it so it can be distinguished from your downloaded file (`Yuzu` to `Yauzu` or add a `.bak` to the end of the file extension) 
-4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, check `Is executable`. 
+1. Download the version of the emulator you would like to use, from the list above to your `/home/deck/Downloads` folder
+2. Open the respective emulator folder location, using the list above: https://github.com/dragoonDorise/EmuDeck/wiki/file-management#list-of-supported-emulators-and-tools
+3. Move the downloaded emulator from Step 1 to the folder in Step 2
+3. Rename or delete the original emulator file
+   * Rename it so it can be distinguished from your downloaded file
+   * Example: 
+        * Rename `Yuzu.AppImage` to `Yauzu`
+        * Rename `Yuzu.AppImage` to add a `.bak` to the end of the file extension, `Yuzu.AppImage.bak` 
+        * Rename `Yuzu.AppImage` to add the version number, `Yuzu-1351.AppImage`
+4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, check `Is executable`
+5. Your games will now launch using the version of the emulator you downloaded
 
 Watch the following GIF for a visual (Yuzu is being used as an example in this GIF):
 
