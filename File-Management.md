@@ -117,7 +117,7 @@ Your ROMs launch using a script created by EmuDeck, which look for the correspon
 3. Move the downloaded emulator from Step 1 to the folder in Step 2
 3. Rename or delete the original emulator file
    * Rename it so it can be distinguished from your downloaded file
-   * Example: 
+   * A Few Examples: 
         * Rename `Yuzu.AppImage` to `Yauzu`
         * Rename `Yuzu.AppImage` to add a `.bak` to the end of the file extension, `Yuzu.AppImage.bak` 
         * Rename `Yuzu.AppImage` to add the version number, `Yuzu-1351.AppImage`
