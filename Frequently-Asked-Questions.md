@@ -853,7 +853,7 @@ Use a flash drive or a removable storage device that can be read on both Windows
 2. Install Flatseal from Discover (Shopping Bag icon) in desktop mode
 3. Open Flatseal
 4. Under `Filesystem`, toggle `All system files, filesystem=host`
-   1. <img src="https://user-images.githubusercontent.com/108900299/211130727-6ccad2e8-2092-4d7c-a83d-2ecdc97555d1.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/211130727-6ccad2e8-2092-4d7c-a83d-2ecdc97555d1.png" height="300">
 
 #### On the Non-Steam Deck PC
 
