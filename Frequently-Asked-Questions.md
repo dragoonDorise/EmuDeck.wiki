@@ -859,7 +859,18 @@ Use a flash drive or a removable storage device that can be read on both Windows
 
 1. Install AnyDesk on your other PC from the website: https://anydesk.com/ 
 2. Connect to your Steam Deck
-3. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC. 
+3. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC
+
+**How to use AnyDesk to Transfer Files**
+
+1. Connect to your Steam Deck
+2. Click the box with a right arrow at the top
+   * <img src="https://user-images.githubusercontent.com/108900299/221331901-c8699d5d-18c0-40aa-9f28-1b14db691052.png" height="300">
+3. Your non-Steam Deck PC will be on the left side of the screen, your Steam Deck will be on the right side of the screen, right click files on either side to `Upload` or `Download` to the respective devices
+
+**Tips**
+
+* Your SD Card path is `/run/media/...`. To navigate to your SD Card, click the `..` dots at the top until you are in the `/` directory. You will see the `run` folder, you can navigate to the remaining folders from here
 
 ***
 
