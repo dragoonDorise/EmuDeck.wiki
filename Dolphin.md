@@ -514,7 +514,9 @@ Example, to use OpenGL for only Super Paper Mario:
 
 **Preface:** To use the Mayflash DolphinBar, you need to blacklist it from Steam to properly allow it to work with Dolphin in Game Mode.
 
-**How to Use a Mayflash DolphinBar in Game Mode**
+**Note:** This section is specifically for the Mayflash Dolphinbar. Read: https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin#how-to-configure-real-wiimotes, for information on how to configure `Real Wiimotes`. 
+
+#### How to Use a Mayflash DolphinBar in Game Mode
 
 1. Back up `/home/deck/.local/share/Steam/config/config.vdf`
 2. Right click `config.vdf`, click `Open with Kate`
@@ -524,6 +526,7 @@ Example, to use OpenGL for only Super Paper Mario:
     "SteamOSScreenUnderscanEnabled"        "1"
 }
 ```
+   * <img src="https://user-images.githubusercontent.com/108900299/221374142-3f4a10f1-aea6-4471-b9a6-64fad8bc93eb.png" height="300">
 4. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
 
 ***
