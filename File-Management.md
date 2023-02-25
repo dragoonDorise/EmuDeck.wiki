@@ -120,7 +120,7 @@ Your ROMs launch using a script created by EmuDeck, which look for the correspon
    * A Few Examples: 
         * Rename `Yuzu.AppImage` to `Yauzu.AppImage`
         * Rename `Yuzu.AppImage` to add a `.bak` to the end of the file extension, `Yuzu.AppImage.bak` 
-        * Rename `Yuzu.AppImage` to add the version number, `Yuzu-1351.AppImage`
+        * Rename `Yuzu.AppImage` to add the version number. For example, if the latest version is 1351, rename it to `Yuzu-1351.AppImage`
 4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, check `Is executable`
 5. Your games will now launch using the version of the emulator you downloaded
 
