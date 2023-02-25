@@ -727,7 +727,7 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 #### On the Non-Steam Deck PC
 
-Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck). Select one of the two and follow the respective guides below. 
+Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck). Select one of the two and follow the respective guide below. 
 
 ***
 
