@@ -82,7 +82,7 @@ Sometimes, when an emulator updates, there can be regressions for certain games 
 
 Additionally for Yuzu, you can also use this feature to download the `Early Access` version of Yuzu. 
 
-Your ROMs launch using a script created by EmuDeck, which look for the corresponding emulator, depending on how it is installed. In the case of PCSX2 and Yuzu, the script looks for two things: 
+For some emulators, your ROMs launch using a script created by EmuDeck, which look for the corresponding emulator, depending on how it is installed or downloaded. In the case of PCSX2 and Yuzu, the script looks for two things: 
 
 * The most recently downloaded version in `/home/deck/Applications`, based on the file date.
 * The emulator name at the beginning of the file. Anything after the emulator name is ignored. `pcsx2-Qt` in the case of PCSX2 and `Yuzu` in the case of Yuzu. For example, if the latest version of `Yuzu` is `1351` and you would like to downgrade to `1349`. When you download `yuzu 1349`, you could rename it to `Yuzu-1349.AppImage`, and EmuDeck's script will ignore the `-1349` in the file name, allowing you to record which versions of Yuzu you are using through the file name. 
