@@ -715,7 +715,7 @@ Do one of the following options to disable `sshd` (not necessary until after you
 ### Tutorial 1: Text
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
-**On the Steam Deck**
+#### On the Steam Deck
 
 1. Open `Konsole`
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
@@ -725,13 +725,13 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 ***
 
-**On the Non-Steam Deck PC**
+#### On the Non-Steam Deck PC
 
-Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck)
+Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck). Select one of the two and follow the respective guides below. 
 
 ***
 
-**Filezilla**
+#### How to Use Filezilla 
 
 1. Install FileZilla: https://filezilla-project.org/ on your non-Steam Deck PC
    * No additional program is needed on the Steam Deck
@@ -752,7 +752,7 @@ Install Filezilla or WinSCP on your computer (No additional program is needed on
 
 ***
 
-**WinSCP**
+#### How to Use WinSCP  
 
 1. Install WINSCP: https://winscp.net/eng/index.php on your non-Steam Deck PC
    * No additional program is needed on the Steam Deck
@@ -799,7 +799,7 @@ DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a 
 
 ***
 
-**Installing DeckMTP**
+#### How to Install DeckMTP
 
 1. Boot to desktop mode and open `Konsole`
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
@@ -819,7 +819,7 @@ DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a 
 
 ***
 
-**Setting up DeckMTP**
+#### How to Set up DeckMTP
 
 DeckMTP requires enabling DRD. 
 
@@ -847,7 +847,7 @@ Use a flash drive or a removable storage device that can be read on both Windows
 ### Method 4: AnyDesk
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
-**Steam Deck**
+#### On the Steam Deck
 
 1. Install Anydesk from Discover (Shopping Bag icon) in desktop mode
 2. Install Flatseal from Discover (Shopping Bag icon) in desktop mode
@@ -855,20 +855,20 @@ Use a flash drive or a removable storage device that can be read on both Windows
 4. Under `Filesystem`, toggle `All system files, filesystem=host`
    1. <img src="https://user-images.githubusercontent.com/108900299/211130727-6ccad2e8-2092-4d7c-a83d-2ecdc97555d1.png" height="300">
 
-**Non-Steam Deck PC**
+#### On the Non-Steam Deck PC
 
 1. Install AnyDesk on your other PC from the website: https://anydesk.com/ 
 2. Connect to your Steam Deck
 3. Use AnyDesk's file transfer feature to transfer files between your Steam Deck and non Steam Deck PC
 
-**How to use AnyDesk to Transfer Files**
+#### How to use AnyDesk to Transfer Files
 
 1. Connect to your Steam Deck
 2. Click the box with a right arrow at the top
    * <img src="https://user-images.githubusercontent.com/108900299/221331901-c8699d5d-18c0-40aa-9f28-1b14db691052.png" height="300">
 3. Your non-Steam Deck PC will be on the left side of the screen, your Steam Deck will be on the right side of the screen, right click files on either side to `Upload` or `Download` to the respective devices
 
-**Tips**
+#### Tips
 
 * Your SD Card path is `/run/media/...`. To navigate to your SD Card, click the `..` dots at the top until you are in the `/` directory. You will see the `run` folder, you can navigate to the remaining folders from here
 
