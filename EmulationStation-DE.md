@@ -79,6 +79,10 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 ## How to Add EmulationStation-DE to your Steam Library
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
+In Desktop Mode, you can open `EmulationStation-DE` by opening the executable here: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`. However, it's recommended you add EmulationStation-DE to Steam through Steam ROM Manager so you can use it in Game Mode as a front-end for your ROMs.
+
+**Here's How**
+
 1. In Desktop Mode, open Steam Rom Manager 
 2. Turn all the parsers off except for `EmulationStation-DE`
    * It's recommended to turn on the `Emulators` parser as well so you can configure your Emulators directly in `Game Mode`
