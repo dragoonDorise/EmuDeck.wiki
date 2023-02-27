@@ -6,7 +6,7 @@ EmuDeck installs EmulationStation-DE, which allows you to manage your ROMs throu
 
 Website: https://es-de.org/
 
-Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
+EmulationStation-DE's Wiki: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 
 EmulationStation-DE's FAQ: https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md
 
