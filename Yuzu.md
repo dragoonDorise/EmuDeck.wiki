@@ -20,7 +20,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [How to Update Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-update-yuzu)
       - [How to Launch Yuzu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-launch-yuzu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
-      - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates)
+      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
@@ -111,7 +111,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 
 ***
 
-## How to Install DLC and Updates
+## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
 DLC and Updates are installed directly through the Yuzu menu. 
