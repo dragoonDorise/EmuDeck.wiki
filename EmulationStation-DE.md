@@ -76,10 +76,16 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 
 ***
 
-## How to add EmulationStation-DE to your Steam Library
+## How to Add EmulationStation-DE to your Steam Library
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
 
-Use Steam Rom Manager and turn all of the parsers except for `EmulationStation-DE`. Click `Preview` in the top left of the application, click `Generate app list`, wait a moment, click `Save app list`, wait for a message to pop up: `Done adding/removing entries`, and now EmulationStation-DE is in your Steam Library. It's recommended to turn on the `Emulators` parser too so you can configure your Emulators directly in `Game Mode`.
+1. In Desktop Mode, open Steam Rom Manager 
+2. Turn all the parsers off except for `EmulationStation-DE`
+   * It's recommended to turn on the `Emulators` parser as well so you can configure your Emulators directly in `Game Mode`
+3. Click `Preview` in the top left of the application
+4. Click `Generate app list`, wait a moment
+5. Click `Save app list`, wait for a message to pop up: `Done adding/removing entries`
+6. EmulationStation-DE will now be added to your Steam Library. 
 
 Watch the following GIF for a visual: 
 
