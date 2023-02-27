@@ -16,6 +16,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
       - [How to Update Retroarch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
       - [How to Launch Retroarch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
+      - [A Breakdown of Overrides](#a-breakdown-of-overrides)
       - [Common Pitfalls](#common-pitfalls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
@@ -98,6 +99,20 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 * Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
+
+
+***
+
+## A Breakdown of Overrides
+
+1. Global = Everything.
+1. Core = Anything run by a specfic cores.
+1. Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
+1. Game = that specific rom.
+
+As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
+
+Do you know how to expand this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
 
 
 ***
