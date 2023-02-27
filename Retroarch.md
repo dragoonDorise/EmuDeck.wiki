@@ -16,8 +16,11 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
       - [How to Update Retroarch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
       - [How to Launch Retroarch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
+      - [Common Pitfalls](#common-pitfalls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
       - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
+
+
 2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-manage-multiple-discs)
@@ -96,6 +99,13 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 * Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam Rom Manager`
 
+
+***
+
+## Common Pitfalls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+* Shaders will only apply if your ROMs are directly in their respective ROM folder. Shaders will not apply if you place your ROMs in sub-folders
 
 ***
 
