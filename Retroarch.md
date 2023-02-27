@@ -104,6 +104,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 ***
 
 ## A Breakdown of Overrides
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 1. Global = Everything.
 1. Core = Anything run by a specfic cores.
