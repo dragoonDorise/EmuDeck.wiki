@@ -56,6 +56,7 @@ Fortunately these M3U files are easy to create.
    * Steam ROM Manager:
         * Steam ROM Manager will still parse all of your discs in addition to the M3U file. To solve this, you can hide each disc entry, and only allow Steam ROM Manager to parse the M3U file
              * How to hide discs in Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager
+             * Alternatively, you can move all of your Multi-Disk games to a new folder, ie. `psx-multidisk`, and keep the .m3u files in the `psx` folder, changing the contents to point to the disks in their new location. This will prevent those disks from being read, as the parsers will not look in the new folders created.
     * EmulationStation-DE:
         * EmulationStation-DE will display all of your discs in addition to the M3U file. You can either hide the discs and only display the M3U or use one of EmulationStation-DE's workarounds to only display the M3U
              * How to hide discs or learn about EmulationStation-DE's workarounds: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
