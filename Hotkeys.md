@@ -179,8 +179,8 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 | Attach/Detach Nunchuk        | `Select` + `Left Stick Down`        |
 | Next Wii Profile Select      | `Select` + `Left Stick Right`       |
 | Previous Wii Profile Select  | `Select` + `Left Stick Left`        |
-| Next Gamecube Profile Select     | `Select` + `Left Stick Up`          |
-| Previous Gamecube Profile Select | `Select` + `Left Stick Down`        |
+| Next Game Profile Select     | `Select` + `Left Stick Up`          |
+| Previous Game Profile Select | `Select` + `Left Stick Down`        |
 | Toggle Aspect Ratio          | `Start` + `DPAD Right`              |
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
