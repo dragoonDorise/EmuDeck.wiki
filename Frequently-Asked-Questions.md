@@ -729,6 +729,13 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck). Select one of the two and follow the respective guide below. 
 
+WinSCP is only available on Windows: https://winscp.net/eng/download.php
+
+Filezilla is available on Linux, Mac, and Windows:
+
+* Windows: https://filezilla-project.org/download.php?platform=win64
+* Mac: https://filezilla-project.org/download.php?platform=osx 
+
 ***
 
 #### How to Use Filezilla 
