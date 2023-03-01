@@ -44,7 +44,119 @@ Link: https://gist.github.com/rawdatafeel/96996c387bc60fcdbfd29fa732e282e7
 ## zelda3: A Link to the Past 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Link: https://gist.github.com/rawdatafeel/e77e2fa4a86d6244765e1d90507f01e7
+## How to Compile zelda3 on the Steam Deck
+
+### What is zelda3?
+
+`A reverse engineered clone of Zelda 3 - A Link to the Past.`
+
+Source: https://github.com/snesrev/zelda3
+
+### Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+### How to Install Distrobox
+
+This will require your sudo password for the setup
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+Add these two lines to `/home/deck/.bashrc` and reload your terminal
+```
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+xhost +si:localuser:$USER
+```
+
+### How to Set Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+4. Enter the following: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+
+### How to Set Up zelda3
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/zelda3`
+4. A `zelda3` folder will be created, place your US Link to the Past ROM in `/home/deck/Applications/zelda3/tables`
+   * SHA256 Hash: `66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb`
+5. Rename the Link to the Past ROM to `zelda3.sfc`
+
+### How to Build zelda3
+
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make`
+3. Wait for it to finish building
+4. To play zelda3, open `zelda3` in `/home/deck/Applications/Distrobox/zelda3/`
+
+### How to Configure zelda3
+
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
+
+**Recommended** 
+
+* Set `ExtendedAspectRatio` to `16:10`
+* Set `Fullscreen` to `1`
+
+### How to Customize Sprites
+
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/sprites-gfx.git`
+2. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+3. Remove the `#` at the beginning of this line: `# LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr`
+4. Replace `megaman-x.2.zspr` with the sprite of your choice
+
+For a full list of sprites, visit: http://alttp.mymm1.com/sprites/
+
+#### To find the file name to place in zelda3.ini
+
+1. On http://alttp.mymm1.com/sprites/, right click the link above the sprite you would like to use, click `Copy Link`
+2. In a new tab, paste the URL
+   * If you press enter, it will download the sprite
+3. The sprite file name will be at the end of the URL
+4. Example (Crewmate): https://alttpr-assets.s3.us-east-2.amazonaws.com/crewmate.2.zspr
+5. In `zelda3.ini`, replace `megaman-x.2.zspr` at the end: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr` with `crewmate2.zspr`
+6. Example: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/crewmate2.zspr`
+
+
+### How to Enable MSU1 CD Soundtrack Files
+
+Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past
+
+**Example**
+
+
+1.  Download `Alternative New Soundtrack For Randomizers by JUD6MENT (updated: Sep 27, 2021)` from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past to your `/home/deck/Downloads` folder
+2. Right click `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021).zip`, click `Extract archive here, autodetect subfolder`
+3. Rename the newly extracted `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021)` folder to `msu`
+   * `msu` is case sensitive
+4. Move the `msu` folder to `/home/deck/Applications/Distrobox/zelda3/`
+5. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+6. Edit the line: `EnableMSU = false` so it instead writes: `EnableMSU = true`
+7. MSU1 CD Soundtrack Files are now enabled
+
+### How to Add zelda3 to Steam
+
+1. In `/home/deck/Applications/Distrobox/zelda3`, right click `zelda3`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
+
    
 *** 
 
