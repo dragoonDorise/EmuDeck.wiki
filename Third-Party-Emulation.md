@@ -44,7 +44,7 @@ Link: https://gist.github.com/rawdatafeel/96996c387bc60fcdbfd29fa732e282e7
 ## zelda3: A Link to the Past 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-## How to Compile zelda3 on the Steam Deck
+### How to Compile zelda3 on the Steam Deck
 
 ### What is zelda3?
 
