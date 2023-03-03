@@ -47,12 +47,14 @@
 
 ***
 
-## Getting Started With Steam Input
+
+
+## Steam Input
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 ***
 
-## Steam Input
+## Getting Started With Steam Input
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 ***
