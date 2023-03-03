@@ -11,4 +11,5 @@
 
 <img src="https://user-images.githubusercontent.com/1683513/197639211-d073fe0a-0af2-4e64-b38a-5ee56f0b97dc.png" width=50% height=50%>
 
-
+3) Retroarch Cores
+> * See: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-cores
