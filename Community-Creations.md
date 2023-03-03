@@ -5,32 +5,34 @@
 # Table of Contents
 
 1. [Controller Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#controller-configurations)
-      1. [Steam Input](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input)
-          1. [Sharing Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-steam-input-layouts)
-          2. [Downloading Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-steam-input-layouts)
-          3. [How to use Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-use-steam-input-layouts)
-          4. [Steam Input Layout 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-1)
-          5. [Nintendo 64 Controller](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#nintendo-64-controller)
-          6. [EmuDeck MelonDS Trackpad](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#emudeck-melonds-trackpad)
-          7. [Steam Input Layout 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-4)
-          8. [Steam Input Layout 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-5)
-          9. [Steam Input Layout 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-6)
-          10. [Steam Input Layout 7](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-7)
+      * [Steam Input](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input)
+          * [Getting Started With Steam Input](#getting-started-with-steam-input)
+               * [How to Share Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-share-steam-input-layouts)
+               * [How to Download Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-download-steam-input-layouts)
+               * [How to use Steam Input Layouts](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-use-steam-input-layouts)
+          * [Community Steam Input Profiles](#community-steam-input-profiles)
+               * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#emulationstation-de)
+               * [Nintendo 64 Controller](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#nintendo-64-controller)
+               * [Steam Input Layout 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-4)
+               * [Steam Input Layout 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-5)
+               * [Steam Input Layout 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-6)
+               * [Steam Input Layout 7](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input-layout-7)
       2. [Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin)
-          1. [Sharing Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles)
-          2. [Downloading Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#downloading-dolphin-profiles)
-          3. [Dolphin Config 1](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-1)
-          4. [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
-          5. [Wiimote Motion Controls With No Attachment](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-no-attachment)
-          6. [Super Mario Galaxy 1 and 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#super-mario-galaxy-1-and-2)
-          7. [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
-          8. [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-6)
+          * [Getting Started With Dolphin Profiles](#getting-started-with-dolphin-profiles)
+               * [How to Share Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-share-dolphin-profiles)
+               * [How to Download Dolphin Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-download-dolphin-profiles)
+          * [Community Dolphin Profiles](#community-dolphin-profiles)
+               * [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
+               * [Wiimote Motion Controls With No Attachment](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-no-attachment)
+               * [Super Mario Galaxy 1 and 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#super-mario-galaxy-1-and-2)
+               * [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
+               * [Dolphin Config 6](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-6)
 
 2. [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#special-game-configurations)
-      1. [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#rpcs3-playstation-3)
-          1. [Metal Gear Solid 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#metal-gear-solid-4)
-      2. [Yuzu (Nintendo Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch)
-          1. [The Legend of Zelda: Link's Awakening](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#the-legend-of-zelda-links-awakening)
+      * [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#rpcs3-playstation-3)
+          * [Metal Gear Solid 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#metal-gear-solid-4)
+      * [Yuzu (Nintendo Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#yuzu-nintendo-switch)
+          * [The Legend of Zelda: Link's Awakening](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#the-legend-of-zelda-links-awakening)
 
 3. [Tools and Utilities](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#tools-and-utilities)
       1. [How to Set Up SyncThing](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#how-to-set-up-syncthing)
@@ -45,12 +47,17 @@
 
 ***
 
+## Getting Started With Steam Input
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+***
+
 ## Steam Input
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 ***
 
-### Sharing Steam Input Layouts
+### How to Share Steam Input Layouts
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 This section will go over how to share and post your Steam Input Layouts on this page. 
@@ -124,7 +131,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 
 ***
 
-### Downloading Steam Input Layouts
+### How to Download Steam Input Layouts
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 **Tutorial**
@@ -149,152 +156,192 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 
 <img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
 
-
-
 ***
-### Steam Input Layout 1
+
+## Community Steam Input Profiles 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-**Sample Profile**
+***
+### EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
-**Profile Name:** `ppsspp_controller_config.vdf`
+**Description:** This Steam Input profile for EmulationStation-DE allows you to swap between PPSSPP, Citra, Cemu, and DuckStation Steam Input profiles on the fly. Use the left touchpad to select which Steam Input profile you would like to use. If your emulator lacks a Steam Input profile, you can select the `No Profile` option instead. 
+
+**Profile Name:** `emulationstation-de_controller_config.vdf`
 
 ```
 "controller_mappings"
 {
 	"version"		"3"
 	"revision"		"21"
-	"title"		"EmuDeck - PPSSPP Standalone"
-	"description"		"Left Touchpad quick actions. Long press to perform an action"
+	"title"		"EmuDeck - EmulationStation-DE"
+	"description"		"Left Touchpad - Quick Actions. Long press to perform an action."
 	"creator"		"76561198025051816"
 	"progenitor"		""
-	"url"		        "template://ppsspp_controller_config.vdf"
+	"url"		"template://emulationstation-de_controller_config.vdf"
 	"export_type"		"template"
 	"controller_type"		"controller_neptune"
+	"controller_caps"		"23117823"
 	"major_revision"		"0"
 	"minor_revision"		"0"
 	"Timestamp"		"4"
+	"actions"
+	{
+		"Default"
+		{
+			"title"		"Default"
+			"legacy_set"		"1"
+		}
+		"Preset_1000001"
+		{
+			"title"		"Cemu"
+			"legacy_set"		"1"
+		}
+		"Preset_1000002"
+		{
+			"title"		"Citra"
+			"legacy_set"		"1"
+		}
+		"Preset_1000003"
+		{
+			"title"		"PPSSPP"
+			"legacy_set"		"1"
+		}
+		"Preset_1000004"
+		{
+			"title"		"DuckStation"
+			"legacy_set"		"1"
+		}
+		"Preset_1000005"
+		{
+			"title"		"No Profile"
+			"legacy_set"		"1"
+		}
+	}
+	"action_layers"
+	{
+	}
 	"localization"
 	{
 		"english"
 		{
-			"title"		"PPSSPP Menu Hotkeys"
-			"description"		"PPSSPP Menu Hotkeys"
+			"title"		"Gamepad with Mouse Trackpad"
+			"description"		"The template works best for games that are designed with a gamepad in mind. The right trackpad will be bound to mouse emulation which may not work in all games."
 		}
 		"czech"
 		{
-			"title"		"Gamepad s ovládáním kamery"
-			"description"		"Tato šablona je pro většinu her podporujících gamepad a disponujících kamerou z pohledu první nebo třetí osoby. Mezi takové hry patří například akční hry z pohledu první nebo třetí osoby."
+			"title"		"Gamepad s přesným ovládáním zaměřováním/kamery"
+			"description"		"Tato šablona je pro hry vytvořené pro ovládání gamepadem, ale podporující také myš pro ovládání kamery nebo míření. V této šabloně je využito pravého trackpadu ovladače pro přesné ovládání zmíněné kamery nebo míření."
 		}
 		"danish"
 		{
-			"title"		"Gamepad med kamerastyring"
-			"description"		"Denne skabelon er til de fleste spil, der allerede har indbygget gamepad-understøttelse og har et første- eller tredjepersonskontrolleret kamera. FPS eller tredjepersons adventure-spil osv."
+			"title"		"Gamepad med højpræcisionskamera/-sigte"
+			"description"		"Denne skabelon virker bedst med spil, der er designet med en gamepad i tankerne, som også understøtter en mus til kamerastyring eller sigte. Denne skabelon gør bedst brug af fladen på højre side af din controller til præcis sigte og kamerastyring."
 		}
 		"dutch"
 		{
-			"title"		"Gamepad met camerabesturing"
-			"description"		"Deze template is voor de meeste spellen die reeds ingebouwde gamepadondersteuning hebben en die een camera hebben die wordt bestuurd in de eerste of derde persoon. FPS, third person-avontuurspellen, etc."
+			"title"		"Gamepad met zeer precieze camera/vizier"
+			"description"		"Het sjabloon werkt het beste met spellen die zijn ontworpen met ondersteuning voor een gamepad, maar die ook een desktopmuis ondersteunen voor camerabesturing of om te richten. Hiermee profiteer je het meeste van de rechterpad van je controller voor nauwkeurig richten en camerabesturing."
 		}
 		"finnish"
 		{
-			"title"		"Kameraa ohjaava peliohjain"
-			"description"		"Tämä malli on useimmille muita ohjaimia valmiiksi tukeville peleille, joissa on ensimmäisessä tai kolmannessa persoonassa ohjattava kamera. FPS-pelit, kolmannen persoonan seikkailupelit jne."
+			"title"		"Ohjain korkeatarkkuuksisella kameralla/tähtäimellä"
+			"description"		"Tämä malli sopii parhaiten peleille, jotka on suunniteltu ohjaimille, mutta jotka hyötyvät hiiren tarkkuudesta. Tämä malli ottaa suurimman hyödyn irti ohjainlevyistä."
 		}
 		"french"
 		{
-			"title"		"Manette avec contrôles caméra"
-			"description"		"Ce modèle fonctionne pour la plupart des jeux ayant un support manette intégré et une caméra contrôlée à la première ou à la troisième personne. FPS, jeux d'aventure à la troisième personne, etc."
+			"title"		"Manette avec une caméra/visée de haute précision"
+			"description"		"Ce modèle fonctionne particulièrement bien pour les jeux conçus pour un certain type de manette mais qui sont également compatibles avec une souris pour le contrôle de la caméra et la visée. Grâce au modèle, vous pourrez profiter du côté droit du pad de votre contrôleur pour une visée précise et le contrôle de la caméra."
 		}
 		"german"
 		{
-			"title"		"Gamepad mit Kamerasteuerung"
-			"description"		"Diese Vorlage ist für die meisten Spiele konzipiert, die bereits volle Untersützung für Gamepads mit sich bringen und eine First- oder Third-Person-Kamerasteuerung haben. Gedacht für Ego-Shooter, Third-Person-Abenteuerspiele usw."
+			"title"		"Gamepad mit hochpräziser Kamera/Zielgenauigkeit"
+			"description"		"Diese Vorlage funktioniert am besten mit Spielen, die für die Steuerung mit einem Gamepad ausgelegt sind, jedoch ebenfalls Unterstützung für eine Maus zur Kamerabewegung oder zum Zielen besitzen. Somit können Sie das rechte Pad Ihres Controllers zum genauen Zielen und Steuern der Kamera nutzen."
 		}
 		"hungarian"
 		{
-			"title"		"Gamepad kamerairányítással"
-			"description"		"Ez a sablon a legtöbb olyan játékhoz való, melyek már rendelkeznek beépített gamepad-támogatással, és van első vagy harmadik személyű kezelésű kamerájuk. Ilyenek az FPS vagy harmadik személyű kalandjátékok stb."
+			"title"		"Gamepad nagy pontosságú kamerával/célzással"
+			"description"		"Ez a sablon gamepadhez tervezett játékokkal működik a legjobban, de támogat egeret is a kamerairányításhoz vagy célzáshoz. Ez használja ki a legjobban játékvezérlőd jobb oldali felületét pontos célzáshoz és kamerairányításhoz."
 		}
 		"italian"
 		{
-			"title"		"Gamepad con controlli della telecamera"
-			"description"		"Questo template è pensato per la maggior parte dei giochi che hanno già il supporto per gamepad integrato e hanno la visuale controllata in prima o terza persona. Giochi d'avventura in terza persona, FPS ecc."
+			"title"		"Controller con telecamera/mirino ad alta precisione"
+			"description"		"Il template si applica idealmente ai giochi progettati per l'utilizzo del controller, ma supporta anche un mouse da desktop per le funzioni di mirino e controllo della telecamera. Grazie a questo template potrete sfruttare il lato destro del trackpad per prendere la mira con precisione e controllare la telecamera."
 		}
 		"japanese"
 		{
-			"title"		"カメラコントロール機能を持つゲームパッド"
-			"description"		"FPS や、アドベンチャーゲームのような、一人称または三人称のカメラ操作を行うゲームパッドに標準対応したゲーム用のテンプレートです。"
+			"title"		"高精度のカメラ/エイム機能を持つゲームパッド"
+			"description"		"ゲームパッドでの操作を中心にデザインされていて、カメラ操作もしくはエイムをデスクトップマウスでも行えるゲームに最適なテンプレートです。正確なエイミングとカメラ操作をコントローラの右側のパッドを使用して行えます。"
 		}
 		"koreana"
 		{
-			"title"		"카메라 조작 기능이 있는 게임패드"
-			"description"		"이 템플릿은 이미 게임패드 지원이 내장되어 있으며 1인칭 또는 3인칭 시점 카메라 조작을 지원하는 대부분의 게임을 위한 것입니다. FPS, 3인칭 어드벤쳐 게임 및 기타."
+			"title"		"정밀 카메라/조준 기능이 있는 게임 패드"
+			"description"		"이 설정은 게임 패드의 사용을 염두에 두고 만들어진 게임을 플레이할 때 가장 적합하지만 카메라 조정이나 조준을 돕기 위해 마우스도 지원합니다. 컨트롤러의 우측 패드로 정밀 조준과 카메라 조정을 할 때 이 설정을 쓰는 것이 좋습니다."
 		}
 		"polish"
 		{
-			"title"		"Kontroler obsługujący kamerę"
-			"description"		"Ten szablon jest dla większości gier, które mają wbudowane wsparcie dla kontrolerów, a także kamerę kontrolowaną z perspektywy pierwszej lub trzeciej osoby, np. FPS-y bądź gry przygodowe."
+			"title"		"Kontroler, wysoka precyzja poruszania kamerą / celowania"
+			"description"		"Ten szablon będzie działać najlepiej dla gier, które zostały zaprojektowane z myślą o kontrolerze, ale wspierają także myszkę do poruszania kamerą lub celowania. Wykorzysta to w najlepszy sposób prawy panel dotykowy twojego kontrolera do precyzyjnego celowania i sterowania kamerą."
 		}
 		"portuguese"
 		{
-			"title"		"Comando com controlos de câmara"
-			"description"		"Este modelo é indicado para jogos que já têm compatibilidade nativa com comando e têm uma câmara que pode ser controlada. Por exemplo, jogos em primeira ou terceira pessoa, do género de aventura, de tiros, etc."
+			"title"		"Comando com câmara/mira precisa"
+			"description"		"Este modelo é indicado para jogos concebidos com o uso do comando em mente, mas que também permitem o uso de um rato para apontar ou controlar a câmara. Logo, este modelo tirará um melhor proveito do pad direito do teu comando para controlos de câmara e mira precisos."
 		}
 		"romanian"
 		{
-			"title"		"Gamepad cu controale pentru cameră"
-			"description"		"Acest șablon este pentru majoritatea jocurilor care au deja suport pentru gamepad implementat și au o cameră controlată din perspectivă first sau third person. FPS sau jocuri de aventură third person, etc."
+			"title"		"Gamepad cu cameră/țintă de precizie înaltă"
+			"description"		"Șablonul funcționează cel mai bine pentru jocuri care sunt proiectate pentru gamepad, dar care suportă și mouse pentru desktop, cu scopul de a controla camera sau a fixa ținta. Acesta va face cea mai bună treabă, profitând anume de partea dreaptă a pad-ului pentru a ținti cu precizie și a controla camera."
 		}
 		"russian"
 		{
-			"title"		"Геймпад с управлением камерой"
-			"description"		"Этот шаблон предназначен для большинства игр от первого или третьего лица, в которых уже есть встроенная поддержка геймпада (например, для шутеров или экшенов)."
+			"title"		"Геймпад с высокоточными осями"
+			"description"		"Этот шаблон подходит для игр, разработанных под контроллер и поддерживающих управление камерой и прицеливание с помощью компьютерной мыши. Для достижения максимальной точности будет использоваться правый трекпад."
 		}
 		"spanish"
 		{
-			"title"		"Mando con controles de cámara"
-			"description"		"Esta plantilla es para la mayoría de juegos que ya incluyen de serie compatibilidad con mando y disponen de cámara controlada en primera o tercera persona: FPS, juegos de aventura en tercera persona, etc."
+			"title"		"Mando con cámara/apuntado de alta precisión"
+			"description"		"La plantilla funciona mejor con juegos que han sido diseñados con un mando en mente, pero también es compatible con un ratón de escritorio para controlar la cámara y apuntar. En concreto, sacará el mejor partido aprovechando el pad derecho del mando para apuntar con precisión y controlar la cámara."
 		}
 		"swedish"
 		{
-			"title"		"Gamepad med kamerakontroller"
-			"description"		"Denna mall är för de flesta spel som redan har inbyggt stöd för spelkontroller och har en kamera som styrs i första- eller tredjeperson. FPS eller äventyrsspel etc."
+			"title"		"Gamepad med högprecisionskamera/sikte"
+			"description"		"Mallen fungerar bäst för spel som designats med en gamepad i åtanke, men även stödjer mus för kamerakontroll eller sikte. Denna är bäst på att dra fördel av den högra plattan på din handkontroll för noggrant siktande och kamerakontroll."
 		}
 		"schinese"
 		{
-			"title"		"支持视角控制的手柄"
-			"description"		"该模板适用于已内置手柄支持，并且拥有第一或第三人称控制视角的大多数游戏。包括 FPS 或第三人称冒险游戏等。"
+			"title"		"高精度视角/瞄准手柄"
+			"description"		"此模板在那些为手柄设计，但也支持鼠标控制视角和瞄准的游戏上最为合适。此模板将最大化限度利用您控制器上的右侧十字键，将其用于精确瞄准以及视角控制。"
 		}
 		"thai"
 		{
-			"title"		"เกมแพดพร้อมการควบคุมมุมกล้อง"
-			"description"		"แม่แบบนี้ใช้สำหรับเกมส่วนมากที่มีการรองรับเกมแพดมาในตัวอยู่แล้ว และมีการควบคุมมุมกล้องในมุมมองบุคคลที่หนึ่งหรือสาม เช่น เกมยิงมุมมองบุคคลที่หนึ่ง หรือเกมผจญภัยมุมมองบุคคลที่สาม ฯลฯ"
+			"title"		"เกมแพดพร้อมมุมกล้องหรือการเล็งแบบความแม่นยำสูง"
+			"description"		"แม่แบบนี้ทำงานได้ดีที่สุดสำหรับเกมที่ออกแบบมาสำหรับเกมแพดเป็นหลัก แต่ยังคงรองรับเมาส์ของเดสก์ทอปสำหรับการควมคุมกล้องหรือการเล็งยิงด้วย นี่จะทำงานได้ดีที่สุดจากการใช้ประโยชน์จากแพดขวาบนคอนโทรลเลอร์ของคุณโดยเฉพาะ สำหรับการเล็งยิงและการควบคุมกล้องอย่างแม่นยำ"
 		}
 		"brazilian"
 		{
-			"title"		"Controle com controle de câmera"
-			"description"		"Este modelo é para jogos já compatíveis com controles que possuem uma câmera controlável, seja em primeira ou terceira pessoa, como jogos de tiro, aventura, etc."
+			"title"		"Controle com câmera/mira precisa"
+			"description"		"Este modelo funciona melhor em jogos projetados para controles, mas que permitem o uso de um mouse para controlar a câmera ou a mira, tirando assim proveito do trackpad direito do seu controle para mira e controle de câmera precisos."
 		}
 		"bulgarian"
 		{
-			"title"		"Геймпад с управление на камерата"
-			"description"		"Този шаблон е за повечето игри, които вече имат вградена поддръжка на геймпад и включват управление на камерата от първо или трето лице. Екшъни от първо лице, приключенски игри от трето лице и т.н."
+			"title"		"Геймпад с висока точност за камера/прицелване"
+			"description"		"Този шаблон върши най-добра работа при игри, които са проектирани, вземайки предвид геймпада, но също така поддържат мишка за управление на камерата или прицелване. Това ще е най-удачно при специфичното възползване от десния пад на контролера Ви за точно прицелване и управление на камерата."
 		}
 		"greek"
 		{
-			"title"		"Χειριστήριο με πλήκτρα κάμερας"
-			"description"		"Αυτό το πρότυπο είναι για τα περισσότερα παιχνίδια που έχουν ενσωματωμένη υποστήριξη χειριστηρίου και έχουν μια ελεγχόμενη κάμερα πρώτου ή τρίτου προσώπου. FPS ή παιχνίδια περιπέτειας τρίτου προσώπου κλπ."
+			"title"		"Χειριστήριο με υψηλής ακρίβειας κάμερα/στόχο"
+			"description"		"Το πρότυπο αυτό λειτουργεί καλά για παιχνίδια σχεδιασμένα για την χρήση χειριστηρίου αλλά επίσης υποστηρίζει ποντίκι για τον έλεγχο κάμερας ή την στόχευση. Αυτό θα δουλέψει καλύτερα χρησιμοποιώντας το pad στην δεξιά πλευρά του χειριστηρίου για ακρίβεια στόχευσης και έλεγχο κάμερας."
 		}
 		"turkish"
 		{
-			"title"		"Kamera Kontrollü Oyun Kumandası"
-			"description"		"Bu şablon hali hazırda oyun içi oyun kumandası desteği ve birincil veya üçüncü kişi kontrollü kameraya sahip oyunlar içindir. FPS veya Üçüncü Kişi Macera oyunları vb."
+			"title"		"Yüksek Hassasiyetli Kamera/Nişanlı Oyun Kumandası"
+			"description"		"Şablon kontrolcü desteği ile tasarlanmış ama aynı zamanda da hedef alma ve kamera kontrolü için masaüstü faresini destekleyen oyunlar için çok iyidir. Bu şablon, özellikle pad'inizin sağ tarafını hassas nişan alma ve kamera kontrolü için en iyi şekilde kullanır."
 		}
 		"ukrainian"
 		{
-			"title"		"Ґеймпад з елементами керування камерою"
-			"description"		"Цей шаблон для більшості ігор, що вже мають вбудовану підтримку ґеймпада і у яких камера керується від першої або третьої особи. Шутери від першої особи чи пригодницькі ігри від третьої особи тощо."
+			"title"		"Ґеймпад з високоточною камерою"
+			"description"		"Шаблон працює найкраше з іграми, що були розроблені з урахуванням підтримки ґеймпадів, але також підтримують комп'ютерну мишу для керування камерою та прицілюванням. Особливо, відмінних результатів можна досягти при використанні правої сенсорної панелі вашого ґеймпада для точного прицілювання та керування камерою."
 		}
 	}
 	"group"
@@ -313,7 +360,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button A"
+							"binding"		"xinput_button A, , "
 						}
 					}
 				}
@@ -329,7 +376,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button B"
+							"binding"		"xinput_button B, , "
 						}
 					}
 				}
@@ -345,7 +392,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button X"
+							"binding"		"xinput_button X, , "
 						}
 					}
 				}
@@ -361,7 +408,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button Y"
+							"binding"		"xinput_button Y, , "
 						}
 					}
 				}
@@ -387,7 +434,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button dpad_up"
+							"binding"		"xinput_button dpad_up, , "
 						}
 						"settings"
 						{
@@ -407,7 +454,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button dpad_down"
+							"binding"		"xinput_button dpad_down, , "
 						}
 						"settings"
 						{
@@ -427,7 +474,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button dpad_right"
+							"binding"		"xinput_button dpad_right, , "
 						}
 						"settings"
 						{
@@ -447,7 +494,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button dpad_left"
+							"binding"		"xinput_button dpad_left, , "
 						}
 						"settings"
 						{
@@ -477,7 +524,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
 						}
 					}
 				}
@@ -503,7 +550,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button JOYSTICK_LEFT"
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
 						}
 						"settings"
 						{
@@ -565,7 +612,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
 						}
 					}
 				}
@@ -591,7 +638,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
 						}
 					}
 				}
@@ -617,7 +664,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button DPAD_UP"
+							"binding"		"xinput_button DPAD_UP, , "
 						}
 						"settings"
 						{
@@ -637,7 +684,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button DPAD_DOWN"
+							"binding"		"xinput_button DPAD_DOWN, , "
 						}
 						"settings"
 						{
@@ -657,7 +704,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button DPAD_RIGHT"
+							"binding"		"xinput_button DPAD_RIGHT, , "
 						}
 						"settings"
 						{
@@ -677,7 +724,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button DPAD_LEFT"
+							"binding"		"xinput_button DPAD_LEFT, , "
 						}
 						"settings"
 						{
@@ -712,7 +759,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button START"
+							"binding"		"xinput_button START, , "
 						}
 					}
 				}
@@ -738,7 +785,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button SELECT"
+							"binding"		"xinput_button SELECT, , "
 						}
 					}
 				}
@@ -751,7 +798,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 	"group"
 	{
 		"id"		"12"
-		"mode"		"mouse_joystick"
+		"mode"		"absolute_mouse"
 		"name"		""
 		"description"		""
 		"inputs"
@@ -764,7 +811,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
+							"binding"		"mouse_button LEFT, , "
 						}
 					}
 				}
@@ -776,12 +823,111 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 	}
 	"group"
 	{
-		"id"		"14"
-		"mode"		"radial_menu"
-		"name"		"PPSSPP Hotkeys"
+		"id"		"13"
+		"mode"		"joystick_camera"
+		"name"		""
 		"description"		""
 		"inputs"
 		{
+		}
+	}
+	"group"
+	{
+		"id"		"15"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"16"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"18"
+		"mode"		"touch_menu"
+		"name"		"Citra Hotkeys"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press LEFT_SHIFT, Save State, EmuDeck_SaveState.png, #232323 #00AD00"
+							"binding"		"key_press L, Save State, EmuDeck_SaveState.png, #232323 #00AD00"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
 			"touch_menu_button_1"
 			{
 				"activators"
@@ -790,7 +936,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"key_press Escape, Quick Menu, ghost_070_setting_0030.png #232323 #E4E4E4"
+							"binding"		"key_press F4, Pause, EmuDeck_Pause.png, #232323 #00ADAD"
 						}
 					}
 				}
@@ -806,7 +952,8 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"key_press F1, Load State, ghost_075_utility_010.png #232323 #0074ad"
+							"binding"		"key_press LEFT_CONTROL, Load State, EmuDeck_LoadState.png, #232323 #00AD00"
+							"binding"		"key_press V, Load State, EmuDeck_LoadState.png, #232323 #00AD00"
 						}
 					}
 				}
@@ -822,11 +969,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"key_press F5, Fast Forward, ghost_090_media_0190.png #232323 #00ad00"
-						}
-						"settings"
-						{
-							"toggle"		"1"
+							"binding"		"key_press F, Fullscreen, EmuDeck_Menu.png, #232323 #ADA200"
 						}
 					}
 				}
@@ -838,11 +981,15 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 			{
 				"activators"
 				{
-					"Full_Press"
+					"Long_Press"
 					{
 						"bindings"
 						{
-							"binding"		"controller_action empty_binding"
+							"binding"		"controller_action CHANGE_PRESET 1 1 1, Return to Main Menu, EmuDeck_GraphicsConfig.png, #232323 #E4E4E4"
+						}
+						"settings"
+						{
+							"long_press_time"		"2000"
 						}
 					}
 				}
@@ -858,7 +1005,8 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"key_press F4, Next Save Slot, ghost_045_move_0400.png #232323 #ADA200"
+							"binding"		"key_press LEFT_CONTROL, Fast Forward, EmuDeck_FastForward.png, #232323 #00ADAD"
+							"binding"		"key_press Z, Fast Forward, EmuDeck_FastForward.png, #232323 #00ADAD"
 						}
 					}
 				}
@@ -874,7 +1022,39 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"key_press F2, Save State, ghost_075_utility_020.png #232323 #0045AD"
+							"binding"		"key_press S, Swap Screens, EmuDeck_Reset.png, #232323 #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_7"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press E, Change Layout, EmuDeck_SwapScreen.png, "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_8"
+			{
+				"activators"
+				{
+					"Double_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press X, Double Tap Exit, EmuDeck_Quit-Exit.png, #232323 #AD0000"
 						}
 					}
 				}
@@ -885,11 +1065,2046 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 		}
 		"settings"
 		{
-			"touchmenu_button_fire_type"		"2"
+			"mouse_smoothing"		"0"
 			"touch_menu_button_count"		"9"
-			"touch_menu_opacity"		"75"
-			"touch_menu_position_y"		"70"
-			"touch_menu_scale"		"120"
+			"touch_menu_opacity"		"95"
+			"touch_menu_position_x"		"1"
+			"touch_menu_position_y"		"99"
+			"touch_menu_scale"		"140"
+		}
+	}
+	"group"
+	{
+		"id"		"20"
+		"mode"		"touch_menu"
+		"name"		"Emulators"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 2 1 1, Cemu, EmuDeck_ControlConfig.png, #210063 #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_1"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 3 1 1, Citra, EmuDeck_ControlConfig.png, #4D004C #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_2"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 6 1 1, No Profile, EmuDeck_ControlConfig.png, #145252 #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_3"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 4 1 1, PPSSPP, EmuDeck_ControlConfig.png, #00663D #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_4"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 5 1 1, DuckStation, EmuDeck_ControlConfig.png, #4D0000 #FFFFFF"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"23"
+		"mode"		"four_buttons"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button A, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button B, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button X, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button Y, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"25"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"26"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"deadzone_inner_radius"		"7199"
+		}
+	}
+	"group"
+	{
+		"id"		"27"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"28"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"2"
+		}
+	}
+	"group"
+	{
+		"id"		"29"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"30"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_DOWN, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+			"haptic_intensity_override"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"33"
+		"mode"		"four_buttons"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button A, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button B, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button X, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button Y, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"35"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"36"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"deadzone_inner_radius"		"7199"
+		}
+	}
+	"group"
+	{
+		"id"		"37"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"38"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"2"
+		}
+	}
+	"group"
+	{
+		"id"		"39"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"40"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_DOWN, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+			"haptic_intensity_override"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"42"
+		"mode"		"four_buttons"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button A, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button B, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button X, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button Y, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"44"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"45"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"deadzone_inner_radius"		"7199"
+		}
+	}
+	"group"
+	{
+		"id"		"46"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"47"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"2"
+		}
+	}
+	"group"
+	{
+		"id"		"48"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"49"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_DOWN, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+			"haptic_intensity_override"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"51"
+		"mode"		"four_buttons"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button A, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button B, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button X, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button Y, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"53"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"54"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"deadzone_inner_radius"		"7199"
+		}
+	}
+	"group"
+	{
+		"id"		"55"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"56"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"2"
+		}
+	}
+	"group"
+	{
+		"id"		"57"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"58"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_DOWN, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+			"haptic_intensity_override"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"60"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"20"
+		}
+	}
+	"group"
+	{
+		"id"		"61"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"18"
+		}
+	}
+	"group"
+	{
+		"id"		"62"
+		"mode"		"radial_menu"
+		"name"		"PPSSPP Hotkeys"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 32765 1 1, Return to Main Menu, EmuDeck_GraphicsConfig.png, #232323 #E4E4E4"
+						}
+						"settings"
+						{
+							"long_press_time"		"2000"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_1"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ESCAPE, Quick Menu, EmuDeck_Menu.png, #232323 #E4E4E4"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_2"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F1, Load State, EmuDeck_LoadState.png, #232323 #0000AD"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_3"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F5, Fast Forward, EmuDeck_FastForward.png, #232323 #00AD00"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_4"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action empty_sub_command, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_5"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F4, Next Save Slot, EmuDeck_SaveSlotUp.png, #232323 #ADA200"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_6"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F2, Save State, EmuDeck_SaveState.png, #232323 #0000AD"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"touchmenu_button_fire_type"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"64"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"62"
+		}
+	}
+	"group"
+	{
+		"id"		"65"
+		"mode"		"touch_menu"
+		"name"		"DuckStation Hotkeys"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F2, Save State, EmuDeck_SaveState.png, #232323 #0000AD"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_1"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 32765 1 1, Return to Main Menu, EmuDeck_GraphicsConfig.png, #232323 #E4E4E4"
+						}
+						"settings"
+						{
+							"long_press_time"		"2000"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_2"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F1, Load State, EmuDeck_LoadState.png, #232323 #0000AD"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_3"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press SPACE, Pause/Play, EmuDeck_Pause.png, #232323 #E4E4E4"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_4"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ESCAPE, Quick Menu, EmuDeck_Menu.png, #232323 #E4E4E4"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_5"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F7, Swap Discs, EmuDeck_SwapDisc.png, #232323 #E4E4E4"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_6"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F3, Prev Slot, EmuDeck_SaveSlotDown.png, #232323 #E4E4E4"
+						}
+						"settings"
+						{
+							"long_press_time"		"150"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_7"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F5, FFWD, EmuDeck_FastForward.png, #232323 #00AD00"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_8"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F4, Next Slot, EmuDeck_SaveSlotUp.png, #232323 #E4E4E4"
+						}
+						"settings"
+						{
+							"long_press_time"		"150"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"67"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"65"
+		}
+	}
+	"group"
+	{
+		"id"		"69"
+		"mode"		"touch_menu"
+		"name"		"Cemu Hotkeys"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, Blow Mic, ghost_090_media_0130.png, "
+						}
+						"settings"
+						{
+							"long_press_time"		"75"
+						}
+					}
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+						"settings"
+						{
+							"long_press_time"		"75"
+							"delay_start"		"25"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_1"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press TAB, Toggle Screens, EmuDeck_Reset.png, "
+						}
+						"settings"
+						{
+							"long_press_time"		"225"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_2"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press LEFT_CONTROL, Swap Screens, EmuDeck_SwapScreen.png, "
+						}
+						"settings"
+						{
+							"long_press_time"		"225"
+						}
+					}
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"key_press TAB, , "
+						}
+						"settings"
+						{
+							"long_press_time"		"225"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"touch_menu_button_3"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 32765 1 1, Return to Main Menu, EmuDeck_GraphicsConfig.png, "
+						}
+						"settings"
+						{
+							"long_press_time"		"2000"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"71"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"18"
+		}
+	}
+	"group"
+	{
+		"id"		"72"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"69"
+		}
+	}
+	"group"
+	{
+		"id"		"75"
+		"mode"		"four_buttons"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button A, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button B, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button X, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button Y, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"76"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"20"
+		}
+	}
+	"group"
+	{
+		"id"		"77"
+		"mode"		"absolute_mouse"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Soft_Press"
+					{
+						"bindings"
+						{
+							"binding"		"mouse_button LEFT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"78"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"2"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"deadzone_inner_radius"		"7199"
+		}
+	}
+	"group"
+	{
+		"id"		"79"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"80"
+		"mode"		"trigger"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+		}
+		"settings"
+		{
+			"output_trigger"		"2"
+		}
+	}
+	"group"
+	{
+		"id"		"81"
+		"mode"		"joystick_move"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button JOYSTICK_RIGHT, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"82"
+		"mode"		"dpad"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_UP, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_DOWN, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_RIGHT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button DPAD_LEFT, , "
+						}
+						"settings"
+						{
+							"haptic_intensity"		"1"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"requires_click"		"0"
+			"haptic_intensity_override"		"0"
+		}
+	}
+	"group"
+	{
+		"id"		"83"
+		"mode"		"touch_menu"
+		"name"		"No Profile Hotkeys"
+		"description"		""
+		"inputs"
+		{
+			"touch_menu_button_0"
+			{
+				"activators"
+				{
+					"Long_Press"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action CHANGE_PRESET 32765 1 1, Return to Main Menu, EmuDeck_GraphicsConfig.png, "
+						}
+						"settings"
+						{
+							"long_press_time"		"2000"
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+		"settings"
+		{
+			"touch_menu_position_x"		"0"
+			"touch_menu_position_y"		"0"
+			"touch_menu_scale"		"50"
+		}
+	}
+	"group"
+	{
+		"id"		"85"
+		"mode"		"reference"
+		"description"		""
+		"settings"
+		{
+			"referenced_mode"		"83"
 		}
 	}
 	"group"
@@ -908,7 +3123,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button start"
+							"binding"		"xinput_button start, , "
 						}
 					}
 				}
@@ -924,7 +3139,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button select"
+							"binding"		"xinput_button select, , "
 						}
 					}
 				}
@@ -940,7 +3155,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button shoulder_left"
+							"binding"		"xinput_button shoulder_left, , "
 						}
 					}
 				}
@@ -956,7 +3171,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"xinput_button shoulder_right"
+							"binding"		"xinput_button shoulder_right, , "
 						}
 					}
 				}
@@ -972,7 +3187,457 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 					{
 						"bindings"
 						{
-							"binding"		"controller_action system_key_1"
+							"binding"		"controller_action system_key_1, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"22"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button start, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button select, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_left, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_right, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_capture"
+			{
+				"activators"
+				{
+					"release"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action system_key_1, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"32"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button start, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button select, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_left, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_right, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_capture"
+			{
+				"activators"
+				{
+					"release"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action system_key_1, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"41"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button start, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button select, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_left, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_right, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_capture"
+			{
+				"activators"
+				{
+					"release"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action system_key_1, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"50"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button start, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button select, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_left, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_right, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_capture"
+			{
+				"activators"
+				{
+					"release"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action system_key_1, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"74"
+		"mode"		"switches"
+		"name"		""
+		"description"		""
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button start, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button select, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_left, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"xinput_button shoulder_right, , "
+						}
+					}
+				}
+				"disabled_activators"
+				{
+				}
+			}
+			"button_capture"
+			{
+				"activators"
+				{
+					"release"
+					{
+						"bindings"
+						{
+							"binding"		"controller_action system_key_1, , "
 						}
 					}
 				}
@@ -992,16 +3657,112 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 			"0"		"button_diamond active"
 			"1"		"left_trackpad inactive"
 			"11"		"left_trackpad inactive"
-			"14"		"left_trackpad active"
+			"15"		"left_trackpad inactive"
+			"18"		"left_trackpad inactive"
+			"60"		"left_trackpad active"
 			"2"		"right_trackpad inactive"
 			"6"		"right_trackpad inactive"
 			"10"		"right_trackpad inactive"
 			"12"		"right_trackpad active"
+			"13"		"right_trackpad inactive"
 			"3"		"joystick active"
+			"16"		"joystick inactive"
+			"20"		"joystick inactive"
+			"69"		"joystick inactive"
+			"83"		"joystick inactive"
 			"4"		"left_trigger active"
 			"5"		"right_trigger active"
 			"8"		"right_joystick active"
 			"9"		"dpad active"
+		}
+	}
+	"preset"
+	{
+		"id"		"1"
+		"name"		"Preset_1000001"
+		"group_source_bindings"
+		{
+			"22"		"switch active"
+			"23"		"button_diamond active"
+			"71"		"left_trackpad inactive"
+			"72"		"left_trackpad active"
+			"25"		"right_trackpad active"
+			"26"		"joystick active"
+			"27"		"left_trigger active"
+			"28"		"right_trigger active"
+			"29"		"right_joystick active"
+			"30"		"dpad active"
+		}
+	}
+	"preset"
+	{
+		"id"		"2"
+		"name"		"Preset_1000002"
+		"group_source_bindings"
+		{
+			"32"		"switch active"
+			"33"		"button_diamond active"
+			"61"		"left_trackpad active"
+			"35"		"right_trackpad active"
+			"36"		"joystick active"
+			"37"		"left_trigger active"
+			"38"		"right_trigger active"
+			"39"		"right_joystick active"
+			"40"		"dpad active"
+		}
+	}
+	"preset"
+	{
+		"id"		"3"
+		"name"		"Preset_1000003"
+		"group_source_bindings"
+		{
+			"41"		"switch active"
+			"42"		"button_diamond active"
+			"64"		"left_trackpad active"
+			"44"		"right_trackpad active"
+			"45"		"joystick active"
+			"62"		"joystick inactive"
+			"46"		"left_trigger active"
+			"47"		"right_trigger active"
+			"48"		"right_joystick active"
+			"49"		"dpad active"
+		}
+	}
+	"preset"
+	{
+		"id"		"4"
+		"name"		"Preset_1000004"
+		"group_source_bindings"
+		{
+			"50"		"switch active"
+			"51"		"button_diamond active"
+			"67"		"left_trackpad active"
+			"53"		"right_trackpad active"
+			"54"		"joystick active"
+			"65"		"joystick inactive"
+			"55"		"left_trigger active"
+			"56"		"right_trigger active"
+			"57"		"right_joystick active"
+			"58"		"dpad active"
+		}
+	}
+	"preset"
+	{
+		"id"		"5"
+		"name"		"Preset_1000005"
+		"group_source_bindings"
+		{
+			"74"		"switch active"
+			"75"		"button_diamond active"
+			"76"		"left_trackpad inactive"
+			"85"		"left_trackpad active"
+			"77"		"right_trackpad active"
+			"78"		"joystick active"
+			"79"		"left_trigger active"
+			"80"		"right_trigger active"
+			"81"		"right_joystick active"
+			"82"		"dpad active"
 		}
 	}
 	"settings"
@@ -1010,6 +3771,7 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 		"right_trackpad_mode"		"0"
 	}
 }
+
 ```
 
 ***
@@ -1789,827 +4551,6 @@ This Steam input profile is for the NSO Nintendo 64 Controller, https://www.nint
 
 ***
 
-### EmuDeck MelonDS Trackpad
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
-
-**Description:** This layout uses the trackpad instead of the touch screen for Nintendo DS Games. This layout simply changes the trackpad to a mouse, sets the click to `Left Click`, and reduces the sensitivity.
-
-Additional configuration is required in Retroarch:
-
-**Tutorial**
-
-1) Press both `L3` and `R3` while playing a DS game
-2) `Quick Menu` > `Core Options` > `Screen` > `Touch Mode` > change from `Touch` to `Mouse`
-3) `Quick Menu` > `Manage Core Options` > `Save Content Directory Options`
-
-**Profile Name:** `emudeck_melonds_trackpad.vdf`
-
-```
-"controller_mappings"
-{
-	"version"		"3"
-	"revision"		"8"
-	"title"		"EmuDeck MelonDS Trackpad"
-	"description"		"Trackpad Controls for Nintendo DS Games"
-	"creator"		"76561199036238022"
-	"progenitor"		""
-	"url"		"template://emudeck_melonds_trackpad"
-	"export_type"		"template"
-	"controller_type"		"controller_neptune"
-	"major_revision"		"0"
-	"minor_revision"		"0"
-	"Timestamp"		"-140252896"
-	"localization"
-	{
-		"english"
-		{
-			"title"		"Gamepad With Joystick Trackpad"
-			"description"		"This template is for most games that already have built-in gamepad support and have a first or third person controlled camera.  FPS or Third Person Adventure games, etc."
-		}
-		"czech"
-		{
-			"title"		"Gamepad s ovládáním kamery"
-			"description"		"Tato šablona je pro většinu her podporujících gamepad a disponujících kamerou z pohledu první nebo třetí osoby. Mezi takové hry patří například akční hry z pohledu první nebo třetí osoby."
-		}
-		"danish"
-		{
-			"title"		"Gamepad med kamerastyring"
-			"description"		"Denne skabelon er til de fleste spil, der allerede har indbygget gamepad-understøttelse og har et første- eller tredjepersonskontrolleret kamera. FPS eller tredjepersons adventure-spil osv."
-		}
-		"dutch"
-		{
-			"title"		"Gamepad met camerabesturing"
-			"description"		"Deze template is voor de meeste spellen die reeds ingebouwde gamepadondersteuning hebben en die een camera hebben die wordt bestuurd in de eerste of derde persoon. FPS, third person-avontuurspellen, etc."
-		}
-		"finnish"
-		{
-			"title"		"Kameraa ohjaava peliohjain"
-			"description"		"Tämä malli on useimmille muita ohjaimia valmiiksi tukeville peleille, joissa on ensimmäisessä tai kolmannessa persoonassa ohjattava kamera. FPS-pelit, kolmannen persoonan seikkailupelit jne."
-		}
-		"french"
-		{
-			"title"		"Manette avec contrôles caméra"
-			"description"		"Ce modèle fonctionne pour la plupart des jeux ayant un support manette intégré et une caméra contrôlée à la première ou à la troisième personne. FPS, jeux d'aventure à la troisième personne, etc."
-		}
-		"german"
-		{
-			"title"		"Gamepad mit Kamerasteuerung"
-			"description"		"Diese Vorlage ist für die meisten Spiele konzipiert, die bereits volle Untersützung für Gamepads mit sich bringen und eine First- oder Third-Person-Kamerasteuerung haben. Gedacht für Ego-Shooter, Third-Person-Abenteuerspiele usw."
-		}
-		"hungarian"
-		{
-			"title"		"Gamepad kamerairányítással"
-			"description"		"Ez a sablon a legtöbb olyan játékhoz való, melyek már rendelkeznek beépített gamepad-támogatással, és van első vagy harmadik személyű kezelésű kamerájuk. Ilyenek az FPS vagy harmadik személyű kalandjátékok stb."
-		}
-		"italian"
-		{
-			"title"		"Gamepad con controlli della telecamera"
-			"description"		"Questo template è pensato per la maggior parte dei giochi che hanno già il supporto per gamepad integrato e hanno la visuale controllata in prima o terza persona. Giochi d'avventura in terza persona, FPS ecc."
-		}
-		"japanese"
-		{
-			"title"		"カメラコントロール機能を持つゲームパッド"
-			"description"		"FPS や、アドベンチャーゲームのような、一人称または三人称のカメラ操作を行うゲームパッドに標準対応したゲーム用のテンプレートです。"
-		}
-		"koreana"
-		{
-			"title"		"카메라 조작 기능이 있는 게임패드"
-			"description"		"이 템플릿은 이미 게임패드 지원이 내장되어 있으며 1인칭 또는 3인칭 시점 카메라 조작을 지원하는 대부분의 게임을 위한 것입니다. FPS, 3인칭 어드벤쳐 게임 및 기타."
-		}
-		"polish"
-		{
-			"title"		"Kontroler obsługujący kamerę"
-			"description"		"Ten szablon jest dla większości gier, które mają wbudowane wsparcie dla kontrolerów, a także kamerę kontrolowaną z perspektywy pierwszej lub trzeciej osoby, np. FPS-y bądź gry przygodowe."
-		}
-		"portuguese"
-		{
-			"title"		"Comando com controlos de câmara"
-			"description"		"Este modelo é indicado para jogos que já têm compatibilidade nativa com comando e têm uma câmara que pode ser controlada. Por exemplo, jogos em primeira ou terceira pessoa, do género de aventura, de tiros, etc."
-		}
-		"romanian"
-		{
-			"title"		"Gamepad cu controale pentru cameră"
-			"description"		"Acest șablon este pentru majoritatea jocurilor care au deja suport pentru gamepad implementat și au o cameră controlată din perspectivă first sau third person. FPS sau jocuri de aventură third person, etc."
-		}
-		"russian"
-		{
-			"title"		"Геймпад с управлением камерой"
-			"description"		"Этот шаблон предназначен для большинства игр от первого или третьего лица, в которых уже есть встроенная поддержка геймпада (например, для шутеров или экшенов)."
-		}
-		"spanish"
-		{
-			"title"		"Mando con controles de cámara"
-			"description"		"Esta plantilla es para la mayoría de juegos que ya incluyen de serie compatibilidad con mando y disponen de cámara controlada en primera o tercera persona: FPS, juegos de aventura en tercera persona, etc."
-		}
-		"swedish"
-		{
-			"title"		"Gamepad med kamerakontroller"
-			"description"		"Denna mall är för de flesta spel som redan har inbyggt stöd för spelkontroller och har en kamera som styrs i första- eller tredjeperson. FPS eller äventyrsspel etc."
-		}
-		"schinese"
-		{
-			"title"		"支持视角控制的手柄"
-			"description"		"该模板适用于已内置手柄支持，并且拥有第一或第三人称控制视角的大多数游戏。包括 FPS 或第三人称冒险游戏等。"
-		}
-		"thai"
-		{
-			"title"		"เกมแพดพร้อมการควบคุมมุมกล้อง"
-			"description"		"แม่แบบนี้ใช้สำหรับเกมส่วนมากที่มีการรองรับเกมแพดมาในตัวอยู่แล้ว และมีการควบคุมมุมกล้องในมุมมองบุคคลที่หนึ่งหรือสาม เช่น เกมยิงมุมมองบุคคลที่หนึ่ง หรือเกมผจญภัยมุมมองบุคคลที่สาม ฯลฯ"
-		}
-		"brazilian"
-		{
-			"title"		"Controle com controle de câmera"
-			"description"		"Este modelo é para jogos já compatíveis com controles que possuem uma câmera controlável, seja em primeira ou terceira pessoa, como jogos de tiro, aventura, etc."
-		}
-		"bulgarian"
-		{
-			"title"		"Геймпад с управление на камерата"
-			"description"		"Този шаблон е за повечето игри, които вече имат вградена поддръжка на геймпад и включват управление на камерата от първо или трето лице. Екшъни от първо лице, приключенски игри от трето лице и т.н."
-		}
-		"greek"
-		{
-			"title"		"Χειριστήριο με πλήκτρα κάμερας"
-			"description"		"Αυτό το πρότυπο είναι για τα περισσότερα παιχνίδια που έχουν ενσωματωμένη υποστήριξη χειριστηρίου και έχουν μια ελεγχόμενη κάμερα πρώτου ή τρίτου προσώπου. FPS ή παιχνίδια περιπέτειας τρίτου προσώπου κλπ."
-		}
-		"turkish"
-		{
-			"title"		"Kamera Kontrollü Oyun Kumandası"
-			"description"		"Bu şablon hali hazırda oyun içi oyun kumandası desteği ve birincil veya üçüncü kişi kontrollü kameraya sahip oyunlar içindir. FPS veya Üçüncü Kişi Macera oyunları vb."
-		}
-		"ukrainian"
-		{
-			"title"		"Ґеймпад з елементами керування камерою"
-			"description"		"Цей шаблон для більшості ігор, що вже мають вбудовану підтримку ґеймпада і у яких камера керується від першої або третьої особи. Шутери від першої особи чи пригодницькі ігри від третьої особи тощо."
-		}
-	}
-	"group"
-	{
-		"id"		"0"
-		"mode"		"four_buttons"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"button_a"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button A"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"button_b"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button B"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"button_x"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button X"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"button_y"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button Y"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"1"
-		"mode"		"dpad"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"dpad_north"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button dpad_up"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_south"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button dpad_down"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_east"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button dpad_right"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_west"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button dpad_left"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"2"
-		"mode"		"joystick_move"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"3"
-		"mode"		"joystick_move"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button JOYSTICK_LEFT"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"2"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-		"settings"
-		{
-			"deadzone_inner_radius"		"7199"
-		}
-	}
-	"group"
-	{
-		"id"		"4"
-		"mode"		"trigger"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-		}
-		"settings"
-		{
-			"output_trigger"		"1"
-		}
-	}
-	"group"
-	{
-		"id"		"5"
-		"mode"		"trigger"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-		}
-		"settings"
-		{
-			"output_trigger"		"2"
-		}
-	}
-	"group"
-	{
-		"id"		"6"
-		"mode"		"joystick_move"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"8"
-		"mode"		"joystick_move"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"9"
-		"mode"		"dpad"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"dpad_north"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button DPAD_UP"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_south"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button DPAD_DOWN"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_east"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button DPAD_RIGHT"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"dpad_west"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button DPAD_LEFT"
-						}
-						"settings"
-						{
-							"haptic_intensity"		"1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-		"settings"
-		{
-			"requires_click"		"0"
-			"haptic_intensity_override"		"0"
-		}
-	}
-	"group"
-	{
-		"id"		"10"
-		"mode"		"single_button"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button START"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"11"
-		"mode"		"single_button"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button SELECT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"12"
-		"mode"		"mouse_joystick"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button JOYSTICK_RIGHT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"group"
-	{
-		"id"		"14"
-		"mode"		"mouse_region"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"mouse_button LEFT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-		"settings"
-		{
-			"haptic_intensity"		"3"
-			"output_joystick"		"3"
-			"scale"		"10"
-			"position_x"		"83"
-			"position_y"		"70"
-			"sensitivity_horiz_scale"		"133"
-			"sensitivity_vert_scale"		"110"
-			"teleport_start"		"0"
-			"teleport_stop"		"0"
-		}
-	}
-	"group"
-	{
-		"id"		"16"
-		"mode"		"absolute_mouse"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"click"
-			{
-				"activators"
-				{
-					"Soft_Press"
-					{
-						"bindings"
-						{
-							"binding"		"mouse_button LEFT"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-		"settings"
-		{
-			"sensitivity"		"40"
-		}
-	}
-	"group"
-	{
-		"id"		"7"
-		"mode"		"switches"
-		"name"		""
-		"description"		""
-		"inputs"
-		{
-			"button_escape"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button start"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"button_menu"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button select"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"left_bumper"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button shoulder_left"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"right_bumper"
-			{
-				"activators"
-				{
-					"Full_Press"
-					{
-						"bindings"
-						{
-							"binding"		"xinput_button shoulder_right"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-			"button_capture"
-			{
-				"activators"
-				{
-					"release"
-					{
-						"bindings"
-						{
-							"binding"		"controller_action system_key_1"
-						}
-					}
-				}
-				"disabled_activators"
-				{
-				}
-			}
-		}
-	}
-	"preset"
-	{
-		"id"		"0"
-		"name"		"Default"
-		"group_source_bindings"
-		{
-			"7"		"switch active"
-			"0"		"button_diamond active"
-			"1"		"left_trackpad active"
-			"11"		"left_trackpad inactive"
-			"2"		"right_trackpad inactive"
-			"6"		"right_trackpad inactive"
-			"10"		"right_trackpad inactive"
-			"12"		"right_trackpad inactive"
-			"14"		"right_trackpad inactive"
-			"16"		"right_trackpad active"
-			"3"		"joystick active"
-			"4"		"left_trigger active"
-			"5"		"right_trigger active"
-			"8"		"right_joystick active"
-			"9"		"dpad active"
-		}
-	}
-	"settings"
-	{
-		"left_trackpad_mode"		"0"
-		"right_trackpad_mode"		"0"
-	}
-}
-```
-
-***
-
 ### Steam Input Layout 4
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
@@ -2652,7 +4593,12 @@ For instructions on how to set a Dolphin controller profile for a specific game,
 
 ***
 
-### Sharing Dolphin Profiles
+## Getting Started With Dolphin Profiles
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+
+***
+
+### How to Share Dolphin Profiles
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 This section will go over how to share and post your Dolphin controller layouts on this page. 
@@ -2680,7 +4626,7 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 
 ***
 
-### Downloading Dolphin Profiles
+### How to Download Dolphin Profiles
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
 
 **Tutorial**
@@ -2699,104 +4645,8 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 
 ***
 
-### Dolphin Config 1
+## Community Dolphin Profiles
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
-
-**Sample Profile**
-
-**Profile Name:** `Wii_base_nunchuck_with_touchpad.ini`
-
-```
-[Profile]
-Device = evdev/0/Microsoft X-Box 360 pad 0
-Buttons/A = SOUTH
-Buttons/B = EAST
-Buttons/1 = NORTH
-Buttons/2 = WEST
-Buttons/- = SELECT
-Buttons/+ = START
-Buttons/Home = Return
-IR/Vertical Offset = 12.0
-IR/Total Yaw = 19.0
-IR/Total Pitch = 22.0
-IR/Auto-Hide = True
-IR/Up = `XInput2/0/Virtual core pointer:Cursor Y-`|`Axis 4-`
-IR/Down = `XInput2/0/Virtual core pointer:Cursor Y+`|`Axis 4+`
-IR/Left = `XInput2/0/Virtual core pointer:Cursor X-`|`Axis 3-`
-IR/Right = `XInput2/0/Virtual core pointer:Cursor X+`|`Axis 3+`
-IR/Hide = THUMBR
-IR/Calibration = 100.00 101.96 108.24 112.67 116.44 114.62 108.11 101.96 100.00 101.96 108.11 113.10 115.81 113.90 108.24 101.96 100.00 101.96 108.24 114.93 115.13 115.19 108.24 101.96 100.00 101.96 108.13 112.88 112.20 110.97 108.24 101.96
-Tilt/Forward = `Full Axis 2+`&`Full Axis 1-`
-Tilt/Backward = `Full Axis 2+`&`Full Axis 1+`
-Tilt/Left = `Full Axis 2+`&`Full Axis 0-`
-Tilt/Right = `Full Axis 2+`&`Full Axis 0+`
-Tilt/Modifier/Range = 50.0
-Shake/X = TL
-Shake/Y = TL
-Shake/Z = TL
-IMUAccelerometer/Up = `Accel Up`
-IMUAccelerometer/Down = `Accel Down`
-IMUAccelerometer/Left = `Accel Left`
-IMUAccelerometer/Right = `Accel Right`
-IMUAccelerometer/Forward = `Accel Forward`
-IMUAccelerometer/Backward = `Accel Backward`
-IMUGyroscope/Pitch Up = `Gyro Pitch Up`
-IMUGyroscope/Pitch Down = `Gyro Pitch Down`
-IMUGyroscope/Roll Left = `Gyro Roll Left`
-IMUGyroscope/Roll Right = `Gyro Roll Right`
-IMUGyroscope/Yaw Left = `Gyro Yaw Left`
-IMUGyroscope/Yaw Right = `Gyro Yaw Right`
-IMUIR/Enabled = False
-Extension = Nunchuk
-Nunchuk/Buttons/C = TR
-Nunchuk/Buttons/Z = `Full Axis 5+`
-Nunchuk/Stick/Up = `Axis 1-`
-Nunchuk/Stick/Down = `Axis 1+`
-Nunchuk/Stick/Left = `Axis 0-`
-Nunchuk/Stick/Right = `Axis 0+`
-Nunchuk/Stick/Modifier/Range = 50.0
-Nunchuk/Stick/Calibration = 100.00 101.96 107.70 111.02 112.30 107.98 106.91 101.96 100.00 101.96 108.24 113.14 114.55 111.79 108.24 101.96 100.00 101.96 108.24 113.60 114.92 113.33 108.24 101.96 100.00 101.96 108.24 110.60 109.10 108.88 108.24 101.96
-Nunchuk/Tilt/Modifier/Range = 50.0
-Nunchuk/Shake/X = `Full Axis 2+`
-Nunchuk/Shake/Y = `Full Axis 2+`
-Nunchuk/Shake/Z = `Full Axis 2+`
-Classic/Buttons/A = EAST
-Classic/Buttons/B = SOUTH
-Classic/Buttons/X = WEST
-Classic/Buttons/Y = NORTH
-Classic/Buttons/ZL = TL
-Classic/Buttons/ZR = TR
-Classic/Buttons/- = SELECT
-Classic/Buttons/+ = START
-Classic/Left Stick/Up = `Axis 1-`
-Classic/Left Stick/Down = `Axis 1+`
-Classic/Left Stick/Left = `Axis 0-`
-Classic/Left Stick/Right = `Axis 0+`
-Classic/Left Stick/Modifier/Range = 50.0
-Classic/Left Stick/Calibration = 100.00 101.96 107.63 112.05 110.67 111.78 105.49 101.89 100.00 101.96 108.24 112.08 112.34 109.50 107.04 101.96 100.00 101.96 106.95 114.00 115.73 117.91 108.24 101.96 100.00 101.96 108.24 106.97 109.81 109.07 108.24 101.96
-Classic/Right Stick/Up = `Axis 4-`
-Classic/Right Stick/Down = `Axis 4+`
-Classic/Right Stick/Left = `Axis 3-`
-Classic/Right Stick/Right = `Axis 3+`
-Classic/Right Stick/Modifier/Range = 50.0
-Classic/Right Stick/Calibration = 100.00 101.96 107.60 112.29 113.04 111.78 108.24 101.96 100.00 101.96 108.24 109.67 111.62 109.71 104.61 101.96 100.00 101.96 108.12 116.15 116.97 117.85 107.67 101.96 100.00 101.96 108.24 107.11 107.45 110.21 108.24 101.96
-Classic/Triggers/L = `Full Axis 2+`
-Classic/Triggers/R = `Full Axis 5+`
-Classic/Triggers/L-Analog = `Full Axis 2+`
-Classic/Triggers/R-Analog = `Full Axis 5+`
-Guitar/Stick/Modifier/Range = 50.0
-Drums/Stick/Modifier/Range = 50.0
-Turntable/Stick/Modifier/Range = 50.0
-uDraw/Stylus/Modifier/Range = 50.0
-Drawsome/Stylus/Modifier/Range = 50.0
-Rumble/Motor = Strong
-D-Pad/Up = `Axis 7-`
-D-Pad/Down = `Axis 7+`
-D-Pad/Left = `Axis 6-`
-D-Pad/Right = `Axis 6+`
-Options/Upright Wiimote = `Full Axis 2+`
-Hotkeys/Sideways Toggle = SELECT&THUMBR
-```
 
 ***
 
