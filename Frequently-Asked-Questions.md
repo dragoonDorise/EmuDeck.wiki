@@ -25,7 +25,7 @@
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile) 
-     - [How to verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
+     - [How to Verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
      - [Why is my emulator or game muted?](#why-is-my-emulator-or-game-muted)
 
 
@@ -986,9 +986,11 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ## How to Verify ROMs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
+### How to Verify a ROM Successfully Transferred 
+
 Sometimes, data loss or corruption can occur when you transfer ROMs to your Steam Deck. You can verify that the ROM successfully transferred by checking its MD5 Checksum. An MD5 Checksum is a 32-character hexadecimal number that is computed on a file. If the MD5 checksum on both the file on the Steam Deck and the original PC is an exact match, the file transferred successfully. If they do not match, the file is potentially corrupt. You will need to correct or adjust how you transfer files. 
 
-**Tutorial**
+**Here's How**
 
 **On the Steam Deck**
 
@@ -1007,6 +1009,35 @@ Sometimes, data loss or corruption can occur when you transfer ROMs to your Stea
    * Instructions: https://steemit.com/utopian-io/@wangwenjing/how-to-use-hashcheck-in-windows
 * **Mac:** https://ss64.com/osx/md5.html
 * **Linux (Command-line):** https://man7.org/linux/man-pages/man1/md5sum.1.html
+
+### How to Verify a ROM is Valid
+
+For one reason or another, your ROM may be corrupt and may not work properly. One way to confirm that you have a valid ROM is by comparing it to the ROM page on [redump.org](redump.org). Redump is an internet community "dedicated to collecting precise and accurate information about every video game ever released". You can validate your ROM by comparing its MD5 Checksum, a 32-character hexadecimal number that is computed on a file, to the MD5 Checksum on [redump.org](redump.org). 
+
+**Here's How**
+
+#### How to Find your MD5 Checksum
+
+**Note:** `Vampire Night`, for the Playstation 2 is being used as an example in the below guide. 
+
+1. Right click the ROM
+2. Click Properties
+   * <img src="https://user-images.githubusercontent.com/108900299/222926543-2411c324-fd05-43db-91ae-0842bcc7989c.png" height="300">
+3. Click the Checksums tab
+4. Click `Calculate` to the right of `MD5`
+   * Wait, it may take a few moments
+   * <img src="https://user-images.githubusercontent.com/108900299/222926493-df0a8680-ba47-497c-a372-25905943d412.png" height="300">
+   * Note down the MD5 Checksum for the next section
+
+#### How to Compare your MD5 Checksum to Redump
+
+1. Open redump.org, and search for your ROM 
+   * For example, Vampire Night's page: http://redump.org/disc/13152/
+2. Note down the MD5 Checksum on the redump.org page and compare it to your ROM
+   * Using Vampire Night as an example:
+        * MD5 Checksum on the ROM: <img src="https://user-images.githubusercontent.com/108900299/222926493-df0a8680-ba47-497c-a372-25905943d412.png" height="300">
+        * Redump's MD5 Checksum: <img src="https://user-images.githubusercontent.com/108900299/222926621-b1b64ee7-0ed4-4a37-b22c-109c851bd836.png" height="300">
+3. The Vampire Night ISO MD5 Checksum matches to the MD5 Checksum on the redump page, meaning the ROM is valid
 
 ***
 
