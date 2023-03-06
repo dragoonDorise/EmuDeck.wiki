@@ -10,6 +10,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
       - [Render96ex](#render96ex)
       - [Super Mario 64 Plus](#super-mario-64-plus)
       - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+      - [Super Metroid](#super-metroid)
       - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
       - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
 
@@ -18,7 +19,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
       - [Model 2 Emulator](#model-2-emulator)
       - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
       - [Super Smash Bros: Project+](#super-smash-bros-project)
-      - [WideGB](#widegb)
+
 
 ***
 
@@ -30,14 +31,179 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 ## Render96ex
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Link: https://gist.github.com/rawdatafeel/167c7934c31f0311041e4d35e471e99f
+### How to Compile Render96ex on the Steam Deck
+
+### What is Render96ex?
+
+`An "HD" version of Super Mario 64 based on the rendered advertisements and art published in Nintendo Power.`
+
+Source: https://github.com/Render96/Render96ex/wiki
+
+### Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+
+### Install Distrobox
+
+This will require your sudo password for the setup
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+Add these lines to `/home/deck/.bashrc` and reload your terminal
+```
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+xhost +si:localuser:$USER
+```
+
+### Setting Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+4. Enter the following: `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils libglew-dev`
+
+## Setting Up Render96ex
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone --single-branch --branch alpha https://github.com/Render96/Render96ex.git`
+3. A `Render96ex` folder will be created, place your Super Mario 64 ROM in this folder
+4. Rename the Super Mario 64 ROM to `baserom.us.z64`
+
+### Building Render96ex
+
+1. In `/home/deck/Applications/Distrobox/Render96ex/`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make -j4`
+3. Wait for it to finish building
+4. To play Render96ex, open `sm64.us.f3dex2e` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`
+
+### How to Install Custom Models
+
+1. Download the latest model pack: https://github.com/Render96/ModelPack/releases to `/home/deck/Downloads`
+2. Right click `Render96_DynOs_v3.2.7z` and click `Extract archive here, autodetect subfolder`
+3. Move the newly extracted `Render96_DynOs...` folder to `/home/deck/Applications/Distrobox/Render96ex/build/us_pc/dynos/packs`
+4. To enable custom models, in game, press `Start`, press `L2`, select `Model Packs` and enable `Render96DynOs...`
+
+### How to Install Custom Textures
+
+1. In `/home/deck/Applications/Distrobox/Render96ex/`, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK.git -b master`
+2. Move the `gfx` folder in the newly cloned `RENDER96-HD-TEXTURE-PACK` folder to `/home/deck/Applications/Distrobox/Render96ex/build/us_pc/res`
+
+### How to Add Render96ex to Steam
+
+1. In `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`, right click `sm64.us.f3dex2e`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
+
 
 ***
     
 ## Super Mario 64 Plus 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Link: https://gist.github.com/rawdatafeel/96996c387bc60fcdbfd29fa732e282e7
+### How to Compile Super Mario 64 Plus on the Steam Deck
+
+### What is Super Mario 64 Plus?
+
+`SM64Plus is a fork of sm64-port that focuses on customizability and aims to add features that not only fix some of the issues found in the base game but also enhance the gameplay overall with extra options.`
+
+Source: https://github.com/MorsGames/sm64plus
+
+### Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+
+### Install Distrobox
+
+This will require your sudo password for the setup
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+Add these two lines to `/home/deck/.bashrc` and reload your terminal
+```
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+xhost +si:localuser:$USER
+```
+
+## Setting Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Enter this distrobox: `distrobox enter ubuntu`
+4. Enter the following: 
+   * `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils`
+
+### Setting Up Super Mario 64 Plus
+
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/MorsGames/sm64plus`
+3. A `sm64plus` folder will be created, place your Super Mario 64 ROM in this folder
+4. Rename the Super Mario 64 ROM to `baserom.us.z64`
+
+### Building Super Mario 64 Plus
+
+1. In `/home/deck/Applications/Distrobox/sm64plus/`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make`
+3. Wait for it to finish building
+4. To play Super Mario 64 Plus, open `sm64.us` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`
+   * The game may have missing HUD UI textures, to fix these, read the next section
+   
+### How to Fix the Missing HUD UI textures
+
+1. Download attached `.sh` file
+   1. Click the `Raw` button in the top right of the `SuperMario64Plus.sh`, right click anywhere on the page, click `Save Page As`
+2. Place in `/home/deck/Applications`
+3. Right click `SuperMario64Plus.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Use `SuperMario64Plus.sh` to open SM64Plus
+
+### How to Configure Super Mario 64 Plus
+
+1. Open `sm64.us` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc` at least once so it can generate the `settings.ini` file 
+1. Open the `/home/deck/Applications/Distrobox/Render96ex/build/us_pc` folder
+2. Right click `settings.ini`, click `Open with Kate` or a text editor of your choice
+3. Customize settings
+
+**Recommended Settings**
+
+* Set `window_height` to `800`
+
+### How to Add Super Mario 64 Plus to Steam
+
+1. In `/home/deck/Applications`, right click `SuperMario64Plus.sh`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
 
 ***
 
@@ -157,20 +323,196 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 2. After adding it to Steam, you may rename the shortcut in Steam directly
 
 
+***
+
+## Super Metroid
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
    
+### How to Build Super Metroid on the Steam Deck
+
+### What is this?
+
+`A reverse engineered clone of Super Metroid.`
+
+Source: https://github.com/snesrev/sm
+
+### Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+### Install Distrobox
+
+This will require your sudo password for the setup
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+Add these two lines to `/home/deck/.bashrc` and reload your terminal
+```
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+xhost +si:localuser:$USER
+```
+
+### Setting Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+4. Enter the following: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+
+### Setting Up Super Metroid
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/sm`
+4. A `sm` folder will be created, place your US Super Metroid ROM in `/home/deck/Applications/sm`
+5. Rename the Super Metroid ROM to `sm.smc`
+
+### Building Super Metroid
+
+1. In `/home/deck/Applications/Distrobox/sm`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make`
+3. Wait for it to finish building
+4. To play Supet Metroid, open `sm` in `/home/deck/Applications/Distrobox/sm/`
+
+### How to Configure Supet Metroid
+
+1. In `/home/deck/Applications/Distrobox/sm/`, right click `sm.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
+
+### How to Add Super Metroid to Steam
+
+1. In `/home/deck/Applications/Distrobox/sm`, right click `sm`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
+
+
 *** 
 
 ## Ship of Harkinian: Ocarina of Time 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Link: https://gist.github.com/rawdatafeel/a4444fca05ee413964476395c5ed1635
+### What is Ship of Harkinian?
+
+An unofficial PC port of The Legend of Zelda Ocarina of Time
+
+Source: https://www.shipofharkinian.com/
+
+### Supported Legend of Zelda: Ocarina of Time ROMs
+
+**Note:** You will need one of the following ROMs before you can proceed with the tutorial
+
+#### Ocarina of Time Debug PAL GC (not Master Quest)
+> Currently the recommended option
+```
+Build team: `zelda@srd022j`
+Build date: `03-02-21 00:49:18` (year-month-day)
+sha1: cee6bc3c2a634b41728f2af8da54d9bf8cc14099
+```
+#### Ocarina of Time PAL GameCube
+> May lead to crashes and instability
+```
+sha1: 0227d7c0074f2d0ac935631990da8ec5914597b4
+```
+#### Ocarina of Time Debug PAL GC MQ (Dungeons will be Master Quest)
+```
+Build team: `zelda@srd022j`
+Build date: `03-02-21 00:16:31` (year-month-day)
+sha1: 079b855b943d6ad8bd1eb026c0ed169ecbdac7da (Produced by decomp)
+sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
+```
+
+### Setting up Ship of Harkinian
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location.
+
+1. In `/home/deck/Applications`, create a `ShipofHarkinian` folder
+2. Download the latest version of `Ship of Harkinian`: https://www.shipofharkinian.com/ to the folder you created in Step 1
+   * Download links are only available from their Discord
+   * Download the `Linux / SteamDeck (Perfomance Build)`
+3. Right click the downloaded zip file and click `Extract archive here, detect subfolder`
+4. Move the `soh.AppImage` to `/home/deck/Applications/ShipofHarkinian`
+5. Right click `soh.AppImage`, click `Properties`, click `Permissions`, check `Is Executable`
+
+### Installing Ship of Harkinian
+
+1. Place your `The Legend of Zelda: Ocarina of Time` ROM in `/home/deck/Applications/ShipofHarkinian`
+2. Open `soh.AppImage`, wait
+3. To play Ship of Harkinian, open `soh.AppImage`
+
+### How to Add Ship of Harkinian to Steam
+
+1. In `/home/deck/Applications/ShipofHarkinian/` right click `soh.appimage`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
 
 ***
 
 ## OpenGOAL: Jak and Dexter: The Precursor Legacy
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-Link:  https://gist.github.com/rawdatafeel/5c9db747d936c9f13fef9a3da6f0e640
+### What is OpenGOAL?
+
+`OpenGOAL is an unofficial port of Jak and Daxter: The Precursor Legacy for Windows and Linux.`
+
+Source: https://opengoal.dev/
+
+### Setting up OpenGOAL
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create an `OpenGOAL` folder
+2. Download the latest `tar.gz` from here: https://github.com/open-goal/jak-project/releases/tag/v0.1.32 and place it in the folder you created in Step 1
+   * Example: Download `opengoal-linux-v0.1.32.tar.gz `
+       * The version number may be different depending on when you are reading this
+3. Right click the `tar.gz` file and click `Extract archive here`
+   * This will make it easier to apply updates. When an update is released, you can overwrite the files in this directory
+4. Place your `Jak and Daxter: The Precursor Legacy` in `/home/deck/Applications/OpenGOAL`
+   * If you use EmuDeck, you may also place it in `Emulation/roms/ps2`
+
+
+### Installing OpenGOAL
+
+1. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here
+2. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"
+   * If you have spaces, you will need to use quotes around the ROM name
+   * If you placed your ROM in another directory, you will need to enter the full path
+        * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
+3. To play `Jak and Daxter: The Precursor Legacy`, open `/home/deck/Applications/OpenGOAL/gk`
+
+### How to Install Custom Textures
+
+**Note:** After placing your custom textures, you will need to run the extractor again, some steps will be identical to the previous section. 
+
+1. Download the custom textures from the pinned comment on this Youtube Video: https://www.youtube.com/watch?v=lX1gBO1INZ4 to your `/home/deck/Downloads` folder
+2. Right click `texture_replacements.zip` and click `Extract archive here, autodetect subfolder`
+3. Move the extracted `texture_replacements` folder to `/home/deck/Applications/OpenGOAL/data`
+4. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
+5. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
+   * If you have spaces, you will need to use quotes around the ROM name
+   * If you placed your ROM in another directory, you will need to enter the full path
+        * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
+6. Wait
+7. Your custom textures will now be installed
+
+### How to Add OpenGoal to Steam
+
+1. In `/home/deck/Applications/OpenGOAL`, right click `gk`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
+
+
 
 ***
 
@@ -277,12 +619,5 @@ Prerequisites:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
 Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
-
-***
-
-## WideGB
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
-
-Coming Soon:tm:
 
 ***
