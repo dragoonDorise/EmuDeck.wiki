@@ -1,4 +1,4 @@
-# Cloud Services: Your Favorite Streaming Services on the Go
+# Cloud Services: Your Favorite Cloud Services on the Go
 
 ***
 
