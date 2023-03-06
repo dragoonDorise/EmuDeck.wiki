@@ -88,15 +88,21 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-| Hotkey         | EmulationStation-DE       |
+| Hotkey         | melonDS                   |
 |----------------|---------------------------|
-| Full Screen     | Left Trackpad Radial Menu |
-| Save State     | Left Trackpad Radial Menu |
-| Load State     | Left Trackpad Radial Menu |
+| Full Screen    | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
+| Load State Menu| Left Trackpad Radial Menu |
 | Pause          | Left Trackpad Radial Menu |
 | Cheats         | Left Trackpad Radial Menu |
-| Full Screen    | Left Trackpad Radial Menu |
+| Microphone     | Left Trackpad Radial Menu |
+| Close Lid      | Left Trackpad Radial Menu |
+| Swap Screens   | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
 
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
 
