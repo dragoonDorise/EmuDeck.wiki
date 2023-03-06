@@ -425,12 +425,14 @@ N/A
 ***
 
 ## Xemu (OG Xbox)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 N/A
 
 ***
 
 ## Xenia (Xbox 360)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 N/A
 
