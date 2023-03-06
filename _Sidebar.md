@@ -7,7 +7,7 @@
 * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
 * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
 * [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
-* [mGBA (GBA, GBC, and GB) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
+* [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
 * [melonDS (NDS) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/melonDS)
 * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
 * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
