@@ -88,14 +88,19 @@ Github: https://github.com/Rosalie241/RMG
 
 RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-| Hotkey         | RMG                  |
-|----------------|----------------------|
+| Hotkey         | EmulationStation-DE       |
+|----------------|---------------------------|
 | Quick Menu     | Left Trackpad Radial Menu |
 | Save State     | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
 | Load State     | Left Trackpad Radial Menu |
 | Pause          | Left Trackpad Radial Menu |
 | Cheats         | Left Trackpad Radial Menu |
-| Full Screen    | Left Trackpad Radial Menu |
+| Controller Menu| Left Trackpad Radial Menu |
+| Graphics Menu  | Left Trackpad Radial Menu |
+| Screenshot     | Left Trackpad Radial Menu |
+| Stop Emulation | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
