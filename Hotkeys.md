@@ -13,7 +13,7 @@
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
       - [RMG (N64)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64)
       - [mGBA (GBA, GBC, and GB)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-and-gb)
-      - [melonDS (NDS](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds)
+      - [melonDS (NDS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
       - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
