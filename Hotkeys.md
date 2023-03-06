@@ -11,6 +11,9 @@
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
       - [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
+      - [RMG (N64)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64)
+      - [mGBA (GBA/GBC/GB)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-gb)
+      - [melonDS (NDS](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
       - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
@@ -23,8 +26,10 @@
       - [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
       - [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
       - [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xemu-og-xbox)
+      - [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xenia-xbox-360)
       - [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
       - [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
+      - [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de)
 
 ***
 
@@ -136,6 +141,74 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 * For a list of which systems use these hotkeys, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck
 * Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
 * The `Blow Mic` hotkey only blows white noise. It cannot be used to speak into the Steam Deck microphone. The white noise may not be strong enough to progress in some games. 
+
+***
+
+## RMG (N64)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | RMG                       |
+|----------------|---------------------------|
+| Quick Menu     | Left Trackpad Radial Menu |
+| Save State     | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
+| Load State     | Left Trackpad Radial Menu |
+| Pause          | Left Trackpad Radial Menu |
+| Cheats         | Left Trackpad Radial Menu |
+| Controller Menu| Left Trackpad Radial Menu |
+| Graphics Menu  | Left Trackpad Radial Menu |
+| Screenshot     | Left Trackpad Radial Menu |
+| Stop Emulation | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+***
+
+## mGBA (GBA/GBC/GB)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | mGBA                      |
+|----------------|---------------------------|
+| Quick Menu     | Left Trackpad Touch Menu  |
+| Save State     | Left Trackpad Touch Menu  |
+| Load State     | Left Trackpad Touch Menu  |
+| Pause          | Left Trackpad Touch Menu  |
+| Reset          | Left Trackpad Touch Menu  |
+| Stop Emulation | Left Trackpad Touch Menu  |
+| Fast Forward   | Left Trackpad Touch  Menu |
+| Cheats         | Left Trackpad Touch Menu  |
+| Screenshot     | Left Trackpad Touch Menu  |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+
+
+***
+
+## melonDS (NDS)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | melonDS                   |
+|----------------|---------------------------|
+| Full Screen    | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
+| Load State Menu| Left Trackpad Radial Menu |
+| Pause          | Left Trackpad Radial Menu |
+| Cheats         | Left Trackpad Radial Menu |
+| Microphone     | Left Trackpad Radial Menu |
+| Close Lid      | Left Trackpad Radial Menu |
+| Swap Screens   | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
 
 ***
 
@@ -357,6 +430,12 @@ N/A
 
 ***
 
+## Xenia (Xbox 360)
+
+N/A
+
+***
+
 ## MAME
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
@@ -376,5 +455,25 @@ N/A
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 N/A
+
+***
+
+## EmulationStation-DE
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `EmuDeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | EmulationStation-DE       |
+|----------------|---------------------------|
+| Citra          | Left Trackpad Touch  Menu |
+| Cemu           | Left Trackpad Touch  Menu |
+| No Profile     | Left Trackpad Touch  Menu |
+| mGBA           | Left Trackpad Touch  Menu |
+| RMG            | Left Trackpad Touch  Menu |
+| melonDS        | Left Trackpad Touch  Menu |
+| PPSSPP         | Left Trackpad Touch  Menu |
+| DuckStation    | Left Trackpad Touch  Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 ***
