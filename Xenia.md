@@ -32,7 +32,7 @@ Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
 # Getting Started with Xenia
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
 
-Xenia can be installed on the **next** Beta version of EmuDeck, on the `Emulators Guide` page in the `Tools & Stuff` section. 
+Xenia can only be installed on the Beta version of EmuDeck, on the `Emulators Guide` page in the `Tools & Stuff` section. 
 
 **IMPORTANT:** Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
 
