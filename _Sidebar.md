@@ -21,7 +21,7 @@
 * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT)
 * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
 * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
-* [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
+* [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
 * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
 * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
 * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
