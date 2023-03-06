@@ -11,9 +11,9 @@
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
       - [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
-      - [RMG (N64)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64)
-      - [mGBA (GBA, GBC, and GB)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-and-gb)
-      - [melonDS (NDS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds)
+      - [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
+      - [mGBA (GBA, GBC, and GB) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-and-gb-beta)
+      - [melonDS (NDS) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds-beta)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
       - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
@@ -29,7 +29,7 @@
       - [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xenia-xbox-360)
       - [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
       - [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
-      - [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de)
+      - [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
 
 ***
 
@@ -144,7 +144,7 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 
 ***
 
-## RMG (N64)
+## RMG (N64) (Beta)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
@@ -167,7 +167,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## mGBA (GBA, GBC, and GB)
+## mGBA (GBA, GBC, and GB) (Beta)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
@@ -190,7 +190,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## melonDS (NDS)
+## melonDS (NDS) (Beta)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
@@ -460,7 +460,7 @@ N/A
 
 ***
 
-## EmulationStation-DE
+## EmulationStation-DE (Beta)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `EmuDeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
