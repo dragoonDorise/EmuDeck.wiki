@@ -26,6 +26,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
       - [How to Update EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-update-emulationstation-de)
       - [How to Launch EmulationStation-DE in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-launch-emulationstation-de-in-desktop-mode)
       - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
+      - [Hotkeys](#hotkeys)
 
 2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
       - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#tips-for-navigating-emulationstation-de)
@@ -95,6 +96,27 @@ Watch the following GIF for a visual:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif" height="400">
 
+***
+
+## Hotkeys
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | EmulationStation-DE       |
+|----------------|---------------------------|
+| Citra          | Left Trackpad Touch  Menu |
+| Cemu           | Left Trackpad Touch  Menu |
+| No Profile     | Left Trackpad Touch  Menu |
+| mGBA           | Left Trackpad Touch  Menu |
+| RMG            | Left Trackpad Touch  Menu |
+| melonDS        | Left Trackpad Touch  Menu |
+| PPSSPP         | Left Trackpad Touch  Menu |
+| DuckStation    | Left Trackpad Touch  Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
 
