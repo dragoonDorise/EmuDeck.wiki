@@ -24,8 +24,8 @@
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services#table-of-contents)
 
-Cloud Services Folder Location: `Emulation/roms/cloud`
-Remote Play Client Folder Location: `Emulation/roms/remoteplay`
+* Cloud Services Folder Location: `Emulation/roms/cloud`
+* Remote Play Client Folder Location: `Emulation/roms/remoteplay`
 
 ### Works With
 * Steam ROM Manager
