@@ -95,18 +95,19 @@ Github: https://github.com/mgba-emu/mgba
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
 
-
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
 
-| Hotkey         | RMG                  |
-|----------------|----------------------|
+| Hotkey         | mGBA                      |
+|----------------|---------------------------|
 | Quick Menu     | Left Trackpad Touch Menu  |
 | Save State     | Left Trackpad Touch Menu  |
 | Load State     | Left Trackpad Touch Menu  |
 | Pause          | Left Trackpad Touch Menu  |
 | Reset          | Left Trackpad Touch Menu  |
-| Rewind         | Left Trackpad Touch Menu  |
-| Fast Forward   | Left Trackpad Radial Menu |
+| Stop Emulation | Left Trackpad Touch Menu  |
+| Fast Forward   | Left Trackpad Touch  Menu |
+| Cheats         | Left Trackpad Touch Menu  |
+| Screenshot     | Left Trackpad Touch Menu  |
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
