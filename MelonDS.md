@@ -86,7 +86,16 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-**Pending**
+melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | EmulationStation-DE       |
+|----------------|---------------------------|
+| Full Screen     | Left Trackpad Radial Menu |
+| Save State     | Left Trackpad Radial Menu |
+| Load State     | Left Trackpad Radial Menu |
+| Pause          | Left Trackpad Radial Menu |
+| Cheats         | Left Trackpad Radial Menu |
+| Full Screen    | Left Trackpad Radial Menu |
 
 
 ***
