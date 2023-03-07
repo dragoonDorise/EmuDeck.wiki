@@ -134,7 +134,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ### How to Configure mGBA
 
-1. Open `/home/deck/.config/mgba
+1. Open `/home/deck/.config/mgba`
    * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `View hidden files`
 2. Right click `config.ini`, click `Open with Kate` or a text editor of your choice
 3. Under `gba.input-profile.03000000de280000ff11000001000000`, use the following template:
