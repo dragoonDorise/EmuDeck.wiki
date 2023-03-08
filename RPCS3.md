@@ -47,6 +47,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
 * Storage Location: `Emulation/storage/rpcs3`
   * Contains: `dev_hdd0` (contains `disc`, `game`, `home`, `photo`, and `savedata`)
