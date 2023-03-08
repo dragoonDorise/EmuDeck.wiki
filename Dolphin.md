@@ -43,7 +43,7 @@ Updating this Emulator:
 
 Dolphin is a fairly straight-forward emulator to set up. Place your Wii ROMs in `Emulation/roms/wii` and your `Gamecube` ROMs in either `Emulation/roms/gc` or `Emulation/roms/gamecube`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Dolphin and its folder locations. 
 
-To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Dolphin ROMs:
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Gamecube or Wii ROMs:
 
 * `EmulationStation-DE`
 * `Nintendo GameCube - Dolphin` or `Nintendo Wii - Dolphin`
