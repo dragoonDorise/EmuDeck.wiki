@@ -32,11 +32,21 @@ Updating this Emulator:
 # Getting Started with Duckstation
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
+Duckstation is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psx`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Duckstation and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PSX ROMs:
+
+* `EmulationStation-DE`
+* `Sony PlayStation - DuckStation` 
+* `Emulators`
+
+
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
 * ROM location: `Emulation/roms/psx`
 * BIOS location: `Emulation/bios` 
