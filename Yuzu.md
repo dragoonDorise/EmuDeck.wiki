@@ -58,6 +58,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## Configuration:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
 
+* Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
 * Config Location: `/home/deck/.config/yuzu/`
 * Default storage Location: `/home/deck/.share/local/yuzu/`
