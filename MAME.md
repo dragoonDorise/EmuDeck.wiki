@@ -41,6 +41,7 @@ Updating this Emulator:
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.mame`
 * Storage: `Emulation/storage/mame`
   * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
