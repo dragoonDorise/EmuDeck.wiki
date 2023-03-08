@@ -26,15 +26,24 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 # Getting Started with Vita3K
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
-In order to play a game on Vita3K, you need to install firmware through the Vita3K UI. In desktop mode, open Vita3K, either in the application menu or through its shortcut in `Emulation/tools/launchers/vita3k.sh`. In Vita3K, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
+In order to play a game on Vita3K, you will need to install firmware through the Vita3K UI. In desktop mode, open Vita3K, either in the application menu or through its shortcut in `Emulation/tools/launchers/vita3k.sh`. In Vita3K, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
 
 Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
+
+Read the [Configuration](#configuration) section to learn more about Vita3K and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PSVita ROMs:
+
+* `EmulationStation-DE`
+* `Sony PlayStation Vita Installed PKG` 
+* `Emulators`
 
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
+* Type of Emulator: Binary Package
 * Config Location: `/home/deck/Applications/Vita3K`
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Storage Location: `Emulation/storage/Vita3K`
