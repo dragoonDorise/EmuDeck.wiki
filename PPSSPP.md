@@ -30,11 +30,21 @@ Updating this Emulator:
 # Getting Started with PPSSPP
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
+PPSSPP is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psp`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about PPSSPP and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PSP ROMs:
+
+* `EmulationStation-DE`
+* `Sony PlayStation Portable - PPSSPP` 
+* `Emulators`
+
+
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.ppsspp.PPSSPP`
 * Memstick Location: `/home/deck/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP`
    * The `PSP` folder at the end of this path is equivalent to the `Memstick` folder 
