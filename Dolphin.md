@@ -528,7 +528,8 @@ Example, to use OpenGL for only Super Paper Mario:
 ```    
 "controller_blacklist"        "57e/0306,57e/0306,57e/0306,57e/0306"
 ```
-   * <img src="https://user-images.githubusercontent.com/108900299/221374142-3f4a10f1-aea6-4471-b9a6-64fad8bc93eb.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/1683513/223632945-8baa6102-ef9c-43b5-9199-faa608e1b654.png" height="300">
+
 4. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
 
 ***
