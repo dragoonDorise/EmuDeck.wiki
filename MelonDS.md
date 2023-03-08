@@ -31,7 +31,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about melonDS and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
 
-To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your N64 ROMs:
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your NDS ROMs:
 
 * `EmulationStation-DE`
 * `Nintendo DS - melonDS` 
