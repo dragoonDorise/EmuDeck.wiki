@@ -12,7 +12,7 @@
       - [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
       - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
       - [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
-      - [mGBA (GBA, GBC, and GB) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-and-gb-beta)
+      - [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gba-gbc-and-gb-beta)
       - [melonDS (NDS) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds-beta)
       - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
       - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
@@ -167,7 +167,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## mGBA (GBA, GBC, and GB) (Beta)
+## mGBA (GB, GBC, and GBA) (Beta)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
