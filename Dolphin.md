@@ -524,11 +524,9 @@ Example, to use OpenGL for only Super Paper Mario:
 
 1. Back up `/home/deck/.local/share/Steam/config/config.vdf`
 2. Right click `config.vdf`, click `Open with Kate`
-3. Add the following to the end of the file and save
+3. Add the following to the end of the file, on a new line before the final `}` and save
 ```    
 "controller_blacklist"        "57e/0306,57e/0306,57e/0306,57e/0306"
-    "SteamOSScreenUnderscanEnabled"        "1"
-}
 ```
    * <img src="https://user-images.githubusercontent.com/108900299/221374142-3f4a10f1-aea6-4471-b9a6-64fad8bc93eb.png" height="300">
 4. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
