@@ -36,11 +36,21 @@ Updating this Emulator:
 # Getting Started with Primehack
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
+Primehack is a fairly straight-forward emulator to set up. Place your Metroid Prime Trilogy ROM in `Emulation/roms/primehack`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Primehack and its folder locations. **Note:** Controller configurations are not set up for the Metroid Prime games on the Gamecube. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play the Metroid Prime Trilogy:
+
+* `EmulationStation-DE`
+* `PrimeHack` 
+* `Emulators`
+
+
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/io.github.shiiion.primehack`
 * ROM location: `Emulation/roms/primehacks`
 * Saves:
