@@ -46,7 +46,7 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 
 Read the [Configuration](#configuration) section to learn more about Yuzu and its folder locations. 
 
-To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Yuzu ROMs:
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Nintendo Switch ROMs:
 
 * `EmulationStation-DE`
 * `Nintendo Switch - Yuzu` 
