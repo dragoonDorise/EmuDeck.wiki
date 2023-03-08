@@ -52,6 +52,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## Configuration:
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
 
+* Type of Emulator: Binary Package
 * Executable Location: `/home/deck/Applications/publish/Ryujinx`
 * Config Location: `/home/deck/.config/Ryujinx/`
 * Storage: `Emulation/storage/Ryujinx`
