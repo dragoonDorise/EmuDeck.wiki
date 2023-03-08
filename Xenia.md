@@ -41,6 +41,8 @@ Xenia can only be installed on the Beta version of EmuDeck, on the `Emulators Gu
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
 
+
+* Type of Emulator: Windows Executable through Proton
 * Executable Location (Xenia Script): `Emulation/tools/launchers/xenia.sh`
   * Use `xenia.sh` to launch Xenia in Desktop Mode
 * Executable Location (Windows EXE): `Emulation/roms/xbox360/xenia_canary.exe`
