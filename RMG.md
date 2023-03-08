@@ -21,6 +21,14 @@ Github: https://github.com/Rosalie241/RMG
 # Getting Started with RMG
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#table-of-contents)
 
+RMG is a fairly straight-forward emulator to set up. If you are strictly playing Nintendo 64 ROMs, place your ROMs in `Emulation/roms/n64`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about RMG and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your N64 ROMs:
+
+* `EmulationStation-DE`
+* `Nintendo 64 - RMG` 
+* `Emulators`
+
 ***
 
 ## Configuration
