@@ -34,6 +34,14 @@ In order to play a game on RPCS3, you need to install the firmware through the R
 
 Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: https://rpcs3.net/quickstart
 
+Read the [Configuration](#configuration) section to learn more about RPCS3 and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Playstation 3 ROMs:
+
+* `EmulationStation-DE`
+* `Sony PlayStation 3 - RPCS3 (Extracted ISO/PSN)` or `Sony PlayStation 3 - RPCS3 (Installed PKG)`
+* `Emulators`
+
 ***
 
 ## Configuration
