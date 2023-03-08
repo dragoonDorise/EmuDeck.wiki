@@ -523,13 +523,15 @@ Example, to use OpenGL for only Super Paper Mario:
 #### How to Use a Mayflash DolphinBar in Game Mode
 
 1. Back up `/home/deck/.local/share/Steam/config/config.vdf`
-2. Right click `config.vdf`, click `Open with Kate`
-3. Add the following to the end of the file, on a new line before the final `}` and save
+2. Exit out of Steam
+   * If Steam is not closed, any edits you make to `config.vdf` will be reverted
+3. Right click `config.vdf`, click `Open with Kate`
+4. Add the following to the end of the file, on a new line before the final `}` and save
 ```    
 "controller_blacklist"        "57e/0306,57e/0306,57e/0306,57e/0306"
 ```
    * <img src="https://user-images.githubusercontent.com/1683513/223632945-8baa6102-ef9c-43b5-9199-faa608e1b654.png" width="800">
 
-4. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
+5. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
 
 ***
