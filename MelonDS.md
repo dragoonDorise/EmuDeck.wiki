@@ -29,17 +29,24 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 # Getting Started with MelonDS
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
+melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about RMG and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your N64 ROMs:
+
+* `EmulationStation-DE`
+* `Nintendo DS - melonDS` 
+* `Emulators`
+
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-
-* Config Location: `/home/deck/.var/app/net.kuribo64.melonDS`
 * Type of Emulator: Flatpak
+* Config Location: `/home/deck/.var/app/net.kuribo64.melonDS`
 * ROM Location: `Emulation/roms/nds`
 * BIOS Location: `Emulation/bios`
-   * Required BIOS (Nintendo DS): `bios7.bin`, `bios9.bin`, `firmware.bin`
+   * Optional BIOS (Nintendo DS): `bios7.bin`, `bios9.bin`, `firmware.bin`
    * Optional BIOS (Nintendo DSI): `dsi_bios9.bin`, `dsi_bios7.bin`, `dsi_firmware.bin`, `dsi_nand.bin`
 * Saves: `Emulation/saves/melonds/saves`
 * Savestates: `Emulation/saves/melonds/states`
