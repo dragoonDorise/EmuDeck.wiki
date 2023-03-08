@@ -1,8 +1,8 @@
-# MelonDS is a Nintendo DS emulator.
+# melonDS is a Nintendo DS emulator.
 
 Website: https://melonds.kuribo64.net/
 
-MelonDS' FAQ: https://melonds.kuribo64.net/faq.php
+melonDS' FAQ: https://melonds.kuribo64.net/faq.php
 
 Github: https://github.com/melonDS-emu/melonDS
 
@@ -13,23 +13,23 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 # Table of Contents
 
-1. [Getting Started with MelonDS](#getting-started-with-melonds)
+1. [Getting Started with melonDS](#getting-started-with-melonds)
       - [Configuration](#configuration)
-      - [How to Update MelonDS](#how-to-update-melonds)
-      - [How to Launch MelonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
+      - [How to Update melonDS](#how-to-update-melonds)
+      - [How to Launch melonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
 
-2. [MelonDS Tips and Tricks](#melonds-tips-and-tricks)
+2. [melonDS Tips and Tricks](#melonds-tips-and-tricks)
       - [How to Use Cheats](#how-to-use-cheats)
       - [How to Set up DSIWare](#how-to-set-up-dsiware)
 
 ***
 
-# Getting Started with MelonDS
+# Getting Started with melonDS
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about RMG and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
+melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about melonDS and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your N64 ROMs:
 
@@ -61,22 +61,22 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## How to Update MelonDS
+## How to Update melonDS
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-**How to Update MelonDS**
+**How to Update melonDS**
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
 ***
 
-## How to Launch MelonDS in Desktop Mode
+## How to Launch melonDS in Desktop Mode
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-**How to Launch MelonDS in Desktop Mode**
+**How to Launch melonDS in Desktop Mode**
 
-* Launch `MelonDS` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch `melonDS` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `melonds.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
@@ -113,7 +113,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-# MelonDS Tips and Tricks
+# melonDS Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
 ***
@@ -121,11 +121,11 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
 
-**Note:** MelonDS does not currently support importing cheats from a database file.
+**Note:** melonDS does not currently support importing cheats from a database file.
 
-### How to Enable Cheats in MelonDS
+### How to Enable Cheats in melonDS
 
-1. Open MelonDS
+1. Open melonDS
 2. Click `System` at the top
 3. Check `Enable cheats`
     * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
