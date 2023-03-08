@@ -30,7 +30,7 @@ Compatibility List: https://citra-emu.org/game/
 # Getting Started with Citra
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
 
-Citra is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/n3ds` or ``Emulation/roms/3ds`. No additional setup is required if you are using decrypted ROMs. Read the [Configuration](#configuration) section to learn more about Citra and its folder locations. The [Configuration](#configuration) section covers where to place your `aes_keys.txt` if you are using encrypted ROMs. 
+Citra is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/n3ds` or `Emulation/roms/3ds`. No additional setup is required if you are using decrypted ROMs. Read the [Configuration](#configuration) section to learn more about Citra and its folder locations. The [Configuration](#configuration) section covers where to place your `aes_keys.txt` if you are using encrypted ROMs. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Citra ROMs:
 
