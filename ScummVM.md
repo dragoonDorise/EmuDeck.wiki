@@ -27,11 +27,20 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 # Getting Started with ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
+ScummVM is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/scummvm`. Read the [Configuration](#configuration) section to learn more about ScummVM and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PSX ROMs:
+
+* `EmulationStation-DE`
+* `ScummVM Flatpak` 
+* `Emulators`
+
 ***
 
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.scummvm.ScummVM`
 * Game location: `Emulation/roms/scummvm`
 * ScummVM does not need any additional BIOS files or firmware to run. 
