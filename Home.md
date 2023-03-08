@@ -37,7 +37,7 @@ Could you do everything EmuDeck does on your own? You sure could, but now you do
 2.  Updates are handled by simply running EmuDeck again.
     1. You can find EmuDeck on your desktop: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
     2. We recommend allowing EmuDeck to reset your general emulator configurations on each update, in order to be up to date with the latest optimizations. To make changes, we recommend making per-game settings. These will not be overwritten by updates. 
-3.  If you would like to customize your install, please choose `Custom Mode during the installer.
+3.  If you would like to customize your install, please choose `Custom Mode` during the installer.
     1. A Breakdown of Custom Mode: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode
 4. After you run EmuDeck once, re-open EmuDeck to use the `Tools & Stuff` menu for additional configuration. 
     1. A Breakdown of the `Tools & Stuff` Menu: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-the-tools-and-stuff-menu
