@@ -31,11 +31,21 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ## Getting Started with PCSX2
 [Back to the Top](#table-of-contents)
 
+PCSX2 is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/ps2`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about PCSX2 and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PS2 ROMs:
+
+* `EmulationStation-DE`
+* `Sony PlayStation 2 - PCSX2` 
+* `Emulators`
+
+
 ***
 
 ## Configuration
 [Back to the Top](#table-of-contents)
 
+* Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Config Location: `/home/deck/.config/PCSX2`
   * Contains: `cheats`, `cheats_ni`, `cheats_ws`, `gamesettings`, `inis`, `inputprofiles`, and `logs`
