@@ -85,7 +85,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Launch `mGBA EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `mgba.sh`
 * Launch the AppImage in `/home/deck/Applications/mGBA.AppImage`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in Steam ROM Manager
 
 ***
 
