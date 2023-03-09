@@ -44,7 +44,7 @@ If you play a Nintendo Switch game with Miis (for example - Mario Kart 8 Deluxe)
 
 Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://yuzu-emu.org/help/quickstart/. 
 
-Read the [Configuration](#configuration) section to learn more about Yuzu and its folder locations. 
+Place your ROMs in `Emulation/roms/switch`. Read the [Configuration](#configuration) section to learn more about Yuzu and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Nintendo Switch ROMs:
 
