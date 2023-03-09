@@ -24,7 +24,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 2. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
       - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
-      - [Switch to Folder Memory Cards](#switch-to-folder-memory-cards)
+      - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
       - [How to use Cheats](#how-to-use-cheats)
 ***
 
@@ -177,7 +177,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 
 ***
 
-## Switch to Folder Memory Cards
+## How to Switch to Folder Memory Cards
 [Back to the Top](#table-of-contents)
 
 By default PCSX2 stores each memory card as a single file. This doesn't have any compatibility problems, but means that once you hit the 8MB limit you'll have to start manually swapping cards. You can get around this by converting to folders for your memory cards:
