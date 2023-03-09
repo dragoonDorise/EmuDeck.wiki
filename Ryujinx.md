@@ -39,7 +39,7 @@ If you play a Nintendo Switch game with Miis (example - Mario Kart 8 Deluxe), yo
 
 Read Ryujinx's Quick Start guide to learn how to dump Nintendo Switch keys, firmware, and ROMs: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-%26-Configuration-Guide.
 
-Read the [Configuration](#configuration) section to learn more about Ryujinx and its folder locations. 
+Place your ROMs in `Emulation/roms/switch`. Read the [Configuration](#configuration) section to learn more about Yuzu and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Nintendo Switch ROMs:
 
