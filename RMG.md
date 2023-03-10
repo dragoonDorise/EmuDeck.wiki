@@ -1,5 +1,7 @@
 # Rosalie's Mupen GUI (RMG) is a Nintendo 64 Emulator.
 
+**This is a standalone emulator, unrelated to RetroArch.**
+
 Github: https://github.com/Rosalie241/RMG
 
 ***
