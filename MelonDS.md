@@ -8,6 +8,7 @@ Github: https://github.com/melonDS-emu/melonDS
 
 Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
+**This is a standalone emulator, unrelated to RetroArch.**
 
 ***
 
