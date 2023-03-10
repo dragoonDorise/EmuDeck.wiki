@@ -6,8 +6,7 @@ Github: https://github.com/hrydgard/ppsspp
 
 Compatibility List: https://forums.ppsspp.org/showthread.php?tid=1473
 
-Updating this Emulator:
-* Use `Discover` (Shopping bag icon) to update PPSSPP
+**This is a standalone emulator, unrelated to RetroArch.**
 
 ***
 
