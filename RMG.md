@@ -4,7 +4,7 @@
 
 Github: https://github.com/Rosalie241/RMG
 
-**This is a standalone emulator, unrelated to RetroArch. For more information on RetroArch and the Mupen64Plus-Next RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
+**This page is for Rosalie's Mupen GUI, a standalone N64 emulator. This page is not for the Mupen64Plus-Next RetroArch core. For more information on RetroArch and the Mupen64Plus-Next RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
 ***
 
