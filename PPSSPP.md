@@ -6,7 +6,7 @@ Github: https://github.com/hrydgard/ppsspp
 
 Compatibility List: https://forums.ppsspp.org/showthread.php?tid=1473
 
-**This is a standalone emulator, unrelated to RetroArch.**
+**This is a standalone emulator, unrelated to RetroArch. **This is a standalone emulator, unrelated to RetroArch. For more information on RetroArch and the PPSSPP RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.****
 
 ***
 
