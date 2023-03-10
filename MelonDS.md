@@ -8,7 +8,7 @@ Github: https://github.com/melonDS-emu/melonDS
 
 Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
-**This page is for the PPSSPP standalone emulator. This page is not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
+**This page is for melonDS, a standalone NDS emulator. This page is not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
 ***
 
