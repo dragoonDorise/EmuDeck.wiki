@@ -6,6 +6,8 @@ mGBA's FAQ: https://mgba.io/faq.html
 
 Github: https://github.com/mgba-emu/mgba
 
+**This is a standalone emulator, unrelated to RetroArch.**
+
 ***
 
 # Table of Contents
