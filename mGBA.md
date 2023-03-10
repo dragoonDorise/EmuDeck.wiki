@@ -6,7 +6,7 @@ mGBA's FAQ: https://mgba.io/faq.html
 
 Github: https://github.com/mgba-emu/mgba
 
-**This is a standalone emulator, unrelated to RetroArch. For more information on RetroArch and the mGBA RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
+**This page is for the PPSSPP standalone emulator. This page is not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
 ***
 
