@@ -180,7 +180,8 @@ xhost +si:localuser:$USER
 ### How to Fix the Missing HUD UI textures
 
 1. Download attached `.sh` file
-   1. Click the `Raw` button in the top right of the `SuperMario64Plus.sh`, right click anywhere on the page, click `Save Page As`
+   * Link: https://gist.githubusercontent.com/rawdatafeel/b3933e82b913175f2b7cad60f9c6f2b5/raw/0f7e619465a4349da98b5c7899a8e998037a9876/SuperMario64Plus.sh
+   * Right click anywhere on the page, click `Save Page As`
 2. Place in `/home/deck/Applications`
 3. Right click `SuperMario64Plus.sh`
 4. Click `Properties`
