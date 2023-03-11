@@ -103,6 +103,11 @@ xhost +si:localuser:$USER
    * `git clone https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK.git -b master`
 2. Move the `gfx` folder in the newly cloned `RENDER96-HD-TEXTURE-PACK` folder to `/home/deck/Applications/Distrobox/Render96ex/build/us_pc/res`
 
+### How to Configure Render96ex
+
+1. While in game, press `Start`, press `R1`
+2. Configure settings
+
 ### How to Add Render96ex to Steam
 
 1. In `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`, right click `sm64.us.f3dex2e`, click `Add to Steam`
