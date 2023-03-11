@@ -174,7 +174,7 @@ xhost +si:localuser:$USER
 2. Enter: 
    * `make`
 3. Wait for it to finish building
-4. To play Super Mario 64 Plus, open `sm64.us` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`
+4. To play Super Mario 64 Plus, open `sm64.us` in `/home/deck/Applications/Distrobox/sm64plus/build/us_pc`
    * The game may have missing HUD UI textures, to fix these, read the next section
    
 ### How to Fix the Missing HUD UI textures
@@ -191,8 +191,8 @@ xhost +si:localuser:$USER
 
 ### How to Configure Super Mario 64 Plus
 
-1. Open `sm64.us` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc` at least once so it can generate the `settings.ini` file 
-1. Open the `/home/deck/Applications/Distrobox/Render96ex/build/us_pc` folder
+1. Open `sm64.us` in `/home/deck/Applications/Distrobox/sm64plus/build/us_pc` at least once so it can generate the `settings.ini` file 
+1. Open the `/home/deck/Applications/Distrobox/sm64plus/build/us_pc` folder
 2. Right click `settings.ini`, click `Open with Kate` or a text editor of your choice
 3. Customize settings
 
