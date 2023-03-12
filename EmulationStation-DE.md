@@ -205,8 +205,8 @@ Watch the following GIF for a visual:
 
 MiSTer Menu will be used as an example in the below guide. 
 
-1. From the themes list: https://gitlab.com/es-de/themes/themes-list, select a theme under the 2.0 list
-   * <img src="https://user-images.githubusercontent.com/108900299/224560850-2cb67d87-bbf5-4ece-acfa-7cb13251cb05.png" height="300">
+1. From the themes list: https://gitlab.com/es-de/themes/themes-list, select a theme under `EmulationStation Desktop Edition (ES-DE) - Themes`
+   * <img src="https://user-images.githubusercontent.com/108900299/224575757-623672e6-12ff-4afc-80e3-230cc0ca8ac3.png" height="300">
 2. Open the link for the respective theme, it will take you the respective theme section on the EmulationStation-DE themes page 
 3. Open the Github link, it will take you to a Github repository
    * <img src="https://user-images.githubusercontent.com/108900299/224561154-a4085184-0601-4b2e-9e6d-9fe69bebbcf9.png" height="300">
