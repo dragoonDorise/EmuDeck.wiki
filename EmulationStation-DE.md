@@ -33,7 +33,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
       - [How to Select a Different Emulator for a System](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-for-a-system)
       - [How to Select a Different Emulator on a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-on-a-per-game-basis)
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
-
+      - [How to Download Themes](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-download-themes)
 
 ***
 
@@ -189,6 +189,35 @@ Watch the following GIF for a visual:
 3. For each disc entry, press select, press `Edit This Game's Metadata`, scroll down, toggle on `Hidden`, press `Save`, `Apply`
 3. Repeat for each disc entry
 
+***
 
+## How to Download Themes
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+
+**Themes List:** https://gitlab.com/es-de/themes/themes-list
+
+**Prerequisites** 
+
+* EmulationStation-DE 2.0
+   * In Desktop Mode, Open the EmuDeck App --> Tools and Stuff --> Update Emulators and tools --> Update AppImages
+
+### How to Download Themes
+
+MiSTer Menu will be used as an example in the below guide. 
+
+1. From the themes list: https://gitlab.com/es-de/themes/themes-list, select a theme under the 2.0 list
+   * <img src="https://user-images.githubusercontent.com/108900299/224560850-2cb67d87-bbf5-4ece-acfa-7cb13251cb05.png" height="300">
+2. Open the link for the respective theme, it will take you the respective theme section on the EmulationStation-DE themes page 
+3. Open the Github link, it will take you to a Github repository
+   * <img src="https://user-images.githubusercontent.com/108900299/224561154-a4085184-0601-4b2e-9e6d-9fe69bebbcf9.png" height="300">
+4. On the Github repository, press the green `Code` button in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/224561062-9f50be3f-761c-4184-86e1-fa1cd5fbad2b.png" height="300">
+5. Click `Download Zip`, download to a folder of your choice
+   * <img src="https://user-images.githubusercontent.com/108900299/224561283-270d6c77-d2f0-4282-ad36-6c9e8f899a14.png" height="300">
+6. Open the folder with the zipped theme, right click the theme, click `Extract`, `Extract archive here`
+7. Move the unzipped theme folder to `/home/deck/.emulationstation/themes`
+   * <img src="https://user-images.githubusercontent.com/108900299/224561598-8a3f27f2-5ade-4a13-ae4b-1eb740fadd55.png" height="300">
+8. To use the theme: Open EmulationStation-DE in Game Mode, press `Start`, `UI Settings`, `Theme Set`, and select the theme you downloaded
+   * <img src="https://user-images.githubusercontent.com/108900299/224561706-59d4dec1-2d0c-4c33-a1e8-3f5cf72c93a2.png" height="300">
 
 ***
