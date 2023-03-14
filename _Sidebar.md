@@ -29,7 +29,7 @@
    * #### Microsoft
       * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
       * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
-   * #### Multisystems and More
+   * #### Multisystems
       * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
       * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
       * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
