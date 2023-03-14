@@ -250,22 +250,25 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ## How to Change Shaders
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Load content that has a shader applied automatically. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
-<img src="https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png" height="300">
-in shaders find remove, and select it.
-<img src="https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png" height="300">
-hit the button that says remove content directory preset
-<img src="https://user-images.githubusercontent.com/1683513/174447596-38bc3c39-d667-4c5a-8b06-8cc8c3b9505b.png" height="300">
-close retroarch, reload content. no shaders applied (yes it's hard to see, but no more lcd squares)
-<img src="https://user-images.githubusercontent.com/1683513/174447652-b4ca78d1-7b5a-4ae9-b3f9-120a5b16f3cc.png" height="300">
+1. Load content that has a shader applied automatically. 
+2. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
+   * <img src="https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png" height="300">
+2. In shaders find remove, and select it.
+   * <img src="https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png" height="300">
+4. Hit the button that says remove content directory preset
+   * <img src="https://user-images.githubusercontent.com/1683513/174447596-38bc3c39-d667-4c5a-8b06-8cc8c3b9505b.png" height="300">
+5. close retroarch, reload content. no shaders applied (yes it's hard to see, but no more lcd squares)
+   * <img src="https://user-images.githubusercontent.com/1683513/174447652-b4ca78d1-7b5a-4ae9-b3f9-120a5b16f3cc.png" height="300">
 
-Conversely in that same shader menu - if you want to set up a different shader you would make the changes and apply them. When satistified you go to save:
-<img src="https://user-images.githubusercontent.com/1683513/174447945-3929b8d0-cb9f-45f8-9e15-18d172703cd7.png" height="300">
-the order they are listed in is the order they take precedence, from most general to most specific.
-1. Global = Everything.
-1. Core = Anything run by a specfic cores.
-1. Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
-1. Game = that specific rom.
+1. Conversely in that same shader menu - if you want to set up a different shader you would make the changes and apply them. When satistified you go to save:
+   * <img src="https://user-images.githubusercontent.com/1683513/174447945-3929b8d0-cb9f-45f8-9e15-18d172703cd7.png" height="300">
+
+The order they are listed in is the order they take precedence, from most general to most specific.
+
+* Global = Everything.
+* Core = Anything run by a specfic cores.
+* Content Directory = Any rom in a specific directory. *these are used for the emudeck applied shaders.
+* Game = that specific rom.
 
 As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
 
