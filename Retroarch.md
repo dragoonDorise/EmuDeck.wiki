@@ -415,10 +415,15 @@ Wiki Link: https://docs.libretro.com/library/mupen64plus/
 ### How to Install Custom Textures for Mupen64Plus-Next
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
-
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
-
+1. In `Emulation/hdpacks/Mupen64plus_next`, create two folders, `cache` and `hires_texture`
+2. A breakdown of which folder to use: 
+   * .png textures stored in hires_texture/ should generate a cache when loading a matching game and then work
+   * .htc/.hts textures in cache/ should work but the RA settings need to match the settings used when generating the cache
+3. Open a game, access the Quick Menu > Options > GlideN64 > Use High-Res textures
+   * Enable:
+     * Cache Textures
+     * Use High-Res Full Alpha Channel
+     * Use Hi-Res Storage
 
 ***
 
