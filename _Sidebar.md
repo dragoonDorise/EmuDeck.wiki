@@ -9,7 +9,6 @@
    * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
    * [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager)
 * ### Emulators
-   * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
    * [RMG (N64) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
    * [mGBA (GB, GBC, and GBA) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
    * [melonDS (NDS) (Standalone)  (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/melonDS)
@@ -17,8 +16,8 @@
    * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
    * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
    * [Cemu (Wii U) (Proton)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
-   * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
    * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
+   * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
    * [PPSSPP (PSP) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/PPSSPP)
    * [Vita3K (PS Vita)](https://github.com/dragoonDorise/EmuDeck/wiki/Vita3K)
    * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
@@ -27,6 +26,7 @@
    * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
    * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
    * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
+   * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
    * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
 * ### EmuDeck Goodies
    * [Cloud Services (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
