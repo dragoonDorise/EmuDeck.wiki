@@ -28,9 +28,10 @@
    * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
    * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
    * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
-* ### Other
+* ### EmuDeck Goodies
    * [Cloud Services (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
+   * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
+* ### Other
    * [Community Creations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations)
    * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
-   * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
    * [Third Party Emulation](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation)
