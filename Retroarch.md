@@ -238,10 +238,12 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ## How to Manage Multiple Discs
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
+M3U files can be used to manage multiple discs for RetroAarch. When the time comes to switch discs:
 
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+1. Press L3 and R3 together
+2. Select manage discs
 
+Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs.
 
 ***
 
@@ -276,29 +278,46 @@ As you get lower in this list it takes precedence, so if you do nothing but set 
 ## How to Change Controller Layouts on a Per Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
+```
+How to remap the controls for a single game:
 
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+1. Start content with the core for which you want to remap controls
+2. Go to Quick Menu and then Controls
+3. Configure the buttons the way you want
+4.  select Save Game Remap File
+```
+
+Copied From: https://docs.libretro.com/guides/input-and-controls/#remapping-controls-for-individual-cores-or-content
 
 *** 
 
 ## How to Change Controller Layouts for a System
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
+```
+How to remap the controls for a single core:
 
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+1. Start content with the core for which you want to remap controls
+2. Go to Quick Menu and then Controls
+3. Configure the buttons the way you want
+4. Select Save Core Remap File
+```
 
+Copied From: https://docs.libretro.com/guides/input-and-controls/#remapping-controls-for-individual-cores-or-content
 
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
+```
+How to Set Game Settings On a Per-Game Basis:
 
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
-
+1. Start content with the core for which you want to change settings
+2. Go to Quick Menu and then 
+3. Configure the settings the way you want
+4. Select Core Options, Manage Core Options, Save Game Options
+```
 
 ***
 
@@ -319,9 +338,13 @@ Wiki Link: https://docs.libretro.com/library/flycast/
 ### How to Install Custom Textures For Flycast
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-Coming soon:tm:
+1. In `Emulation/bios`, create a `dc` folder
+2. In `Emulation/bios/dc`, create 3 folders: `TEXDUMP`, `TEXTURES`, and `SKINS` folder
+   * `TEXDUMP` - Dumped Textures Folder
+   * `TEXTURES` - Texture Pack Folder
+3. Open a game, press `L3` and `R3`, open the settings menu and enable `Load Custom Textures`
 
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+Texture Pack Resources: https://old.reddit.com/r/Flycast_texture_packs/
 
 ***
 
