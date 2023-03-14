@@ -29,7 +29,6 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [How to Change Controller Layouts on a Per Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-layouts-on-a-per-game-basis)
       - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
       - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-set-game-settings-on-a-per-game-basis)
-      - [How to Configure Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-configure-hotkeys)
 
 3. [Retroarch Cores](#retroarch-cores)
       * [Flycast](#flycast)
@@ -116,8 +115,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 As you get lower in this list it takes precedence, so if you do nothing but set a core shader preset, it will  not override the content directory preset already applied.
 
-Do you know how to expand this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
-
+For more information: https://docs.libretro.com/guides/overrides/
 
 ***
 
@@ -295,16 +293,6 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
-
-Coming soon:tm:
-
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
-
-
-***
-
-## How to Configure Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 Coming soon:tm:
