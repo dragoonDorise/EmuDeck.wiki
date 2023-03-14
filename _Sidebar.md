@@ -10,6 +10,13 @@
    * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
    * [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager)
 * ### Emulators
+   * #### Microsoft
+      * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
+      * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
+   * #### Multisystems
+      * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
+      * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
+      * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
    * #### Nintendo
       * [RMG (N64) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
       * [mGBA (GB, GBC, and GBA) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
@@ -26,13 +33,6 @@
       * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
       * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT)
       * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
-   * #### Microsoft
-      * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
-      * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
-   * #### Multisystems
-      * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
-      * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
-      * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
 * ### EmuDeck Goodies
    * [Cloud Services (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
    * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
