@@ -52,6 +52,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 ## Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
+* Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.libretro.RetroArch`
 * Storage: `Emulation/storage/retroarch`
   * Contains: `cheats`
