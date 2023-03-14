@@ -167,6 +167,13 @@ Combo hotkeys have been mapped for this emulator.
      * Known Cases: 
          * `é` in Pokémon
          * `'` in Link's Awakening
+* The 3.4.6 SteamOS Stable Update on March 13th updated Mesa to 23.1. Some games may be affected. 
+     * Known Issues: 
+         * Super Mario 3D World has flicking textures in snow levels. 
+     * Recommended Workarounds:
+         * Use the Yuzu Flatpak
+         * Test older Yuzu versions
+     * Date added to this page: March 13th, 2023
 * Yuzu Mainline 1296 merged YFC 1.5. Recent versions of Yuzu may have some stability issues or regressions. 
      * Recommended Versions: 
          * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
