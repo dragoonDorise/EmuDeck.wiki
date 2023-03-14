@@ -339,10 +339,11 @@ Wiki Link: https://docs.libretro.com/library/flycast/
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 1. In `Emulation/bios`, create a `dc` folder
-2. In `Emulation/bios/dc`, create 3 folders: `TEXDUMP`, `TEXTURES`, and `SKINS` folder
-   * `TEXDUMP` - Dumped Textures Folder
-   * `TEXTURES` - Texture Pack Folder
-3. Open a game, press `L3` and `R3`, open the settings menu and enable `Load Custom Textures`
+2. In `Emulation/bios/dc`, create 3 folders: `texdump`, `textures`, and `skins` folder
+   * `texdump` - Dumped Textures Folder
+   * `textures` - Texture Pack Folder
+3. Place texture packs in `Emulation/bios/dc/textures`
+4. Open a game, press `L3` and `R3`, open the settings menu and enable `Load Custom Textures`
 
 Texture Pack Resources: https://old.reddit.com/r/Flycast_texture_packs/
 
