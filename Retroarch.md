@@ -32,13 +32,15 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [How to Configure Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-configure-hotkeys)
 
 3. [Retroarch Cores](#retroarch-cores)
-      1. [Flycast](#flycast)
+      * [Flycast](#flycast)
           * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
-      2. [MelonDS](#melonds)
+      * [Fuse](#fuse)
+          * [How to Configure Controls](#how-to-configure-controls-for-fuse)
+      * [MelonDS](#melonds)
           * [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
-      3. [Mupen64Plus-Next](#mupen64Plus-next)
+      * [Mupen64Plus-Next](#mupen64Plus-next)
           * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
-      4. [Neko Project II Kai](#neko-project-ii-kai)
+      * [Neko Project II Kai](#neko-project-ii-kai)
           * [Configuring controls](#configuring-controls)
           * [Section Name #2 Here](#section-name-2-here)
 
@@ -317,7 +319,34 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ## Flycast
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-**Flycast is a Dreamcast Core in Retroarch.**
+**Flycast is a Dreamcast Core for Retroarch.**
+
+***
+
+## Fuse
+
+**Fuse is a ZX Spectrum Core for Retroarch.**
+
+Wiki Link: https://docs.libretro.com/library/fuse/
+
+***
+
+### How to Configure Controls for Fuse
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+You will want to set a joystick in the quick menu/controls/port one. 
+
+Retroarch sets it controller by default, but thats useless for a computer. 
+
+I always suggest setting it to "Kempston" and saving a core remap.
+
+Kempston works for a lot of games so is a good base, but it may need changing on a game by game basis, which is easy enough. 
+
+If you load a game and kempston doesnt work, just head back to quick menu/controls/port one, and try one of the other joysticks.
+
+When you find one that works save that as a game remap. 
+
+Bear in mind though the speccy was a computer, and some games will be keyboard only, you may be able to work around that via steam input. 
 
 ***
 
@@ -333,7 +362,7 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ## MelonDS
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-**MelonDS is a Nintendo DS Core in Retroarch.**
+**MelonDS is a Nintendo DS Core for Retroarch.**
 
 ***
 
@@ -357,7 +386,7 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ## Mupen64Plus-Next
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-**Mupen64Plus-Next is a Nintendo 64 Core in Retroarch.**
+**Mupen64Plus-Next is a Nintendo 64 Core for Retroarch.**
 
 ***
 
@@ -374,7 +403,7 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ## Neko Project II Kai
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
-**Neko Project II Kai is a NEC PC-98 Core in Retroarch.**
+**Neko Project II Kai is a NEC PC-98 Core for Retroarch.**
 
 ***
 
