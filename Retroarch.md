@@ -41,7 +41,6 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
           * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
       * [Neko Project II Kai](#neko-project-ii-kai)
           * [Configuring controls](#configuring-controls)
-          * [Section Name #2 Here](#section-name-2-here)
 
 ***
 
