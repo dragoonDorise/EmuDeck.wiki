@@ -323,6 +323,15 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 
 ***
 
+### How to Install Custom Textures For Flycast
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
+
+Coming soon:tm:
+
+Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
+
+***
+
 ## Fuse
 
 **Fuse is a ZX Spectrum Core for Retroarch.**
@@ -347,15 +356,6 @@ If you load a game and kempston doesnt work, just head back to quick menu/contro
 When you find one that works save that as a game remap. 
 
 Bear in mind though the speccy was a computer, and some games will be keyboard only, you may be able to work around that via steam input. 
-
-***
-
-### How to Install Custom Textures For Flycast
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
-
-Coming soon:tm:
-
-Do you know how to write this section? Either send a message in the EmuDeck Discord or make a Github account and edit this page. 
 
 ***
 
