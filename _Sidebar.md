@@ -1,3 +1,4 @@
+## Table of Contents
 * ### Getting Started with EmuDeck
    * [Home](https://github.com/dragoonDorise/EmuDeck/wiki)
    * [FAQ (Frequently Asked Questions)](https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions)
