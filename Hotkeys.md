@@ -165,6 +165,9 @@ RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profi
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
+**These hotkeys are for RMG, a standalone N64 emulator. These hotkeys are not for the Mupen64Plus-Next RetroArch core. For more information on RetroArch and the Mupen64Plus-Next RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
+
+
 ***
 
 ## mGBA (GB, GBC, and GBA) (Beta)
@@ -186,6 +189,7 @@ mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
+**These hotkeys are for mGBA, a standalone Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator. These hotkeys are not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
 
 
 ***
@@ -209,6 +213,7 @@ melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input p
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
+**These hotkeys are for melonDS, a standalone NDS emulator. These hotkeys are not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
 
 ***
 
@@ -355,8 +360,9 @@ PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input pr
 | Next Save Slot | Left Trackpad Radial Menu |
 | Fast Forward   | Left Trackpad Radial Menu |
 
-
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**These hotkeys are for PPSSPP, a standalone Playstation Portable. These hotkeys are not for the PPSSPP RetroArch core. For more information on RetroArch and the PPSSPP RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
 
 ***
 
