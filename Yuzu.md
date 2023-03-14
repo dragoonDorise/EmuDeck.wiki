@@ -173,7 +173,7 @@ Combo hotkeys have been mapped for this emulator.
      * Recommended Workarounds:
          * Use the Yuzu Flatpak
          * Test older Yuzu versions
-     * Date added to this page: March 13th, 2023
+     * Date added to this page: March 14th, 2023
 * Yuzu Mainline 1296 merged YFC 1.5. Recent versions of Yuzu may have some stability issues or regressions. 
      * Recommended Versions: 
          * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
