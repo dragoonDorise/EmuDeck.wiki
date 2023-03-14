@@ -321,6 +321,8 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 
 **Flycast is a Dreamcast Core for Retroarch.**
 
+Wiki Link: https://docs.libretro.com/library/flycast/
+
 ***
 
 ### How to Install Custom Textures For Flycast
@@ -333,6 +335,7 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 ***
 
 ## Fuse
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 **Fuse is a ZX Spectrum Core for Retroarch.**
 
@@ -364,6 +367,8 @@ Bear in mind though the speccy was a computer, and some games will be keyboard o
 
 **MelonDS is a Nintendo DS Core for Retroarch.**
 
+Wiki Link: https://docs.libretro.com/library/melonds/
+
 ***
 
 ### How to Use the Trackpad for the Touch Screen
@@ -388,6 +393,8 @@ Bear in mind though the speccy was a computer, and some games will be keyboard o
 
 **Mupen64Plus-Next is a Nintendo 64 Core for Retroarch.**
 
+Wiki Link: https://docs.libretro.com/library/mupen64plus/
+
 ***
 
 ### How to Install Custom Textures for Mupen64Plus-Next
@@ -404,6 +411,8 @@ Do you know how to write this section? Either send a message in the EmuDeck Disc
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#table-of-contents)
 
 **Neko Project II Kai is a NEC PC-98 Core for Retroarch.**
+
+Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 
 ***
 
