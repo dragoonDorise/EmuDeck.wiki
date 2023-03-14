@@ -35,7 +35,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       * [Flycast](#flycast)
           * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
       * [Fuse](#fuse)
-          * [How to Configure Controls](#how-to-configure-controls-for-fuse)
+          * [How to Configure Controls For Fuse](#how-to-configure-controls-for-fuse)
       * [MelonDS](#melonds)
           * [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
       * [Mupen64Plus-Next](#mupen64Plus-next)
