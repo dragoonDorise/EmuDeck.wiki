@@ -4,7 +4,7 @@
 
 # Table of Contents
 
-1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
+1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#configuration)
       - [Steam Deck Button Layout](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#steam-deck-button-layout)
       - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
 
