@@ -60,7 +60,7 @@
 | NEC PC-98 | pc98 | Retroarch Neko Project II Kai | .d98<br>.zip<br>.98d<br>.fdi<br>.fdd<br>.2hd<br>.tfd<br>.d88<br>.88d<br>.hdm<br>.xdi<br>.dup<br>.cmd<br>.hdi<br>.thd<br>.nhd<br>.hdd<br>.hdn | [Read the Libretro Wiki](https://docs.libretro.com/library/neko_project_ii_kai/) |
 | NEC TurboGrafx-16 | tg16, pcengine (SRM) | Retroarch Beetle PCE | .pce <br>`.cue and .bin` <br>.ccd <br>.iso  <br>.img <br>.bin <br>.chd | `syscard1.pce`  <br>`syscard2.pce`  <br>`syscard3.pce`<br>`gexpress.pce` |
 | NEC TurboGrafx-16 CD | tg-cd, pcenginecd (SRM) | Retroarch Beetle PCE | .pce <br>`.cue and .bin` <br>.ccd <br>.iso  <br>.img <br>.bin <br>.chd | `syscard1.pce`<br>`syscard2.pce`<br>`syscard3.pce`<br>`gexpress.pce` |
-| Neo Geo Pocket & Color | ngp | Retroarch Beetle NeoPop | .7z<br>.ngp<br>.ngc<br>.bin<br>.zip | N/A |
+| Neo Geo Pocket & Color | ngp | Retroarch Beetle NeoPop | .7z<br>.ngp<br>.ngc<br>.zip | N/A |
 | Nintendo 3DS | 3ds or n3ds | Citra | .3ds<br>.3dsx<br>.app<br>.axf<br>.cci<br>.cxi  <br>.elf  <br>.cia is for INSTALL ONLY <br>.cia is incompatible with ES-DE/SRM | Place `aes_keys.txt` (for encrypted ROMs) in `Emulation/bios/citra/keys` |
 | Nintendo 64 | n64 | Retroarch Mupen64plus-Next | .7z  <br>`.cue and .bin` <br>.n64  <br>.ndd  <br>.u1  <br>.v64  <br>.z64  <br>.zip | N/A |
 | Nintendo DS | nds | Retroarch melonDS | .7z  <br>.nds  <br>.zip | `bios7.bin`  <br>`bios9.bin`  <br>`firmware.bin` |
@@ -148,7 +148,7 @@
 | NEC PC-98 | pc98 | [Retroarch Neko Project II Kai](https://docs.libretro.com/libraryneko_project_ii_kai/) | .d98<br>.zip<br>.98d<br>.fdi<br>.fdd<br>.2hd<br>.tfd<br>.d88<br>.88d<br>.hdm<br>.xdi<br>.dup<br>.cmd<br>.hdi<br>.thd<br>.nhd<br>.hdd<br>.hdn | [Read the Libretro Wiki](https://docs.libretro.com/library/neko_project_ii_kai/) |
 | NEC TurboGrafx-16 | tg16, pcengine (SRM) | [Retroarch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce<br>`.cue and .bin` <br>.ccd, <br>.iso, <br>.img<br>.bin <br>.chd | `syscard1.pce`<br>`syscard2.pce`<br>`syscard3.pce`<br>`gexpress.pce` |
 | NEC TurboGrafx-CD | tg-cd, pcenginecd (SRM) | [Retroarch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce<br>`.cue and .bin`<br>.ccd<br>.iso<br>.img<br>.bin<br>.chd | `syscard1.pce`<br>`syscard2.pce`<br>`syscard3.pce`<br>`gexpress.pce` |
-| Neo Geo Pocket & Color | ngp | [Retroarch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z <br>.ngp <br>.ngc <br>.bin <br>.zip | N/A |
+| Neo Geo Pocket & Color | ngp | [Retroarch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z <br>.ngp <br>.ngc<br>.zip | N/A |
 | Nintendo 64 | n64 | [Retroarch Mupen64plus-Next](https://docs.libretro.com/library/mupen64plus/) | .7z <br>`.cue and .bin` <br>.n64 <br>.ndd <br>.u1 <br>.v64 <br>.z64 <br>.zip | N/A |
 | Nintendo DS | nds | [Retroarch melonDS](https://docs.libretro.com/library/melonds/) | .7z <br>.nds <br>.zip | `bios7.bin`<br>`bios9.bin`<br>`firmware.bin` |
 | Nintendo Gameboy | gb | [Retroarch SameBoy](https://docs.libretro.com/library/sameboy/) | .7z <br>.gb <br>.dmg <br>.zip | N/A |
