@@ -11,21 +11,21 @@
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
       * [General](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#general)
          * [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
-      * [Microsoft](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#microsoft)
+      * [Microsoft Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#microsoft-family)
          * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xemu-og-xbox)
          * [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xenia-xbox-360)
-      * [Multisystems](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#multisystems)
+      * [Multisystems Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#multisystems-family)
          * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
          * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
          * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
-      * [Nintendo](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#nintendo)
+      * [Nintendo Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#nintendo-family)
          * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
          * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
          * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
          * [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
          * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ryujinx-switch)
          * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#yuzu-switch)
-      * [Sony](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#sony)
+      * [Sony Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#sony-family)
          * [PPSSPP (Playstation Portable)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ppsspp-playstation-portable)
          * [Vita3K (Playstation Vita)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#vita3k-playstation-vita)
          * [Duckstation (Playstation 1)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#duckstation-playstation-1)
@@ -123,7 +123,7 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 
 ***
 
-# Microsoft
+# Microsoft Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## Xemu (OG Xbox)
@@ -140,7 +140,7 @@ N/A
 
 ***
 
-# Multisystems
+# Multisystems Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ***
@@ -160,7 +160,7 @@ N/A
 
 ***
 
-## Retroarch
+## Retroarch Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 
@@ -190,14 +190,14 @@ N/A
 
 ***
 
-## ScummVM
+## ScummVM Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 N/A
 
 ***
 
-# Nintendo
+# Nintendo Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ***
@@ -331,7 +331,7 @@ N/A
 
 ***
 
-# Sony
+# Sony Family
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 ## PPSSPP (Playstation Portable)
