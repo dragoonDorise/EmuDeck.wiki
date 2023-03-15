@@ -9,27 +9,33 @@
       - [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
 
 2. [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys)
-      - [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
-      - [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
-      - [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
-      - [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gb-gbc-and-gba-beta)
-      - [melonDS (NDS) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds-beta)
-      - [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
-      - [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
-      - [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
-      - [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
-      - [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#yuzu-switch)
-      - [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ryujinx-switch)
-      - [PPSSPP (Playstation Portable)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ppsspp-playstation-portable)
-      - [Vita3K (Playstation Vita)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#vita3k-playstation-vita)
-      - [Duckstation (Playstation 1)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#duckstation-playstation-1)
-      - [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
-      - [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
-      - [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xemu-og-xbox)
-      - [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xenia-xbox-360)
-      - [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
-      - [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
-      - [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
+      * [General](#general)
+         * [Global](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#global)
+      * [Microsoft](#microsoft)
+         * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xemu-og-xbox)
+         * [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#xenia-xbox-360)
+      * [Multisystems](#multisystems)
+         * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
+         * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
+         * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
+      * [Nintendo](#nintendo)
+         * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
+         * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#dolphin-gamecube-and-wii)
+         * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#citra-3ds)
+         * [Cemu (Wii U)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#cemu-wii-u)
+         * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ryujinx-switch)
+         * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#yuzu-switch)
+      * [Sony](#sony)
+         * [PPSSPP (Playstation Portable)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#ppsspp-playstation-portable)
+         * [Vita3K (Playstation Vita)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#vita3k-playstation-vita)
+         * [Duckstation (Playstation 1)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#duckstation-playstation-1)
+         * [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
+         * [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
+      * [EmuDeck Beta](#emudeck-beta)      
+         * [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
+         * [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
+         * [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gb-gbc-and-gba-beta)
+         * [melonDS (NDS) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#melonds-nds-beta)
 
 ***
 
@@ -85,6 +91,9 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 
 ***
 
+# General
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
 ## Global
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
@@ -111,6 +120,43 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 | Enter Key                  | `Steam` + `DPad Right`             |
 | Tab Key                    | `Steam` + `DPad Down`              |
 | Escape Key                 | `Steam` + `DPad Left`              |
+
+***
+
+# Microsoft
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+## Xemu (OG Xbox)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
+
+***
+
+## Xenia (Xbox 360)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
+
+***
+
+# Multisystems
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+***
+
+## MAME
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+| Hotkey           | MAME               |
+|------------------|--------------------|
+| Coin for player  | `Select`           |
+| Start for player | `Start`            |
+| Fast Forward     | `Select` + `R2`    |
+| Save State       | `Select` + `R1`    |
+| Load State       | `Select` + `L1`    |
+| Exit Emulator    | `Select` + `Start` |
+
 
 ***
 
@@ -144,78 +190,15 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 
 ***
 
-## RMG (N64) (Beta)
+## ScummVM
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
-
-| Hotkey         | RMG                       |
-|----------------|---------------------------|
-| Quick Menu     | Left Trackpad Radial Menu |
-| Save State     | Left Trackpad Radial Menu |
-| Save State Menu| Left Trackpad Radial Menu |
-| Load State     | Left Trackpad Radial Menu |
-| Pause          | Left Trackpad Radial Menu |
-| Cheats         | Left Trackpad Radial Menu |
-| Controller Menu| Left Trackpad Radial Menu |
-| Graphics Menu  | Left Trackpad Radial Menu |
-| Screenshot     | Left Trackpad Radial Menu |
-| Stop Emulation | Left Trackpad Radial Menu |
-| Reset          | Left Trackpad Radial Menu |
-
-For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
-
-**These hotkeys are for RMG, a standalone N64 emulator. These hotkeys are not for the Mupen64Plus-Next RetroArch core. For more information on RetroArch and the Mupen64Plus-Next RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
-
+N/A
 
 ***
 
-## mGBA (GB, GBC, and GBA) (Beta)
+# Nintendo
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
-
-| Hotkey         | mGBA                      |
-|----------------|---------------------------|
-| Quick Menu     | Left Trackpad Touch Menu  |
-| Save State     | Left Trackpad Touch Menu  |
-| Load State     | Left Trackpad Touch Menu  |
-| Pause          | Left Trackpad Touch Menu  |
-| Reset          | Left Trackpad Touch Menu  |
-| Stop Emulation | Left Trackpad Touch Menu  |
-| Fast Forward   | Left Trackpad Touch  Menu |
-| Cheats         | Left Trackpad Touch Menu  |
-| Screenshot     | Left Trackpad Touch Menu  |
-
-For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
-
-**These hotkeys are for mGBA, a standalone Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator. These hotkeys are not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
-
-
-***
-
-## melonDS (NDS) (Beta)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
-
-| Hotkey         | melonDS                   |
-|----------------|---------------------------|
-| Full Screen    | Left Trackpad Radial Menu |
-| Save State Menu| Left Trackpad Radial Menu |
-| Load State Menu| Left Trackpad Radial Menu |
-| Pause          | Left Trackpad Radial Menu |
-| Cheats         | Left Trackpad Radial Menu |
-| Microphone     | Left Trackpad Radial Menu |
-| Close Lid      | Left Trackpad Radial Menu |
-| Swap Screens   | Left Trackpad Radial Menu |
-| Reset          | Left Trackpad Radial Menu |
-
-For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
-
-**These hotkeys are for melonDS, a standalone NDS emulator. These hotkeys are not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
-
-***
 
 ## Primehack (Metroid Prime Trilogy)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
@@ -324,6 +307,13 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
+## Ryujinx (Switch)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+N/A
+
+***
+
 ## Yuzu (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
@@ -339,12 +329,8 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## Ryujinx (Switch)
+# Sony
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-N/A
-
-***
 
 ## PPSSPP (Playstation Portable)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
@@ -430,39 +416,11 @@ N/A
 
 ***
 
-## Xemu (OG Xbox)
+
+# EmuDeck Beta
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
-N/A
-
-***
-
-## Xenia (Xbox 360)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-N/A
-
-***
-
-## MAME
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-| Hotkey           | MAME               |
-|------------------|--------------------|
-| Coin for player  | `Select`           |
-| Start for player | `Start`            |
-| Fast Forward     | `Select` + `R2`    |
-| Save State       | `Select` + `R1`    |
-| Load State       | `Select` + `L1`    |
-| Exit Emulator    | `Select` + `Start` |
-
-
-***
-
-## ScummVM
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
-
-N/A
+**The hotkeys in this section are only available in the EmuDeck Beta.**
 
 ***
 
@@ -483,5 +441,78 @@ EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam I
 | DuckStation    | Left Trackpad Touch  Menu |
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+***
+
+## RMG (N64) (Beta)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | RMG                       |
+|----------------|---------------------------|
+| Quick Menu     | Left Trackpad Radial Menu |
+| Save State     | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
+| Load State     | Left Trackpad Radial Menu |
+| Pause          | Left Trackpad Radial Menu |
+| Cheats         | Left Trackpad Radial Menu |
+| Controller Menu| Left Trackpad Radial Menu |
+| Graphics Menu  | Left Trackpad Radial Menu |
+| Screenshot     | Left Trackpad Radial Menu |
+| Stop Emulation | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**These hotkeys are for RMG, a standalone N64 emulator. These hotkeys are not for the Mupen64Plus-Next RetroArch core. For more information on RetroArch and the Mupen64Plus-Next RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
+
+
+***
+
+## mGBA (GB, GBC, and GBA) (Beta)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | mGBA                      |
+|----------------|---------------------------|
+| Quick Menu     | Left Trackpad Touch Menu  |
+| Save State     | Left Trackpad Touch Menu  |
+| Load State     | Left Trackpad Touch Menu  |
+| Pause          | Left Trackpad Touch Menu  |
+| Reset          | Left Trackpad Touch Menu  |
+| Stop Emulation | Left Trackpad Touch Menu  |
+| Fast Forward   | Left Trackpad Touch  Menu |
+| Cheats         | Left Trackpad Touch Menu  |
+| Screenshot     | Left Trackpad Touch Menu  |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**These hotkeys are for mGBA, a standalone Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator. These hotkeys are not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
+
+
+***
+
+## melonDS (NDS) (Beta)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
+
+| Hotkey         | melonDS                   |
+|----------------|---------------------------|
+| Full Screen    | Left Trackpad Radial Menu |
+| Save State Menu| Left Trackpad Radial Menu |
+| Load State Menu| Left Trackpad Radial Menu |
+| Pause          | Left Trackpad Radial Menu |
+| Cheats         | Left Trackpad Radial Menu |
+| Microphone     | Left Trackpad Radial Menu |
+| Close Lid      | Left Trackpad Radial Menu |
+| Swap Screens   | Left Trackpad Radial Menu |
+| Reset          | Left Trackpad Radial Menu |
+
+For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
+
+**These hotkeys are for melonDS, a standalone NDS emulator. These hotkeys are not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core hotkeys, visit https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch.**
 
 ***
