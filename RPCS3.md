@@ -96,6 +96,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Folder Format: `/PS3_GAME/USRDIR/eboot.bin`
   * Place the folder in `Emulation/roms/ps3`
   * **Visual Reference:** <img src="https://user-images.githubusercontent.com/1683513/197632719-71784143-e637-4dc8-81f4-d61c59d4f28c.png" height="300">
+  * For more information on the `Folder Format`, read [RPCS3's Quickstart Guide](https://rpcs3.net/quickstart)
+    * **Note:** Read the `Dumping Step-by-step` section specifically
 * Install `.pkg` files directly through the RPCS3 UI
   * **Note:** You can drag and drop `.pkg` files to the RPCS3 UI
   * `.pkg` files are installed to: `Emulation/storage/rpcs3/dev_hdd0/game/`
