@@ -14,9 +14,9 @@ Quickstart Guide: https://vita3k.org/quickstart.html
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#configuration)
       - [How to Update Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-update-vita3k)
       - [How to Launch Vita3K in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-launch-vita3k-in-deskop-mode)
-      - [Workaround for a Failed VPK Install](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#workaround-for-a-failed-vpk-install)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats)
       - [Updating and Launching Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#updating-and-launching-vita3k)
+      - [Workaround for a Failed VPK Install](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#workaround-for-a-failed-vpk-install)
 
 2. [Vita3K Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-tips-and-tricks)
       - [How to Configure Vita3K to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de)
@@ -95,6 +95,23 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
+## Updating and Launching Vita3K
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+
+### How to Update Vita3K
+
+1. Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
+2. Manual file replacement of Vita3K  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
+
+### How to Launch Vita3K in Desktop Mode
+
+1. Launch `Vita3K EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam ROM Manager
+3. Launch the script from `Emulation/tools/launchers`, `vita3k.sh`
+4. Launch from `/home/deck/Applications/Vita3K/Vita3K`
+
+***
+
 ## Workaround for a Failed VPK Install
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
@@ -103,22 +120,6 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 3. Place the game folder in `Emulation/roms/psvita/InstalledGames`
 4. Open Vita3K, and click the refresh button in the top right
 5. (optional) Parse the game in Steam ROM Manager
-
-
-## Updating and Launching Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
-
-### Updating
-
-1. Run `Update Emulators and Tools` in the `Tools & stuff` section of `EmuDeck`
-2. Manual file replacement of Vita3K  (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimagesbinaries-for-yuzu-ryujinx-and-pcsx2 for instructions)
-
-### Launching in Desktop Mode
-
-1. Launch `Vita3K EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the emulator from Steam after adding it via the Emulators Parser in Steam ROM Manager
-3. Launch the script from `Emulation/tools/launchers`, `vita3k.sh`
-4. Launch from `/home/deck/Applications/Vita3K/Vita3K`
 
 ***
 
