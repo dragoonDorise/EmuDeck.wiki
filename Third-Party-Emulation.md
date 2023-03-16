@@ -236,12 +236,15 @@ Source: https://github.com/snesrev/zelda3
 
 This will require your sudo password for the setup
 
+1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
+
 ```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
-Add these two lines to `/home/deck/.bashrc` and reload your terminal
+1.Add these two lines to `/home/deck/.bashrc` and reload your terminal
+
 ```
 export PATH=$HOME/.local/bin:$PATH
 export PATH=$HOME/.local/podman/bin:$PATH
