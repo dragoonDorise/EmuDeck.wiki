@@ -53,7 +53,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ### Works With
 * Steam ROM Manager
-* EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de for instructions)
+* EmulationStation-DE
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de for instructions
 
 ***
 
@@ -129,19 +130,17 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## How to Configure Vita3K to Work With EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
 
-1. Open Vita3K, and note down the Game ID next to the game name. 
-1. In `Emulation/roms/psvita`, right click, `Create New - Text File`. 
-2. Name it `[gamename].psvita`.
-   1. The name of the file is primarily for scraping purposes. 
-3. Edit and paste the game ID's title id on a single line.
-   1. Refer to Step 1 for the Game ID. 
-   2. Visual Reference (`Tales of Heart R` is used as an example): <img src="https://user-images.githubusercontent.com/108900299/196052342-6957f67d-d31c-4479-b4fa-7456d74c085c.png" height="300">
-4. Save.
-5. Repeat for each PSVita ROM.
-5. Your game should now launch through EmulationStation-DE. 
+1. In Desktop Mode, Open Vita3K, and note down the Game ID next to the game name 
+2. In `Emulation/roms/psvita`, right click, `Create New - Text File`
+3. Name it `GAMENAME.psvita`
+   * The name of the file is primarily for identifying it in ES-DE and scraping
+4. Open the text file in a text editor of your choice and paste the game ID's Game ID on a single line
+   * Refer to Step 1 for the Game ID
+   * Visual Reference (`Tales of Heart R` is used as an example): <img src="https://user-images.githubusercontent.com/108900299/196052342-6957f67d-d31c-4479-b4fa-7456d74c085c.png" height="300">
+5. Save
+6. Repeat for each PSVita ROM
+7. Your game should now launch through EmulationStation-DE
 
 For additional detail, read EmulationStation-DE's section on Vita3K: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-vita
 
-
-
-
+***
