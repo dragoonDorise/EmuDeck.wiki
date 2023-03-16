@@ -8,6 +8,8 @@ Compatibility List: https://vita3k.org/compatibility.html?lang=en
 
 Quickstart Guide: https://vita3k.org/quickstart.html
 
+***
+
 # Table of Contents
 
 1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
