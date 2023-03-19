@@ -34,6 +34,18 @@ Compatibility List: https://compat.cemu.info/
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
+Cemu is a fairly straight-forward emulator to set up, _if_ you use decrypted ROMs. Place your ROMs in `Emulation/roms/wiiu/roms`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Cemu and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Wii U ROMs:
+
+* `EmulationStation-DE`
+* `Nintendo WiiU - Cemu (.rpx)` or `Nintendo WiiU - Cemu (.wud, .wux, .wua)`
+   * Read the [File Formats](#file-formats) section to learn more about these various file formats
+   * `.rpx` and `.wua` are decrypted ROMs
+* `Emulators`
+
+_If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#setting-up-cemu-questionnaire). 
+
 ***
 
 ## Setting up Cemu Questionnaire
