@@ -201,7 +201,7 @@ Here's how to convert to WUA:
 
 ### Preface
 
-DLC and Updates must be installed using the title manager. They save to mlc01, in `Emulation/roms/wiiu` folder.
+DLC and Updates must be installed using the title manager. DLC and UPdates are saved to mlc01, in the `Emulation/roms/wiiu` folder.
 
 **IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
 
