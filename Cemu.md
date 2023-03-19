@@ -41,7 +41,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * `EmulationStation-DE`
 * `Nintendo WiiU - Cemu (.rpx)` or `Nintendo WiiU - Cemu (.wud, .wux, .wua)`
    * Read the [File Formats](#file-formats) section to learn more about these various file formats
-   * `.rpx` and `.wua` are decrypted ROMs
+   * `.rpx` and `.wua` are decrypted ROM formats
 * `Emulators`
 
 _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#setting-up-cemu-questionnaire). 
