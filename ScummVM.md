@@ -32,7 +32,7 @@ ScummVM is a fairly straight-forward emulator to set up. Place your ROMs in `Emu
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your ScummVM ROMs:
 
 * `EmulationStation-DE`
-  * To play ScummVM games in EmulationStation-DE, read: [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager) 
+  * To play ScummVM games in EmulationStation-DE, read: [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) 
 * `ScummVM Flatpak` 
   * To use this parser, read: [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)
 * `Emulators`
