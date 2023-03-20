@@ -41,6 +41,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * `EmulationStation-DE`
   * To play PS3 games in EmulationStation-DE, read: [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de) 
 * `Sony PlayStation 3 - RPCS3 (Extracted ISO/PSN)` or `Sony PlayStation 3 - RPCS3 (Installed PKG)`
+   * Read the [File Formats](#file-formats) section to learn more about these various file formats
 * `Emulators`
 
 ***
