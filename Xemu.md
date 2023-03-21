@@ -260,7 +260,7 @@ You can read more about the issue here: https://github.com/xemu-project/xemu/iss
    * <img src="https://user-images.githubusercontent.com/108900299/226740001-1738684d-854c-4466-86f3-96e14ac1bfb0.png" height="300">
 4. Open the newly created text file in Kate or a text editor of your choice
 5. Enter: `__GLX_VENDOR_LIBRARY_NAME=mesa MESA_LOADER_DRIVER_OVERRIDE=zink GALLIUM_DRIVER=zink` on a single line
-   * <img src="https://user-images.githubusercontent.com/108900299/226740254-d95e6f64-ef15-43c3-ba96-066cdbcc0013.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/226754331-28689940-10ef-42b5-9164-4bc58188ea68.png" height="300">
 6. Zink will now be applied to this specific game in EmulationStation-DE, repeat for each game you would like to apply Zink
 
 ***
