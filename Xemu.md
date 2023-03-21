@@ -34,6 +34,7 @@ Updating this Emulator:
           - [Method 3: extract-iso (Linux)](#method-3-extract-iso-linux)
           - [Method 4: extract-iso (Mac)](#method-4-extract-iso-mac)
           - [Method 5: dd](#method-5-dd-linux)
+      - [How to Apply Zink](#how-to-apply-zink)
 
 ***
 
@@ -224,3 +225,40 @@ make
 Refer to Xemu's wiki for instructions, https://xemu.app/docs/disc-images/#about-redump-isos. 
 
 ***
+
+## How to Apply Zink
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+
+### Preface
+
+On the Steam Deck, some Xbox game graphics will not render properly. Applying Zink can fix these graphical issues. 
+
+However, Zink can also cause performance hits in certain games. Apply it on a per-game basis and keep in mind that if performance is degraded, it may be due to Zink. 
+
+You can read more about the issue here: https://github.com/xemu-project/xemu/issues/1279#issuecomment-1381015271. 
+
+### How to Apply Zink To Steam ROM Manager Shortcuts
+
+1. In Desktop Mode, open Steam
+2. Select an Xbox Game shortcut in Steam
+3. Click the `Gear` icon 
+   * <img src="https://user-images.githubusercontent.com/108900299/226738898-c724328a-b91c-42d8-91d3-4109998b8212.png" height="300">
+4. Click `Properties` 
+5. In the `Launch Options` box, enter: `__GLX_VENDOR_LIBRARY_NAME=mesa MESA_LOADER_DRIVER_OVERRIDE=zink GALLIUM_DRIVER=zink %command%`
+   * <img src="https://user-images.githubusercontent.com/108900299/226739203-c14b2c57-3029-4f87-baa3-2fa9d0af8bef.png" height="300">
+6. Zink will now be applied to this specific game's Steam shortcut, repeat for each game you would like to apply Zink
+
+### How to Apply Zink to EmulationStation-DE Games
+
+1. In Desktop Mode, open the `Emulation/roms/xbox` folder
+2. Right click anywhere in the folder, click `Create New --> Text File`
+   * <img src="https://user-images.githubusercontent.com/108900299/226739494-0e7b44c7-0fcf-4f9b-820a-8fa3351cfcfc.png" height="300">
+3. Match the name of the text file to the game you are applying Zink to and change the file extension to `.esprefix`
+   * For example: 
+       * ROM Name: `Conker - Live & Reloaded.iso`
+       * New text file name: `Conker - Live & Reloaded.esprefix`
+   * <img src="https://user-images.githubusercontent.com/108900299/226740001-1738684d-854c-4466-86f3-96e14ac1bfb0.png" height="300">
+4. Open the newly created text file in Kate or a text editor of your choice
+5. Enter: `__GLX_VENDOR_LIBRARY_NAME=mesa MESA_LOADER_DRIVER_OVERRIDE=zink GALLIUM_DRIVER=zink %command%` on a single line
+   * <img src="https://user-images.githubusercontent.com/108900299/226740254-d95e6f64-ef15-43c3-ba96-066cdbcc0013.png" height="300">
+6. Zink will now be applied to this specific game in EmulationStation-DE, repeat for each game you would like to apply Zink
