@@ -237,7 +237,7 @@ However, Zink can also cause performance hits in certain games. Apply it on a pe
 
 You can read more about the issue here: https://github.com/xemu-project/xemu/issues/1279#issuecomment-1381015271. 
 
-### How to Apply Zink To Steam ROM Manager Shortcuts
+### How to Apply Zink to Steam ROM Manager Shortcuts
 
 1. In Desktop Mode, open Steam
 2. Select an Xbox Game shortcut in Steam
