@@ -122,6 +122,27 @@ This section should be used in tandem with the EmuDeck community compatibility l
 * Geometry Wars Evolved (XBLA)
   * Runs perfectly under Vulkan
   * Tested Date: `February 24th, 2023`
+* Marvel vs Capcom Origins
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* Marvel vs Capcom 2
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* Space Invaders Infinity Gene
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* Splosion Man
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* The Simpsons Arcade
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* X-Men Arcade
+  * Works, runs well
+  * Tested Date: `March 8th, 2023`
+* Beautiful Katamari
+  * Works, runs between 40 and 60 FPS
+  * Tested Date: `March 8th, 2023`
 
 ### Non-Playable Games
 
@@ -134,7 +155,13 @@ This section should be used in tandem with the EmuDeck community compatibility l
 * Forza Horizon 1
   * Does not boot
   * Tested Date: `September 3rd, 2022`
-
+* Doritos Crash Course
+  * Playable but avatar invisible
+  * Xbox Avatars are not supported in Xenia currently
+  * Tested Date: `March 8th, 2023`
+* Hydro Thunder
+  * Slow with major graphical issues
+  * Tested Date: `March 8th, 2023`
 
 ***
 
