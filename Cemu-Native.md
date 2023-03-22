@@ -85,6 +85,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
+* Type of Emulator: AppImage
 * Executable Location:  `/home/deck/Applications/Cemu.AppImage`
 * Configuration: `/home/deck/.config/Cemu/`
 * Persistent Storage: `Emulation/roms/wiiu/mlc01/`
