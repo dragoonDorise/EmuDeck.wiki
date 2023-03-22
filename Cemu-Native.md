@@ -257,7 +257,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## Known Issues:
+## Known Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
 * Temp
