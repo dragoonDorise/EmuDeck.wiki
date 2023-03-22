@@ -292,16 +292,18 @@ To find your extracted title:
 
 **New Display Title:** The name you want it to show
 
-**New Search Title:** ${gameid:#####}  
+**New Search Title:** `${gameid:#####}`  
+
+To find your gameid: 
+
+* Search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The `gameid` would be: `35744`.
 
 **New Commandline Args:** Leave this entry blank
 
-**Note:** To locate the `gameid` for **New Search Title**, search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The `gameid` would be: `35744`.
 
 For a visual, watch the following GIF:
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/f38567032581cf61034389e5cd9fe1523c5631b6/GIFs/How%20to%20Fix%20a%20Mismatched%20Entry.gif" height="400">
-
+https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c-9e59-4edc176083b2.mp4
 
 ***
 
