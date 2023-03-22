@@ -79,6 +79,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
+* Type of Emulator: Windows Executable Through Proton
 * Executable Location (Cemu Script):  `Emulation/tools/launchers/cemu.sh`
   * Use `cemu.sh` to launch Cemu in desktop mode. 
 * Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
