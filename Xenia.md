@@ -32,9 +32,18 @@ Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
 # Getting Started with Xenia
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
 
-Xenia can only be installed on the Beta version of EmuDeck, on the `Emulators Guide` page in the `Tools & Stuff` section. 
+Xenia can only be installed on the Beta version of EmuDeck, on the `Manage Emulators` page.
 
-**IMPORTANT:** Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
+**IMPORTANT:**  Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
+
+Xenia is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/xbox360/roms`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about RMG and its folder locations. 
+
+To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox 360 ROMs:
+
+* `EmulationStation-DE`
+  * Support coming soon:tm: 
+* `Microsoft Xbox 360 - Xenia` 
+* `Emulators`
 
 ***
 
