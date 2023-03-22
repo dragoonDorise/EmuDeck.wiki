@@ -14,29 +14,29 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 # Table of Contents
 
-1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#getting-started-with-cemu)
-      - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#setting-up-cemu-questionnaire)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
-      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
-      - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-update-cemu)
-      - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-launch-cemu-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
-      - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
-      - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-install-dlc-and-updates)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
-      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
+1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#getting-started-with-cemu)
+      - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#setting-up-cemu-questionnaire)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#configuration)
+      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#the-dangers-of-proton)
+      - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-update-cemu)
+      - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-launch-cemu-in-desktop-mode)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#file-formats)
+      - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-convert-to-wua)
+      - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-install-dlc-and-updates)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#hotkeys)
+      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#known-issues)
 
-2. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-tips-and-tricks)
-      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-optimize-performance-power-tools)
-      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-configure-multiplayer)
-      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-use-the-wii-u-pro-controller-configuration)
-      - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#breath-of-the-wild-optimization)
+2. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-tips-and-tricks)
+      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-gyro)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-performance-power-tools)
+      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-multiplayer)
+      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-use-the-wii-u-pro-controller-configuration)
+      - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#breath-of-the-wild-optimization)
 
 ***
 
 # Getting started with Cemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
@@ -55,7 +55,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## Setting up Cemu Questionnaire
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you use decrypted ROMs, you do not need the following questionnaire. 
 
@@ -81,7 +81,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
@@ -105,7 +105,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## The Dangers of Proton
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **IMPORTANT:**
 
@@ -120,7 +120,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Update Cemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **How to Update Cemu**
 
@@ -133,7 +133,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Launch Cemu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **How to Launch Cemu in Desktop Mode**
 
@@ -144,14 +144,14 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 * Loadiine (rpx)
     * Three folders (code, content, meta) 
     * Folders should be inside a folder with the name of the game. This game folder is placed in `Emulation/roms/wiiu/roms` (note the second `roms`)
     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/194643616-cdf86618-1869-4ba5-b95e-f14066e77ac1.png" width="300">
     * Decrypted, does not require `keys.txt` 
-* WUA (requires Cemu 1.27.1 or higher) 
+* WUA 
     * Decrypted, does not require `keys.txt`
 * WUX
     * Encrypted, requires `keys.txt` in `/home/deck/.local/share/Cemu/`
@@ -172,7 +172,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Convert to WUA
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 The WUA format is a compressed version of the Loadiine format. It contains your base game, DLC, and updates all in one single file. The WUA format is a lot less fuss than the other formats, requires no keys, and is the most friendly format for EmulationStation-DE.
 
@@ -197,7 +197,7 @@ Here's how to convert to WUA:
 ***
 
 ## How to Install DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 ### Preface
 
@@ -218,7 +218,7 @@ DLC and Updates must be installed using the title manager. DLC and UPdates are s
 
 ***
 
-### Installing DLC/Updates Through Cemu
+### How to Install DLC and Updates
 
 1. Launch Cemu on Desktop Mode
 2. Click `File` in the top left, click `Install game title, update, or DLC...`
@@ -234,7 +234,7 @@ DLC and Updates must be installed using the title manager. DLC and UPdates are s
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -263,12 +263,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # Cemu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
@@ -280,7 +280,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 **Prerequisites**
 
@@ -311,7 +311,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 1. Open Cemu
 2. It's recommended you enable multiplayer on a per-game basis. Turning on additional controllers can disable single player controls in a handful of games
@@ -324,7 +324,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Use the Wii U Pro Controller Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 In some some games, the initial screen will prompt for a controller configuration: `Wii U Gamepad` or `Wii U Pro Controller`. Some games will automatically switch to the `Wii U Pro Controller` configuration if you choose it. 
 
@@ -345,7 +345,7 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 ***
 
 ## Breath of the Wild Optimization
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
+[Back to the Top](#table-of-contents)
 
 1. After you have added the ROM to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh You should now see Breath of the Wild in your game list
 2. Right click, click "Edit graphic packs"
