@@ -31,6 +31,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-multiplayer)
       - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-use-the-wii-u-pro-controller-configuration)
+      - [How to Configure Cemu Native to Work With EmulationStation-DE](#how-to-configure-cemu-native-to-work-with-emulationstation-de)
       - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#breath-of-the-wild-optimization)
 
 ***
@@ -342,6 +343,21 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 4. When you launch a game, one of the following two things will happen: 
     * Some games will prompt you to choose a controller layout, select the `Wii U Pro Controller`
     * Some games will automatically switch to the `Wii U Pro Controller` configuration
+
+*** 
+
+## How to Configure Cemu Native to Work With EmulationStation-DE
+[Back to the Top](#table-of-contents)
+
+In order to use Cemu Native through EmulationStation-DE, you will have to enable it in the settings menu.
+
+**Here's How**
+
+1. Open EmulationStation-DE
+2. Press `Start`
+3. Press `Other Settings`
+4. Press `Alternative Emulators`
+5. On `Wiiu`, select `Cemu [Native]`
 
 ***
 
