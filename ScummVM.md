@@ -98,9 +98,11 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 
 **Tutorial:**
 
-1. In `Emulation/roms/scummvm`, rename your game folder to `gamename.scummvm` 
-   1. Use https://www.scummvm.org/compatibility to find the `Game Full Name` so it can properly match to art in Steam ROM Manager
-   2. Example: `Discworld.ScummVM` or `Beneath a Steel Sky.scummvm`
+1. In `Emulation/roms/scummvm`, rename your game folder to `GAMENAME.scummvm` 
+   * Use https://www.steamgriddb.com/ to find the game page so it can properly match to art in Steam ROM Manager
+   * Example:
+     * Maniac Mansion: https://www.steamgriddb.com/game/14212
+     * Name the game folder `Maniac Mansion (1987).scummvm`
 2. Repeat for each ScummVM game
 3. Your game should now be compatible with Steam ROM Manager
 
