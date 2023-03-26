@@ -196,9 +196,9 @@ Watch the following GIF for a visual:
 
 **Themes List:** https://gitlab.com/es-de/themes/themes-list
 
-**Prerequisites** 
+### Prerequisites
 
-* EmulationStation-DE 2.0
+* EmulationStation-DE 2.0 or above
    * In Desktop Mode, Open the EmuDeck App --> Tools and Stuff --> Update Emulators and tools --> Update AppImages
 
 ### How to Download Themes
