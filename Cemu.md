@@ -365,8 +365,8 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 ## Breath of the Wild Optimization
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-1. After you have added the ROM to your roms/wiiu/roms folder, open Cemu, right click in the blank space, click refresh You should now see Breath of the Wild in your game list
-2. Right click, click "Edit graphic packs"
+1. Open Cemu
+2. Right click `Breath of the Wild`, click "Edit graphic packs"
 3. Open the Mods drop down list
 4. Toggle on FPS++
 5. Select FPS++
