@@ -15,8 +15,8 @@ The guides on this page are not officially supported by EmuDeck. Many require so
       - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
 
 2. [Emulators](#emulators)
-      - [Hypseus Singe](#hypseus-singe)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
+      - [Hypseus Singe](#hypseus-singe)
       - [Model 2 Emulator](#model-2-emulator)
       - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
       - [Super Smash Bros: Project+](#super-smash-bros-project)
