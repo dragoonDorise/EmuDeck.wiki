@@ -15,6 +15,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
       - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
 
 2. [Emulators](#emulators)
+      - [Hypseus Singe](#hypseus-singe)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
       - [Model 2 Emulator](#model-2-emulator)
       - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
@@ -534,6 +535,90 @@ Source: https://opengoal.dev/
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
 Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
+
+***
+
+## Hypseus Singe
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+
+# How to Compile Hypseus Singe on the Steam Deck
+
+## What is Hypseus Singe?
+
+`A program to play laserdisc arcade games on a PC, Mac or Raspberry Pi.`
+
+Source: https://github.com/DirtBagXon/hypseus-singe
+
+## Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+
+## Install Distrobox
+
+This will require your sudo password for the setup
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+Add these two lines to `/home/deck/.bashrc` and reload your terminal
+```
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+xhost +si:localuser:$USER
+```
+
+## Setting Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Enter this distrobox: `distrobox enter ubuntu`
+4. Enter the following: 
+   * `sudo apt install gcc cmake autotools-dev zlib1g libsdl2-dev  libtool libvorbis-dev libogg-dev libsdl2-ttf-dev libsdl2-image-dev
+`
+
+## Setting Up Hypseus Singe
+
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `https://github.com/DirtBagXon/hypseus-singe.git`
+3. A `hypseus-singe` folder will be created
+
+## Building Hypseus Singe
+
+1. In `/home/deck/Applications/Distrobox/hypseus-singe/`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter one line at a time: 
+   * ```
+      mkdir build
+      cd build
+      cmake ../src
+      make
+      ```
+3. Wait for it to finish building
+
+   
+## How to Use Hypseus Singe
+
+1. Download attached `.sh` file
+   - Link: https://gist.githubusercontent.com/rawdatafeel/90ca2dce440a43a83190d34b90508f73/raw/cf7f0824bc83ef169b1c3bfb1f5ba9826cd1e75a/hypseus-singe.sh
+   - Right click anywhere on the page, click `Save Page As`
+2. Place in `/home/deck/Applications`
+3. Right click `hypseus-singe.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Hypseus-singe is a command-line program. To use it, open a terminal, enter `/home/deck/Applications/hypseus-singe.sh` `/path/to/ROM`
+
 
 ***
 
