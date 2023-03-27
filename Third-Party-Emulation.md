@@ -541,7 +541,7 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 ## Hypseus Singe
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
 
-# How to Compile Hypseus Singe on the Steam Deck
+### How to Compile Hypseus Singe on the Steam Deck
 
 ### What is Hypseus Singe?
 
