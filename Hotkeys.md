@@ -32,6 +32,7 @@
          * [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
          * [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
       * [EmuDeck Beta](#emudeck-beta)      
+         * [Cloud Services](cloud-services)
          * [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
          * [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
          * [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gb-gbc-and-gba-beta)
@@ -424,6 +425,36 @@ N/A
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
 
 **The hotkeys in this section are only available in the EmuDeck Beta.**
+
+***
+
+## Cloud Services
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+
+These hotkeys are specifically for cloud services, refer to https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more information. 
+
+By default, the controls are that of a standard gamepad along with:
+
+    - L/R Trackpads being mouse input
+    - R Trackpad click is "Left Mouse Click"
+    - L Trackpad click is "Right Mouse Click"
+    - Pressing "Start + Select" will close the current tab in a web browser
+    - Press and hold L4 (Upper left paddle button) to change button layer to "Web Navigation"
+
+"Web Navigation" action layer (need to hold L4 for these keys to be active):
+
+    - Start is "Escape"
+    - Select is "Tab"
+    - D pad is "Arrow keys"
+    - R1 (Right bumper) is "Page Forward"
+    - L1 (Left bumper) is "Page Back"
+    - R2 (Right trigger) is "Left mouse click"
+    - L2 (Left trigger) is "Right mouse click"
+    - A is "Play/Pause (Space Key)"
+    - B is "Back (Escape Key)"
+    - X is "Find in Page (F3)"
+    - Y is "Refresh (F5)"
+    - Rotate left joystick to scroll: CW scroll down, CCW scroll up
 
 ***
 
