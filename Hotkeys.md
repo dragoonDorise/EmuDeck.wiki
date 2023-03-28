@@ -32,7 +32,7 @@
          * [PCSX2 (Playstation 2)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#pcsx2-playstation-2)
          * [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)
       * [EmuDeck Beta](#emudeck-beta)      
-         * [Cloud Services](cloud-services)
+         * [Cloud Services](#cloud-services)
          * [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
          * [RMG (N64) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rmg-n64-beta)
          * [mGBA (GB, GBC, and GBA) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mgba-gb-gbc-and-gba-beta)
