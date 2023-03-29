@@ -251,7 +251,7 @@ Here's a quick rundown:
 2. Choose which parsers you would like to use (Active parsers are indicated with a green toggle)
 3. Click `Preview`
 4. Click `Generate App list`
-5. Wait for all the images to download, click `Save App list` (It may take a few moments, check the Event Log tab to confirm that it is finished) 
+5. Wait for all the images to download, click `Save apps to Steam` (It may take a few moments, check the Event Log tab to confirm that it is finished) 
 
 For a visual, watch the following GIF:
 
