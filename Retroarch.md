@@ -283,7 +283,7 @@ How to remap the controls for a single game:
 1. Start content with the core for which you want to remap controls
 2. Go to Quick Menu and then Controls
 3. Configure the buttons the way you want
-4.  select Save Game Remap File
+4. Select Save Game Remap File
 ```
 
 Copied From: https://docs.libretro.com/guides/input-and-controls/#remapping-controls-for-individual-cores-or-content
