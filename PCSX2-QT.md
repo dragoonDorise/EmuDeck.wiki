@@ -20,6 +20,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
+      - [Common Issues](#common-issues)
 
 2. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
       - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
@@ -102,6 +103,19 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * .iso 
 * .bin 
 * .chd
+
+***
+
+## Common Issues
+## Controller isn't working?
+Try turning off multitap. Certain games may not handle it.
+
+## Black screen immediately or just after the game boots?
+This indicates a bad dump. Please validate and redump your game files.
+
+
+## After starting a game it goes back to steam or EmulationStation-DE?
+This usually means you haven't placed your bios in the right place.
 
 ***
 
