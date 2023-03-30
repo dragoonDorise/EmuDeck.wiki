@@ -303,7 +303,7 @@ To find your gameid:
 
 For a visual, watch the following GIF:
 
-https://user-images.githubusercontent.com/108900299/228953465-1f3aa31c-913e-4b3c-9f68-93f2b1593765.mp4
+https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c-9e59-4edc176083b2.mp4
 
 ***
 
@@ -330,7 +330,7 @@ To find your extracted title:
 
 For a visual, watch the following GIF:
 
-Coming soon:tm:
+https://user-images.githubusercontent.com/108900299/228953465-1f3aa31c-913e-4b3c-9f68-93f2b1593765.mp4
 
 
 ***
