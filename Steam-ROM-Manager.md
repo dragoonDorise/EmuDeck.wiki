@@ -314,7 +314,11 @@ If you have multiple discs for a game and you are using M3U files (refer to http
 
 To do so, you can create an exception in Steam ROM Manager to hide each disc. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
-**Extracted Title:** Generate an app list, hover over your game that you would like to hide, and note the text in the pop-up box. Place that title in the **Extracted Title** entry. 
+**Extracted Title:**
+
+To find your extracted title:
+
+* Select the game's parser (Example: if it's a PS2 game, select the `Sony Playstation 2 - PCSX2` Parser). Click `Test Parser` at the bottom. You will see a list of your games on this page. Look for the `Extracted Title` for the game you are correcting. Place that title in the **Extracted Title** field.
 
 **New Display Title:** Leave this entry blank
 
@@ -322,13 +326,11 @@ To do so, you can create an exception in Steam ROM Manager to hide each disc. On
 
 **New Commandline Args:** Leave this entry blank
 
-
 **Exclude Title:** Make sure this is toggled on, indicated with a green color. 
 
 For a visual, watch the following GIF:
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/885bf5e092ec6a596c706f607f53ff7b784c7aa7/GIFs/How%20to%20hide%20an%20entry%20in%20Steam%20Rom%20Manager.gif" height="400">
-
+Coming soon:tm:
 
 
 ***
