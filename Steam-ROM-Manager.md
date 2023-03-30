@@ -288,7 +288,7 @@ If correcting the file name does not work, you can create an exception in Steam 
 
 To find your extracted title:
 
-* Select the game's parser (Example: if it's a PS2 game, select the `Sony Playstation 2 - PCSX2` Parser). Click `Test Parser` at the bottom. You will see a list of your games on this page. Look for the `Extracted Title` for the game you are correcting. Place that title in the **Extracted Title** field.
+* Select the game's parser (Example: if it's a Gamecube game, select the `Nintendo Gamecube - Dolphin ` Parser). Click `Test Parser` at the bottom. You will see a list of your games on this page. Look for the `Extracted Title` for the game you are correcting. Place that title in the **Extracted Title** field.
 
 **New Display Title:** The name you want it to show
 
@@ -303,7 +303,7 @@ To find your gameid:
 
 For a visual, watch the following GIF:
 
-https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c-9e59-4edc176083b2.mp4
+https://user-images.githubusercontent.com/108900299/228953465-1f3aa31c-913e-4b3c-9f68-93f2b1593765.mp4
 
 ***
 
