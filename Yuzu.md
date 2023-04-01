@@ -24,6 +24,9 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
+2. [Common Errors](#common-errors)
+      - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-get-stuck-on-the-mii-selection-screen)
+
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
@@ -188,6 +191,25 @@ Combo hotkeys have been mapped for this emulator.
      * Date added to this page: Jun 16, 2022
 
 
+
+***
+
+# Common Errors
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+
+***
+
+## Why is Mario Kart 8 stuck on the Mii selection screen?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+
+Dump and use your firmware-NAND and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
+
+The firmware must contain Mii data. Without it, the game will get stuck on the Mii selection screen.
+
+Reference Image: <img src="https://user-images.githubusercontent.com/108900299/229313988-00e1529b-636d-43bf-989b-49c44ba82a10.png" height="300">
+
+Once you have dumped your firmware with the proper Mii data, you will be able to proceed through the Mii selection menu.  
 
 ***
 
