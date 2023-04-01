@@ -25,7 +25,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
 2. [Common Errors](#common-errors)
-      - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-get-stuck-on-the-mii-selection-screen)
+      - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
