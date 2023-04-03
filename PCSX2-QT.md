@@ -110,32 +110,6 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-# Common Pitfalls
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
-
-***
-
-## Controller isn't working?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
-
-Try turning off multitap. Certain games may not handle it.
-
-***
-
-## Black screen immediately or just after the game boots?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
-
-This indicates a bad dump. Please validate and redump your game files.
-
-***
-
-## After starting a game it goes back to Steam or EmulationStation-DE?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
-
-This usually means you haven't placed your bios in the right place.
-
-***
-
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
@@ -159,6 +133,37 @@ This usually means you haven't placed your bios in the right place.
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 ***
+
+# Common Pitfalls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+***
+
+## Controller isn't working?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+Try turning off multitap. Certain games may not handle it.
+
+***
+
+## Black screen immediately or just after the game boots?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+This indicates a bad dump. Please validate and redump your game files.
+
+How to validate your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-a-rom-is-valid
+
+***
+
+## After starting a game it goes back to Steam or EmulationStation-DE?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+This usually means you haven't placed your bios in the right place.
+
+Where to place your BIOS: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#configuration
+
+***
+
 
 # PCSX2 Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
