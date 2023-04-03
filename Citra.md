@@ -8,7 +8,7 @@ Compatibility List: https://citra-emu.org/game/
 
 ***
 
-# Table of Contents
+# Citra Table of Contents
 
 1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
@@ -28,7 +28,7 @@ Compatibility List: https://citra-emu.org/game/
 ***
 
 # Getting Started with Citra
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 Citra is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/n3ds` or `Emulation/roms/3ds`. No additional setup is required if you are using decrypted ROMs. Read the [Configuration](#configuration) section to learn more about Citra and its folder locations. The [Configuration](#configuration) section covers where to place your `aes_keys.txt` if you are using encrypted ROMs. 
 
@@ -42,7 +42,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
@@ -66,7 +66,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Citra
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 **How to Update Citra**
 
@@ -88,7 +88,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 * .3ds 
 * .3dsx 
@@ -104,7 +104,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 # Hotkeys
 
@@ -132,12 +132,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # Citra Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
@@ -148,7 +148,7 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 **Prerequisites**
 
@@ -178,7 +178,7 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 ***
 
 ## How to Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 Here's how to install custom textures for Citra:
 
@@ -207,7 +207,7 @@ For a visual on how to install custom textures, watch the following GIF:
 ***
 
 ## How to Configure Bottom Screen as PiP
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 Credit: `NexLevel`
 
@@ -244,7 +244,7 @@ yup you can move up the screen a bit. if you want to keep the same 5:3 aspect ra
 ***
 
 ## How to Configure Bottom Screen With Opacity
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 Credit: `NexLevel`
 
