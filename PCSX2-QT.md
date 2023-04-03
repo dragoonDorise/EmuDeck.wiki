@@ -12,7 +12,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 
 ***
 
-# Table of Contents
+# PCSX2-QT Table of Contents
 
 1. [Getting Started with PCSX2](#getting-started-with-pcsx2)
       - [Configuration](#configuration)
