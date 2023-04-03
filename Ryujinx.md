@@ -12,7 +12,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 
 ***
 
-# Table of Contents
+# Ryujinx Table of Contents
 
 1. [Getting Started with Ryujinx](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#getting-started-with-ryujinx)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#configuration)
@@ -31,7 +31,7 @@ Quickstart guide: https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Config
 ***
 
 # Getting Started with Ryujinx
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 In order to play Nintendo Switch games on Ryujinx, you need a `prod.keys` file to decrypt your ROMs. You will need to continue to keep your `prod.keys` up to date as new Nintendo Switch firmware releases. 
 
@@ -50,7 +50,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration:
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 * Type of Emulator: Binary Package
 * Executable Location: `/home/deck/Applications/publish/Ryujinx`
@@ -72,7 +72,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Ryujinx
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 **How to Update Ryujinx**
 
@@ -85,7 +85,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Ryujinx in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 **How to Launch Ryujinx in Desktop Mode**
 
@@ -97,7 +97,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 * .kp 
 * .nca 
@@ -110,7 +110,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Manage DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 1. Place updates and DLC files in `Emulation/storage/ryujinx/patchesAndDlc`
 2. Open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC`
@@ -129,19 +129,19 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 N/A
 
 ***
 
 # Ryujinx Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
@@ -150,7 +150,7 @@ Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 **Prerequisites**
 
@@ -180,7 +180,7 @@ Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ***
 
 ## How to Install Mods
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 **Mod Resources**
 
@@ -235,7 +235,7 @@ mod_directory
 ***
 
 ## Special Characters 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
 Files with special characters in the ROM name will not launch from steam. Rename your ROMs and remove the special character.
 
