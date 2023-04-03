@@ -9,25 +9,25 @@ Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if:
 
 ***
 
-# Table of Contents
+# Homebrew Games Table of Contents
 
 
 1. [Getting Started with Homebrew Games](#getting-started-with-homebrew-games)
       - [Configuration](#configuration)
       - [List of Homebrew Games](#list-of-homebrew-games)
 
-2. [Homebrew Tips and Tricks](#homebrew-tips-and-tricks)
+2. [Homebrew Games Tips and Tricks](#homebrew-games-tips-and-tricks)
 
 
 ***
 
 # Getting Started with Homebrew Games
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#homebrew-games-table-of-contents)
 
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#homebrew-games-table-of-contents)
 
 **Setting up Homebrew Games**
 
@@ -51,7 +51,7 @@ Enabling `Homebrew Games` will add a `Homebrew` folder for several systems in `E
 ***
 
 ## List of Homebrew Games
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#homebrew-games-table-of-contents)
 
 EmuDeck Curated games:
 
@@ -169,7 +169,7 @@ The following games come from webrcade's selection, all the curation efforts and
 
 ***
 
-# Homebrew Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#table-of-contents)
+# Homebrew Games Tips and Tricks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#homebrew-games-table-of-contents)
 
 ***
