@@ -10,7 +10,7 @@ Github: https://github.com/mgba-emu/mgba
 
 ***
 
-# [Table of Contents](#table-of-contents)
+# Table of Contents
 
 1. [Getting Started with mGBA](#getting-started-with-mgba)
       - [Configuration](#configuration)
@@ -28,7 +28,7 @@ Github: https://github.com/mgba-emu/mgba
 ***
 
 # Getting Started with mGBA
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
 
 mGBA is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/gb`, `Emulation/roms/gbc` or `Emulation/roms/gba`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about mGBA and its folder locations. 
 
