@@ -10,7 +10,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 
 ***
 
-# Table of Contents
+# ScummVM Table of Contents
 
 1. [Getting Started with ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#getting-started-with-scummvm)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#configuration)
@@ -25,7 +25,7 @@ ScummVM's Wiki: https://docs.scummvm.org/en/v2.6.0
 ***
 
 # Getting Started with ScummVM
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 ScummVM is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/scummvm`. Read the [Configuration](#configuration) section to learn more about ScummVM and its folder locations. 
 
@@ -40,7 +40,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.scummvm.ScummVM`
@@ -57,7 +57,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 **It varies.**
 
@@ -66,7 +66,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ***
 
 ## How to Update ScummVM
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 **How to Update ScummVM**
 
@@ -76,7 +76,7 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ***
 
 ## How to Launch ScummVM in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 **How to Launch ScummVM in Desktop Mode**
 
@@ -89,12 +89,12 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 ***
 
 # ScummVM Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 ***
 
 ## How to Configure ScummVM to Work With Steam ROM Manager
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 **Tutorial:**
 
@@ -113,7 +113,7 @@ Example: <img src="https://user-images.githubusercontent.com/108900299/214456141
 ***
  
 ## How to Configure ScummVM to Work With EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#scummvm-table-of-contents)
 
 For EmulationStation-DE, once you place a compatible ScummVM game in `Emulation/roms/scummvm`, you need to both create a .scummvm file matching the game's short name and rename the game folder to match that .scummvm file. 
 
