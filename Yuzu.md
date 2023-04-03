@@ -24,7 +24,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
-2. [Common Errors](#common-errors)
+2. [Common Pitfalls](#common-pitfalls)
       - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
@@ -194,7 +194,7 @@ Combo hotkeys have been mapped for this emulator.
 
 ***
 
-# Common Errors
+# Common Pitfalls
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 
