@@ -19,7 +19,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 ***
 
-# Table of Contents
+# Emulationstation-DE Table of Contents
 
 1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
@@ -38,12 +38,12 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 ***
 
 # Getting started with EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 * Executable Location: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
 * Scraped Media Location: `Emulation/tools/downloaded_media`
@@ -55,7 +55,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 ***
 
 ## How to Update EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 **How to Update EmulationStation-DE**
 
@@ -68,7 +68,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 ***
 
 ## How to Launch EmulationStation-DE in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 **How to Launch EmulationStation-DE in Desktop Mode**
 
@@ -78,7 +78,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 ***
 
 ## How to Add EmulationStation-DE to your Steam Library
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 In Desktop Mode, you can open `EmulationStation-DE` by opening the executable here: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`. However, it's recommended you add EmulationStation-DE to Steam through Steam ROM Manager so you can use it in Game Mode as a front-end for your ROMs.
 
@@ -99,7 +99,7 @@ Watch the following GIF for a visual:
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -121,10 +121,10 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # EmulationStation-DE Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 ## Tips for Navigating EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 ### Quick-Jumping Through Menus
 
@@ -133,7 +133,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## How to Select a Different Emulator for a System
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 1. In EmulationStation-DE, press the `Start` button
 2. Scroll down and select `Other Settings`
@@ -147,7 +147,7 @@ Watch the following GIF for a visual:
 ***
 
 ## How to Select a Different Emulator on a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
 
@@ -162,7 +162,7 @@ Watch the following GIF for a visual:
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 
 ***
@@ -192,7 +192,7 @@ Watch the following GIF for a visual:
 ***
 
 ## How to Download Themes
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
 **Themes List:** https://gitlab.com/es-de/themes/themes-list
 
