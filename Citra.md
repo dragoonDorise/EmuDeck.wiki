@@ -17,6 +17,9 @@ Compatibility List: https://citra-emu.org/game/
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
+2. [Common Pitfalls](#common-pitfalls)
+      - [Why did my game suddenly stop working?](#why-did-my-game-suddenly-stop-working)
+
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
@@ -57,7 +60,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
    * Symlink: `Emulation/saves/citra/states/`
    * Target: `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/states`
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 
 ### Works With
 * Steam ROM Manager
@@ -128,6 +131,27 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
+
+***
+
+# Common Pitfalls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+
+***
+
+## Why did my game suddenly stop working? 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+
+A recent update to some back-end changes may cause some crashing with games that were working previously. To fix this issue, you will need to delete the `shaders` folder.
+
+**Here's How**
+
+1. In Desktop Mode, open `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu`
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+2. Delete the `shaders` folder
+3. Try your game again
+
+This should be a one-time fix and your games should work again moving forward. 
 
 ***
 
