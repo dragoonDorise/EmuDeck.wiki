@@ -92,7 +92,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](#configuration)
 
 * .gb
 * .gbc
