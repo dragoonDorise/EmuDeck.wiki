@@ -97,6 +97,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 * .iso
 * .xex
+* No file extension
+  * For Xbox Live Arcade Games
 
 ***
 
