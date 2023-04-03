@@ -7,7 +7,7 @@ The Cloud Services Manager (CSM) handles two types of services:
 
 ***
 
-# Cloud Services Table of Contents
+# Cloud Services
 # Cloud Services: Your Favorite Cloud Services on Steam Deck
 
 The Cloud Services Manager (CSM) handles two types of services:
