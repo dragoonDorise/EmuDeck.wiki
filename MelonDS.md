@@ -12,7 +12,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 ***
 
-# Table of Contents
+## Table of Contents
 
 1. [Getting Started with melonDS](#getting-started-with-melonds)
       - [Configuration](#configuration)
