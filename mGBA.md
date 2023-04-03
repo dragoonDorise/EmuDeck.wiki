@@ -28,7 +28,7 @@ Github: https://github.com/mgba-emu/mgba
 ***
 
 # Getting Started with mGBA
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 mGBA is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/gb`, `Emulation/roms/gbc` or `Emulation/roms/gba`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about mGBA and its folder locations. 
 
@@ -67,7 +67,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update mGBA
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 **How to Update mGBA**
 
@@ -80,7 +80,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch mGBA in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 **How to Launch mGBA in Desktop Mode**
 
@@ -92,7 +92,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](#configuration)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 * .gb
 * .gbc
@@ -104,7 +104,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -128,14 +128,14 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # mGBA Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 
 
 ***
 
 ## How to Use the Gyro Sensor
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 **Supported Games**
 
@@ -187,7 +187,7 @@ Minimum Joystick Y Output Value: 1
 ***
 
 ## How to Use the Tilt Sensor
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 **Supported Games**
 
