@@ -4,7 +4,7 @@ Learn how to install various tools and resources related to emulation on your St
 
 The guides on this page are not officially supported by EmuDeck. Many require some level of comfort in the terminal to successfully install. Regardless of your comfort with the terminal, the guides will cover as much detail as possible to address a wide variety of expertise levels. If you get stuck on a certain part, it is encouraged you Google and troubleshoot. The EmuDeck Discord will not be able to promise support for the guides available on this page.
 
-# Table of Contents
+# Third Party Emulation Table of Contents
 
 1. [Decompilations and Reverse Engineered PC Ports](#decompilations-and-reverse-engineered-pc-ports)
       - [Render96ex](#render96ex)
@@ -25,12 +25,12 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 ***
 
 ## Decompilations and Reverse Engineered PC Ports
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ***
 
 ## Render96ex
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ### How to Compile Render96ex on the Steam Deck
 
@@ -119,7 +119,7 @@ xhost +si:localuser:$USER
 ***
     
 ## Super Mario 64 Plus 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ### How to Compile Super Mario 64 Plus on the Steam Deck
 
@@ -215,7 +215,7 @@ xhost +si:localuser:$USER
 ***
 
 ## zelda3: A Link to the Past 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ### How to Compile zelda3 on the Steam Deck
 
@@ -336,7 +336,7 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 ***
 
 ## Super Metroid
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
    
 ### How to Build Super Metroid on the Steam Deck
 
@@ -412,7 +412,7 @@ xhost +si:localuser:$USER
 *** 
 
 ## Ship of Harkinian: Ocarina of Time 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ### What is Ship of Harkinian?
 
@@ -471,7 +471,7 @@ sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
 ***
 
 ## OpenGOAL: Jak and Dexter: The Precursor Legacy
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ### What is OpenGOAL?
 
@@ -527,26 +527,26 @@ Source: https://opengoal.dev/
 ***
 
 ## Emulators
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 ***
 
 ## BlueMaxima's Flashpoint
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 ***
 
 ## Hypseus Singe
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hypseus-singe-daphne
 
 ***
 
 ## Model 2 Emulator
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 **Note:** The following folder locations are recommendations. You can choose a different folder location.
 
@@ -599,7 +599,7 @@ Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hy
 ***
 
 ## Supermodel: Model 3 Emulator
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 **Note:** The following folder locations are required so EmulationStation-DE can properly recognize the emulator and your ROMs. 
 
@@ -633,7 +633,7 @@ Prerequisites:
 ***
 
 ## Super Smash Bros: Project+
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
 Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
 
