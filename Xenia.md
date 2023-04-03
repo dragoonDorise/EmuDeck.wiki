@@ -14,7 +14,7 @@ Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
 
 ***
 
-# Table of Contents
+# Xenia Table of Contents
 
 1. [Getting Started with Xenia](#getting-started-with-xenia)
       - [Configuration](#configuration)
@@ -30,25 +30,25 @@ Xenia's Quickstart Guide: https://github.com/xenia-project/xenia/wiki/Quickstart
 ***
 
 # Getting Started with Xenia
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 Xenia can only be installed on the Beta version of EmuDeck, on the `Manage Emulators` page.
 
 **IMPORTANT:**  Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
 
-Xenia is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/xbox360/roms`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Xenia and its folder locations. 
+Xenia is a fairly straight-forward emulator to set up. Place your Xbox 360 ROMs in `Emulation/roms/xbox360/roms` or Xbox Live Arcade ROMs in `Emulation/roms/xbox360/roms/xbla`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Xenia and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox 360 ROMs:
 
 * `EmulationStation-DE`
-  * Support coming soon:tm: 
 * `Microsoft Xbox 360 - Xenia` 
+* `Microsoft Xbox 360 - Xenia - XBLA` 
 * `Emulators`
 
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 
 * Type of Emulator: Windows Executable through Proton
@@ -57,7 +57,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Executable Location (Windows EXE): `Emulation/roms/xbox360/xenia_canary.exe`
   * Do not launch Xenia in Desktop Mode with `xenia_canary.exe`
 * Config Location: `Emulation/roms/xbox360`
-* ROM Location: `Emulation/roms/xbox360/roms`
+* Xbox 360 ROM Location: `Emulation/roms/xbox360/roms`
+  * Note the second `roms` folder in the path 
+* Xbox Live Arcade ROM Location: `Emulation/roms/xbox360/roms/xbla`
   * Note the second `roms` folder in the path 
 * BIOS: No BIOS are required to play Xenia
 * Saves Location: `Emulation/roms/xbox360/content`
@@ -65,7 +67,6 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ### Works With
 * Steam ROM Manager
 * EmulationStation-DE
-  * Support coming soon:tm:
 
 ***
 
@@ -80,7 +81,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Xenia in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 **How to Launch Xenia in Desktop Mode**
 
@@ -91,7 +92,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 * .iso
 * .xex
@@ -99,14 +100,14 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 N/A
 
 *** 
 
 ## EmuDeck Compatibility List
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. 
 
@@ -175,6 +176,6 @@ This section should be used in tandem with the EmuDeck community compatibility l
 ***
 
 # Xenia Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 ***
