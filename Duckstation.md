@@ -6,12 +6,9 @@ Github: https://github.com/stenzek/duckstation
 
 Compatibility List: https://docs.google.com/spreadsheets/d/1H66MxViRjjE5f8hOl5RQmF5woS1murio2dsLn14kEqo/edit#gid=0
 
-Updating this Emulator:
-* Use `Discover` (Shopping Bag icon) to update Duckstation
-
 ***
 
-# Table of Contents
+# Duckstation Table of Contents
 
 1. [Getting Started with Duckstation](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#getting-started-with-duckstation)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#configuration)
@@ -30,7 +27,7 @@ Updating this Emulator:
 
 
 # Getting Started with Duckstation
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 Duckstation is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psx`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Duckstation and its folder locations. 
 
@@ -44,7 +41,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.duckstation.DuckStation`
@@ -68,7 +65,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Duckstation
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 **How to Update Duckstation**
 
@@ -77,7 +74,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 
 ## How to Launch Duckstation in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 **How to Launch Duckstation in Desktop Mode**
 
@@ -88,7 +85,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 * .cue 
 * .chd 
@@ -99,7 +96,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * .pbp
 
 ## Configuring Duckstation to work alongside Retroarch's Beetle HW PSX core
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 * ROM files for Retroarch's Beetle HW PSX core are shared with Duckstation in `Emulation/roms/psx`. 
 * BIOS files for Retroarch's Beetle HW PSX core are shared with Duckstation in `Emulation/bios` (no subfolders).
@@ -113,7 +110,7 @@ To switch between the two in EmulationStation-DE, you can use the `Alternative E
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Duckstation`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -144,12 +141,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # Duckstation Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 ***
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
@@ -163,7 +160,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
 M3U files can be used to manage multiple discs for Duckstation. When the time comes to switch discs, use the Left Trackpad Touch Menu Hotkey. A full list of hotkeys and a tutorial on how to use Steam Input profiles can be found here: https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#hotkeys. 
 
