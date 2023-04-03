@@ -2,7 +2,7 @@
 
 ***
 
-# Table of Contents
+# File Management Table of Contents
 
 
 1. [Managing ROM Files](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#managing-rom-files)
@@ -14,12 +14,12 @@
 ***
 
 # Managing ROM Files
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
 
 ***
 
 ## How to Manage ROMs with Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
 
 ***
 
@@ -71,12 +71,12 @@ Watch the following GIF for a visual:
 ***
 
 # Managing Emulators and Tools
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
 
 ***
 
 ## How to Swap out AppImages and Binaries
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
 
 #### Preface
 
@@ -131,6 +131,3 @@ Watch the following GIF for a visual (Yuzu is being used as an example in this G
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/3c461f555ed3eb882e2ee1273a53429ae3fda486/GIFs/Swapping%20out%20AppImages%20and%20Binaries.gif" height="400">
 
 ***
-
-
-
