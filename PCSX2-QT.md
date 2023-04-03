@@ -20,9 +20,13 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
       - [File Formats](#file-formats)
       - [Hotkeys](#hotkeys)
-      - [Common Issues](#common-issues)
+      
+2. [Common Pitfalls](#common-pitfalls)
+      - [Controller isn't working?](#controller-isnt-working)
+      - [Black screen immediately or just after the game boots?](#black-screen-immediately-or-just-after-the-game-boots)
+      - [After starting a game it goes back to Steam or EmulationStation-DE?](#after-starting-a-game-it-goes-back-to-steam-or-emulationstation-de)
 
-2. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
+3. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
       - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
       - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
       - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
@@ -30,7 +34,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 ## Getting Started with PCSX2
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 PCSX2 is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/ps2`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about PCSX2 and its folder locations. 
 
@@ -44,7 +48,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
@@ -71,7 +75,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update PCSX2
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 **How to Update PCSX2**
 
@@ -85,7 +89,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch PCSX2 in Desktop Mode
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 **How to Launch PCSX2 in Desktop Mode**
 
@@ -98,7 +102,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 * .iso 
 * .bin 
@@ -106,21 +110,29 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Common Issues
+# Common Pitfalls
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
 ## Controller isn't working?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
 Try turning off multitap. Certain games may not handle it.
 
 ## Black screen immediately or just after the game boots?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
 This indicates a bad dump. Please validate and redump your game files.
 
 
-## After starting a game it goes back to steam or EmulationStation-DE?
+## After starting a game it goes back to Steam or EmulationStation-DE?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
 This usually means you haven't placed your bios in the right place.
 
 ***
 
 ## Hotkeys
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 |            Hotkey           |        PCSX2-QT        |
 |:---------------------------:|:----------------------:|
@@ -144,12 +156,12 @@ This usually means you haven't placed your bios in the right place.
 ***
 
 # PCSX2 Tips and Tricks
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 **Prerequisites**
 
@@ -180,7 +192,7 @@ This usually means you haven't placed your bios in the right place.
 
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
@@ -193,7 +205,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Switch to Folder Memory Cards
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 By default PCSX2 stores each memory card as a single file. This doesn't have any compatibility problems, but means that once you hit the 8MB limit you'll have to start manually swapping cards. You can get around this by converting to folders for your memory cards:
 
@@ -211,7 +223,7 @@ PCSX2 will now give each game it's own separate memory card automatically.
 ***
 
 ## How to use Cheats
-[Back to the Top](#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 **Cheat Resources**
 
