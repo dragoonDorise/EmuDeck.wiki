@@ -20,7 +20,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Launch Steam ROM Manager in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode)
       - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
-2. [Precautions](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#precautions)
+2. [Common Pitfalls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-pitfalls)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
       - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
@@ -106,7 +106,7 @@ A backup of your original Steam ROM Manager configurations is automatically crea
 ***
 
 
-# Precautions
+# Common Pitfalls
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
 ***
