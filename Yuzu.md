@@ -13,7 +13,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 ***
 
 
-# Table of Contents
+# Yuzu Table of Contents
 
 1. [Getting Started with Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#getting-started-with-yuzu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
@@ -39,7 +39,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 ***
 
 # Getting Started with Yuzu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 In order to play Nintendo Switch games on Yuzu, you will need a `prod.keys` file to decrypt your ROMs. The `title.keys` file is auto-generated. You will need to continue to keep your `prod.keys` up to date as new Nintendo Switch firmware releases. 
 
@@ -59,7 +59,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration:
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
@@ -83,7 +83,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Yuzu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 **How to Update Yuzu**
 
@@ -100,7 +100,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 ***
 
 ## How to Launch Yuzu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 **How to Launch Yuzu in Desktop Mode**
 
@@ -112,7 +112,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 * .kp 
 * .nca 
@@ -124,7 +124,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 ***
 
 ## How to Manage DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 DLC and Updates are installed directly through the Yuzu menu. 
 
@@ -145,7 +145,7 @@ Ryujinx expects your DLC and update files to stay permanently in a folder, eithe
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Combo hotkeys have been mapped for this emulator.
 
@@ -164,7 +164,7 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 ## Known Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 * Files with special characters in the name will not launch from shortcuts created by Steam ROM Manager in Steam or EmulationStation-DE. Rename your ROMs if they contain any of the following characters.
      * Known Cases: 
@@ -195,13 +195,13 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 # Common Errors
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 
 ***
 
 ## Why is Mario Kart 8 stuck on the Mii selection screen?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Dump and use your firmware-NAND and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
 
@@ -214,12 +214,12 @@ Once you have dumped your firmware with the proper Mii data, you will be able to
 ***
 
 # Yuzu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
 
@@ -230,7 +230,7 @@ Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 **Prerequisites**
 
@@ -260,7 +260,7 @@ Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Multiplayer for Yuzu is configured out of the box, no additional configuration is needed. 
 
@@ -268,7 +268,7 @@ You may need to set the `Controller Order` in the Steam QAM (`...` button).
 
 ***
 ## How to Install Mods
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 **Mod Resources**
 
@@ -327,7 +327,7 @@ mod_directory
 ***
 
 ## Special Characters 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Files with special characters in the ROM name will not launch from steam. Rename your ROMs and remove the special character.
 
@@ -340,7 +340,7 @@ If you used Steam ROM Manager previously, re-run Steam ROM Manager after renamin
 ***
 
 ## Special Game Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
 Some games will take additional setup, requiring mods or an extensive alteration of settings. The EmuDeck Community Creations page collects these configurations in one centralized location. 
 
@@ -352,4 +352,3 @@ You can submit or view special game configurations here: https://github.com/drag
 
 
 ***
-
