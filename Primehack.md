@@ -15,7 +15,7 @@ Updating this Emulator:
 
 ***
 
-# Table of Contents
+# Primehack Table of Contents
 
 1. [Getting Started with Primehack](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#getting-started-with-primehack)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#configuration)
@@ -34,7 +34,7 @@ Updating this Emulator:
 ***
 
 # Getting Started with Primehack
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 Primehack is a fairly straight-forward emulator to set up. Place your Metroid Prime Trilogy ROM in `Emulation/roms/primehack`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Primehack and its folder locations. **Note:** Controller configurations are not set up for the Metroid Prime games on the Gamecube. 
 
@@ -48,7 +48,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/io.github.shiiion.primehack`
@@ -72,7 +72,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Primehack
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 **How to Update Primehack**
 
@@ -82,7 +82,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Primehack in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 **How to Launch Primehack in Desktop Mode**
 
@@ -95,7 +95,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 * .ciso 
 * .dol 
@@ -113,7 +113,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Controls
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 
 | Controls            | Primehack                |
@@ -136,7 +136,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 **Important Note:** Primehack does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Primehack UI itself before launching a game. 
 
@@ -158,12 +158,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
 # Primehack Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 **Prerequisites**
 
@@ -190,7 +190,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
@@ -204,7 +204,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 Here's how to install custom textures for Primehack: 
 
@@ -223,7 +223,7 @@ Here's how to install custom textures for Primehack:
 ***
 
 ## How to Configure Primehack to work with EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
 You need to move your `Metroid Prime Trilogy` ROM to `Emulation/roms/wii` and choose an alternative emulator for the ROM in EmulationStation-DE.
 
