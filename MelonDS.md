@@ -12,7 +12,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 ***
 
-## Table of Contents
+# melonDS Table of Contents
 
 1. [Getting Started with melonDS](#getting-started-with-melonds)
       - [Configuration](#configuration)
@@ -29,7 +29,7 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 ***
 
 # Getting Started with melonDS
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about melonDS and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
 
@@ -42,7 +42,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/net.kuribo64.melonDS`
@@ -64,7 +64,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update melonDS
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 **How to Update melonDS**
 
@@ -74,7 +74,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch melonDS in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 **How to Launch melonDS in Desktop Mode**
 
@@ -86,7 +86,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 * .nds
 * .app
@@ -94,7 +94,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -117,12 +117,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # melonDS Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 ***
 
 ## How to Use Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 **Note:** melonDS does not currently support importing cheats from a database file.
 
@@ -165,7 +165,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## How to Set Up DSIWare
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS.
 2. Place your DSI BIOS in `Emulation/bios`.
@@ -182,7 +182,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## How to Play Nintendo DS Games in Book Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
 A handful of Nintendo DS games require portrait orientation. For these games, you will need to rotate the Steam Deck screen in order to play them. Fortunately, it's a simple process.
 
