@@ -41,7 +41,7 @@
 ***
 
 # Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ***
 
