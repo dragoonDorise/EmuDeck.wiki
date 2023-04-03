@@ -10,7 +10,7 @@ Compatibility List: https://forums.ppsspp.org/showthread.php?tid=1473
 
 ***
 
-# Table of Contents
+# PPSSPP Table of Contents
 
 1. [Getting Started with PPSSPP](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#getting-started-with-ppsspp)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#configuration)
@@ -27,7 +27,7 @@ Compatibility List: https://forums.ppsspp.org/showthread.php?tid=1473
 ***
 
 # Getting Started with PPSSPP
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 PPSSPP is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psp`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about PPSSPP and its folder locations. 
 
@@ -41,7 +41,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.ppsspp.PPSSPP`
@@ -65,7 +65,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update PPSSPP
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 **How to Update PPSSPP**
 
@@ -76,7 +76,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch PPSSPP in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 **How to Launch PPSSPP in Desktop Mode**
 
@@ -88,7 +88,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 * .elf 
 * .cso 
@@ -99,7 +99,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Manage DLC
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 **Preface** 
 
@@ -146,7 +146,7 @@ Rock Band Unplugged requires additional configuration to enable DLC and addition
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -166,7 +166,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # PPSSPP Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 
 ***
@@ -202,7 +202,7 @@ _This list is not exhaustive_
 ***
 
 ## How to Use Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#ppsspp-table-of-contents)
 
 **Preface** 
 
