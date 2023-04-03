@@ -15,7 +15,7 @@ Updating this Emulator:
 
 ***
 
-# Table of Contents
+# Xemu Table of Contents
 
 1. [Getting Started with Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#getting-started-with-xemu)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
@@ -39,7 +39,7 @@ Updating this Emulator:
 ***
 
 # Getting Started with Xemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 Xemu is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psx`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
 
@@ -52,7 +52,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
@@ -70,7 +70,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Xemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 **How to Update Xemu**
 
@@ -81,7 +81,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Xemu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 **How to Launch Xemu in Desktop Mode**
 
@@ -93,7 +93,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 * .iso (xiso formatted)
    * How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
@@ -101,19 +101,19 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 # Common Error Messages
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 ***
 
 ## "The guest has not initialized the display"
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 This is likely due to a mismatch of MCPX and BIOS images, or a corrupt MCPX boot ROM.
 
 ***
 
 ## "Please insert an Xbox disc"
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 Try restarting xemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
 
@@ -122,12 +122,12 @@ How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wik
 ***
 
 # Xemu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 ***
 
 ## How to Convert ROMs to XISO Format
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 ### List of Methods
 
@@ -227,7 +227,7 @@ Refer to Xemu's wiki for instructions, https://xemu.app/docs/disc-images/#about-
 ***
 
 ## How to Apply Zink
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 ### Preface
 
