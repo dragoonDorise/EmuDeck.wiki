@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-# FAQ Table of Contents
+# Frequently Asked Questions: Table of Contents
 
 1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
 
