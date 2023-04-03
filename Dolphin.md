@@ -11,7 +11,7 @@ Updating this Emulator:
 
 ***
 
-# Table of Contents
+# Dolphin Table of Contents
 
 1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
@@ -39,7 +39,7 @@ Updating this Emulator:
 ***
 
 # Getting Started with Dolphin
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 Dolphin is a fairly straight-forward emulator to set up. Place your Wii ROMs in `Emulation/roms/wii` and your `Gamecube` ROMs in either `Emulation/roms/gc` or `Emulation/roms/gamecube`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Dolphin and its folder locations. 
 
@@ -52,7 +52,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
@@ -93,7 +93,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Dolphin
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **How to Update Dolphin**
 
@@ -103,7 +103,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Dolphin in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **How to Launch Dolphin in Desktop Mode**
 
@@ -116,7 +116,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 * .ciso 
 * .dol 
@@ -134,7 +134,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
@@ -183,13 +183,13 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 # Dolphin Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **IMPORTANT** 
 
@@ -211,7 +211,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **Prerequisites**
 
@@ -241,7 +241,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ***
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
 
@@ -254,7 +254,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 M3U files can be used to manage multiple discs for Dolphin. With the `Change Discs Automatically` option toggled (turned on by default with EmuDeck), Dolphin will automatically switch discs in combination with an M3U file. 
 
@@ -264,7 +264,7 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 EmuDeck configures multiplayer out of the box. You do not need to configure the controls. However, to properly setup multiplayer, you will need to enable the additional ports.
 
@@ -280,7 +280,7 @@ EmuDeck configures multiplayer out of the box. You do not need to configure the 
 
 ***
 ## How To Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 Here's how to install custom textures for Dolphin: 
 
@@ -306,7 +306,7 @@ For a visual, watch the following GIF:
 ***
 
 ## How to Create Dolphin Controller Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **Preface** 
 
@@ -342,14 +342,14 @@ For a visual, watch the following GIF:
 ***
 
 ## How to Share Your Dolphin Controller Profile
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles, for instructions and a page to collect Dolphin profiles. 
 
 ***
 
 ## How to Set Dolphin Controller Profiles On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 1. Choose a controller profile (use one of the following methods): 
     1. Download a controller profile with an `.ini` extension type
@@ -389,7 +389,7 @@ For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki 
 ***
 
 ## How to Configure Wii Games To Use A Gamecube Controller
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 1. Right click a Wii game
 2. Click `Properties`
@@ -430,7 +430,7 @@ For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki 
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 1. In Desktop Mode, Open the Dolphin emulator
 2. Right click a game
@@ -453,7 +453,7 @@ Example, to use OpenGL for only Super Paper Mario:
 
 ***
 ## How to Use Riivolution Patches
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **Tutorial**
 
@@ -503,7 +503,7 @@ Example, to use OpenGL for only Super Paper Mario:
 ***
 
 ## How to Configure Real Wiimotes
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **How to Configure Real Wiimotes**
 
@@ -523,7 +523,7 @@ Example, to use OpenGL for only Super Paper Mario:
 ***
 
 ## How to Use a Mayflash DolphinBar in Game Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
 **Preface:** To use the Mayflash DolphinBar, you need to blacklist it from Steam to properly allow it to work with Dolphin in Game Mode.
 
@@ -543,4 +543,4 @@ Example, to use OpenGL for only Super Paper Mario:
 
 5. Make sure `Wii Emulator Mode` is toggled on the Mayflash DolphinBar by clicking the `MODE` button (LED 4)
 
-***
+*** 
