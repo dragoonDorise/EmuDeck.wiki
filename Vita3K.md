@@ -10,7 +10,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 ***
 
-# Table of Contents
+# Vita3K Table of Contents
 
 1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#configuration)
@@ -26,7 +26,7 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 ***
 
 # Getting Started with Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 In order to play a game on Vita3K, you will need to install firmware through the Vita3K UI. In desktop mode, open Vita3K, either in the application menu or through its shortcut in `Emulation/tools/launchers/vita3k.sh`. In Vita3K, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
 
@@ -43,7 +43,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 * Type of Emulator: Binary Package
 * Config Location: `/home/deck/Applications/Vita3K`
@@ -61,7 +61,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 **How to Update Vita3K**
 
@@ -86,7 +86,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 * .pkg
 * NoNpDrm
@@ -98,7 +98,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Updating and Launching Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 ### How to Update Vita3K
 
@@ -115,7 +115,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Workaround for a Failed VPK Install
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 1. Extract the VPK (if it extracted files and not a folder, create a folder for the extracted files)
 2. Rename the folder to match the game ID (typically in this format: PCSEXXXXX, PCSAXXXXX)
@@ -126,12 +126,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 # Vita3K Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 ***
 
 ## How to Configure Vita3K to Work With EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
 
 1. In Desktop Mode, Open Vita3K, and note down the Game ID next to the game name 
 2. In `Emulation/roms/psvita`, right click, `Create New - Text File`
