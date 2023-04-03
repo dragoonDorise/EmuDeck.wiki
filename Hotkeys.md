@@ -2,7 +2,7 @@
 
 ***
 
-# Table of Contents
+# Hotkeys Table of Contents
 
 1. [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#configuration)
       - [Steam Deck Button Layout](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#steam-deck-button-layout)
@@ -46,7 +46,7 @@
 ***
 
 ## Steam Deck Button Layout
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 **Front:**
 
@@ -62,7 +62,7 @@
 ***
 
 ## How to Select A Steam Input Profile
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ### Preface 
 
@@ -89,15 +89,15 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ***
 
 # Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ***
 
 # General
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ## Global
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 These hotkeys only work in Game Mode and can be used for any Steam or Non-Steam game. 
 
@@ -126,29 +126,29 @@ The `Steam` button in the chart below is interchangeable with the `...` (QAM) bu
 ***
 
 # Microsoft Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ## Xemu (OG Xbox)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
 ***
 
 ## Xenia (Xbox 360)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
 ***
 
 # Multisystems Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ***
 
 ## MAME
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 | Hotkey           | MAME               |
 |------------------|--------------------|
@@ -162,8 +162,8 @@ N/A
 
 ***
 
-## Retroarch Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+## Retroarch
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 
 |       Hotkeys      |        Retroarch        |
@@ -193,19 +193,19 @@ N/A
 ***
 
 ## ScummVM Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
 ***
 
 # Nintendo Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ***
 
 ## Primehack (Metroid Prime Trilogy)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 | Hotkey              | Primehack              |
 |---------------------|------------------------|
@@ -225,7 +225,7 @@ N/A
 ***
 
 ## Dolphin (Gamecube and Wii)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
@@ -269,7 +269,7 @@ N/A
 ***
 
 ## Citra (3DS)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -293,7 +293,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Cemu (Wii U)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -312,14 +312,14 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Ryujinx (Switch)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
 ***
 
 ## Yuzu (Switch)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 | Hotkey       | Yuzu                  |
 |--------------|-----------------------|
@@ -334,10 +334,10 @@ N/A
 ***
 
 # Sony Family
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 ## PPSSPP (Playstation Portable)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 PPSSPP comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - PPSSPP Standalone`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -357,14 +357,14 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Vita3K (Playstation Vita)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
 ***
 
 ## Duckstation (Playstation 1)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Duckstation`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -392,7 +392,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## PCSX2 (Playstation 2)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 |            Hotkey           |        PCSX2-QT        |
 |:---------------------------:|:----------------------:|
@@ -414,7 +414,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## RPCS3 (Playstation 3)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 N/A
 
@@ -422,14 +422,14 @@ N/A
 
 
 # EmuDeck Beta
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 **The hotkeys in this section are only available in the EmuDeck Beta.**
 
 ***
 
 ## Cloud Services
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 These hotkeys are specifically for cloud services, refer to https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more information. 
 
@@ -459,7 +459,7 @@ By default, the controls are that of a standard gamepad along with:
 ***
 
 ## EmulationStation-DE (Beta)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `EmuDeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -479,7 +479,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## RMG (N64) (Beta)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -505,7 +505,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## mGBA (GB, GBC, and GBA) (Beta)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -529,7 +529,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## melonDS (NDS) (Beta)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
