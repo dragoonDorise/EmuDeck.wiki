@@ -10,7 +10,7 @@ Github: https://github.com/mgba-emu/mgba
 
 ***
 
-# Table of Contents
+# [Table of Contents](#table-of-contents)
 
 1. [Getting Started with mGBA](#getting-started-with-mgba)
       - [Configuration](#configuration)
