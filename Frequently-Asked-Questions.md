@@ -81,6 +81,7 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 ***
 
 ## What Does EmuDeck Install?
+
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#table-of-contents)
 
 **List of Projects installed by EmuDeck**
