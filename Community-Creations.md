@@ -2,7 +2,7 @@
 
 ***
 
-# Table of Contents
+# Community Creations Table of Contents
 
 1. [Controller Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#controller-configurations)
       * [Steam Input](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#steam-input)
@@ -42,24 +42,24 @@
 ***
 
 # Controller Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 
 
 ## Steam Input
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ## Getting Started With Steam Input
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ### How to Share Steam Input Layouts
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 This section will go over how to share and post your Steam Input Layouts on this page. 
 
@@ -133,7 +133,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 ***
 
 ### How to Download Steam Input Layouts
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 **Tutorial**
 
@@ -149,7 +149,7 @@ This section will go over how to share and post your Steam Input Layouts on this
 ***
 
 ### How to use Steam Input Layouts
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 In Game Mode, single click the game you would like to change the Steam Input Profile for, and click the `Controller Icon` on the right of the screen. Click the layout (whatever name it is currently set to) at the top, and you will see a drop-down menu. When playing a PSX, PSP, 3DS, or Wii U Game, switch to the respective Steam Input Profile.
 
@@ -160,13 +160,13 @@ For a visual, watch the following GIF (EmuDeck - Duckstation is being used as an
 ***
 
 ## Community Steam Input Profiles 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 
 ***
 
 ### Nintendo 64 Controller
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: `Piximator` 
 
@@ -941,35 +941,35 @@ This Steam input profile is for the NSO Nintendo 64 Controller, https://www.nint
 ***
 
 ### Steam Input Layout 4
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace with your Steam Input Layout and a brief description. 
 
 ***
 
 ### Steam Input Layout 5
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace with your Steam Input Layout and a brief description. 
 
 ***
 
 ### Steam Input Layout 6
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace with your Steam Input Layout and a brief description. 
 
 ***
 
 ### Steam Input Layout 7
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace with your Steam Input Layout and a brief description. 
 
 ***
 
 ## Dolphin
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 For instructions on how to create Dolphin controller profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-per-game-controller-layouts.
 
@@ -983,12 +983,12 @@ For instructions on how to set a Dolphin controller profile for a specific game,
 ***
 
 ## Getting Started With Dolphin Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ### How to Share Dolphin Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 This section will go over how to share and post your Dolphin controller layouts on this page. 
 
@@ -1016,7 +1016,7 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 ***
 
 ### How to Download Dolphin Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 **Tutorial**
 
@@ -1035,12 +1035,12 @@ Your Wii controller layouts are located here: `/home/deck/.var/app/org.DolphinEm
 ***
 
 ## Community Dolphin Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ### Wiimote Motion Controls With Nunchuck
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: `TrickTrigger`
 
@@ -1138,7 +1138,7 @@ Hotkeys/Upright Toggle = SELECT&THUMBR
 ***
 
 ### Wiimote Motion Controls With No Attachment
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: `Trick Trigger`
 
@@ -1242,7 +1242,7 @@ Hotkeys/Sideways Toggle = SELECT&THUMBR
 ***
 
 ### Super Mario Galaxy 1 and 2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: `Jigs`
 
@@ -1271,7 +1271,7 @@ Credit: `Jigs`
 
 
 ### Dolphin Config 5
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace this with your controller config and a brief description. 
 
@@ -1279,14 +1279,14 @@ Replace this with your controller config and a brief description.
 
 
 ### Dolphin Config 6
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Replace this with your controller config and a brief description. 
 
 ***
 
 # Special Game Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 **Important:** This section is for game configurations that require elaborate setup. For minor tweaks and settings, please use Manacharge's community database. You can link back here in the community database as well. 
 
@@ -1297,14 +1297,14 @@ You can view the community database here: https://docs.google.com/spreadsheets/d
 ***
 
 ## RPCS3 (Playstation 3)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 How to set up and configure RPCS3: https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3.
 
 ***
 
 ### Metal Gear Solid 4
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: `AwkwaBear`
 
@@ -1362,14 +1362,14 @@ You can find the guide here: https://github.com/dragoonDorise/EmuDeck/wiki/Metal
 ***
 
 ## Yuzu (Nintendo Switch)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 How to set up and configure Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu.
 
 ***
 
 ### The Legend Of Zelda: Link's Awakening
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 **Credit:** `SardineCat`
 
@@ -1392,12 +1392,12 @@ How to set up and configure Yuzu: https://github.com/dragoonDorise/EmuDeck/wiki/
 ***
 
 # Tools and Utilities
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ## How to Set Up SyncThing
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 [SyncThing](https://syncthing.net/) is a free self hosted "cloud" solution. There are limitations, the biggest here with the steam deck and the way EmuDeck moves/renames folders and the use of symlinks which is a “virtual file or folder” that can point to another. This is VERY nice, but due to the nature of differing filesystems, there is a reason SyncThing does not support this, and this tutorial avoids symlinks. Emudeck does make a few changes where syncing is not as straightforward as it could be, simply because the devs changed the default folder via the emulator. PCSX2 savestates and memcard folders are not only named differently from default but also moved from their default directory.
  
@@ -1583,7 +1583,7 @@ Now if I can figure out a way to share prefixes between non-steam games so that 
 ***
 
 ## How to Use ROM Hacks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 **ROM Hack Sources**
 
@@ -1625,12 +1625,12 @@ _This list is not exhaustive_
 ***
 
 # How to Contribute to EmuDeck
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 ***
 
 ## How to Submit an Emulator Package
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 To submit an emulator for integration into EmuDeck, use the following template:
 
