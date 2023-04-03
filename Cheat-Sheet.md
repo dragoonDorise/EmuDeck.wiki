@@ -2,7 +2,7 @@
 
 ***
 
-# Table of Contents
+# Cheat Sheet Table of Contents
 
 1. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
       - [Cheat Sheet Deluxe](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-deluxe)
@@ -16,7 +16,7 @@
 ***
 
 ## Cheat Sheet Deluxe
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ### The Full Package
 
@@ -108,7 +108,7 @@
 ***
 
 ## Retroarch Core Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ### Only Retroarch!
 
@@ -180,7 +180,7 @@
 ***
 
 ## Standalone Emulator Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ### Only the Standalones! 
 
