@@ -308,7 +308,7 @@ https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c
 ***
 
 ## How to Hide an Entry in Steam ROM Manager
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
 If you have multiple discs for a game and you are using M3U files (refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create one), you may want to hide the discs in Steam ROM Manager. 
 
