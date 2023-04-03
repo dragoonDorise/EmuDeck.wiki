@@ -10,7 +10,7 @@ Github: https://github.com/mgba-emu/mgba
 
 ***
 
-# Table of Contents
+# mGBA Table of Contents
 
 1. [Getting Started with mGBA](#getting-started-with-mgba)
       - [Configuration](#configuration)
@@ -42,7 +42,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/mGBA.AppImage`
