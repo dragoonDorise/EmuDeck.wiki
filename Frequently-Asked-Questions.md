@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions: Table of Contents
 
-1. [Getting Started with EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck)
+1. [Getting Started with the EmuDeck Basics](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-the-emudeck-basics)
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
@@ -43,7 +43,7 @@
      - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
      
 
-3. [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager)
+3. [Steam ROM Manager FAQ](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager-faq)
      - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
@@ -58,7 +58,7 @@
 
 ***
 
-# Getting Started with EmuDeck
+# Getting Started with the EmuDeck Basics
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
 [EmuDeck](https://www.emudeck.com/) is a collection of scripts that allows you to autoconfigure your Steam Deck for emulation, it creates your ROMs directory structure and downloads all of the needed emulators for you along with optimized configurations.
@@ -1257,7 +1257,7 @@ Use symlinks!
 
 ***
 
-# Steam ROM Manager
+# Steam ROM Manager FAQ
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
 ***
