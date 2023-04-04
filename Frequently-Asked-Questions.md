@@ -1432,17 +1432,17 @@ Testing shortcuts created by Steam ROM Manager in a terminal can provide you wit
    * If you are receving support through EmuDeck's Discord or Subreddit, take a photo of the shortcut in `Kate`, using your phone or however you usually take photos and share it with the person providing you support
    * If you are debugging on your own: https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions/#if-you-are-debugging-on-your-own
 
-**Using the Steam Shortcut**
+### Using the Steam Shortcut
 
 Pick one of the below:
 
-**If You Are Receiving Support through EmuDeck's Discord or Subreddit**
+#### If You Are Receiving Support through EmuDeck's Discord or Subreddit
 
 1. Take a photo of the shortcut in `Kate`, using your phone or however you usually take photos
    - You can zoom in to make it easier to read
 2.  Share it with the person providing you support
 
-### If You Are Debugging On Your Own
+#### If You Are Debugging On Your Own
 
 1. Paste the command into `Konsole`  
    - If you are using RetroArch, add a `-v` before the `-L` in the shortcut
