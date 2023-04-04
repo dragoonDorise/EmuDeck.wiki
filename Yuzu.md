@@ -151,8 +151,7 @@ Combo hotkeys have been mapped for this emulator.
 
 | Hotkey       | Yuzu                  |
 |--------------|-----------------------|
-| Menu         | `Select` + `R3`       |
-| Full Screen  | `Select` + `R3`       |
+| Menu / Full Screen | `Select` + `R3`       |
 | Docked Mode  | `Start` + `DPAD Up`   |
 | GPU Accuracy | `Start` + `DPAD Down` |
 | Filter       | `Start` + `DPAD Left` |
