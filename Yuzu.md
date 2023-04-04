@@ -158,6 +158,7 @@ Combo hotkeys have been mapped for this emulator.
 | Filter       | `Start` + `DPAD Left` |
 | Pause        | `Select` + `A`        |
 | Fast Forward | `Select` + `R2`       |
+| Exit | `Select` + `Start`|
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
