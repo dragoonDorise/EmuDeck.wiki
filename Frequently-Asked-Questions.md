@@ -1415,7 +1415,7 @@ Testing shortcuts created by Steam ROM Manager in a terminal can provide you wit
 
 ***
 
-**Retrieving the Steam Shortcut**
+### Retrieving the Steam Shortcut
 
 1. In `Desktop Mode`, open `Steam`
 2. Select the game you are debugging
@@ -1428,6 +1428,9 @@ Testing shortcuts created by Steam ROM Manager in a terminal can provide you wit
 6. In the taskbar, click the `Steam` icon in the bottom left to open the Applications Launcher, open `Kate`, or a text editor of your choice
 7. Paste the `Target`, `Start In`, and `Launch Options` fields here
    1. <img src="https://user-images.githubusercontent.com/108900299/212620438-2758b7b5-6a82-40a5-a7ae-441347028fd1.png" height="300">
+8. Using the Shortcut:
+   * If you are receving support through EmuDeck's Discord or Subreddit, take a photo of the shortcut in `Kate`, using your phone or however you usually take photos and share it with the person providing you support
+   * If you are debugging on your own: https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions/#if-you-are-debugging-on-your-own
 
 **Using the Steam Shortcut**
 
@@ -1439,7 +1442,7 @@ Pick one of the below:
    - You can zoom in to make it easier to read
 2.  Share it with the person providing you support
 
-**If You Are Debugging On Your Own**
+### If You Are Debugging On Your Own
 
 1. Paste the command into `Konsole`  
    - If you are using RetroArch, add a `-v` before the `-L` in the shortcut
