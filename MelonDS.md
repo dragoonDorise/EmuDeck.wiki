@@ -10,6 +10,8 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 **This page is for melonDS, a standalone NDS emulator. This page is not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
+**melonDS, a standalone nDS emulator, is only available in the EmuDeck Beta. melonDS will be included in the next version of EmuDeck. There is no ETA on the next release of EmuDeck Stable.**
+
 ***
 
 # melonDS Table of Contents
