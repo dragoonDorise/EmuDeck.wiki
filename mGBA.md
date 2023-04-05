@@ -8,6 +8,8 @@ Github: https://github.com/mgba-emu/mgba
 
 **This page is for mGBA, a standalone Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator. This page is not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
+**mGBA is only available in the EmuDeck Beta. mGBA will be included in the next version of EmuDeck. There is no ETA on the next release of EmuDeck Stable.**
+
 ***
 
 # mGBA Table of Contents
