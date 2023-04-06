@@ -24,7 +24,6 @@ Compatibility List: https://citra-emu.org/game/
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
-      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
       - [How to Configure Bottom Screen as PiP](#how-to-configure-bottom-screen-as-pip)
       - [How to Configure Bottom Screen With Opacity](#how-to-configure-bottom-screen-with-opacity)
 
