@@ -144,6 +144,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 Try turning off multitap. Certain games may not handle it.
 
+1. Open PCSX2-QT
+2. Open the `Controllers` settings menu
+3. Disable Multitap
+
+<img src="https://user-images.githubusercontent.com/108900299/230689881-a34703f4-80a9-4033-8f65-cc52c6a5a74e.png" height="300">
+
 ***
 
 ## Black screen immediately or just after the game boots?
