@@ -26,6 +26,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 2. [Common Pitfalls](#common-pitfalls)
       - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
+      - [Why is New Super Mario Bros U Deluxe stuck on a black screen?](#why-is-new-super-mario-bros-u-deluxe-stuck-on-a-black-screen)
 
 2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
@@ -203,13 +204,28 @@ Combo hotkeys have been mapped for this emulator.
 ## Why is Mario Kart 8 stuck on the Mii selection screen?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
-Dump and use your firmware-NAND and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
+Dump and use your firmware and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
 
 The firmware must contain Mii data. Without it, the game will get stuck on the Mii selection screen.
 
 Reference Image: <img src="https://user-images.githubusercontent.com/108900299/229313988-00e1529b-636d-43bf-989b-49c44ba82a10.png" height="300">
 
-Once you have dumped your firmware with the proper Mii data, you will be able to proceed through the Mii selection menu.  
+After you dump your firmware with Mii data, place it in `Emulation/bios/yuzu/firmware`.
+
+Once you have dumped your firmware with the proper Mii data and placed it in the correct folder, you will be able to proceed through the Mii selection menu.  
+
+***
+
+## Why is New Super Mario Bros U Deluxe stuck on a black screen?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+
+Dump and use your firmware and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
+
+The firmware must contain Mii data. Without it, the game will launch into a black screen. 
+
+After you dump your firmware with Mii data, place it in `Emulation/bios/yuzu/firmware`.
+
+Once you have dumped your firmware with the proper Mii data and placed it in the correct folder, the game will proceed and you will be able to play.  
 
 ***
 
