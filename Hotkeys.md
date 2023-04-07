@@ -275,6 +275,7 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 
 |        Hotkey        |                 Citra                 |
 |:--------------------:|:-------------------------------------:|
+| Menu                 | `L4`                                  |
 | Full Screen Toggle   | `L4`                                  |
 | Layout Toggle        | `L5`                                  |
 | Swap Screens         | `R4`                                  |
@@ -284,7 +285,7 @@ Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input pro
 | Fast Forward         | Left Trackpad Touch Menu              |
 | Pause                | Left Trackpad Touch Menu              |
 | Exit                 | `Double Tap` Left Trackpad Touch Menu |
-| Full Screen          | Left Trackpad Touch Menu              |
+| Full Screen / Menu   | Left Trackpad Touch Menu              |
 | Swap Screens         | Left Trackpad Touch Menu              |
 | Change Screen Layout | Left Trackpad Touch Menu              |
 
@@ -323,13 +324,14 @@ N/A
 
 | Hotkey       | Yuzu                  |
 |--------------|-----------------------|
-| Menu         | `Select` + `R3`       |
-| Full Screen  | `Select` + `R3`       |
+| Menu         | `Select` + `R3` |
+| Full Screen  | `Select` + `R3` |
 | Docked Mode  | `Start` + `DPAD Up`   |
 | GPU Accuracy | `Start` + `DPAD Down` |
 | Filter       | `Start` + `DPAD Left` |
 | Pause        | `Select` + `A`        |
 | Fast Forward | `Select` + `R2`       |
+| Exit         | `Select` + `Start`    |
 
 ***
 
@@ -384,7 +386,7 @@ Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Decrease Resolution Scale | `Start` + `DPAD Down`     |
 | Toggle Widescreen         | `Start` + `DPAD Right`    |
 | Toggle PGXP               | `Start` + `DPAD Left`     |
-| Toggle Software Rendering  | `Start` + `L3`            |
+| Toggle Software Rendering  `Start` + `L3`            |
 | Full Screen               | `Select` + `R3`           |  
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
@@ -535,7 +537,7 @@ melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input p
 
 | Hotkey         | melonDS                   |
 |----------------|---------------------------|
-| Full Screen    | Left Trackpad Radial Menu |
+| Full Screen / Menu   | Left Trackpad Radial Menu |
 | Save State Menu| Left Trackpad Radial Menu |
 | Load State Menu| Left Trackpad Radial Menu |
 | Pause          | Left Trackpad Radial Menu |
