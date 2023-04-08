@@ -6,7 +6,7 @@ Github: https://github.com/mamedev/mame
 
 MAME Wiki: https://docs.mamedev.org/whatis.html
 
-MAME FAQ: https://wiki.mamedev.org/index.php/Frequently_Asked_Questions
+MAME FAQ: https://docs.mamedev.org/usingmame/commonissues.html
 
 Arcade Database (Lookup required files for MAME ROMs, or what a MAME short name refers to): http://adb.arcadeitalia.net/default.php
 
