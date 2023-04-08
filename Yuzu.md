@@ -127,6 +127,10 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 ## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
+**Preface:** Do not keep your DLC or update files in the `Emulation/roms/switch` folder. Steam ROM Manager will parse your updates and DLC and create broken shortcuts. After installing your DLC or updates, you can discard them or save them for Ryujinx. 
+
+Ryujinx expects your DLC and update files to stay permanently in a folder, either in a folder of your choice, or in `Emulation/storage/ryujinx/patchesAndDlc`. For further detail, read: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-manage-dlc-and-updates. 
+
 DLC and Updates are installed directly through the Yuzu menu. 
 
 **Quick Tutorial**
@@ -136,12 +140,8 @@ DLC and Updates are installed directly through the Yuzu menu.
 3. Click `Install Files to NAND..`
    * <img src="https://user-images.githubusercontent.com/108900299/221684457-9e642cec-06bc-4acb-b6ba-ec7acf8b3539.png" height="300">
 4. (Optional) If your DLC or update files are on your SD Card, your path is: `/run/media/...`. To navigate here, click `Computer` on the left, open the `/` folder, open the `run` folder, then the `media` folder, and follow the path to the files on your SD Card. 
-5. Your DLC or update files are now installed
-
-**IMPORTANT:** Do not keep your DLC or update files in the `Emulation/roms/switch` folder. Steam ROM Manager will parse your updates and DLC and create broken shortcuts. After installing your DLC or updates, you can discard them or save them for Ryujinx. 
-
-Ryujinx expects your DLC and update files to stay permanently in a folder, either in a folder of your choice, or in `Emulation/storage/ryujinx/patchesAndDlc`. For further detail, read: https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-manage-dlc-and-updates. 
-
+5. Locate your DLC or update files in your directory
+6. Your DLC or update files are now installed
 
 ***
 
