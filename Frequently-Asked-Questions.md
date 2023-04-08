@@ -790,9 +790,6 @@ Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 ***
 
-
-***
-
 ### Method 2: DeckMTP
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
@@ -861,7 +858,8 @@ Use a flash drive or a removable storage device that can be read on both Windows
 1. Install Anydesk from Discover (Shopping Bag icon) in desktop mode
 2. Install Flatseal from Discover (Shopping Bag icon) in desktop mode
 3. Open Flatseal
-4. Under `Filesystem`, toggle `All system files, filesystem=host`
+4. On the left, select AnyDesk
+5. Under `Filesystem`, toggle `All system files, filesystem=host`
    * <img src="https://user-images.githubusercontent.com/108900299/211130727-6ccad2e8-2092-4d7c-a83d-2ecdc97555d1.png" height="300">
 
 #### On the Non-Steam Deck PC
