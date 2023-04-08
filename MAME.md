@@ -132,6 +132,8 @@ Ideally use ROMs that are the same version as MAME's version. MAME often release
 
 To understand how MAME works, look up the difference between merged and split ROM sets, and learn what a sample and a chd are and how they're used in conjunction with ROMs to deliver a playable game. 
 
+Reference image: <img src="https://user-images.githubusercontent.com/108900299/230745173-8be48509-2131-4dc7-b4da-efb96a4b2594.png" height="300">
+
 **Note:** Refer to https://docs.mamedev.org/usingmame/aboutromsets.html, for additional information. 
 
 ***
