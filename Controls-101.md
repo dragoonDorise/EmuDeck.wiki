@@ -18,12 +18,12 @@
 
 
 # Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 ***
 
 ## Steam Deck Button Layout
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 **Front:**
 
@@ -32,17 +32,17 @@
 ***
 
 # Controls 101
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 ***
 
 ## Nintendo Controllers
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 ***
 
 ### SNES
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 <img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="300">
 
@@ -63,7 +63,7 @@
 ***
 
 ### Nintendo 64
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 <img src="https://user-images.githubusercontent.com/108900299/230758135-6a4f6d60-9e8b-4539-a546-24632f652db6.png" height="300">
 
@@ -93,7 +93,7 @@
 ***
 
 ### Gamecube
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 <img src="https://user-images.githubusercontent.com/108900299/230758558-f60ee41e-ff52-4d21-890d-69dbe501b5af.png" height="300">
 
@@ -117,7 +117,7 @@
 ***
 
 ### Wii
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 <img src="https://user-images.githubusercontent.com/108900299/230758802-59f30d16-d49f-4859-8458-fa5d79fc0a37.png" height="300">
 
@@ -142,11 +142,11 @@
 ***
 
 ## Personal Computers
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 ***
 
 ### Commodore 64
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls101#controls-101-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
 ***
