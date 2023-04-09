@@ -50,7 +50,9 @@
 ### SNES
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
-**SNES Controller:** <img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="300">
+**SNES Controller:**
+
+<img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="200">
 
 #### Chart
 
