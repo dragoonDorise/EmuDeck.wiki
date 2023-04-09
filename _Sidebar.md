@@ -6,6 +6,8 @@
    * [Cheat Sheet (Your Tool to Success)](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
    * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
    * [Updating](https://github.com/dragoonDorise/EmuDeck/wiki/Updating)
+   * [Controls 101](https://github.com/dragoonDorise/EmuDeck/wiki/Controls-101)
+
 * ### Tools
    * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
    * [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager)
