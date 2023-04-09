@@ -150,8 +150,8 @@
 | `R1`             | `Z`                |
 | `Select`         | `-`                |
 | `Start`          | `+`                |
-| `R1`             | Nunchuck `C`       |
-| `R2`             | Nunchuck `Z`       |
+| `R1`             | Nunchuk `C`        |
+| `R2`             | Nunchuk `Z`        |
 
 ***
 
