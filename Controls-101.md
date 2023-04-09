@@ -29,6 +29,12 @@
 
 <img src="https://user-images.githubusercontent.com/108900299/208781446-a65f52f0-2071-4d61-9830-9e56de92b5fb.png" height="400">
 
+
+
+**Back and Top:** 
+
+<img src="https://user-images.githubusercontent.com/108900299/208781519-b3e91fc3-1a71-4aa4-90f2-a49afa727280.png" height="400">
+
 ***
 
 # Controls 101
@@ -44,7 +50,9 @@
 ### SNES
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
-<img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="300">
+SNES Controller: <img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="300">
+
+#### Chart
 
 | Steam Deck       | SNES               |
 |------------------|--------------------|
@@ -65,9 +73,11 @@
 ### Nintendo 64
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
-<img src="https://user-images.githubusercontent.com/108900299/230758135-6a4f6d60-9e8b-4539-a546-24632f652db6.png" height="300">
+**Front:** <img src="https://user-images.githubusercontent.com/108900299/230758135-6a4f6d60-9e8b-4539-a546-24632f652db6.png" height="300">
 
-<img src="https://user-images.githubusercontent.com/108900299/230758433-45ae5fab-c840-4f26-970d-fbe49cbb8dd7.png" height="300">
+**Back:** <img src="https://user-images.githubusercontent.com/108900299/230758433-45ae5fab-c840-4f26-970d-fbe49cbb8dd7.png" height="300">
+
+#### Chart
 
 | Steam Deck       | Nintendo 64        |
 |------------------|--------------------|
@@ -95,7 +105,9 @@
 ### Gamecube
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
-<img src="https://user-images.githubusercontent.com/108900299/230758558-f60ee41e-ff52-4d21-890d-69dbe501b5af.png" height="300">
+**Gamecube Controller:** <img src="https://user-images.githubusercontent.com/108900299/230758558-f60ee41e-ff52-4d21-890d-69dbe501b5af.png" height="300">
+
+#### Chart
 
 | Steam Deck       | Gamecube           |
 |------------------|--------------------|
@@ -119,9 +131,11 @@
 ### Wii
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/controls-101#controls-101-table-of-contents)
 
-<img src="https://user-images.githubusercontent.com/108900299/230758802-59f30d16-d49f-4859-8458-fa5d79fc0a37.png" height="300">
+**Wiimote:** <img src="https://user-images.githubusercontent.com/108900299/230758802-59f30d16-d49f-4859-8458-fa5d79fc0a37.png" height="300">
 
-<img src="https://user-images.githubusercontent.com/108900299/230758936-23debd00-ee76-4bd4-b89f-df8cbbf96b62.png" height="300">
+**Nunchuk:** <img src="https://user-images.githubusercontent.com/108900299/230758936-23debd00-ee76-4bd4-b89f-df8cbbf96b62.png" height="300">
+
+#### Chart
 
 | Steam Deck       | Wii                |
 |------------------|--------------------|
