@@ -95,10 +95,14 @@
 | `R1`             | `C Buttons Mode`   |
 | `L2`             | `L`                |
 | `R2`             | `R`                |
-| `Y`              | `Up C Button`      |
-| `X`              | `Left C Button`    |
-| `A`              | `Down C Button`    |
-| `B`              | `Right C Button`   |
+| `R1` + `Y`       | `Up C Button`      |
+| `R1` + `A`       | `Down C Button`    |
+| `R1` + `X`       | `Left C Button`    |
+| `R1` + `B`       | `Right C Button`   |
+| Right Stick `Up`  | `Up C Button`     |
+| Right Stick `Down`| `Down C Button`   |
+| Right Stick `Left`| `Left C Button`   |
+| Right Stick `Right` | `Right C Button`|
 
 
 
