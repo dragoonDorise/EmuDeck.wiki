@@ -345,7 +345,7 @@ mod_directory
 ## Special Characters 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
-Files with special characters in the ROM name will not launch from steam. Rename your ROMs and remove the special character.
+Files with special characters in the ROM name will not launch from Steam. Rename your ROMs and remove the special character.
 
 Known **Cases**:
 * `é` in `Pokémon`
