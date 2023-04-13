@@ -386,7 +386,7 @@ Duckstation comes with a Steam Input profile for Hotkeys. Activate the Steam Inp
 | Decrease Resolution Scale | `Start` + `DPAD Down`     |
 | Toggle Widescreen         | `Start` + `DPAD Right`    |
 | Toggle PGXP               | `Start` + `DPAD Left`     |
-| Toggle Software Rendering  `Start` + `L3`            |
+| Toggle Software Rendering | `Start` + `L3`            |
 | Full Screen               | `Select` + `R3`           |  
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
