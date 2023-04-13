@@ -17,6 +17,7 @@
       * [Multisystems Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#multisystems-family)
          * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#mame)
          * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#retroarch)
+            * [List of Retroarch Cores Used by EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
          * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#scummvm)
       * [Nintendo Family](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#nintendo-family)
          * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#primehack-metroid-prime-trilogy)
