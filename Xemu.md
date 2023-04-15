@@ -41,7 +41,7 @@ Updating this Emulator:
 # Getting Started with Xemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
-Xemu is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/psx`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
+Xemu is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/xbox`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox (OG) ROMs:
 
