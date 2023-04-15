@@ -117,7 +117,7 @@ This is likely due to a mismatch of MCPX and BIOS images, or a corrupt MCPX boot
 ## "Please insert an Xbox disc"
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
-Try restarting xXemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
+Try restarting Xemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
 
 [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format)
 
