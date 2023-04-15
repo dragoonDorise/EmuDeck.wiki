@@ -41,7 +41,7 @@ Updating this Emulator:
 # Getting Started with Xemu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
-Xemu is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/xbox`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
+Xemu is a fairly straight-forward emulator to set up. Place your xiso formatted ROMs in `Emulation/roms/xbox`. Read the [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats) section to learn more about xiso formatted ROMs. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox (OG) ROMs:
 
@@ -58,8 +58,10 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
 * ROM location: `Emulation/roms/xbox`
 * BIOS location: `Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
-* Required BIOS: `mcpx_1.0.bin` and modified retail BIOS 
-  * Example: `"COMPLEX 4627" BIOS`, named `Complex_4627v1.03.bin` exactly 
+* Required BIOS: 
+    * MCPX Boot ROM Image: `mcpx_1.0.bin`
+    * Flash ROM Image:  `Complex_4627v1.03.bin`
+    * These are EmuDeck's pre-configured file names, you must name the files exactly as written above. If you choose to provide a different Flash ROM Image, you can either rename the file or open Xemu and change the settings to point to the file directly. 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
@@ -96,7 +98,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 * .iso (xiso formatted)
-   * How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
+   * [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format)
 
 ***
 
@@ -115,9 +117,9 @@ This is likely due to a mismatch of MCPX and BIOS images, or a corrupt MCPX boot
 ## "Please insert an Xbox disc"
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
-Try restarting xemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
+Try restarting xXemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
 
-How to Convert ROMs to XISO Format: https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format
+[How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format)
 
 ***
 
