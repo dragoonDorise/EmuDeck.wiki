@@ -123,7 +123,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 **How to Update Cemu**
 
 * Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install on your desktop
+* Run through the `EmuDeck` install on your desktop * only pulls 1.27.1 at this time.
 * Manual file replacement of `Cemu.exe` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
 *  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
