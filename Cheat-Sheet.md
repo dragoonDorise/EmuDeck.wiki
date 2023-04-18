@@ -55,11 +55,10 @@
 ## Atari Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
-
-| Console/System | Folder Name | Retroarch Core (Click for Libretro Article) |        File Types        |   BIOS Files   |
-|:--------------:|:-----------:|:-------------------------------------------:|:------------------------:|:--------------:|
-| Atari 2600     | atari2600   | Retroarch Stella                            | .7z .a26   .bin   .zip   | N/A            |
-| Atari Lynx     | lynx        | Retroarch Beetle Lynx                       | .7z   .lnx   .bin   .zip | `lynxboot.img` |
+| Console/System | Folder Name |               Retroarch Core (Click for Libretro Article)               |        File Types        |   BIOS Files   |
+|:--------------:|:-----------:|:-----------------------------------------------------------------------:|:------------------------:|:--------------:|
+| Atari 2600     | atari2600   | [Retroarch Stella](https://docs.libretro.com/library/stella/)           | .7z .a26   .bin   .zip   | N/A            |
+| Atari Lynx     | lynx        | [Retroarch Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/) | .7z   .lnx   .bin   .zip | `lynxboot.img` |
 
 ***
 
@@ -79,9 +78,9 @@
 
 |     Console/System     |    Folder Name    |                 Retroarch Core (Click for Libretro Article)                 |                      File Types                      |                            BIOS Files                           |
 |:----------------------:|:-----------------:|:---------------------------------------------------------------------------:|:----------------------------------------------------:|:---------------------------------------------------------------:|
-| 3DO                    | 3do               | Retroarch Opera                                                             | .iso .chd `.cue and bin`                             | `panafz1.bin`                                                   |
-| NEC TurboGrafx-16      | tg16, pcengine    | Retroarch Beetle PCE                                                        | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce`   `syscard2.pce`   `syscard3.pce` `gexpress.pce` |
-| NEC TurboGrafx-16 CD   | tg-cd, pcenginecd | Retroarch Beetle PCE                                                        | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce`     |
+| 3DO                    | 3do               | [Retroarch Opera](https://docs.libretro.com/library/opera/)                 | .iso .chd `.cue and bin`                             | `panafz1.bin`                                                   |
+| NEC TurboGrafx-16      | tg16, pcengine    | [Retroarch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/)  | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce`   `syscard2.pce`   `syscard3.pce` `gexpress.pce` |
+| NEC TurboGrafx-16 CD   | tg-cd, pcenginecd | [Retroarch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/)  | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce`     |
 | Neo Geo Pocket & Color | ngp               | [Retroarch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z  .ngp  .ngc .zip                                 | N/A                                                             |
 | Wonderswan & Color     | wonderswan        | [Retroarch Beetle Cygne](https://docs.libretro.com/library/beetle_cygne/)   | .7z  .pc2  .ws  .wsc  .zip                           | N/A                                                             |
 
@@ -138,18 +137,18 @@
 ## Sega Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
-|           System          |  Folder Name |            Emulator            |                    File Format                   |                                     BIOS Files                                     |
-|:-------------------------:|:------------:|:------------------------------:|:------------------------------------------------:|:----------------------------------------------------------------------------------:|
-| Sega 32X                  |    sega32x   |       Retroarch PicoDrive      | .7z   .32x   .bin   .zip                         |                                         N/A                                        |
-| Sega CD                   | segacd       | Retroarch Genesis Plus GX      | .7z   .32x   `.cue and .bin`  .chd   .iso   .zip | `bios_CD_E.bin`   `bios_CD_U.bin`   `bios_CD_J.bin`                                |
-| Sega Dreamcast            | dreamcast    | Retroarch FlyCast              | .cdi   .chd  `.cue and .bin`  .gdi               | Create `dc` folder in `Emulation/bios`  Place `dc_boot.bin` in `Emulation/bios/dc` |
-| Sega Game Gear            | gamegear     | Retroarch Genesis Plus GX      | .7z   .gg   .zip                                 | N/A                                                                                |
-| Sega Genesis / Mega Drive | genesis      | Retroarch Genesis Plus GX      | .7z   .gen   .md   .smd   .zip  .bin             | N/A                                                                                |
-| Sega Genesis Widescreen   | genesiswide  | Retroarch Genesis Plus GX Wide | .7z   .gen   .md   .smd   .zip .bin              | N/A                                                                                |
-| Sega Master System        | mastersystem | Retroarch Genesis Plus GX      | .7z   .gen   .sms   .zip                         | N/A                                                                                |
-| Sega Saturn               | saturn       | Retroarch Beetle Saturn        | .7z   `.cue and .bin`  .iso   .chd   .zip        | `sega_101.bin`   `mpr-17933.bin`                                                   |
-| Sega Saturn               | saturn       | Retroarch Kronos               | .7z   `.cue and .bin`  .iso   .chd   .zip        | `kronos/saturn_bios.bin`                                                           |
-| Sega Saturn               | saturn       | Retroarch Yabause              | .7z   `.cue and .bin` .iso   .chd   .zip         | `saturn_bios.bin`                                                                  |
+|           System          |  Folder Name |                                                 Emulator (Click for Link)                                                 |                    File Format                   |                                     BIOS Files                                     |
+|:-------------------------:|:------------:|:-------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------:|:----------------------------------------------------------------------------------:|
+|          Sega 32X         |    sega32x   |                            [Retroarch PicoDrive](https://docs.libretro.com/library/picodrive/)                            |             .7z   .32x   .bin   .zip             |                                         N/A                                        |
+|          Sega CD          |    segacd    |                      [Retroarch Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                      | .7z   .32x   `.cue and .bin`  .chd   .iso   .zip |                 `bios_CD_E.bin`   `bios_CD_U.bin`   `bios_CD_J.bin`                |
+|       Sega Dreamcast      |   dreamcast  |                              [Retroarch FlyCast](https://docs.libretro.com/library/flycast/)                              |        .cdi   .chd  `.cue and .bin`  .gdi        | Create `dc` folder in `Emulation/bios`  Place `dc_boot.bin` in `Emulation/bios/dc` |
+|       Sega Game Gear      |   gamegear   |                      [Retroarch Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                      |                 .7z   .gg   .zip                 |                                         N/A                                        |
+| Sega Genesis / Mega Drive |    genesis   |                      [Retroarch Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                      |       .7z   .gen   .md   .smd   .zip  .bin       |                                         N/A                                        |
+|  Sega Genesis Widescreen  |  genesiswide | [Retroarch Genesis Plus GX](https://www.libretro.com/index.php/genesis-plus-gx-wide-now-available-for-libretroretroarch/) |        .7z   .gen   .md   .smd   .zip .bin       |                                         N/A                                        |
+|     Sega Master System    | mastersystem |                      [Retroarch Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/)                      |             .7z   .gen   .sms   .zip             |                                         N/A                                        |
+|        Sega Saturn        |    saturn    |                        [Retroarch Beetle Saturn](https://docs.libretro.com/library/beetle_saturn/)                        |     .7z   `.cue and .bin`  .iso   .chd   .zip    |                          `sega_101.bin`   `mpr-17933.bin`                          |
+|        Sega Saturn        |    saturn    |                               [Retroarch Kronos](https://docs.libretro.com/library/kronos/)                               |     .7z   `.cue and .bin`  .iso   .chd   .zip    |                              `kronos/saturn_bios.bin`                              |
+|        Sega Saturn        |    saturn    |                              [Retroarch Yabause](https://docs.libretro.com/library/yabause/)                              |     .7z   `.cue and .bin` .iso   .chd   .zip     |                                  `saturn_bios.bin`                                 |
 
 ***
 
