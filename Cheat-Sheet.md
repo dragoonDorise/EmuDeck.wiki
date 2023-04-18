@@ -31,7 +31,7 @@
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system
 * The chart can be scrolled horizontally
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart 
-* In some cases, BIOS must be named a specific way. Match the naming to the `BIOS` column in the chart
+* In some cases, BIOS must be named a specific way. Match the file name to the `BIOS` column in the chart
 * If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
 
