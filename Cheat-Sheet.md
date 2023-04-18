@@ -66,11 +66,11 @@
 ## Microsoft Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
-|         Console/System         |    Folder Name    | Emulator |       File Types      |                                  BIOS Files                                 |
-|:------------------------------:|:-----------------:|:--------:|:---------------------:|:---------------------------------------------------------------------------:|
-| Microsoft Xbox                 | xbox              | Xemu     | .iso (xiso formatted) | `mcpx_1.0.bin`  modified retail COMPLEX 4627 BIOS:  `Complex_4627v1.03.bin` |
-| Microsoft Xbox 360             | xbox360/roms      | xenia    | .iso                  | N/A                                                                         |
-| Microsoft Xbox 360 Live Arcade | xbox360/roms/xbla | xenia    | No file extension     | N/A                                                                         |
+|         Console/System         |    Folder Name    |  Emulator (Click for Link) |       File Types      |                                  BIOS Files                                 |
+|:------------------------------:|:-----------------:|:--------------------------:|:---------------------:|:---------------------------------------------------------------------------:|
+| Microsoft Xbox                 | xbox              | [Xemu](https://xemu.app/)  | .iso (xiso formatted) | `mcpx_1.0.bin`  modified retail COMPLEX 4627 BIOS:  `Complex_4627v1.03.bin` |
+| Microsoft Xbox 360             | xbox360/roms      | [Xenia](https://xenia.jp/) | .iso                  | N/A                                                                         |
+| Microsoft Xbox 360 Live Arcade | xbox360/roms/xbla | [Xenia](https://xenia.jp/) | No file extension     | N/A                                                                         |
 
 ***
 
