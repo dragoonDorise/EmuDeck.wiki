@@ -1521,7 +1521,7 @@ Open Flatseal and click on Synching GTK>Filesystem>Other Files
     ~/.var/app/io.github.shiion.primehack/data/dolphin-emu
     ~/.var/app/org.citra_emu.citra/data/citra-emu
     ~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu
-    ~/.var/app/org.libreto.RetroArch/config/retroarch
+    ~/.var/app/org.libretro.RetroArch/config/retroarch
     ~/.var/app/org.ppsspp.PPSSPP/config/ppsspp/PSP
 
 Flatseal example via Steam Deck:
