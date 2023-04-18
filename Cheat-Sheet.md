@@ -9,7 +9,7 @@
       - [Arcade Cheat Sheet](#arcade-cheat-sheet)
       - [Atari Cheat Sheet](#atari-cheat-sheet)
       - [Microsoft Cheat Sheet](#microsoft-cheat-sheet)
-      - [Miscellaneous Consoles and Handhelds Cheat Sheet](miscellaneous-consoles-and-handhelds-cheat-sheet)
+      - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-consoles-and-handhelds-cheat-sheet)
          * Includes: 3DO, TurboGrafx, Neo Geo, and Wonderswan
       - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
       - [Personal Computers Cheat Sheet](#personal-computers-cheat-sheet)
