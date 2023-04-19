@@ -8,6 +8,8 @@
 * Expected ROM folder locations
 * Expected ROM file types
 * Expected BIOS (if required)
+* Expected BIOS location
+  * Typically, BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 
 ***
 
@@ -36,7 +38,7 @@
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 
-* BIOS files go directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
+* BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system
 * The chart can be scrolled horizontally
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart 
