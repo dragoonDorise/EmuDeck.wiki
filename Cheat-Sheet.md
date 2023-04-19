@@ -1,5 +1,7 @@
 # The Cheat Sheet is Your Tool to Success.
 
+**The cheat sheets on this page contain emulator/RetroArch core names, ROM folder locations, expected ROM file types, and expected BIOS (if required).**
+
 ***
 
 # Cheat Sheet Table of Contents
