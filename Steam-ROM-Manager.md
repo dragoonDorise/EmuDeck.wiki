@@ -20,7 +20,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Launch Steam ROM Manager in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode)
       - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
-2. [Common Pitfalls](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-pitfalls)
+2. [Common Issues](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-issues)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
       - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
@@ -28,6 +28,8 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [Why are my games not showing up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
       - [Why do some of my multi-disc games not show up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
       - [Unexpected end of JSON input](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-input)
+      - [Error occurred while loading configuration presets](#error-occurred-while-loading-configuration-presets)
+      - [A JavaScript error occurred in the main process](#a-javascript-error-occurred-in-the-main-process)
 
 
 3. [Steam ROM Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
@@ -106,7 +108,7 @@ A backup of your original Steam ROM Manager configurations is automatically crea
 ***
 
 
-# Common Pitfalls
+# Common Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
 ***
@@ -228,8 +230,31 @@ If you receive an error while trying to save the App List that is similar to thi
 You will need to delete the file by opening the path in the error message. After deleting the file, try generating your app list again. It's possible to have more than one corrupted file in this way and is related to the Steam ROM Manager process being terminated before it is done saving.
 
 ***
+
+## Error occurred while loading configuration presets
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+If you see: `Error occurred while loading configuration presets` in the bottom right when you open Steam ROM Manager, you will need to update your presets.
+
+**Here's How**
+
+1. Click the `Settings` button
+2. Click `Force download config presets` under `Community variable/preset settings`
+   * <img src="https://user-images.githubusercontent.com/108900299/233222099-c3644945-3705-4ea3-9fdb-5b98a255a677.png" height="300">
+3. Once you force download the new config presets, the error will no longer appear
+  
+***
+
+## A JavaScript error occurred in the main process
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+If you see a pop-up with the message: `A JavaScript error occurred in the main process` when you open Steam ROM Manager, you may click `Ok` to proceed. This error does not mean there is anything wrong with your configurations. 
+
+***
 # Steam ROM Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+***
 
 ## How to Generate and Save an App List
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
@@ -281,6 +306,22 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 ***
 
 ### Step Two: Create An Exception in Steam ROM Manager
+
+**Select one of the methods below**
+
+#### Method 1: Use the "Fix Match" button
+
+1. Generate an app list
+2. Hover over the incorrectly matching ROM
+3. Click the triangle with an `!` in the bottom left
+   * <img src="https://user-images.githubusercontent.com/108900299/233222878-91a38a5d-804f-4e9d-bd58-7370fa5f7654.png" height="300">
+4. Select the correct entry on the right
+   * <img src="https://user-images.githubusercontent.com/108900299/233223045-5782c1e6-fe80-424f-8c51-5fdbca5cf588.png" height="300">
+5. Click `Save and close` in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/233223199-e8132ed1-e2d0-40a3-a309-913c9ba63692.png" height="300">
+6. The new entry will be automatically applied and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+
+#### Method 2: Use the Exceptions Manager
 
 If correcting the file name does not work, you can create an exception in Steam ROM Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
