@@ -328,7 +328,7 @@ _This list is not exhaustive_
 1. Download a texture pack
 2. Place it here:`Emulation/storage/pcsx2/textures/GAMEID/replacements`
    * The `GAMEID` will be unique to your game 
-   * Typically a texture pack download will download in this format `GAMEID/replacements`
+   * Typically a texture pack download will come in this format: `GAMEID/replacements`
    * If the texture pack does not come in the standard format, you can locate the `GAMEID` by doing the following:
      * Open PCSX2
      * Right click the game
