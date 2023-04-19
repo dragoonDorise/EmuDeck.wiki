@@ -16,7 +16,7 @@
       * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
    * #### Multisystems
       * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
-      * [Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch)
+      * [RetroArch](https://github.com/dragoonDorise/EmuDeck/wiki/RetroArch)
       * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
    * #### Nintendo
       * [RMG (N64) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
