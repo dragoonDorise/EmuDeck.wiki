@@ -306,7 +306,7 @@ Cheat files have a `.pnach` file extension. Sometimes websites will provide the 
 
 1. In either Desktop or Game Mode, open PCSX2
 2. Right click a game
-  * In Game Mode, hold `Steam` and click `L2` to right click 
+   * In Game Mode, hold `Steam` and click `L2` to right click 
 3. Click `Properties`
 4. Select your settings, any settings changed in this menu will only be applied for this specific game
 
