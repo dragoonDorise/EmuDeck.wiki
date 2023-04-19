@@ -188,9 +188,6 @@ To fix this, do one of the following solutions:
 ***
 
 
-***
-
-
 # PCSX2 Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
