@@ -309,6 +309,8 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 
 **Select one of the methods below**
 
+***
+
 #### Method 1: Use the "Fix Match" button
 
 1. Generate an app list
@@ -320,6 +322,8 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 5. Click `Save and close` in the top right
    * <img src="https://user-images.githubusercontent.com/108900299/233223199-e8132ed1-e2d0-40a3-a309-913c9ba63692.png" height="300">
 6. The new entry will be automatically applied and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+
+***
 
 #### Method 2: Use the Exceptions Manager
 
