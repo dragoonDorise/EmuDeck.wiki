@@ -302,10 +302,13 @@ Cheat files have a `.pnach` file extension. Sometimes websites will provide the 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 1. In either Desktop or Game Mode, open PCSX2
-2. Right click a game
+2. (Optional) Exit out of PCSX2's big picture mode by clicking the square box in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/233122295-4c29bd44-e71c-4fbf-8e5a-7839d1eb80fb.png" height="300">
+3. Right click a game
    * In Game Mode, hold `Steam` and click `L2` to right click 
-3. Click `Properties`
-4. Select your settings, any settings changed in this menu will only be applied for this specific game
+4. Click `Properties`
+   * <img src="https://user-images.githubusercontent.com/108900299/233122582-9f29a2aa-6d61-4a10-ad01-0914954907ea.png" height="300">
+5. Select your settings, any settings changed in this menu will only be applied for this specific game
 
 ***
 
