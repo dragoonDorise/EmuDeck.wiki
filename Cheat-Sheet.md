@@ -55,6 +55,8 @@
 ## Arcade Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
+***
+
 |     Console/System     | Folder Name |                        RetroArch Core (Click for Libretro Article)                        |      File Types      |                                                                                                      BIOS Files                                                                                                     |
 |:----------------------:|:-----------:|:-----------------------------------------------------------------------------------------:|:--------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |     Final Burn Neo     |    fbneo    |            [RetroArch FinalBurn Neo](https://docs.libretro.com/library/fbneo/)            |       .zip  .7z      |               BIOS will be searched through 3 folders: `Emulation/roms/arcade/` `Emulation/bios/mame/` `Emulation/bios/` EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/`               |
@@ -69,6 +71,8 @@
 ## Atari Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
+***
+
 | Console/System | Folder Name |               RetroArch Core (Click for Libretro Article)               |        File Types        |   BIOS Files   |
 |:--------------:|:-----------:|:-----------------------------------------------------------------------:|:------------------------:|:--------------:|
 | Atari 2600     | atari2600   | [RetroArch Stella](https://docs.libretro.com/library/stella/)           | .7z .a26   .bin   .zip   | N/A            |
@@ -78,6 +82,8 @@
 
 ## Microsoft Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+
+***
 
 |         Console/System         |    Folder Name    |  Emulator (Click for Link) |       File Types      |                                  BIOS Files                                 |
 |:------------------------------:|:-----------------:|:--------------------------:|:---------------------:|:---------------------------------------------------------------------------:|
@@ -104,6 +110,9 @@
 
 ## Nintendo Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+
+***
+
 | System                                | Folder Name    | Emulator (Click for Link)                                                                                                 | File Format                                                                                           | BIOS Files                                                                                                                                                                                  |
 |---------------------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Nintendo 3DS (Standalone)**                         | 3ds or n3ds    | [**Citra (Standalone)**](https://citra-emu.org/)                                                                                           | .3ds .3dsx .app .axf .cci .cxi   .elf   .cia is for INSTALL ONLY  .cia is incompatible with ES-DE/SRM | Place `aes_keys.txt` (for encrypted ROMs) in `Emulation/bios/citra/keys`                                                                                                                    |
@@ -157,6 +166,8 @@
 ## Sega Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
+***
+
 |           System          |  Folder Name |                                                 Emulator (Click for Link)                                                 |                    File Format                   |                                     BIOS Files                                     |
 |:-------------------------:|:------------:|:-------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------:|:----------------------------------------------------------------------------------:|
 |          Sega 32X         |    sega32x   |                            [RetroArch PicoDrive](https://docs.libretro.com/library/picodrive/)                            |             .7z   .32x   .bin   .zip             |                                         N/A                                        |
@@ -174,6 +185,8 @@
 
 ## Sony Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+
+***
 
 |           System          | Folder Name |                             Emulator (Click for Link)                             |                                                   File Format                                                   |                                                                                                             BIOS Files                                                                                                            |
 |:-------------------------:|:-----------:|:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
