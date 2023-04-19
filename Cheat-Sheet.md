@@ -71,7 +71,7 @@
 |         Console/System         |    Folder Name    |  Emulator (Click for Link) |       File Types      |                                  BIOS Files                                 |
 |:------------------------------:|:-----------------:|:--------------------------:|:---------------------:|:---------------------------------------------------------------------------:|
 | **Microsoft Xbox (Standalone)**                 | xbox              | [**Xemu (Standalone)**](https://xemu.app/)  | .iso (xiso formatted) | `mcpx_1.0.bin`  modified retail COMPLEX 4627 BIOS:  `Complex_4627v1.03.bin` |
-| Microsoft Xbox 360             | xbox360/roms      | [**Xenia (Standalone)**](https://xenia.jp/) | .iso                  | N/A                                                                         |
+| **Microsoft Xbox 360 (Standalone)**            | xbox360/roms      | [**Xenia (Standalone)**](https://xenia.jp/) | .iso                  | N/A                                                                         |
 | **Microsoft Xbox 360 Live Arcade (Standalone)** | xbox360/roms/xbla | [**Xenia (Standalone)**](https://xenia.jp/) | No file extension     | N/A                                                                         |
 
 ***
