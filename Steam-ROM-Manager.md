@@ -453,3 +453,36 @@ Depending on which theme you are using, the `Settings` button may be located in 
 <img src="https://user-images.githubusercontent.com/108900299/233224197-c099f49e-d8e8-4586-b422-05525ae840b5.png" height="300">
 
 ***
+
+## How to Backup Your Image Choices
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+A recent Steam ROM Manager update features a new easy import/export feature to backup your image choices. 
+
+Two common use cases may include: 
+
+* Backup your image choices in case you decide to reset your device 
+* Transfer your image choices to another device
+
+**Here's How**
+
+### Exporting
+
+1. Generate an app list
+2. Click `Export image choices`
+   * <img src="https://user-images.githubusercontent.com/108900299/233224804-716b6d1e-f4a7-4321-9390-059a4b8f85dc.png" height="300">
+3. Select a folder for backup
+4. The folder will contain all of your image choices as well as a `selections.json` for the respective parsers you enabled
+5. Backup or transfer this folder
+
+
+### Importing
+
+1. Generate an app list
+2. Click `Import image choices`
+   * <img src="https://user-images.githubusercontent.com/108900299/233225007-c391374d-5c5a-473f-811f-b62e9832bf3e.png" height="300">
+3. Select the folder you backed up in [Exporting](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#exporting)
+   * <img src="https://user-images.githubusercontent.com/108900299/233225392-b1ffabb1-5820-4aec-854c-a949cc1d8bf2.png" height="300">
+4. Steam ROM Manager will import all of your image choices from the respective parsers you enabled in [Exporting](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#exporting)
+
+***
