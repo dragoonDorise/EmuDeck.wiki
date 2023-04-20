@@ -44,6 +44,14 @@
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart 
 * In some cases, BIOS must be named a specific way. Match the file name to the `BIOS` column in the chart
 * To distinguish from RetroArch cores, standalone emulators are indicated in bold and are written with: `(Standalone)` 
+* For systems with both standalone and RetroArch core options, or multiple standalone options:
+   * Steam ROM Manager: These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core
+      * For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the `Sony PlayStation - DuckStation` parser and make sure the `SwanStation` and `Beetle PSX` parsers are disabled 
+   * EmulationStation-DE: These systems will have a set default. However, you can change which emulator or RetroArch core is used:
+      * In `EmulationStation-DE`, press the `Start` button
+      * Scroll down and select `Other Settings`
+      * Select `Alternative Emulators`
+      * Scroll down to the system you would like to configure, press `B`, and select your preferred emulator 
 * If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
 
