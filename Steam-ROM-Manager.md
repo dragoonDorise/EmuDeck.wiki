@@ -38,8 +38,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
       - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
-
-
+      - [How to Change Themes](#how-to-change-themes)
 
 ***
 
@@ -419,5 +418,38 @@ Visual Reference:  <img src="https://user-images.githubusercontent.com/108900299
        * Example Logo: <img src="https://user-images.githubusercontent.com/108900299/202833280-20874f8b-eae6-4902-bb0b-f880bcc75626.png" height="300">
    * Icons: When you press the `Steam` button in game, the artwork in the top left screen on the Steam overlay is the icon for your game
        * Example Icon: <img src="https://user-images.githubusercontent.com/108900299/202833288-66850bb2-95d2-4baa-b9a0-3023801c16b4.png" height="300">
+
+***
+
+## How to Change Themes
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+Depending on which theme you are using, the `Settings` button may be located in a different place. For the `Deck` and `Classic` theme, the `Settings` button is located in the top left. For the `EmuDeck` theme, the settings button is located in the bottom right.
+
+1. Select the `Settings` button
+2. Under `General Settings`, click the drop-box next to `Select Theme` and select your theme
+   * <img src="https://user-images.githubusercontent.com/108900299/233224283-4f5274d3-2ead-4825-94fd-7a91f01f7b25.png" height="300">
+
+***
+
+#### Theme Showcase
+
+***
+
+**Classic:** 
+
+<img src="https://user-images.githubusercontent.com/108900299/233224036-f501eb7b-2771-4d30-9ebe-feccbb1ab4b3.png" height="300">
+
+***
+
+**Deck:** 
+
+<img src="https://user-images.githubusercontent.com/108900299/233224146-4def03b6-8068-42ff-b47e-c9e8398adfea.png" height="300">
+
+***
+
+**EmuDeck:**
+
+<img src="https://user-images.githubusercontent.com/108900299/233224197-c099f49e-d8e8-4586-b422-05525ae840b5.png" height="300">
 
 ***
