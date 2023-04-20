@@ -251,6 +251,7 @@ If you see: `Error occurred while loading configuration presets` in the bottom r
 If you see a pop-up with the message: `A JavaScript error occurred in the main process` when you open Steam ROM Manager, you may click `Ok` to proceed. This error does not mean there is anything wrong with your configurations. 
 
 ***
+
 # Steam ROM Manager Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
@@ -311,7 +312,7 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 
 ***
 
-#### Method 1: Use the "Fix Match" button
+### Method 1: Use the "Fix Match" button
 
 1. Generate an app list
 2. Hover over the incorrectly matching ROM
@@ -322,12 +323,17 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 5. Click `Save and close` in the top right
    * <img src="https://user-images.githubusercontent.com/108900299/233223199-e8132ed1-e2d0-40a3-a309-913c9ba63692.png" height="400">
 6. The new entry will be automatically applied and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+   * You can use the exceptions manager to delete or edit any of the changes you made
+
+Video Tutorial:
+
+https://user-images.githubusercontent.com/108900299/233472691-3d05fc7b-6b3b-4a88-94f0-c10d2df88d7d.mp4
 
 ***
 
-#### Method 2: Use the Exceptions Manager
+### Method 2: Use the Exceptions Manager
 
-If correcting the file name does not work, you can create an exception in Steam ROM Manager. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
+If correcting the file name does not work, you can create an exception in Steam ROM Manager. On the left side of the Steam ROM Manager GUI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
 **Extracted Title:** 
 
@@ -355,9 +361,42 @@ https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c
 ## How to Hide an Entry in Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
-If you have multiple discs for a game and you are using M3U files (refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management on how to create one), you may want to hide the discs in Steam ROM Manager. 
+Steam ROM Manager comes with a powerful exceptions manager which allows you to hide entries from your app list and prevents these entries from being added to Steam as non-Steam games. 
 
-To do so, you can create an exception in Steam ROM Manager to hide each disc. On the left in the UI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
+Common use cases may include: 
+
+* Selectively hide entries in a large ROM set 
+* Hide multi-disc games
+   * For more information on multi-disc games, read [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs)
+
+***
+
+Select one of the following methods to hide an entry in Steam ROM Manager
+
+***
+
+### Method 1: Use the "Exclude Apps" button 
+
+1. Generate an app list
+2. In the bottom right, click `Exclude Apps`
+   * <img src="https://user-images.githubusercontent.com/108900299/233470911-e847d0e6-8d2d-4d44-834f-484149a20a2a.png" height="400">
+3. Select the entries you would like to hide
+   * Selected entries will be dimmed and any selected entries will not be added to Steam
+   * If you accidentally hide an entry, click the `Exceptions` button on the top left of the Steam ROM Manager GUI and remove it from the `Exceptions` list on the right
+3. After you are finished selecting the entries you would like to hide, click the `Save Exclusions` button in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/233471313-43c7df3a-ce77-4a02-b017-4bba6d86fb56.png" height="400">
+5. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+   * You can use the exceptions manager to "un-hide" any entries by removing the matching created exception
+
+Video Tutorial: 
+
+https://user-images.githubusercontent.com/108900299/233472632-3999aa3f-cc70-4891-afd5-194efc7fff55.mp4
+
+***
+
+### Method 2: Use the Exceptions Manager
+
+On the left side of the Steam ROM Manager GUI, click the `Exceptions` button. On the right of this menu, you can add an exception. Use the following format:
 
 **Extracted Title:**
 
@@ -460,7 +499,7 @@ Depending on which theme you are using, the `Settings` button may be located in 
 
 A recent Steam ROM Manager update features a new easy import/export feature to backup your image choices. 
 
-Two common use cases may include: 
+Common use cases may include: 
 
 * Backup your image choices in case you decide to reset your device 
 * Transfer your image choices to another device
