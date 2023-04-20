@@ -316,11 +316,11 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 1. Generate an app list
 2. Hover over the incorrectly matching ROM
 3. Click the triangle with an `!` in the bottom left
-   * <img src="https://user-images.githubusercontent.com/108900299/233222878-91a38a5d-804f-4e9d-bd58-7370fa5f7654.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/233222878-91a38a5d-804f-4e9d-bd58-7370fa5f7654.png" height="400">
 4. Select the correct entry on the right
-   * <img src="https://user-images.githubusercontent.com/108900299/233223045-5782c1e6-fe80-424f-8c51-5fdbca5cf588.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/233223045-5782c1e6-fe80-424f-8c51-5fdbca5cf588.png" height="400">
 5. Click `Save and close` in the top right
-   * <img src="https://user-images.githubusercontent.com/108900299/233223199-e8132ed1-e2d0-40a3-a309-913c9ba63692.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/233223199-e8132ed1-e2d0-40a3-a309-913c9ba63692.png" height="400">
 6. The new entry will be automatically applied and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
 
 ***
