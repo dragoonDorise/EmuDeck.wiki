@@ -414,7 +414,7 @@ To find your extracted title:
 
 For a visual, watch the following GIF:
 
-https://user-images.githubusercontent.com/108900299/228953465-1f3aa31c-913e-4b3c-9f68-93f2b1593765.mp4
+https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded-b5e1-ebd4da903925.mp4
 
 
 ***
