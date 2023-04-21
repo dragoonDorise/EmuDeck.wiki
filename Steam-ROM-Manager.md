@@ -276,12 +276,22 @@ Here's a quick rundown:
    1. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode on how to open Steam ROM Manager in desktop mode. 
 2. Choose which parsers you would like to use (Active parsers are indicated with a green toggle)
 3. Click `Preview`
-4. Click `Generate App list`
+4. Click `Parse`
 5. Wait for all the images to download, click `Save apps to Steam` (It may take a few moments, check the Event Log tab to confirm that it is finished) 
 
-For a visual, watch the following GIF:
+For a tutorial, watch one of the videos below:
 
-<img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/088056e2a50f804dd77d30ba032301afba2dfb81/GIFs/How%20to%20Generate%20and%20Save%20an%20App%20List.gif" height="400">
+***
+
+#### Themes: Classic and Deck
+
+https://user-images.githubusercontent.com/108900299/233528640-ad23cade-8311-41b0-9a5e-cbd719dca988.mp4
+
+***
+
+#### Themes: EmuDeck
+
+https://user-images.githubusercontent.com/108900299/233528935-21e97c15-d740-44d7-aa17-7683390da966.mp4
 
 ***
 
