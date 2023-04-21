@@ -55,9 +55,6 @@
 * If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
 
-
-***
-
 ***
 
 ## Arcade Cheat Sheet
@@ -205,6 +202,6 @@
 | **Sony Playstation 3 (Standalone)**        | ps3         | [**RPCS3 (Standalone)**](https://rpcs3.net/)                                                       | * Game Folder: `/PS3_GAME/USRDIR/eboot.bin` in `Emulation/roms/ps3` <br>  * An installed pkg file through RPCS3 | * Firmware installation required through RPCS3 directly <br> * Read the [Quickstart Guide](https://rpcs3.net/quickstart) for more information                                                                                                           |
 | **Sony Playstation Portable (Standalone)** | psp         | [**PPSSPP (Standalone)**](https://www.ppsspp.org/)                                      | .elf  .cso   .iso  .pbp   .prx                                                                                  | N/A                                                                                                                                                                                                                               |
 | Sony Playstation Portable | psp         | [RetroArch PPSSPP](https://docs.libretro.com/library/ppsspp/)                     | .7z  .elf  .cso   .iso   .pbp   .prx                                                                            | The RetroArch core requires `ppsspp.zip` in:  `Emulation/bios` <br>  Provided through RetroArch's downloader                                                                                                                          |
-| **Sony Playstation Vita (Standalone)**     | psvita      | [**Vita3K (Standalone)**](https://vita3k.org/)                                                     | * Game Folder in `Emulation/roms/psvita/ux0` <br> * A valid installed ROM file through Vita3K                   | Firmware installation required through Vita3K directly                                                                                                                                                                            |
+| **Sony Playstation Vita (Standalone)**     | psvita      | [**Vita3K (Standalone)**](https://vita3k.org/)                                                     | * Game Folder in `Emulation/roms/psvita/ux0` <br> * A valid installed ROM file through Vita3K                   | * Firmware installation required through Vita3K directly <br> * Read the [Quickstart Guide](https://vita3k.org/quickstart.html) for more information                                                                                                                                                                            |
 
 ***
