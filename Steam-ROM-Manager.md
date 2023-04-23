@@ -378,6 +378,13 @@ Common use cases may include:
 * Selectively hide entries in a large ROM set 
 * Hide multi-disc games
    * For more information on multi-disc games, read [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs)
+* Exceptions using [Method 1: Use the "Exclude Apps" button"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#method-1-use-the-exclude-apps-button) hide ROM entries on a per parser basis
+   * For systems with multiple emulators, you can use this feature to select which emulator you would like to use for specific ROMs
+      * For example, If you would like to only run `Mario + Rabbids Kingdom Battle` through Ryujinx: 
+          * Enable the Ryujinx parser, hide all of the entries except for `Mario + Rabbids Kingdom Battle` and save your app list. This will only add `Mario + Rabbids Kingdom Battle` to Steam and only hide the entries for the Ryujinx parser
+
+
+
 
 ***
 
