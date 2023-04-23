@@ -169,12 +169,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Set Up DSIWare
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
-1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS.
-2. Place your DSI BIOS in `Emulation/bios`.
-   * Read: https://github.com/dragoonDorise/EmuDeck/wiki/melonds#getting-started-with-melonds for additional detail
+1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS
+2. Place your DSI BIOS in `Emulation/bios`
+   * Read: https://github.com/dragoonDorise/EmuDeck/wiki/melonds#getting-started-with-melonds for additional detail and expected file names
 3. Open melonDS. At the main screen, select Config -> Emu Settings
 4. In General: Console type -> DSi (experimental)
-5. In DSi-mode: Point the ARM9 BIOS, ARM7 BIOS, Firmware, and NAND to the files you acquired
+5. In DS-mode, enable `Use external BIOS/firmware files`
 6. At the main screen, select System -> Manage DSi titles
 7. In DSi Title Manager: Import title
 8. Select your 00000000.app as the Executable, then for Metadata select "Download from NUS"
