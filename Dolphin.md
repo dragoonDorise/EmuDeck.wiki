@@ -451,7 +451,7 @@ Example, to use OpenGL for only Super Paper Mario:
 * Setting OpenGL on a per game basis
 * Setting Widescreen Hacks on a per game basis
 
-#### Specific use Cases for Custom Game Settings
+#### Specific Use Cases for Custom Game Settings
 
 * Pokemon Colosseum: Aspect Ratio keeps changing 
    * Copy and paste the below lines into the INI editor for Pokemon Colosseum
