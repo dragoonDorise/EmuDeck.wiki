@@ -15,9 +15,10 @@ Compatibility List: https://citra-emu.org/game/
       - [How to Update Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-update-citra)
       - [How to Launch Citra in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-launch-citra-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
+      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-manage-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
 
-2. [Common Pitfalls](#common-pitfalls)
+2. [Common Issues](#common-issues)
       - [Why did my game suddenly stop working?](#why-did-my-game-suddenly-stop-working)
 
 2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
@@ -73,7 +74,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **How to Update Citra**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 
 ***
@@ -105,6 +106,22 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
+## How to Manage DLC and Updates
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+
+Read: https://citra-emu.org/wiki/dumping-updates-and-dlcs/ to learn how to properly dump your DLC and update files from your 3DS.
+
+DLC and update files typically are .CIAs, an installable file format through Citra. After installing your DLC or updates, you may discard these files. 
+
+**How to Install DLC and Updates**
+
+1. In Desktop Mode, open Citra
+2. Click `File` in the top left 
+3. Click `Install CIA...`
+4. Navigate to your DLC or update files
+
+***
+
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
@@ -133,7 +150,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-# Common Pitfalls
+# Common Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
 ***
@@ -162,7 +179,7 @@ This should be a one-time fix and your games should work again moving forward.
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
 
-Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
@@ -176,7 +193,7 @@ Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via 
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
