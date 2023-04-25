@@ -36,6 +36,7 @@
       * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT)
       * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
 * ### EmuDeck Goodies
+   * [Cloud Saves](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves)
    * [Cloud Services (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
    * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
 * ### Other
