@@ -69,8 +69,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Duckstation**
 
-* Update through `Discover` (Shopping bag icon)
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Run `Update Emulators & Tools` in `EmuDeck`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 
 ## How to Launch Duckstation in Desktop Mode
@@ -80,7 +81,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 * Launch `DuckStation` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `duckstation.sh`
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
+* Launch the emulator from `Steam` after adding it to Steam via the `Emulators` parser in `Steam ROM Manager`
 
 ***
 
@@ -148,9 +149,9 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/duckstation#duckstation-table-of-contents)
 
-To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
+To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
-The `EmuDeck Compression Tool` will compress your Playstation 1 ROMs from ISO or BIN/CUE to CHD. If your ROM is a BIN/CUE, the Compression Tool will only compress it if you have both the BIN and the CUE files for a ROM. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
+The `EmuDeck Compressor` will compress your Playstation 1 ROMs from ISO or BIN/CUE to CHD. If your ROM is a BIN/CUE, the Compression Tool will only compress it if you have both the BIN and the CUE files for a ROM. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
 
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
