@@ -24,7 +24,9 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
 
-2. [Common Pitfalls](#common-pitfalls)
+2. [Common Issues](#common-issues)
+      - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
+      - [Combined XCI Files](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#combined-xci-files)
       - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
       - [Why is New Super Mario Bros U Deluxe stuck on a black screen?](#why-is-new-super-mario-bros-u-deluxe-stuck-on-a-black-screen)
 
@@ -33,7 +35,6 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-multiplayer)
       - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
-      - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
       - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-game-configurations)
 
 
@@ -88,15 +89,11 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Yuzu**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install on your desktop
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Yuzu`
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
-
-**IMPORTANT:** Prior to version 0.17.5 of Emudeck, we used the Flatpak version of Yuzu. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).  When updating to Emudeck 0.17.5 or later your data will be migrated from the flatpak location to the appimage location. During this time, your nand (installed data) will also be migrated to the Emulation/storage/yuzu folder.
-
-If you happened to use the Appimage at a prior time, and you have data in its data paths, you will be prompted about which one to keep. The data will be backed up, and your choice will be used.
+* Through the application's automatic updater
+  * When you open Yuzu you may be prompted for an update, accept the prompt to update the application
 
 ***
 
@@ -105,7 +102,7 @@ If you happened to use the Appimage at a prior time, and you have data in its da
 
 **How to Launch Yuzu in Desktop Mode**
 
-* Launch `yuzu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch `yuzu AppImage` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `yuzu.sh`
 * Launch the AppImage in `/home/deck/Applications/Yuzu.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
@@ -195,9 +192,31 @@ Combo hotkeys have been mapped for this emulator.
 
 ***
 
-# Common Pitfalls
+# Common Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
+***
+
+## Special Characters 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+
+Files with special characters in the ROM name will not launch from Steam. Rename your ROMs and remove the special character.
+
+Known **Cases**:
+* `é` in `Pokémon`
+* `'` in `The Legend of Zelda: Link's Awakening`
+
+If you used Steam ROM Manager previously, re-run Steam ROM Manager after renaming your ROMs. 
+
+***
+
+## Combined XCI Files
+
+Combined Nintendo Switch games can be unreliable. These combined games will still work if you open them through Yuzu directly. 
+
+However, using combined games may cause issues if you are using a shortcut created by Steam ROM Manager or running the game through EmulationStation-DE. 
+
+It is recommended you do not use combined games if you want to use shortcuts created by Steam ROM Manager or run your games through EmulationStation-DE.
 
 ***
 
@@ -237,7 +256,7 @@ Once you have dumped your firmware with the proper Mii data and placed it in the
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
-Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
@@ -251,7 +270,7 @@ Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
@@ -339,19 +358,6 @@ mod_directory
 6. Check the box to the left of your mod(s)
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201799059-bd2e8a1a-0549-47ea-9d7b-1b5b75807f8d.png" height="300">
 7. Your mod is now installed
-
-***
-
-## Special Characters 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
-
-Files with special characters in the ROM name will not launch from Steam. Rename your ROMs and remove the special character.
-
-Known **Cases**:
-* `é` in `Pokémon`
-* `'` in `The Legend of Zelda: Link's Awakening`
-
-If you used Steam ROM Manager previously, re-run Steam ROM Manager after renaming your ROMs. 
 
 ***
 
