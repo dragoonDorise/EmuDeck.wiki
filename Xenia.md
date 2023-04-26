@@ -26,15 +26,16 @@ We HIGHLY suggest looking to see if a game you wish to emulate has a native PC v
       - [Hotkeys](#hotkeys)
       - [EmuDeck Compatibility List](#emudeck-compatibility-list)
 
-2. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
+2. [Common Issues](#common-issues)
+      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#the-dangers-of-proton)
+
+3. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
 
 
 ***
 
 # Getting Started with Xenia
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
-
-Xenia can only be installed on the Beta version of EmuDeck, on the `Manage Emulators` page.
 
 **IMPORTANT:**  Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
 
@@ -77,7 +78,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Xenia**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `xenia_canary.exe` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 
@@ -88,7 +89,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Launch Xenia in Desktop Mode**
 
-* Launch `xenia EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch `xenia (Proton)` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `xenia.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
@@ -177,6 +178,26 @@ This section should be used in tandem with the EmuDeck community compatibility l
 * Hydro Thunder
   * Slow with major graphical issues
   * Tested Date: `March 8th, 2023`
+
+***
+
+# Common Issues
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+
+***
+
+## The Dangers of Proton
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
+
+**IMPORTANT:**
+
+**DO NOT set Proton Compatibity on Xenia or Xenia games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
+
+**Turning on Proton is not necessary because EmuDeck created a custom script to launch Xenia through Proton. Turning on Proton through Steam breaks EmuDeck's custom script.**
+
+Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the settings on the `Compatibility` screen in `Game Mode`. 
+
+<img width="500" alt="proton" src="https://user-images.githubusercontent.com/108900299/194777064-526930f4-c36c-44be-b26a-ec192375ef7b.png">
 
 ***
 
