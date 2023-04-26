@@ -8,7 +8,6 @@ Github: https://github.com/mgba-emu/mgba
 
 **This page is for mGBA, a standalone Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator. This page is not for the mGBA RetroArch core. For more information on RetroArch and the mGBA RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
-**mGBA is only available in the EmuDeck Beta. mGBA will be included in the next version of EmuDeck. There is no ETA on the next release of EmuDeck Stable.**
 
 ***
 
@@ -73,8 +72,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update mGBA**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `mGBA.AppImage` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 
@@ -86,7 +84,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Launch mGBA in Desktop Mode**
 
-* Launch `mGBA EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch `mGBA AppImage` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `mgba.sh`
 * Launch the AppImage in `/home/deck/Applications/mGBA.AppImage`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in Steam ROM Manager
@@ -219,10 +217,11 @@ Minimum Joystick Y Output Value: 1
 - [How to Configure the Tilt Sensor for the Steam Deck](#how-to-configure-the-tilt-sensor-for-the-steam-deck)
 - [How to Configure the Tilt Sensor for Non Steam-Deck Controllers](#how-to-configure-the-tilt-sensor-for-non-steam-deck-controller)
 
+***
+
 ### How to Configure the Tilt Sensor for the Steam Deck
 
 **Not sure if this is fully possible yet, if you have a way of doing it, edit this page or send a message on the Discord.**
-
 
 ***
 
