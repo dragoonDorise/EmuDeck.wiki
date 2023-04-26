@@ -79,7 +79,7 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
 ### How to Update RetroArch
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 ### How to Update RetroArch Cores
 
