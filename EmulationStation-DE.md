@@ -59,11 +59,9 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 
 **How to Update EmulationStation-DE**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `EmulationStation-DE-x64_SteamDeck.AppImage`
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 ***
 
@@ -199,7 +197,7 @@ Watch the following GIF for a visual:
 ### Prerequisites
 
 * EmulationStation-DE 2.0 or above
-   * In Desktop Mode, Open the EmuDeck App --> Tools and Stuff --> Update Emulators and tools --> Update AppImages
+   * Update through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 ### How to Download Themes
 
