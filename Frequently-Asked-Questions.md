@@ -20,8 +20,6 @@
      - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
      - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
      - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
-     - [Demystifying Custom Mode](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode)
-     - [Demystifying the Tools and Stuff Menu](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-the-tools-and-stuff-menu)
      - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
      - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
      - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
@@ -55,6 +53,7 @@
      - [Understanding What You Are Using](#understanding-what-you-are-using)
      - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
      - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
+     - [Debugging Through the EmuDeck Log](#debugging-through-the-emudeck-log)
 
 ***
 
@@ -134,7 +133,7 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 **Note:**
 
 * Flatpaks can also be updated and managed through Discover. 
-* AppImages, Binaries, and Cemu can be updated through the `Tools and Updater` section of the EmuDeck application. 
+* AppImages, Binaries, and Cemu can be updated through the `Manage Emulators` section of the EmuDeck application. 
 
 Here's a full list breaking down each type:
 
@@ -149,6 +148,8 @@ Here's a full list breaking down each type:
 
 **Emulators**
 
+* [Cemu](https://cemu.info/)
+* [mGBA](https://mgba.io/)
 * [PCSX2](https://pcsx2.net/)
 * [Yuzu](https://yuzu-emu.org/)
 
@@ -162,9 +163,11 @@ Here's a full list breaking down each type:
 * [Dolphin](https://dolphin-emu.org/)
 * [Duckstation](https://www.duckstation.org/)
 * [MAME](https://www.mamedev.org/)
+* [melonDS](https://melonds.kuribo64.net/)
 * [PPSSPP](https://www.ppsspp.org/)
 * [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [RPCS3](https://rpcs3.net/)
+* [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
 * [Retroarch](https://github.com/libretro/RetroArch/)
 * [ScummVM](https://www.scummvm.org/)
 * [Xemu](https://xemu.app/)
@@ -176,6 +179,7 @@ Here's a full list breaking down each type:
 **Emulators**
 
 * [Cemu](https://cemu.info/)
+* [Xenia](https://xenia.jp/)
 
 ***
 
@@ -206,7 +210,7 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 **Note:**
 
 * Flatpaks can also be updated and managed through Discover. 
-* AppImages, Binaries, and Cemu can be updated through the `Tools and Updater` section of the EmuDeck application. 
+* AppImages, Binaries, and Cemu can be updated through the `Manage Emulators` section of the EmuDeck application. 
 
 Here's how to open everything in Desktop Mode:
 
@@ -220,6 +224,8 @@ Here's which applications can be opened this way:
 
 * [Cemu](https://cemu.info/)
   * EXE (Through Proton)
+* [Cemu](https://cemu.info/)
+  * AppImage
 * [Citra](https://citra-emu.org/)
   * Flatpak
 * [Dolphin](https://dolphin-emu.org/)
@@ -228,11 +234,17 @@ Here's which applications can be opened this way:
   * Flatpak
 * [MAME](https://www.mamedev.org/)
   * Flatpak
+* [melonDS](https://melonds.kuribo64.net/)
+  * Flatpak
+* [mGBA](https://mgba.io/)
+  * AppImage
 * [PCSX2](https://pcsx2.net/)
   * AppImage
 * [PPSSPP](https://www.ppsspp.org/)
   * Flatpak
 * [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+  * Flatpak
+* [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
   * Flatpak
 * [RPCS3](https://rpcs3.net/)
   * Flatpak
@@ -248,6 +260,8 @@ Here's which applications can be opened this way:
   * AppImage
 * [Xemu](https://xemu.app/)
   * Flatpak
+* [Xenia](https://xenia.jp/)
+  * EXE (Through Proton)
 
 ***
 
@@ -260,6 +274,8 @@ In Desktop Mode, open `/home/deck/Applications` and locate your application in t
 Here's which applications can be opened this way:
 
 * [EmuDeck](https://www.emudeck.com/)
+  * AppImage
+* [mGBA](https://mgba.io/)
   * AppImage
 * [PCSX2](https://pcsx2.net/)
   * AppImage
@@ -297,16 +313,20 @@ Here's which applications can be opened this way:
 * [Dolphin](https://dolphin-emu.org/)
 * [Duckstation](https://www.duckstation.org/)
 * [MAME](https://www.mamedev.org/)
+* [melonDS](https://melonds.kuribo64.net/)
+* [mGBA](https://mgba.io/)
 * [PCSX2](https://pcsx2.net/)
 * [PPSSPP](https://www.ppsspp.org/)
 * [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [Retroarch](https://github.com/libretro/RetroArch/)
+* [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
 * [RPCS3](https://rpcs3.net/)
 * [Ryujinx](https://ryujinx.org/)
 * [ScummVM](https://www.scummvm.org/)
 * [Vita3K](https://vita3k.org/)
 * [Yuzu](https://yuzu-emu.org/)
 * [Xemu](https://xemu.app/)
+* [Xenia](https://xenia.jp/)
 
 
 ***
@@ -472,16 +492,7 @@ After you have installed EmuDeck, you can use Steam ROM Manager and select which
 ## How do I update EmuDeck and emulators?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
-1) EmuDeck: 
-> * Rerun the original installer. This will update you to the latest iteration of EmuDeck, or let you customize your install.
-
-2) Emulators: 
-> * Some emulators come from the system repository as flatpaks. These are updated by using the Discover store. updating EmuDeck will NOT update these, but it will install ones which have been uninstalled.
-> * The rest of the emulators can be updated within the EmuDeck Tools & Stuff Menu. Launch EmuDeck on your desktop, open the Tools & Stuff menu, and select Update Emulators & Tools. There is currently no progress bar tracking the downloads. 
-
-3) EmulationStation-DE or Steam ROM Manager:
-
-> * The EmuDeck Tool updater can update both of these as well. Steam ROM Manager will also autoupdate itself.
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/Updating for more information.
 
 ***
 
@@ -492,169 +503,6 @@ You can run EmuDeck in `Custom Mode` for more granular options, including a prom
 
 **For a visual reference:** <img src="https://user-images.githubusercontent.com/108900299/196045960-e2daba03-fdf7-4601-9806-91568df6cf38.png" height="300">
 
-
-**For an in-depth breakdown of the options in `Expert Mode`:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#demystifying-custom-mode. 
-
-***
-
-## Demystifying Custom Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
-
-Custom Mode allows you to select which emulators you would like to install, which configs you would like to reset, and various emulator graphic options. 
-
-Here's a screen by screen breakdown:
-
-Screen 1: <img src="https://user-images.githubusercontent.com/108900299/196045889-7071e7c5-cafe-42db-a2c8-b89c226dbd43.png" height="300">
-
-Screen 2: <img src="https://user-images.githubusercontent.com/108900299/196045913-2547d1c8-c215-4d38-a6fe-bd422d08f31d.png" height="300">
-
-Screen 3: <img src="https://user-images.githubusercontent.com/108900299/196045929-1693254d-737f-42dc-aac1-72e07b3e5969.png" height="300">
-
-Screen 4: <img src="https://user-images.githubusercontent.com/108900299/196045960-e2daba03-fdf7-4601-9806-91568df6cf38.png" height="300">
-
-Screen 5: <img src="https://user-images.githubusercontent.com/108900299/196045980-aab58310-b387-4c9b-96f6-bd4ae2230d9e.png" height="300">
-
-Screen 6: <img src="https://user-images.githubusercontent.com/108900299/196045998-887a64f9-a45a-4626-81cb-4a7fa0252595.png" height="300">
-
-Screen 7: <img src="https://user-images.githubusercontent.com/108900299/196046020-ccf5184e-aa35-4324-bb9e-63b583c34a3d.png" height="300">
-
-Screen 8: <img src="https://user-images.githubusercontent.com/108900299/196046039-bed03fc4-d937-4e9a-9119-369460cc5178.png" height="300">
-
-Screen 9: <img src="https://user-images.githubusercontent.com/108900299/196046055-18e5d074-19f9-4cec-b9b0-37ce4319e6a9.png" height="300">
-
-Screen 10: <img src="https://user-images.githubusercontent.com/108900299/196046068-e011ea04-efd3-4e61-914c-e65316a99f57.png" height="300">
-
-Screen 11: <img src="https://user-images.githubusercontent.com/108900299/196046105-853ab0a6-4b3a-4cf4-a068-1ea9be108ebb.png" height="300">
-
-Screen 12: <img src="https://user-images.githubusercontent.com/108900299/196046115-199e1834-5f89-41c4-bcee-d08322df5eff.png" height="300">
-
-Screen 13: <img src="https://user-images.githubusercontent.com/108900299/196046145-a5393996-1ff3-45a0-becc-2af839ff65f3.png" height="300">
-
-Screen 14: <img src="https://user-images.githubusercontent.com/108900299/196046159-3ca1b7bc-0a93-48fd-ac6f-c672586a55e8.png" height="300">
-
-Screen 15: <img src="https://user-images.githubusercontent.com/108900299/196046175-64793858-d180-4ce2-8fb8-e8fba60795c7.png" height="300">
-
-***
-
-## Demystifying the Tools and Stuff Menu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
-
-When you open EmuDeck again after successfully installing it, you will see a `Tools & Stuff` button at the bottom of the screen. 
-
-EmuDeck Main Menu: <img src="https://user-images.githubusercontent.com/108900299/196046468-da7ce746-7554-4f88-b767-57a62ad191bc.png" height="300">
-
-Tools & Stuff Menu: <img src="https://user-images.githubusercontent.com/108900299/196046516-6ba6f3fb-3785-42c3-a1aa-9d8e02375b09.png" height="300">
-
-On this `Tools & Stuff` menu, you will find a large set of customization tools for your emulators. 
-
-**Here's a breakdown:**
-
-***
-
-### PowerTools
-
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader for additional detail.
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057721-ab906b1c-f68a-4602-80b7-a799ee889017.png" height="300">
-
-***
-
-### GyroDSU
-
-Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU for additional detail.
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057783-26475656-8c67-4005-baf4-cee8da71ba9c.png" height="300">
-
-***
-
-### EmuDeck Compressor
-
-* Compresses your PSX, PS2, SegaCD, and Dreamcast games from Bin/Cue to CHD.
-* Compresses your Gamecube and Wii games to RVZ.
-
-**Note:** You will need to re-run Steam ROM Manager after using the EmuDeck Compressor.
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058271-51964ed2-01a1-4621-9b0b-0680b9643814.png" height="300">
-
-***
-
-### Update Emulators & Tools
-
-* Update Flatpaks
-  * Retroarch, Primehack, RPCS3, Citra, Dolphin, Duckstation, PPSSPP, Xemu
-* Update AppImages (and Cemu)
-  * EmulationStation-De, Steam ROM Manager, Yuzu, Ryujinx, PCSX2-QT, Cemu, Vita3K, Xenia
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057801-a874768d-2d21-45b5-bd5d-3fb2db94abe6.png" height="300">
-
-***
-
-### Quick Settings
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196046716-2a63ad97-9132-4223-9fff-f95185e35251.png" height="300">
-
-***
-
-### Check BIOS
-
-This screen verifies that you have the correct BIOS for the following systems:
-
-* Playstation 1
-  * The BIOS Checker will rename your PS1 BIOS in accordance with Retroarch Beetle PSX's naming standards.
-* Playstation 2
-* Nintendo Switch Firmware
-* Sega CD
-* Sega Saturn
-* Nintendo DS
-* Dreamcast
-  * Your Dreamcast BIOS must be placed in: `Emulation/bios/dc`
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196057997-920bb8ca-46db-4501-8d51-8dc49ae24aec.png" height="300">
-
-***
-
-### SaveBackup
-
-* Backup your ROM Saves
-  * Choose from `Box`, `Dropbox`, `Google Drive`, `NextCloud`, and `OneDrive`
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058028-6788344b-422f-4c73-ad53-e766a94406c8.png" height="300">
-
-***
-
-### Steam ROM Manager
-
-* Launch Steam ROM Manager and add ROMs to your Steam library
-  * The Steam ROM Manager shortcut has been deleted on your desktop and moved here. 
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058064-d6d31c51-c684-47fe-a4e5-1fcf60c29168.png" height="300">
-
-***
-
-### Emulator Guides
-
-* A guide for each emulator EmuDeck installs
-  * Includes the option to reset configurations on a per emulator basis
-  * Includes `Hotkeys`
-  * Includes `Special Configuration`
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058103-b25648d9-4e01-4280-b556-549a5962ac7a.png" height="300">
-
-***
-
-### Emulation Showcase 
-
-* A guide from RetroGameCorps on how to set up EmuDeck
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058168-a39102ed-339e-428f-97f0-7e4a6f7463d3.png" height="300">
-
-***
-
-### Uninstall EmuDeck
-
-* Remove EmuDeck altogether from your system.
-
-Screen Reference: <img src="https://user-images.githubusercontent.com/108900299/196058188-cec0d061-07fc-46ca-a018-83fb1e259f1f.png" height="300">
 
 ***
 
@@ -1093,14 +941,11 @@ You can reset an emulator's configurations in the `Emulator Guides` page.
 **Tutorial**
 
 1. Open EmuDeck on your desktop.
-2. Click the `Tools & stuff` button at the bottom of the screen.
-3. Click the `Emulator Guides` button.
-4. Select which emulator configurations you would like to reset in the drop-down menu.
-5. Click `Reset configuration`, wait a moment.
-   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
-6. Your selected emulator has been reset.
-
-**GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
+2. Click the `Manage Emulators` button.
+3. Select which emulator configurations you would like to reset in the drop-down menu.
+4. Click `Reset configuration`, wait a moment.
+   1. Using PCSX2 as an example: <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
+5. Your selected emulator has been reset.
 
 ***
 
@@ -1155,7 +1000,7 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 
 Yes!
 
-Manacharge, an EmuDeck community member put together a Google Form and a Google Spreadsheet to keep track of how emulated games run on the Steam Deck. 
+Manacharge, an EmuDeck community member, put together a Google Form and a Google Spreadsheet to keep track of how emulated games run on the Steam Deck. 
 
 You can contribute to the community games database here: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform
 
@@ -1189,17 +1034,13 @@ Power Tools Website: https://github.com/NGnius/PowerTools
 
 ### Installing Deckyloader and Power Tools
 
-**Note:** Skip step 1-3 if you have already set a sudo password. 
-1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
-3. Exit out of Konsole. 
-4. Open "EmuDeck" on your desktop.
-5. Open the "Tools & Stuff" Menu.
-6. Select `PowerTools` 
-7. Enter your password, and click `Install PowerTools`
-8. Restart your Steam Deck.
-9. If you click the "..." button (the QAM), you should see a new socket icon on the right. 
-10. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games. 
+1. Open `EmuDeck` on your desktop
+2. Select `Power Tools` 
+3. Enter your password, and click `Install PowerTools`
+   * If you have not set a password, this page will prompt you to create one
+4. Restart your Steam Deck
+5. If you click the "..." button (the QAM), you will see a new socket icon on the right
+6. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games
 
 ***
 
@@ -1224,18 +1065,12 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 
 ### Installing SteamDeckGyroDSU
 
-By default, EmuDeck installs SteamDeckGyroDSU, in expert mode. If you ran EmuDeck in easy mode on your first installation, follow the below instructions to install SteamDeckGyroDSU (EmuDeck is designed to be re-run):
-
-**Note:** Skip step 1-3 if you have already set a sudo password. 
-1. In desktop mode, open your applications list, open `Konsole`, type in `passwd`, and press enter.
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm. 
-3. Exit out of Konsole. 
-4. Open "EmuDeck" on your desktop.
-5. Open the "Tools & Stuff" Menu.
-6. Select `GyroDSU` 
-7. Enter your password, and click `Install GyroDSU`
-8. Restart your Steam Deck.
-9. SteamDeckGyroDSU is now installed.
+1. Open `EmuDeck` on your desktop
+2. Select `SteamDeckGyroDSU` 
+3. Enter your password, and click `Install GyroDSU`
+   * If you have not set a password, this page will prompt you to create one
+4. Restart your Steam Deck
+5. SteamDeckGyroDSU is now installed
 
 ***
 
@@ -1265,7 +1100,7 @@ Use symlinks!
 
 The latest EmuDeck update removed all of its shortcuts from your desktop except for EmuDeck itself. These shortcuts included: Steam ROM Manager, an Emulator Updater, and an uninstaller.
 
-The current update moves all of these icons directly into EmuDeck itself. After you run the new EmuDeck update for the first time, open it again, and you will find a `Tools & Stuff` button at the bottom. In this menu, you can open Steam ROM Manager as usual.
+The current update moves all of these icons directly into EmuDeck itself. After you run the new EmuDeck update for the first time, open it again, and you will find a `Steam ROM Manager` button.
 
 In addition to the above, you will also find Steam ROM Manager as a shortcut in the bottom left menu, in desktop mode (Steam Deck icon). 
 
@@ -1285,7 +1120,7 @@ Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/
 ## How do I use DeckyControls?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
-In the `EmuDeck Holiday Update`, `DeckyControls` was added to the `Tools & Stuff` Page. DeckyControls is a plugin for Decky Loader, which allows you to view EmuDeck's hotkeys in Game Mode. 
+DeckyControls is a plugin for Decky Loader, which allows you to view EmuDeck's hotkeys in Game Mode. 
 
 Installation Page: <img src="https://user-images.githubusercontent.com/108900299/208507103-f8311344-a12d-4927-a2b4-8ca84d0a5c6b.png" height="300">
 
@@ -1457,18 +1292,53 @@ Pick one of the below:
 
 A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. Uninstalling EmuDeck is almost never required to debug. 
 
-To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck, click the `Tools & Stuff` button at the bottom of the screen, and open the `Emulator Guides` page. 
+To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck and open the `Manage Emulators` page. 
 
 **Tutorial**
 
 1. Open EmuDeck on your desktop.
-2. Click the `Tools & stuff` button at the bottom of the screen.
-3. Click the `Emulator Guides` button.
-4. Select which emulator configurations you would like to reset in the drop-down menu.
-5. Click `Reset configuration`, wait a moment.
-   1. Visual Reference (Using PCSX2 as an example): <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
-6. Your selected emulator has been reset.
+2. Click the `Manage Emulators` button.
+3. Select which emulator configurations you would like to reset in the drop-down menu.
+4. Click `Reset configuration`, wait a moment.  
+   1. Using PCSX2 as an example: <img src="https://user-images.githubusercontent.com/108900299/196877825-0a4fd76f-bed0-487a-95d5-5454e631f920.png" height="200">
+5. Your selected emulator has been reset.
 
-**GIF Reference (Using PCSX2 as an example):** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/70f44f58972a36835d4df13d1534827bad27ebc1/GIFs/How%20to%20Reset%20an%20Emulator's%20Configurations.gif" height="400">
+
+***
+
+## Debugging Through the EmuDeck Log
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+
+The EmuDeck log can contain valuable information about why a certain EmuDeck feature is not working as expected. If you are receiving support through EmuDeck's Discord or Subreddit, you may be asked to share the log so the other individual can read it and figure out what is wrong. This section will go over how to both retrieve and share the log file.
+
+***
+
+### How to get the EmuDeck Log
+
+#### Method 1
+
+1. In `Desktop Mode`, open the EmuDeck application
+2. Click `Fetch Log File`
+3. Share the URL with the person providing you support 
+
+#### Method 2
+
+1. Open `/home/deck/emudeck`
+2. Right click `emudeck.log`, click `Share --> Pastebin...`
+   * It may appear blank, you can see the full log by clicking the `raw` button on the Pastebin page
+3. Share the Pastebin URL with the person providing you support
+   * If you do not have a way of sharing URLs easily, share the alphanumerical string at the end of the URL with the person providing you support
+      * You may need to type this manually, however the alphanumerical string is fairly short
+
+***
+
+### How to get the EmuDeck AppImage Log
+
+1. Open `/home/deck/emudeck`
+2. Right click `EmuDeck.AppImage.log`, click `Share --> Pastebin...`
+   * It may appear blank, you can see the full log by clicking the `raw` button on the Pastebin page
+3. Share the Pastebin URL with the person providing you support
+   * If you do not have a way of sharing URLs easily, share the alphanumerical string at the end of the URL with the person providing you support
+      * You may need to type this manually, however the alphanumerical string is fairly short
 
 ***
