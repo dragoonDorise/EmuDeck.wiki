@@ -13,20 +13,20 @@
 * ### Emulators
    * #### Microsoft
       * [Xemu (OG Xbox)](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu)
-      * [Xenia (Xbox 360) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
+      * [Xenia (Xbox 360)](https://github.com/dragoonDorise/EmuDeck/wiki/Xenia)
    * #### Multisystems
       * [MAME](https://github.com/dragoonDorise/EmuDeck/wiki/MAME)
       * [RetroArch](https://github.com/dragoonDorise/EmuDeck/wiki/RetroArch)
       * [ScummVM](https://github.com/dragoonDorise/EmuDeck/wiki/ScummVM)
    * #### Nintendo
-      * [RMG (N64) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
-      * [mGBA (GB, GBC, and GBA) (Standalone) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
-      * [melonDS (NDS) (Standalone)  (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/melonDS)
+      * [RMG (N64) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
+      * [mGBA (GB, GBC, and GBA) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
+      * [melonDS (NDS) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/melonDS)
       * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
       * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
       * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
       * [Cemu (Wii U) (Proton)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
-      * [Cemu (Wii U) (Native) (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native)
+      * [Cemu (Wii U) (Native)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native)
       * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
       * [Yuzu (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Yuzu)
    * #### Sony
