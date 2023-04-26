@@ -139,13 +139,14 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
-
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
 | Menu                         | N/A                                 |
 | Exit                         | `Select` + `Start`                  |
 | Pause/Unpause                | `Select` + `A`                      |
-| Fast Forward (Hold)          | `Select` + `R2`                     |
+| Fast Forward (Hold)          | `Start` + `R2`                      |
+| Increase Emulator Speed      | `Select` + `R2`                     |
+| Decrease Emulator Speed      | `Select` + `L2`                     |
 | Save State                   | `Select` + `R1`                     |
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
@@ -163,13 +164,6 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
-| Unlock FPS*                  | `Start` +  `R2`                     |
-| Increase Emulator Speed*     | `Select` + `R2`                     |
-| Decrease Emulator Speed*     | `Select` + `L2`                     |
-
-**IMPORTANT**
-
-* A `*` next to the hotkey means it is only mapped in the EmuDeck Beta
 
 **List of Wii Profiles Included with EmuDeck**
 
