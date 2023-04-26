@@ -16,7 +16,7 @@ Compatibility List: https://compat.cemu.info/
       - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
-      - [Installing DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates)
+      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-manage-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#hotkeys)
       - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#known-issues)
 
@@ -94,8 +94,8 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
      * `resources`
      * `roms`
      * `shaderCache`
-* Persistent Storage: `Emulation/roms/wiiu/mlc01/`
 * Cemu Configuration File: `Emulation/roms/wiiu/settings.xml`
+* Persistent Storage: `Emulation/roms/wiiu/mlc01/`
 * ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
   * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates for DLC and updates. 
@@ -119,7 +119,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 
 There is outdated info on the internet that indicates you need to set Proton on Cemu or on games added for this console by Steam ROM Manager in Steam. Turning on Proton is not necessary. **DO NOT set Proton Compatibity on Cemu or Cemu games added to Steam.** Do NOT set `STEAM_COMPAT_MOUNTS` in parameters.
 
-**Turning on Proton is not necessary because we created a custom script to launch via Valve's Proton.**
+**Turning on Proton is not necessary because EmuDeck created a custom script to launch Cemu Proton. Turning on Proton through Steam breaks EmuDeck's custom script.**
 
 Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the settings on the `Compatibility` screen in `Game Mode`. 
 
@@ -132,11 +132,9 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 **How to Update Cemu**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install on your desktop * only pulls 1.27.1 at this time.
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Cemu.exe` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 ***
 
@@ -145,7 +143,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 **How to Launch Cemu in Desktop Mode**
 
-* Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch `Cemu (Proton)` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
@@ -172,10 +170,10 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 **IMPORTANT:**
 
 * Some of these formats may require keys. We cannot help you get these. Place your `keys.txt` in: `Emulation/roms/wiiu`
-  * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord.
-* Once you put ROMs in place, you must refresh the list of games by right clicking in the Cemu UI and clicking `Refresh Games List`.
-  * Your game will not show up in Cemu until you refresh. 
-* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates. 
+  * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method is piracy and cannot be discussed here or on the EmuDeck discord
+* Once you put ROMs in place, you must refresh the list of games by right clicking in the Cemu UI and clicking `Refresh Games List`
+  * Your game will not show up in Cemu until you refresh
+* Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates, for DLC and Updates.
 
 ***
 
@@ -207,14 +205,14 @@ Here's how to convert to WUA:
 
 ***
 
-## Installing DLC and Updates
+## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 ### Preface
 
-DLC and Updates must be installed using the title manager. DLC and UPdates are saved to mlc01, in the `Emulation/roms/wiiu` folder.
+DLC and Updates must be installed using the title manager. DLC and Updates are saved to mlc01, in the `Emulation/roms/wiiu` folder.
 
-**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
+**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing these, you may either delete or move the files to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
 
 ***
 
@@ -312,7 +310,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
