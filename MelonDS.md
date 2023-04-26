@@ -10,7 +10,6 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 
 **This page is for melonDS, a standalone NDS emulator. This page is not for the melonDS RetroArch core. For more information on RetroArch and the melonDS RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
-**melonDS is only available in the EmuDeck Beta. melonDS will be included in the next version of EmuDeck. There is no ETA on the next release of EmuDeck Stable.**
 
 ***
 
@@ -71,7 +70,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **How to Update melonDS**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 ***
 
@@ -169,25 +168,17 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## How to Set Up DSIWare
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
 
-1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS
-2. Place your DSI BIOS in `Emulation/bios`
-   * Read: https://github.com/dragoonDorise/EmuDeck/wiki/melonds#getting-started-with-melonds for additional detail and expected file names
+1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS.
+2. Place your DSI BIOS in `Emulation/bios`.
+   * Read: https://github.com/dragoonDorise/EmuDeck/wiki/melonds#getting-started-with-melonds for additional detail
 3. Open melonDS. At the main screen, select Config -> Emu Settings
 4. In General: Console type -> DSi (experimental)
-5. In DS-mode, enable `Use external BIOS/firmware files`
+5. In DSi-mode: Point the ARM9 BIOS, ARM7 BIOS, Firmware, and NAND to the files you acquired
 6. At the main screen, select System -> Manage DSi titles
 7. In DSi Title Manager: Import title
 8. Select your 00000000.app as the Executable, then for Metadata select "Download from NUS"
 9. At the main screen, select File -> Boot Firmware
 10. Select your newly-installed DSiWare game and start playing
-
-**Steam ROM Manager and EmulationStation-DE**
-
-* You can rename the ROM file from `00000000.app` to `GAMENAME.app` so it can be parsed by Steam ROM Manager and EmulationStation-DE
-   * [SteamGridDB](https://www.steamgriddb.com/) (Steam ROM Manager's source) may not have a game page available for your respective DSIWare game, you can request to create a page here: https://www.steamgriddb.com/request-game
-      * You will need to login to view this page
-   * [TheGamesDB](https://thegamesdb.net/) and [ScreenScraper](https://www.screenscraper.fr/) (EmulationStation-DE's) sources may not have a game page available for your respective DSIWare game. You may sign up for either website to create a page
-   
 
 ***
 
