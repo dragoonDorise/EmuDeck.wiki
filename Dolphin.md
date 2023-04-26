@@ -97,7 +97,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Dolphin**
 
-* Update through `Discover` (Shopping bag icon)
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Run `Update Emulators & Tools` in `EmuDeck`
 
 ***
@@ -193,7 +193,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **IMPORTANT** 
 
-Gyro for Dolphin is not mapped out of the box. You will need to open the Dolphin emulator and configure gyro controls after installing SteamDeckGyroDSU. 
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
 You can also find community controller profiles configured for gyro here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations
 
@@ -216,7 +216,7 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
@@ -243,9 +243,9 @@ Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 ## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
-To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
+To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
-The `EmuDeck Compression Tool` will compress your Gamecube and Wii ROMs from ISO to RVZ.
+The `EmuDeck Compressor` will compress your Gamecube and Wii ROMs from ISO to RVZ.
 
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
@@ -445,7 +445,7 @@ Example, to use OpenGL for only Super Paper Mario:
 
 ***
 
-#### Example Use Cases for Custom Game Settings
+**Example Use Cases for Custom Game Settings**
 
 * Setting Aspect Ratio on a per game basis
 * Setting OpenGL on a per game basis
