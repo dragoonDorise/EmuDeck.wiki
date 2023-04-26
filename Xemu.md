@@ -23,7 +23,7 @@ Updating this Emulator:
       - [How to Launch Xemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-update-xemu)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
 
-2. [Common Error Messages](#common-error-messages)
+2. [Common Issues](#common-issues)
       - ["The guest has not initialized the display"](#the-guest-has-not-initialized-the-display)
       - ["Please insert an Xbox disc"](#please-insert-an-xbox-disc)
 
@@ -77,7 +77,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **How to Update Xemu**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 
 ***
@@ -102,7 +102,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-# Common Error Messages
+# Common Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
 
 ***
