@@ -64,7 +64,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **How to Update RMG**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
+
 
 ***
 
