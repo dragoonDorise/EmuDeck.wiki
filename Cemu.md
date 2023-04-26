@@ -84,8 +84,18 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
   * Use `cemu.sh` to launch Cemu in desktop mode. 
 * Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
   * Do not launch Cemu in desktop mode with `cemu.exe`.
-* Cemu Configuration File: `Emulation/roms/wiiu/settings.xml`
+* Emulator Location: `Emulation/roms/wiiu`
+  * Contains: 
+     * `controllerProfiles`
+     * `gameProfiles`
+     * `graphicPacks`
+     * `memorySearcher`
+     * `mlc01`
+     * `resources`
+     * `roms`
+     * `shaderCache`
 * Persistent Storage: `Emulation/roms/wiiu/mlc01/`
+* Cemu Configuration File: `Emulation/roms/wiiu/settings.xml`
 * ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
   * Do not put DLC / update files in the ROM path. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/cemu#installing-dlc-and-updates for DLC and updates. 
