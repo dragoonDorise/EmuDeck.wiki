@@ -66,12 +66,11 @@ Note:
 
 **How to Update Steam ROM Manager**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Steam-ROM-Manager.AppImage`
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
-
+* Through the application's automatic updater
+  * When you open Steam ROM Manager, you may be prompted for an update, accept the prompt to update the application
 
 ***
 
@@ -80,7 +79,7 @@ Note:
 
 **How to Launch Steam ROM Manager in Desktop Mode**
 
-* Launch `Steam ROM Manager` through `Tools & stuff` in `EmuDeck`
+* Launch `Steam ROM Manager` through `EmuDeck`
 * Launch `Steam ROM Manager` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the AppImage in `Emulation/tools/srm/Steam-ROM-Manager.AppImage`
 
@@ -95,13 +94,12 @@ You can reset Steam ROM Manager's configurations in the `Emulator Guides` page.
 
 **Tutorial**
 
-1. Open EmuDeck on your desktop.
-2. Click the `Tools & stuff` button at the bottom of the screen.
-3. Click the `Emulator Guides` button.
-4. Select Steam ROM Manager in the drop-down menu.
-5. Click `Reset configuration`, wait a moment.
+1. Open EmuDeck on your desktop
+2. Click the `Manage Emulators` button
+3. Click the `Steam ROM Manager Parsers` button
+4. Click `Reset configuration`, wait a moment.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/208750160-f3b7650a-ea38-4a27-a0a8-4b9598cb1077.png" height="200">
-6. Steam ROM Manager has been reset.
+5. Steam ROM Manager has been reset.
 
 A backup of your original Steam ROM Manager configurations is automatically created after resetting. You can find this backup in `/home/deck/.config/steam-rom-manager/userData`. The backup file is named: `userConfigurations.json.bak`. 
 
@@ -137,23 +135,21 @@ For reference, de-selecting Steam ROM Manager on this screen will prevent EmuDec
 
 ### Method 1: Reset Steam ROM Manager
 
-1. Open EmuDeck on your desktop.
-2. Click the `Tools & stuff` button at the bottom of the screen.
-3. Click the `Emulator Guides` button.
-4. Select Steam ROM Manager in the drop-down menu.
-5. Click `Reset configuration`, wait a moment.
+1. Open EmuDeck on your desktop
+2. Click the `Manage Emulators` button
+3. Click the `Steam ROM Manager Parsers` button
+4. Click `Reset configuration`, wait a moment.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/208750160-f3b7650a-ea38-4a27-a0a8-4b9598cb1077.png" height="200">
-6. Steam ROM Manager has been reset.
+5. Steam ROM Manager has been reset.
+
+A backup of your original Steam ROM Manager configurations is automatically created after resetting. You can find this backup in `/home/deck/.config/steam-rom-manager/userData`. The backup file is named: `userConfigurations.json.bak`. 
 
 ***
 
-### Method 2: Custom Update
+### Method 2: Custom Reset
 
-* Open EmuDeck on your desktop and run through a `Custom Update`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Update emulator configurations` screen. Any de-selected icons will not be set up by EmuDeck
+* Open EmuDeck on your desktop and run through a `Custom ResetUpdate`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Update emulator configurations` screen. Any de-selected icons will not be set up by EmuDeck
    * **You do not need to uninstall EmuDeck to do this method**
-
-
-
 
 ***
 
