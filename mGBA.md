@@ -145,7 +145,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 **Note:** Yoshi Topsy-Turvy and Kirby Tilt 'n' Tumble use the tilt sensor instead. Read: https://github.com/dragoonDorise/EmuDeck/wiki/mgba#how-to-use-the-tilt-sensor for instructions. 
 
-### How to Configure mGBA
+- [How to Configure the Gyro Sensor for the Steam Deck](#how-to-configure-the-gyro-sensor-for-the-steam-deck)
+- [How to Configure the Gyro Sensor for Non Steam-Deck Controllers](#how-to-configure-the-gyro-sensor-for-non-steam-deck-controller)
+
+### How to Configure the Gyro Sensor for the Steam Deck
+
+#### How to Configure mGBA
 
 1. Open `/home/deck/.config/mgba`
    * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `View hidden files`
@@ -165,7 +170,7 @@ gyroAxisY=1
 7. Click `Game Pak sensors...`
 8. Set the sensitivity in the bottom right to `34`
 
-### How to Configure Steam Input
+#### How to Configure Steam Input
 
 1. In Game Mode, select the `WarioWare: Twisted!` ROM or the mGBA emulator
 2. Click the `Controller` icon
@@ -185,6 +190,19 @@ Minimum Joystick Y Output Value: 1
 10. Click the `Gear` icon to the right of `Right Joystick Behavior`
 11. Set `Deadzone Type` to `Default`
 
+***
+
+### How to Configure the Gyro Sensor for Non Steam-Deck Controllers
+
+1. In Desktop Mode, connect your non-Steam Deck controller
+2. Open mGBA in Desktop Mode
+2. Click `Tools`
+3. Click `Settings`
+4. Click `Controllers` on the left
+5. Select your controller in the drop-down menu
+6. Click `OK`
+7. Click `Tools`, `Game Pak Sensors`, and test your controller
+
 
 ***
 
@@ -196,9 +214,27 @@ Minimum Joystick Y Output Value: 1
 * Yoshi Topsy-Turvy 
 * Kirby Tilt 'n' Tumble
 
-
 **Note:** For WarioWare: Twisted!, use the gyro sensor instead. Read: https://github.com/dragoonDorise/EmuDeck/wiki/mgba#how-to-use-the-gyro-sensor for instructions. 
 
-Coming soon:tm:
+- [How to Configure the Tilt Sensor for the Steam Deck](#how-to-configure-the-tilt-sensor-for-the-steam-deck)
+- [How to Configure the Tilt Sensor for Non Steam-Deck Controllers](#how-to-configure-the-tilt-sensor-for-non-steam-deck-controller)
+
+### How to Configure the Tilt Sensor for the Steam Deck
+
+**Not sure if this is fully possible yet, if you have a way of doing it, edit this page or send a message on the Discord.**
+
+
+***
+
+### How to Configure the Tilt Sensor for Non Steam-Deck Controllers
+
+1. In Desktop Mode, connect your non-Steam Deck controller
+2. Open mGBA in Desktop Mode
+2. Click `Tools`
+3. Click `Settings`
+4. Click `Controllers` on the left
+5. Select your controller in the drop-down menu
+6. Click `OK`
+7. Click `Tools`, `Game Pak Sensors`, and test your controller
 
 ***
