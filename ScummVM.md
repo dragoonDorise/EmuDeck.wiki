@@ -71,7 +71,8 @@ Refer to https://docs.scummvm.org/en/latest/use_scummvm/game_files.html and http
 **How to Update ScummVM**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
+
 
 ***
 
