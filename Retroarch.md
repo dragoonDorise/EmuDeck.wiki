@@ -1,28 +1,28 @@
-# Retroarch is an open source and cross platform frontend/framework for emulators.
+# RetroArch is an open source and cross platform frontend/framework for emulators.
 
 Website: https://www.retroarch.com/
 
 Github: https://github.com/libretro/RetroArch
 
-Retroarch Wiki: https://docs.libretro.com/
+RetroArch Wiki: https://docs.libretro.com/
 
-Retroarch FAQ: https://www.retroarch.com/?page=faq
+RetroArch FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
 # RetroArch Table of Contents
 
-1. [Getting Started with Retroarch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
+1. [Getting Started with RetroArch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
-      - [How to Update Retroarch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
-      - [How to Launch Retroarch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
+      - [How to Update RetroArch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
+      - [How to Launch RetroArch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
       - [A Breakdown of Overrides](#a-breakdown-of-overrides)
       - [Common Pitfalls](#common-pitfalls)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
-      - [List of Retroarch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
+      - [List of RetroArch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 
 
-2. [Retroarch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)   
+2. [RetroArch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)
       - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
       - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-manage-multiple-discs)
       - [How to Change Shaders](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders)
@@ -30,7 +30,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
       - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
       - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-set-game-settings-on-a-per-game-basis)
 
-3. [Retroarch Cores](#retroarch-cores)
+3. [RetroArch Cores](#retroarch-cores)
       * [Flycast](#flycast)
           * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
       * [Fuse](#fuse)
@@ -44,7 +44,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
-# Getting Started with Retroarch
+# Getting Started with RetroArch
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 ***
@@ -56,7 +56,7 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 * Config Location: `/home/deck/.var/app/org.libretro.RetroArch`
 * Storage: `Emulation/storage/retroarch`
   * Contains: `cheats`
-* ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a full list of Retroarch folders. 
+* ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/RetroArch#list-of-retroarch-cores-used-by-emudeck for a full list of RetroArch folders.
 * BIOS: `Emulation/bios`
 * Saves:
     * Symlink: `Emulation/saves/retroarch/saves`
@@ -73,29 +73,29 @@ Retroarch FAQ: https://www.retroarch.com/?page=faq
 
 ***
 
-## How to Update Retroarch And Its Cores
+## How to Update RetroArch And Its Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-### How to Update Retroarch
+### How to Update RetroArch
 
 * Update through `Discover` (Shopping bag icon)
 * Run `Update Emulators & Tools` in `EmuDeck`
 
-### How to Update Retroarch Cores
+### How to Update RetroArch Cores
 
-1. Open `Retroarch`
+1. Open `RetroArch`
 2. Open the `Main Menu`
 3. Scroll down and select `Online Updater`
 4. Select `Update Installed Cores`
 
-**Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/ce5601424c16b85d3a2a92b3266374d0793eb73e/GIFs/How%20to%20Update%20Retroarch%20Cores.gif" height="300">
+**Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/ce5601424c16b85d3a2a92b3266374d0793eb73e/GIFs/How%20to%20Update%20RetroArch%20Cores.gif" height="300">
 
 ***
 
-## How to Launch Retroarch in Desktop Mode
+## How to Launch RetroArch in Desktop Mode
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**How to Launch Retroarch in Desktop Mode**
+**How to Launch RetroArch in Desktop Mode**
 
 * Launch `RetroArch` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `retroarch.sh`
@@ -128,7 +128,7 @@ For more information: https://docs.libretro.com/guides/overrides/
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-|       Hotkeys      |        Retroarch        |
+|       Hotkeys      |        RetroArch        |
 |:------------------:|:-----------------------:|
 | Menu               | `L3` + `R3`             |
 | Exit               | `Select` + `Start `     |
@@ -154,8 +154,8 @@ For more information: https://docs.libretro.com/guides/overrides/
 
 ***
 
-## List of Retroarch Cores Used by EmuDeck
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents) 
+## List of RetroArch Cores Used by EmuDeck
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 | Console/System            | RetroArch Core (Click for Libretro Article)                                                                               |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------|
@@ -212,7 +212,7 @@ For more information: https://docs.libretro.com/guides/overrides/
 
 ***
 
-# Retroarch Tips and Tricks
+# RetroArch Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 ***
@@ -220,9 +220,9 @@ For more information: https://docs.libretro.com/guides/overrides/
 ## How to Optimize Storage (Compression Tool)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-To optimize storage, you can use the `EmuDeck Compression Tool` in the `Tools & Stuff` menu within EmuDeck.  
+To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
-The `EmuDeck Compression Tool` will compress your Dreamcast, Playstation 1, Sega/MegaCD, 3DO, Saturn, TurboGraphix/PCEngineCD, PC-FX, Amiga CD32, and NeoGeoCD ROMs to CHD. If your ROM is a BIN/CUE, the Compression Tool will only compress it if you have both the BIN and the CUE files for a ROM. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
+The `EmuDeck Compressor` will compress your Dreamcast, Playstation 1, Sega/MegaCD, 3DO, Saturn, TurboGraphix/PCEngineCD, PC-FX, Amiga CD32, and NeoGeoCD ROMs to CHD. If your ROM is a BIN/CUE, the Compression Tool will only compress it if you have both the BIN and the CUE files for a ROM. If the ROM is in a zip file or is missing a paired BIN or CUE file, the Compression Tool will not detect the ROM. 
 
 After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update your ROM shortcuts to the newly compressed ROM. 
 
@@ -316,7 +316,7 @@ How to Set Game Settings On a Per-Game Basis:
 
 ***
 
-# Retroarch Cores
+# RetroArch Cores
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 ***
@@ -324,7 +324,7 @@ How to Set Game Settings On a Per-Game Basis:
 ## Flycast
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**Flycast is a Dreamcast Core for Retroarch.**
+**Flycast is a Dreamcast Core for RetroArch.**
 
 Wiki Link: https://docs.libretro.com/library/flycast/
 
@@ -347,7 +347,7 @@ Texture Pack Resources: https://old.reddit.com/r/Flycast_texture_packs/
 ## Fuse
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**Fuse is a ZX Spectrum Core for Retroarch.**
+**Fuse is a ZX Spectrum Core for RetroArch.**
 
 Wiki Link: https://docs.libretro.com/library/fuse/
 
@@ -358,7 +358,7 @@ Wiki Link: https://docs.libretro.com/library/fuse/
 
 You will want to set a joystick in the quick menu/controls/port one. 
 
-Retroarch sets it controller by default, but thats useless for a computer. 
+RetroArch sets it controller by default, but thats useless for a computer.
 
 I always suggest setting it to "Kempston" and saving a core remap.
 
@@ -375,7 +375,7 @@ Bear in mind though the speccy was a computer, and some games will be keyboard o
 ## MelonDS
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**MelonDS is a Nintendo DS Core for Retroarch.**
+**MelonDS is a Nintendo DS Core for RetroArch.**
 
 Wiki Link: https://docs.libretro.com/library/melonds/
 
@@ -386,7 +386,7 @@ Wiki Link: https://docs.libretro.com/library/melonds/
 
 **Description:** This allows you to use one of the trackpads as a touch screen for a Nintendo DS game. 
 
-**Retroarch**
+**RetroArch**
 
 1) Press both `L3` and `R3` while playing a DS game
 2) `Quick Menu` > `Core Options` > `Screen` > `Touch Mode` > change from `Touch` to `Mouse`
@@ -401,7 +401,7 @@ Wiki Link: https://docs.libretro.com/library/melonds/
 ## Mupen64Plus-Next
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**Mupen64Plus-Next is a Nintendo 64 Core for Retroarch.**
+**Mupen64Plus-Next is a Nintendo 64 Core for RetroArch.**
 
 Wiki Link: https://docs.libretro.com/library/mupen64plus/
 
@@ -425,7 +425,7 @@ Wiki Link: https://docs.libretro.com/library/mupen64plus/
 ## Neko Project II Kai
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
-**Neko Project II Kai is a NEC PC-98 Core for Retroarch.**
+**Neko Project II Kai is a NEC PC-98 Core for RetroArch.**
 
 Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 
@@ -437,4 +437,3 @@ Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 Neko Project II Kai, soon:tm:
 
 ***
-
