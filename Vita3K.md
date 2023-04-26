@@ -65,11 +65,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Vita3K**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Vita3K` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
 
 ***
 
@@ -77,7 +75,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Launch Vita3K in Desktop Mode**
 
-* Launch `Vita3K EmuDeck` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
+* Launch `Vita3K Binary` from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `vita3k.sh`
 * Launch the binary in `/home/deck/Applications/Vita3K/Vita3K`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
