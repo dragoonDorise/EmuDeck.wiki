@@ -234,7 +234,9 @@ N/A
 | Menu                         | N/A                                 |
 | Exit                         | `Select` + `Start`                  |
 | Pause/Unpause                | `Select` + `A`                      |
-| Fast Forward (Hold)          | `Select` + `R2`                     |
+| Fast Forward (Hold)          | `Start` + `R2`                      |
+| Increase Emulator Speed      | `Select` + `R2`                     |
+| Decrease Emulator Speed      | `Select` + `L2`                     |
 | Save State                   | `Select` + `R1`                     |
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
@@ -252,13 +254,6 @@ N/A
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
-| Unlock FPS*                  | `Start` +  `R2`                     |
-| Increase Emulator Speed*     | `Select` + `R2`                     |
-| Decrease Emulator Speed*     | `Select` + `L2`                     |
-
-**IMPORTANT**
-
-* A `*` next to the hotkey means it is only mapped in the EmuDeck Beta
 
 **List of Wii Profiles Included with EmuDeck**
 
