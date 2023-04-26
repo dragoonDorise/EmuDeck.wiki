@@ -68,8 +68,6 @@ Updating this Emulator:
 
 * Update through `Discover` (Shopping bag icon)
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
-* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
-
 
 ***
 
