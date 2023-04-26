@@ -97,8 +97,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Dolphin**
 
+* Update through `Discover` (Shopping bag icon)
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
-* Run `Update Emulators & Tools` in `EmuDeck`
+
 
 ***
 
