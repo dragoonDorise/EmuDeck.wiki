@@ -22,11 +22,12 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
       - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-convert-to-wua)
-      - [How to Install DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-install-dlc-and-updates)
+      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-manage-dlc-and-updates)
       - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#hotkeys)
-      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#known-issues)
 
-2. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-tips-and-tricks)
+2. [Common Issues](#common-issues)
+
+3. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-multiplayer)
@@ -126,11 +127,9 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 **How to Update Cemu**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install on your desktop
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Cemu.AppImage` 
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
+  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions 
 
 ***
 
@@ -139,7 +138,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 **How to Launch Cemu in Desktop Mode**
 
-* Launch `Cemu EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch `Cemu AppImage` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
 * Launch the script from `Emulation/tools/launchers`, `cemu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
@@ -198,14 +197,14 @@ Here's how to convert to WUA:
 
 ***
 
-## How to Install DLC and Updates
+## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-native-table-of-contents)
 
 ### Preface
 
-DLC and Updates must be installed using the title manager. DLC and UPdates are saved to mlc01, in the `Emulation/roms/wiiu` folder.
+DLC and Updates must be installed using the title manager. DLC and Updates are saved to mlc01, in the `Emulation/roms/wiiu` folder.
 
-**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing them, you may either delete them or move them to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
+**IMPORTANT:** Do not keep your DLC and update files in `Emulation/roms/wiiu/roms`. After installing these, you may either delete or move the files to a backup location. Keeping DLC and update files in this directory will create duplicates in Steam ROM Manager.  
 
 ***
 
@@ -257,10 +256,9 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-## Known Issues
+# Common Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#table-of-contents)
 
-* Temp
 
 ***
 
@@ -271,7 +269,8 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-native-table-of-contents)
-Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
@@ -286,7 +285,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
