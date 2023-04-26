@@ -4,8 +4,6 @@ Github: https://github.com/Rosalie241/RMG
 
 **This page is for Rosalie's Mupen GUI, a standalone N64 emulator. This page is not for the Mupen64Plus-Next RetroArch core. For more information on RetroArch and the Mupen64Plus-Next RetroArch core, visit https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch.**
 
-**RMG is only available in the EmuDeck Beta. RMG will be included in the next version of EmuDeck. There is no ETA on the next release of EmuDeck Stable.**
-
 ***
 
 # RMG Table of Contents
