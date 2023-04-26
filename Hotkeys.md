@@ -37,7 +37,7 @@
          * [RPCS3 (Playstation 3)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#rpcs3-playstation-3)      
       * [Tools Hotkeys](#tools-hotkeys)
          * [Cloud Services](#cloud-services)
-         * [EmulationStation-DE (Beta)](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de-beta)
+         * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#emulationstation-de)
 
 
 
@@ -529,7 +529,7 @@ By default, the controls are that of a standard gamepad along with:
 
 ***
 
-## EmulationStation-DE (Beta)
+## EmulationStation-DE
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
 EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `EmuDeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
