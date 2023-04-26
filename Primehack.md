@@ -168,7 +168,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
@@ -230,4 +230,3 @@ You need to move your `Metroid Prime Trilogy` ROM to `Emulation/roms/wii` and ch
 For further instructions, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-on-a-per-game-basis. 
 
 ***
-
