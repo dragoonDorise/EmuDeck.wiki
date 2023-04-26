@@ -85,7 +85,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 * Executable Location (Windows EXE): `Emulation/roms/wiiu/cemu.exe`
   * Do not launch Cemu in desktop mode with `cemu.exe`.
 * Emulator Location: `Emulation/roms/wiiu`
-  * Contains: 
+  * Contains the following folders: 
      * `controllerProfiles`
      * `gameProfiles`
      * `graphicPacks`
