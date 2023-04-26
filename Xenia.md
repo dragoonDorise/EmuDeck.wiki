@@ -30,6 +30,7 @@ We HIGHLY suggest looking to see if a game you wish to emulate has a native PC v
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#the-dangers-of-proton)
 
 3. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
+      - [How to Swap Out Xenia Builds](#how-to-swap-out-xenia-builds)
 
 
 ***
