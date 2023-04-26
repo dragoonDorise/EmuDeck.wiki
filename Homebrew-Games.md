@@ -34,10 +34,8 @@ Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if:
 **In Desktop Mode**
 
 1. Open the EmuDeck application on your desktop
-2. Click the `Tools & stuff` button at the bottom of the screen
-3. Click `Quick Settings`
-4. Click `Yes` under Homebrew Games
-   1. <img src="https://user-images.githubusercontent.com/108900299/210867510-52126ef0-a3b6-4881-871d-32cdc33fbade.png" height="300">
+2. Click the `Homebrew Store` button
+3. Select your homebrew gams
 
 **In Game Mode**
 
