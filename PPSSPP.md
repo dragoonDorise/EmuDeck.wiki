@@ -70,7 +70,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 **How to Update PPSSPP**
 
 * Update through `Discover` (Shopping bag icon)
-* Run `Update Emulators & Tools` in `EmuDeck`
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 
 ***
@@ -233,7 +233,7 @@ _This list is not exhaustive_
    1. Global Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#global
    2. PPSSPP Hotkeys: https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp#hotkeys
    3. <img src="https://user-images.githubusercontent.com/108900299/214387780-baab0bf4-2ed8-4632-9a46-091faccb5900.png" height="300">
-6. Select `Import from cheat.db`, and check the cheats you would like to enable
+6. Select `Import from cheat.db`, and check the cheat(s) you would like to enable
    1. <img src="https://user-images.githubusercontent.com/108900299/214387170-31a93120-5b6f-47e0-ade8-b5078676530f.png" height="300">
 7. Return to game and your cheat(s) should now be enabled
 
