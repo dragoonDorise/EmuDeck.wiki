@@ -76,11 +76,11 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Ryujinx**
 
-* Run `Update Emulators & Tools` in `EmuDeck`
-* Run through the `EmuDeck` install on your desktop
+* Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Ryujinx`
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
-*  Run through the `EmuDeck` install with a fresh download from https://www.emudeck.com/ 
+* Through the application's automatic updater
+  * When you open Ryujinx, you may be prompted for an update, accept the prompt to update the application
 
 ***
 
@@ -89,10 +89,10 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Launch Ryujinx in Desktop Mode**
 
-1. Launch `Ryujinx EmuDeck` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
-2. Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
-3. Launch the binary in `/home/deck/Applications/publish/Ryujinx`
-4. Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
+* Launch `Ryujinx Binary` from the `Applications Launcher` (Steam Deck icon in the bottom left of the taskbar)
+* Launch the script from `Emulation/tools/launchers`, `ryujinx.sh`
+* Launch the binary in `/home/deck/Applications/publish/Ryujinx`
+* Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager` 
 
 ***
 
@@ -143,7 +143,7 @@ N/A
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
-Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually.
+Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
 **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
 
@@ -155,7 +155,7 @@ Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed vi
 **Prerequisites**
 
 * Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
+  * Power Tools can be installed via EmuDeck, or it can be installed manually
      * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
      * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
   *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
