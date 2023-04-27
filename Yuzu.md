@@ -36,6 +36,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-multiplayer)
       - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
       - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-game-configurations)
+      - [How to Set Up Early Access](#how-to-set-up-early-access)
 
 
 ***
@@ -372,5 +373,21 @@ You can submit or view special game configurations here: https://github.com/drag
 
 * The Legend of Zelda: Link's Awakening
 
+
+***
+
+## How to Set Up Early Access
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+
+EmuDeck 2.1 added an option to enable Yuzu (Early Access).
+
+**Here's how to set it up**
+
+1. Open EmuDeck
+2. Click the `Manage Emulators` button
+3. Click `Yuzu`
+4. Click `Setup Early Access`
+5. Enter your token
+6. Whenever you launch Yuzu, it will now use the `Early Access` version
 
 ***
