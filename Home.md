@@ -5,7 +5,7 @@
 ### Video Guide by RetroGameCorps:
 
 <div align="left">
-  <a href="https://www.youtube.com/watch?v=rs9jDHIDKkU"><img src="https://user-images.githubusercontent.com/108900299/196098097-5244faf8-6931-4044-b92d-d591f037f564.png" height="300" alt="Steam Deck Emulation (EmuDeck) Guide"></a>
+  <a href="https://www.youtube.com/watch?v=Y5r2WZAImuY"><img src="https://cdn.discordapp.com/attachments/925869888432652289/1101235527576989839/EmuDeck_v21.png" height="300" alt="Steam Deck Emulation (EmuDeck) Guide"></a>
 </div>
 
 ### Non-English Language Guides
