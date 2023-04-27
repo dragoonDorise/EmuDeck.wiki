@@ -393,12 +393,14 @@ Select one of the following methods to hide an entry in Steam ROM Manager
 1. Generate an app list
 2. In the bottom right, click `Exclude Apps`
    * <img src="https://user-images.githubusercontent.com/108900299/233470911-e847d0e6-8d2d-4d44-834f-484149a20a2a.png" height="400">
-3. Select the entries you would like to hide
+3. (Optional) If you are using this feature to exclude multi-disc games, you can identify which disc corresponds to which entry by hovering over the entry name in the top left of the respective box
+   * <img src="https://user-images.githubusercontent.com/108900299/234986042-1cc05417-3920-40a2-8a12-b7240fcd4d76.png" height="300">
+4. Select the entries you would like to hide
    * Selected entries will be dimmed and any selected entries will not be added to Steam
    * If you accidentally hide an entry, click the `Exceptions` button on the top left of the Steam ROM Manager GUI and remove it from the `Exceptions` list on the right
-3. After you are finished selecting the entries you would like to hide, click the `Save Exclusions` button in the top right
+5. After you are finished selecting the entries you would like to hide, click the `Save Exclusions` button in the top right
    * <img src="https://user-images.githubusercontent.com/108900299/233471313-43c7df3a-ce77-4a02-b017-4bba6d86fb56.png" height="400">
-5. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+6. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
    * You can use the exceptions manager to "un-hide" any entries by removing the matching created exception
 
 Video Tutorial: 
