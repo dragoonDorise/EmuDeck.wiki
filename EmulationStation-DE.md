@@ -196,10 +196,25 @@ Watch the following GIF for a visual:
 
 ### Prerequisites
 
-* EmulationStation-DE 2.0 or above
+* EmulationStation-DE 2.0.1 or above
    * Update through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 
 ### How to Download Themes
+
+- [Method 1: Theme Downloader](#method-1-theme-downloader)
+- [Method 2: Manual](#method-2-manual)
+
+#### Method 1: Theme Downloader
+
+1. Open EmulationStation-DE
+2. Press `Start`
+3. Scroll down to `UI Settings`
+4. Select `Theme Downloader [Experimental]
+5. Select the theme(s) you would like to download
+6. When you are finished, back out of this menu
+7. On the `UI Settings` menu, press `Theme Set` and select your preferred theme
+
+#### Method 2: Manual
 
 MiSTer Menu will be used as an example in the below guide. 
 
