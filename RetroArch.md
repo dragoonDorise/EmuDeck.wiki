@@ -246,7 +246,7 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 1. Load content that has a shader applied automatically. 
-2. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders.
+2. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders (~/.var/app/org.libretro.RetroArch/config/retroarch/shaders).
    * <img src="https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png" height="300">
 2. In shaders find remove, and select it.
    * <img src="https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png" height="300">
