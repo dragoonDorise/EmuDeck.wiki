@@ -9,7 +9,7 @@
 
 ***
 
-# EmuDeck Version History
+## EmuDeck Version History
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/changelog#changelog-table-of-contents)
 
 ***
