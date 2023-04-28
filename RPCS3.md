@@ -52,7 +52,13 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
 * Storage Location: `Emulation/storage/rpcs3`
-  * Contains: `dev_hdd0` (contains `disc`, `game`, `home`, `photo`, and `savedata`)
+  * Contains: `dev_hdd0` 
+      * Contains the following folders: 
+          * `disc`
+          * `game`
+          * `home`
+          * `photo`
+          * `savedata`
 * ROM location: `Emulation/roms/ps3`
 * Firmware: Install the firmware following the [Quickstart Guide](https://rpcs3.net/quickstart)
 * Saves: 
