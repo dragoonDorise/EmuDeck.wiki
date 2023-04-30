@@ -11,6 +11,8 @@
 ***
 
 ## 1) EmuDeck: 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+
 > * Open the EmuDeck icon on your desktop. This will update you to the latest iteration of EmuDeck
 > * To update to the latest EmuDeck configurations: 
 >    * Open the EmuDeck application, open the "Manage Emulators" page, and click "Update all Configurations"
@@ -19,6 +21,8 @@
 ***
 
 ## 2) Emulators, EmulationStation-DE, or Steam ROM Manager:
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+
 > * Some emulators come from the system repository as Flatpaks. Running an "Easy Reset" or "Custom Reset" will NOT update Flatpaks
 >    * To update Flatpaks: 
 >         * Update through the Discover store
@@ -34,6 +38,7 @@
 ***
 
 ## 3) Retroarch Cores
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
 > 1. Open `RetroArch`
 > 2. Open the `Main Menu`
 > 3. Scroll down and select `Online Updater`
