@@ -45,7 +45,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Saves: `Emulation/saves/RMG/saves`
 * Savestates: `Emulation/saves/RMG/states`
 * Storage Location: `Emulation/storage/RMG`
-   * Contains: 
+   * Contains the following folders: 
         * `Emulation/storage/RMG/cache`
         * `Emulation/storage/RMG/HiResTextures`
         * `Emulation/storage/RMG/screenshots`
