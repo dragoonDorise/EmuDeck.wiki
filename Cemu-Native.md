@@ -90,6 +90,18 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 * Type of Emulator: AppImage
 * Executable Location:  `/home/deck/Applications/Cemu.AppImage`
 * Configuration: `/home/deck/.config/Cemu/`
+* Emulator Folders Location: 
+  * `/home/deck/.config/Cemu/` 
+     * Contains the following folders and files: 
+        * `controllerProfiles`
+        * `gameProfiles`
+        * `settings.xml`
+  * `/home/deck/.local/share/Cemu/`
+     * Contains the following folders and files: 
+        * `graphicPacks`
+        * `memorySearcher`
+        * `log.txt`
+        * `title_list_cache.xml`
 * Persistent Storage: `Emulation/roms/wiiu/mlc01/`
 * ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
