@@ -88,7 +88,9 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
 3. Scroll down and select `Online Updater`
 4. Select `Update Installed Cores`
 
-**Visual Reference:** <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/ce5601424c16b85d3a2a92b3266374d0793eb73e/GIFs/How%20to%20Update%20RetroArch%20Cores.gif" height="300">
+**Visual Reference:** 
+
+https://user-images.githubusercontent.com/108900299/235380638-913726b9-b186-41cd-b5cd-91a2143246d2.mp4
 
 ***
 
