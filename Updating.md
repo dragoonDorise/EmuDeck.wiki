@@ -33,7 +33,8 @@
 >         * Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click "Update AppImages and Binaries"
 >           * This button also includes any emulators that are downloaded as Windows executables and run through Proton. At the moment, this notably includes Xenia and Cemu
 
-<img src="https://user-images.githubusercontent.com/1683513/197639211-d073fe0a-0af2-4e64-b38a-5ee56f0b97dc.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/108900299/235380491-f574ba11-8aa6-47b5-8cca-71fdc4e70f86.png" width=50% height=50%>
+
 
 ***
 
@@ -43,5 +44,7 @@
 > 2. Open the `Main Menu`
 > 3. Scroll down and select `Online Updater`
 > 4. Select `Update Installed Cores`
+
+https://user-images.githubusercontent.com/108900299/235380638-913726b9-b186-41cd-b5cd-91a2143246d2.mp4
 
 ***
