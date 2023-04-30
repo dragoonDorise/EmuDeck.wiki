@@ -2,11 +2,21 @@
 
 ***
 
+## Updating Table of Contents
+
+- [EmuDeck](#emudeck)
+- [Emulators, EmulationStation-DE, or Steam ROM Manager](#emulators-emulationstation-de-or-steam-rom-manager)
+- [RetroArch Cores](#retroarch-cores)
+
+***
+
 1) EmuDeck: 
 > * Open the EmuDeck icon on your desktop. This will update you to the latest iteration of EmuDeck
 > * To update to the latest EmuDeck configurations: 
 >    * Open the EmuDeck application, open the "Manage Emulators" page, and click "Update all Configurations"
 >    * Run an "Easy Reset" or "Custom Reset" in the EmuDeck Application
+
+***
 
 2) Emulators, EmulationStation-DE, or Steam ROM Manager:
 > * Some emulators come from the system repository as Flatpaks. Running an "Easy Reset" or "Custom Reset" will NOT update Flatpaks
@@ -21,5 +31,12 @@
 
 <img src="https://user-images.githubusercontent.com/1683513/197639211-d073fe0a-0af2-4e64-b38a-5ee56f0b97dc.png" width=50% height=50%>
 
+***
+
 3) Retroarch Cores
-> * See: https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-cores
+> 1. Open `RetroArch`
+> 2. Open the `Main Menu`
+> 3. Scroll down and select `Online Updater`
+> 4. Select `Update Installed Cores`
+
+***
