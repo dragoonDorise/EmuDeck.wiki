@@ -4,9 +4,9 @@
 
 ## Updating Table of Contents
 
-- [EmuDeck](#emudeck)
-- [Emulators, EmulationStation-DE, or Steam ROM Manager](#emulators-emulationstation-de-or-steam-rom-manager)
-- [RetroArch Cores](#retroarch-cores)
+- [EmuDeck](#1-emudeck)
+- [Emulators, EmulationStation-DE, or Steam ROM Manager](#2-emulators-emulationstation-de-or-steam-rom-manager)
+- [RetroArch Cores](#3-retroarch-cores)
 
 ***
 
