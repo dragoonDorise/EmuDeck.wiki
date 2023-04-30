@@ -48,13 +48,17 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/mGBA.AppImage`
 * Config Location: `/home/deck/.config/mgba`
+   * Contains the following files:
+        * `config.ini`
+        * `library.sqlite3`
+        * `qt.ini`  
 * Gameboy Advance ROM location: `Emulation/roms/gba`
 * Gameboy Color ROM location: `Emulation/roms/gbc`
 * Gameboy ROM location: `Emulation/roms/gb`
 * Saves: `Emulation/saves/mgba/saves`
 * Savestates `Emulation/saves/mgba/states`
 * Storage Location: `Emulation/storage/mgba`
-   * Contains: 
+   * Contains the following folders: 
         * `Emulation/storage/mgba/cheats`
         * `Emulation/storage/mgba/patches`
         * `Emulation/storage/mgba/screenshots`
