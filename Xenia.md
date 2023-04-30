@@ -222,5 +222,8 @@ Currently (as of April 26th, 2023), build `e9d1e51_canary_experimental` (release
 4. To test, you can open Xenia by launching `xenia.sh` from `Emulation/tools/launchers` or `xenia (Proton)` from the applications launcher in the bottom left
 5. Xenia will now be using your swapped out build. However, you can update to the latest build at any time through EmuDeck
 
+**Visual Tutorial**
+
+https://user-images.githubusercontent.com/108900299/235378389-43bdae68-1365-43a6-9ca1-0a8beb9d5f12.mp4
 
 ***
