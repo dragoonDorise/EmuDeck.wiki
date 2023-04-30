@@ -16,7 +16,7 @@
 >           * It is recommended you monitor and use the Discover store to update any system libraries as well. Not updating these system libraries can cause Flatpak emulators to stop working
 > * Some emulators are packaged as AppImages, Binaries, or Windows executables in the EmuDeck application. You can update or change version for these tools and emulators through the EmuDeck application. Running an "Easy Reset" or "Custom Reset" will fetch you the latest version of these emulators and tools
 >    * To update tools and emulators packaged as AppImages, Binaries, or Windows executables: O
->         * Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click "Update AppImages and Binaries
+>         * Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click "Update AppImages and Binaries"
 >           * This button also includes any emulators that are downloaded as Windows executables and run through Proton. At the moment, this notably includes Xenia and Cemu
 
 <img src="https://user-images.githubusercontent.com/1683513/197639211-d073fe0a-0af2-4e64-b38a-5ee56f0b97dc.png" width=50% height=50%>
