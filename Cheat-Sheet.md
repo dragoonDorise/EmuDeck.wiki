@@ -110,7 +110,7 @@
 |    NEC TurboGrafx-16 / PC Engine   |   `tg16` or `pcengine`  |  [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
 |  NEC TurboGrafx-16 CD / PC Engine CD  | `tg-cd` or `pcenginecd` |  [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd |`syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
 | Neo Geo Pocket & Color |        ngp        | [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) |                 .7z  .ngp  .ngc .zip                 |                               N/A                               |
-|         Pico-8         |       pico8       |              [RetroArch Pico-8](https://github.com/Jakz/retro8)             |                   .7z .zip .p8 .png                  |                               N/A                               |
+|         Pico-8         |       pico8       |              * [RetroArch Pico-8](https://github.com/Jakz/retro8) <br> * EmulationStation-DE does not currently support RetroArch Pico-8             |                   .7z .zip .p8 .png                  |                               N/A                               |
 |   Wonderswan & Color   |     wonderswan    |  [RetroArch Beetle Cygne](https://docs.libretro.com/library/beetle_cygne/)  |              .7z  .pc2  .ws  .wsc  .zip              |                               N/A                               |
 
 ***
