@@ -440,11 +440,11 @@ https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded
 
 For systems with multiple emulators, you can use Steam ROM Manager's exception manager to select which emulator you would like to use for specific ROMs.
 
-For example, If you would like to only run `Mario + Rabbids Kingdom Battle` through Ryujinx, you could hide `Mario + Rabbids Kingdom Battle` from the Yuzu parser and have it only be parsed to run through Ryujinx. 
+For example, If you would like to only run `Mario + Rabbids Kingdom Battle` through Ryujinx, you could hide `Mario + Rabbids Kingdom Battle` from the Yuzu parser and only parse it to run through Ryujinx. 
 
 **Here's How**
 
-`Mario + Rabbids Kingdom Battle` will be used as an example in the below guide. The photos used will demonstrate how to hide it from the Yuzu parser and only parse it through the Ryujinx parser. 
+`Mario + Rabbids Kingdom Battle` will be used as an example in the below guide. The photos used will demonstrate how to hide it from the Yuzu parser and only parse it to run through Ryujinx. 
 
 1. Generate an app list
 2. To identify which entries correspond with what parsers, click the `Parser Title` dropdown at the top and select a specific parser
