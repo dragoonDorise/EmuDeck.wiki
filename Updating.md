@@ -40,7 +40,7 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 
 ***
 
-### AppImage
+#### AppImage
 
 **Tools**
 
@@ -54,9 +54,7 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 * [PCSX2](https://pcsx2.net/)
 * [Yuzu](https://yuzu-emu.org/)
 
-***
-
-### Flatpak
+#### Flatpak
 
 **Emulators**
 
@@ -73,18 +71,14 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 * [ScummVM](https://www.scummvm.org/)
 * [Xemu](https://xemu.app/)
 
-***
-
-### Windows Executable (Through Proton)
+#### Windows Executable (Through Proton)
 
 **Emulators**
 
 * [Cemu](https://cemu.info/)
 * [Xenia](https://xenia.jp/)
 
-***
-
-### Binary
+#### Binary
 
 **Emulators**
 
