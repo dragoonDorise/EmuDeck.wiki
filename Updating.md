@@ -99,6 +99,7 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 ***
 
 #### Flatpaks
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
 
 Some emulators come from the system repository as Flatpaks. Running an "Easy Reset" or "Custom Reset" will **NOT** update Flatpaks.
 
@@ -112,6 +113,7 @@ It is recommended you monitor and **use the Discover store** to update any syste
 ***
 
 #### AppImages, Binaries, and Windows Executables
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
 
 Some emulators are packaged as AppImages, Binaries, or Windows executables. You can update or change version for these tools and emulators through the EmuDeck application. Running an "Easy Reset" or "Custom Reset" will fetch you the latest version of these emulators and tools.
 
