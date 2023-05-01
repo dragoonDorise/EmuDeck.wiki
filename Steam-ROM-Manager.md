@@ -36,6 +36,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
+      - [How to Hide ROMs on a Per Parser Basis](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-roms-on-a-per-parser-basis)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
       - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
       - [How to Change Themes](#how-to-change-themes)
@@ -430,6 +431,34 @@ To find your extracted title:
 For a visual, watch the following GIF:
 
 https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded-b5e1-ebd4da903925.mp4
+
+
+***
+
+## How to Hide ROMs on a Per Parser Basis
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+For systems with multiple emulators, you can use Steam ROM Manager's exception manager to select which emulator you would like to use for specific ROMs
+
+For example, If you would like to only run `Mario + Rabbids Kingdom Battle` through Ryujinx, you could hide `Mario + Rabbids Kingdom Battle` from the Yuzu parser and have it only be parsed to run through Ryujinx. 
+
+**Here's How**
+
+`Mario + Rabbids Kingdom Battle` will be used as an example in the below guide. The photos used will demonstrate how to hide it from the Yuzu parser and only parse it through the Ryujinx parser. 
+
+1. Generate an app list
+2. To identify which entries correspond with what parsers, click the `Parser Title` dropdown at the top and select a specific parser
+   * <img src="https://user-images.githubusercontent.com/108900299/235407883-ccd37234-90ed-411c-b06a-149566766392.png" height="400">
+   * Selected parsers in this drop-down menu will be indicated by a green `|`
+3. In the bottom right, click `Exclude Apps`
+   * <img src="https://user-images.githubusercontent.com/108900299/235408245-d04fdff0-7b79-431b-89d5-7df97729fc5e.png" height="400">
+4. Select the entries you would like to hide
+   * Selected entries will be dimmed and any selected entries will not be added to Steam
+   * If you accidentally hide an entry, click the `Exceptions` button on the top left of the Steam ROM Manager GUI and remove it from the `Exceptions` list on the right
+5. After you are finished selecting the entries you would like to hide, click the `Save Exclusions` button in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/235408166-001cc088-fde6-4f59-9763-0d2919fa14b6.png" height="400">
+6. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+   * You can use the exceptions manager to "un-hide" any entries by removing the matching created exception
 
 
 ***
