@@ -438,7 +438,7 @@ https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded
 ## How to Hide ROMs on a Per Parser Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
-For systems with multiple emulators, you can use Steam ROM Manager's exception manager to select which emulator you would like to use for specific ROMs
+For systems with multiple emulators, you can use Steam ROM Manager's exception manager to select which emulator you would like to use for specific ROMs.
 
 For example, If you would like to only run `Mario + Rabbids Kingdom Battle` through Ryujinx, you could hide `Mario + Rabbids Kingdom Battle` from the Yuzu parser and have it only be parsed to run through Ryujinx. 
 
