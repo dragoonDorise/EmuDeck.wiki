@@ -813,12 +813,15 @@ EmuDeck comes with a few Steam Input profiles to make hotkeys easier to use in a
 
 EmuDeck comes with Steam Input Profiles for the following emulators:
 
-* Duckstation
 * Cemu
   * The Steam Input Profile is necessary to switch screens
 * Citra
   * The Steam Input Profile is necessary to switch screens
+* Duckstation
+* melonDS
+* mGBA
 * PPSSPP
+* RMG
 
 ### Changing Steam Input Profiles
 
