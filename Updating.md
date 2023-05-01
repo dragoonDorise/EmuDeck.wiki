@@ -102,7 +102,7 @@ Some emulators come from the system repository as Flatpaks. Running an "Easy Res
    * Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click the "Update Flatpaks" button 
 
 
-It is recommended you monitor and **use the Discover store** to update any system libraries as well. Not updating these system libraries can cause Flatpak emulators to **stop working**
+It is recommended you monitor and **use the Discover store** to update any system libraries as well. Not updating these system libraries can cause Flatpak emulators to **stop working.**
 
 ***
 
