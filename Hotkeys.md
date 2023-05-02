@@ -301,8 +301,8 @@ Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input prof
 
 |  Hotkey                 | Cemu           |
 |-------------------------|----------------|
-|  Toggle Screens         | `R4`    |
-|  Swap Screens           | `R5`    |
+|  Toggle Screens         | `L4` or `R4`    |
+|  Swap Screens           | `L5` or `R5`    |
 |  Exit                   | `Select` + `Start` |
 |  Blow Mic               | `R3`    |
 
