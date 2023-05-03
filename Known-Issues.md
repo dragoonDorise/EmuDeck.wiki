@@ -22,4 +22,11 @@ If you recently updated from an older version of RetroArch and you notice your g
 
 After you have updated any pending system library updates in Discover, RetroArch will work again. 
 
+1. In Desktop Mode, open Discover (shopping bag icon)
+   * <img src="https://user-images.githubusercontent.com/108900299/236019379-be39493c-8b61-4163-be41-ff3de4d14177.png" height=50>
+2. Click Update (x) in the bottom left
+   * There will usually be a number in the ()
+3. Click Update All in the top right
+4. Wait, and once the updates are finished, test RetroArch again
+
 ***
