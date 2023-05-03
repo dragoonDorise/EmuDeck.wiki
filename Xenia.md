@@ -118,67 +118,10 @@ N/A
 
 Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. 
 
-This compatibility list primarily comes from the EmuDeck Discord. If you have any additions, either edit this page or send a message in the Xenia channel. 
+Check the EmuDeck community compatibility list to see what Xbox 360 games run well on the Steam Deck (on SteamOS): https://docs.google.com/spreadsheets/d/1fRqvAh_wW8Ho_8i966CCSBgPJ2R_SuDFIvvKsQCv05w/edit#gid=1989583881. 
 
-This section should be used in tandem with the EmuDeck community compatibility list: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform. If you add a game to this section, consider adding it to the community compatibility list as well. 
+To submit games to the EmuDeck community compatibility list: https://docs.google.com/forms/d/e/1FAIpQLScavGFOuGpEVpyHdRVcPjdrCEquG9ItBaloa8Q0XaiNlu_Afg/viewform.
 
-### Playable Games
-* GoldenEye 007 (XBLA)
-  * Works, runs well
-  * Tested Date: `Unknown`
-  * This is specifically referring to: https://arstechnica.com/gaming/2021/02/ex-rare-devs-open-up-about-the-canceled-goldeneye-007-remake-for-xbox-360/
-* Banjo Kazooie (XBLA)
-  * Works, runs well
-  * Tested Date: `Unknown`
-* Alien Hominid HD (XBLA)
-  * Works, runs well
-  * Tested Date: `Unknown`
-* Feeding Frenzy (XBLA)
-  * Runs perfectly under Vulkan, graphical glitches when using DirectX12
-  * Tested Date: `February 24th, 2023`
-* Geometry Wars Evolved (XBLA)
-  * Runs perfectly under Vulkan
-  * Tested Date: `February 24th, 2023`
-* Marvel vs Capcom Origins
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* Marvel vs Capcom 2
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* Space Invaders Infinity Gene
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* Splosion Man
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* The Simpsons Arcade
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* X-Men Arcade
-  * Works, runs well
-  * Tested Date: `March 8th, 2023`
-* Beautiful Katamari
-  * Works, runs between 40 and 60 FPS
-  * Tested Date: `March 8th, 2023`
-
-### Non-Playable Games
-
-* Rayman Legends (DISC GAME)
-  * Crashes on Vulkan, Runs very smooth on DX12 with heavy artifacts on top and middle of screen
-  * Tested Date `February 24th, 2023`
-* Perfect Dark (XBLA)
-  * Major z fighting issues and missing graphics
-  * Tested Date: `Unknown`
-* Forza Horizon 1
-  * Does not boot
-  * Tested Date: `September 3rd, 2022`
-* Doritos Crash Course
-  * Playable but avatar invisible
-  * Xbox Avatars are not supported in Xenia currently
-  * Tested Date: `March 8th, 2023`
-* Hydro Thunder
-  * Slow with major graphical issues
-  * Tested Date: `March 8th, 2023`
 
 ***
 
