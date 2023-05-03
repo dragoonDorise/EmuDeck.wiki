@@ -2,6 +2,7 @@
 * ### Getting Started with EmuDeck
    * [Home](https://github.com/dragoonDorise/EmuDeck/wiki)
    * [FAQ (Frequently Asked Questions)](https://github.com/dragoonDorise/EmuDeck/wiki/Frequently-Asked-Questions)
+   * [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/Known-Issues)
 * ### EmuDeck Essentials
    * [Cheat Sheet (Your Tool to Success)](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
    * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
