@@ -64,10 +64,9 @@ Fortunately these M3U files are easy to create.
     * Alternatively, you can move all of your Multi-Disk games to a new folder, ie. `psx-multidisk`, and keep the .m3u files in the `psx` folder, changing the contents to point to the disks in their new location. This will prevent those disks from being read, as the parsers will not look in the new folders created. **Note:** Not all emulators support absolute pathing
 
 
-Watch the following GIF for a visual: 
+Visual Tutorial: 
 
-<img src="https://user-images.githubusercontent.com/108900299/193983784-20703e94-a2ae-4a61-9869-af527d7cbdc6.gif" height="400">
-
+https://user-images.githubusercontent.com/108900299/236058160-b4a3e6b9-042d-4d7a-ba27-2808b8977247.mp4
 
 ***
 
