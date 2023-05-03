@@ -36,6 +36,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
       - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
       - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
+      - [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs)
       - [How to Hide ROMs on a Per Parser Basis](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-roms-on-a-per-parser-basis)
       - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
       - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
@@ -323,8 +324,8 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 
 1. Generate an app list
 2. Hover over the incorrectly matching ROM
-3. Click the triangle with an `!` in the bottom left
-   * <img src="https://user-images.githubusercontent.com/108900299/233222878-91a38a5d-804f-4e9d-bd58-7370fa5f7654.png" height="400">
+3. Click the magnifying glass in the bottom left
+   * <img src="https://user-images.githubusercontent.com/108900299/236055293-6b212c18-7059-4d95-a7bb-b23f0f396ce8.png" height="400">
 4. Select the correct entry on the right
    * <img src="https://user-images.githubusercontent.com/108900299/233223045-5782c1e6-fe80-424f-8c51-5fdbca5cf588.png" height="400">
 5. Click `Save and close` in the top right
@@ -431,6 +432,31 @@ To find your extracted title:
 For a visual, watch the following GIF:
 
 https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded-b5e1-ebd4da903925.mp4
+
+
+***
+
+## How to Manage ROMs with Multiple Discs
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
+
+If you are using ROMs with multiple discs, it is recommended to create an M3U file and treat this newly created M3U file as the game. To learn more about M3U files, read [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs). 
+
+However, your M3U file and disc files will parse as separate entries in Steam ROM Manager. Fortunately, it is easy to hide the discs and only parse the M3U file to keep your Steam library neat and tidy.
+
+**Here's How**
+
+1. Generate an app list
+2. In the bottom right, click `Exclude Apps`
+   * <img src="https://user-images.githubusercontent.com/108900299/236054635-2014da59-b1fb-43eb-be3e-6a74d17831c3.png" height="400">
+3. To identify which disc corresponds to which entry, hover over the entry name in the top left of the respective box
+   * <img src="https://user-images.githubusercontent.com/108900299/234986042-1cc05417-3920-40a2-8a12-b7240fcd4d76.png" height="400">
+4. Select the entries you would like to hide
+   * Selected entries will be dimmed and any selected entries will not be added to Steam
+   * If you accidentally hide an entry, click the `Exceptions` button on the top left of the Steam ROM Manager GUI and remove it from the `Exceptions` list on the right
+5. After you are finished selecting the entries you would like to hide, click the `Save Exclusions` button in the top right
+   * <img src="https://user-images.githubusercontent.com/108900299/236054898-49428abd-1579-4f27-8e4b-f5bbd345c212.png" height="400">
+6. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
+   * You can use the exceptions manager to "un-hide" any entries by removing the matching created exception
 
 
 ***
