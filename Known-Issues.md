@@ -18,7 +18,7 @@ To fix this, you will need to roll-back to the April 28th, 2023 update of RPCS3.
 
 ## RetroArch does not work anymore - April 30th, 2023
 
-If you have an older version of RetroArch and you notice your games are suddenly not working, you will need to check Discover for any system updates. Updating RetroArch on its own is not enough and will prevent it from working.
+If you recently updated from an older version of RetroArch and you notice your games are suddenly not working, you will need to check Discover for any system updates. Updating RetroArch on its own is not enough and will prevent it from working.
 
 After you have updated any pending system library updates in Discover, RetroArch will work again. 
 
