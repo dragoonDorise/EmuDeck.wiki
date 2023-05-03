@@ -1,0 +1,25 @@
+# Known Issues: What's wrong with my emulator?!
+
+***
+
+## RPCS3 - games do not launch from Steam - May 2nd, 2023
+
+A recent update of RPCS3 (Flatpak) broke launching games directly from Steam (through shortcuts created by Steam ROM Manager) or EmulationStation-DE.
+
+To fix this, you will need to roll-back to the April 28th, 2023 update of RPCS3.
+
+1. In Desktop Mode, open Konsole
+2. (Optional), if you have not updated EmuDeck or run a custom reset, you will need to open the EmuDeck application, click RPCS3, and click `ReInstall/Update`
+   * This will not touch any of your RPCS3 configurations. This will switch RPCS3 from a system installed Flatpak to a user installed Flatpak
+3. Paste the below line, and press enter
+   * `flatpak update --commit=5e4c8f25c5c274f071ff35ee417961253b2f8105cfafa89c9ef10247a8248579 net.rpcs3.RPCS3`
+
+***
+
+## RetroArch does not work anymore - April 30th, 2023
+
+If you have an older version of RetroArch and you notice your games are suddenly not working, you will need to check Discover for any system updates. Updating RetroArch on its own is not enough and will prevent it from working.
+
+After you have updated any pending system library updates in Discover, RetroArch will work again. 
+
+***
