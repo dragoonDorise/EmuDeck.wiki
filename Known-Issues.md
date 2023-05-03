@@ -8,8 +8,8 @@ A recent update of RPCS3 (Flatpak) broke launching games directly from Steam (th
 
 To fix this, you will need to roll-back to the April 28th, 2023 update of RPCS3.
 
-1. In Desktop Mode, open Konsole
-2. (Optional), if you have not updated EmuDeck or run a custom reset, you will need to open the EmuDeck application, click `Manage Emulators`, click RPCS3, and click `ReInstall/Update`
+1. (Optional), if you have not updated EmuDeck or run a custom reset, you will need to open the EmuDeck application, click `Manage Emulators`, click RPCS3, and click `ReInstall/Update`
+2. In Desktop Mode, open Konsole
    * This will not touch any of your RPCS3 configurations. This will switch RPCS3 from a system installed Flatpak to a user installed Flatpak
 3. Paste the below line, and press enter
    * `flatpak update --commit=5e4c8f25c5c274f071ff35ee417961253b2f8105cfafa89c9ef10247a8248579 net.rpcs3.RPCS3`
