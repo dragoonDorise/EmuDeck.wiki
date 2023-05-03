@@ -24,6 +24,7 @@ After you have updated any pending system library updates in Discover, RetroArch
 
 1. In Desktop Mode, open Discover (shopping bag icon)
    * <img src="https://user-images.githubusercontent.com/108900299/236019379-be39493c-8b61-4163-be41-ff3de4d14177.png" height=50>
+   * <img src="https://user-images.githubusercontent.com/108900299/236021304-1d8a5494-c866-4103-8491-f0baf93a9a88.png" height=300>
 2. Click Update (x) in the bottom left
    * There will usually be a number in the ()
 3. Click Update All in the top right
