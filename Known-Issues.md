@@ -27,6 +27,7 @@ After you have updated any pending system library updates in Discover, RetroArch
 2. Click Update (x) in the bottom left
    * There will usually be a number in the ()
 3. Click Update All in the top right
-4. Wait, and once the updates are finished, test RetroArch again
+   * <img src="https://user-images.githubusercontent.com/108900299/236020629-558f88f7-76f2-4fa6-b137-adaf077411bb.png" height="300">
+4. Wait, once the updates are finished, test RetroArch again
 
 ***
