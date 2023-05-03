@@ -25,13 +25,14 @@
 
 ### Preface
 
-**Quick Note:** To reduce the amount of files to manage, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, open the EmuDeck application on your desktop and run the `Compression Tool`. If you run the compression tool and you ran Steam ROM Manager previously, you will need to re-run Steam ROM Manager after compression to update your shortcuts. 
+**Quick Note:** To reduce the amount of files to manage, it's recommended to use EmuDeck's `Compression Tool`. Place your ROMs as you normally would in their respective folders, open the EmuDeck application on your desktop and run the `Compression Tool`. If you run the compression tool and you ran Steam ROM Manager previously, you will need to re-run Steam ROM Manager after compression to update your shortcuts. If you are following the guide on this page, you can wait until you are finished to re-run Steam ROM Manager. 
 
 Compressing your ROMs makes managing multi-track games a lot simpler. You can create a playlist file (M3U) and place all of your tracks in this file. After creating the playlist file, treat the M3U file as the game (instead of the individual discs) and when the time comes to switch discs, you can use the various emulator quick-menus to seamlessly move onto the next disc. You can view the hotkeys for the various quick-menus here: https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys.
 
 **Important** 
 
 * PCSX2 does not support M3U files
+   * [How to Manage Multiple Discs in PCSX2](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT#how-to-manage-multiple-discs)
 
 ***
 
@@ -56,11 +57,11 @@ Fortunately these M3U files are easy to create.
 6. From now on, you can treat the M3U as the game file, and play the respective ROM discs by running the newly created M3U file through one of EmuDeck's included front-ends: Steam Shortcuts created by Steam ROM Manager or EmulationStation-DE, or by running the emulator directly
    * Steam ROM Manager:
         * Steam ROM Manager will still parse all of your discs in addition to the M3U file. To solve this, you can hide each disc entry, and only allow Steam ROM Manager to parse the M3U file
-             * How to hide discs in Steam ROM Manager: https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#how-to-hide-an-entry-in-steam-rom-manager
-             * Alternatively, you can move all of your Multi-Disk games to a new folder, ie. `psx-multidisk`, and keep the .m3u files in the `psx` folder, changing the contents to point to the disks in their new location. This will prevent those disks from being read, as the parsers will not look in the new folders created. **Note:** Not all emulators support absolute pathing. 
+             * Learn more about this method here:: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs
     * EmulationStation-DE:
-        * EmulationStation-DE will display all of your discs in addition to the M3U file. You can either hide the discs and only display the M3U or use one of EmulationStation-DE's workarounds to only display the M3U
-             * How to hide discs or learn about EmulationStation-DE's workarounds: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
+        * EmulationStation-DE will display all of your discs in addition to the M3U file. To solve this issue, EmulationStation-DE allows you to treat directories as files. 
+             * Learn more about this method here: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
+    * Alternatively, you can move all of your Multi-Disk games to a new folder, ie. `psx-multidisk`, and keep the .m3u files in the `psx` folder, changing the contents to point to the disks in their new location. This will prevent those disks from being read, as the parsers will not look in the new folders created. **Note:** Not all emulators support absolute pathing
 
 
 Watch the following GIF for a visual: 
@@ -91,12 +92,18 @@ For some emulators, your ROMs launch using a script created by EmuDeck, which lo
 
 #### List of Supported Emulators and Tools
 
+* Cemu (AppImage)
+  * Executable Location: `/home/deck/Applications/Cemu.AppImage`
+  * Download Link: https://github.com/cemu-project/Cemu/releases
 * Cemu (Swap out its EXE)
   * Executable Location: `Emulation/roms/wiiu/cemu.exe`
   * Download Link: https://github.com/cemu-project/Cemu
 * EmulationStation-DE
   * Executable Location: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
   * Download Link: https://gitlab.com/es-de/emulationstation-de/-/packages/
+* mGBA
+  * Executable Location: `/home/deck/Applications/mGBA.AppImage`
+  * Download Link: https://github.com/mgba-emu/mgba/releases
 * PCSX2-QT
   * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
   * Download Link: https://pcsx2.net/downloads/#nightly-anchor
@@ -108,6 +115,9 @@ For some emulators, your ROMs launch using a script created by EmuDeck, which lo
   * Download Link: https://github.com/SteamGridDB/steam-rom-manager/releases
 * Vita3K
   * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
+* Xenia (Swap out its EXE)
+  * Executable Location: `Emulation/roms/xbox360/xenia_canary.exe`
+  * Download Link: https://github.com/xenia-canary/xenia-canary/releases
 * Yuzu
   * Executable Location: `/home/deck/Applications/yuzu.AppImage`
   * Download Link: https://github.com/yuzu-emu/yuzu-mainline/releases
