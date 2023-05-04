@@ -131,7 +131,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
-N/A
+| Ryujinx                     | Hotkeys                           |
+|----------------------------|------------------------------------|
+|Exit                        |`Steam` + `DPad Left`               |
 
 ***
 
