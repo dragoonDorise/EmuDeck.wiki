@@ -81,44 +81,42 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 ***
 
 ## What Does EmuDeck Install?
-
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
 **List of Projects installed by EmuDeck**
 
-* [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
-* [EmulationStation-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
-* [Power Tools](https://github.com/NGnius/PowerTools) *Optional
-* [Retroarch](https://github.com/libretro/RetroArch/)
+* [Decky Loader (Plugin Launcher)](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
+* [EmulationStation-DE (Emulator Front-End)](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
+* [Power Tools (Power Tweaks)](https://github.com/NGnius/PowerTools) *Optional
+* [RetroArch (Retro Systems)](https://github.com/libretro/RetroArch/)
+   * [List of RetroArch Cores Used by EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
 * [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
 **List of Standalone Emulators installed by EmuDeck**
 
-* [Cemu](https://cemu.info/)
-* [Citra](https://citra-emu.org/)
-* [Dolphin](https://dolphin-emu.org/)
-* [Duckstation](https://www.duckstation.org/)
-* [MAME](https://www.mamedev.org/)
-* [melonDS (Standalone)](https://melonds.kuribo64.net/)
-* [mGBA (Standalone)](https://mgba.io/)
-* [PCSX2](https://pcsx2.net/)
-* [PPSSPP](https://www.ppsspp.org/)
-* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
-* [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
-* [RPCS3](https://rpcs3.net/)
-* [Ryujinx](https://ryujinx.org/)
-* [ScummVM](https://www.scummvm.org/)
-* [Vita3K](https://vita3k.org/)
-* [Yuzu](https://yuzu-emu.org/)
-* [Xemu](https://xemu.app/)
-* [Xenia](https://xenia.jp/)
+* [Cemu (Wii U)](https://cemu.info/)
+* [Citra (3DS)](https://citra-emu.org/)
+* [Dolphin (Gamecube and Wii)](https://dolphin-emu.org/)
+* [Duckstation (Playstation 1)](https://www.duckstation.org/)
+* [MAME (Arcade games and more)](https://www.mamedev.org/)
+* [melonDS (Nintendo DS) (Standalone)](https://melonds.kuribo64.net/)
+* [mGBA (Gameboy, Gameboy Color, and Gameboy Advance) (Standalone)](https://mgba.io/)
+* [PCSX2 (Playstation 2)](https://pcsx2.net/)
+* [PPSSP (Playstation Portable](https://www.ppsspp.org/)
+* [Primehack (Metroid Prime Trilogy)](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [Rosalie's Mupen GUI (Nintendo 64)](https://github.com/Rosalie241/RMG)
+* [RPCS3 (Playstation 3)](https://rpcs3.net/)
+* [Ryujinx (Nintendo Switch)](https://ryujinx.org/)
+* [ScummVM (Point and Click Adventures)](https://www.scummvm.org/)
+* [Vita3K (Playstation Vita)](https://vita3k.org/)
+* [Yuzu (Nintendo Switch)](https://yuzu-emu.org/)
+* [Xemu (OG Xbox)](https://xemu.app/)
+* [Xenia (Xbox 360)](https://xenia.jp/)
 
 If you do not see an emulator in the list above, it is likely installed as a Retroarch core. 
 
 Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroarch-cores-used-by-emudeck for a list of Retroarch cores used by EmuDeck. 
-
-You can pick and choose which emulators or tools you want to install through `Custom Mode`. Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install for additional instructions.  
 
 ***
 
