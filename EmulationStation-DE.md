@@ -116,6 +116,14 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
+**An explanation of this new profile**
+
+Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you can't do combo hotkeys easily. 
+
+Previously, if you used ES-DE, you had to manually go into the steam input controller menu and select the profile, change it to a new one whenever you were playing a new system.
+
+With the ES-DE profile, you can just select all of those different profiles directly from ES-DE.
+
 ***
 
 # EmulationStation-DE Tips and Tricks
