@@ -41,7 +41,8 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
           * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
       * [Neko Project II Kai](#neko-project-ii-kai)
           * [Configuring controls](#configuring-controls)
-
+      * [PX68k](#px68k)
+          * [Section 1](#section-1)
 ***
 
 # Getting Started with RetroArch
@@ -437,5 +438,17 @@ Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 Neko Project II Kai, soon:tm:
+
+***
+
+## PX68k
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+
+**PX68k is a Sharp - X68000 Core for RetroArch.**
+
+***
+
+### Section 1
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 ***
