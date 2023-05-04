@@ -389,7 +389,9 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ## Ryujinx (Switch)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#hotkeys-table-of-contents)
 
-N/A
+| Ryujinx                     | Hotkeys                           |
+|----------------------------|------------------------------------|
+|Exit                        |`Steam` + `DPad Left`               |
 
 ***
 
