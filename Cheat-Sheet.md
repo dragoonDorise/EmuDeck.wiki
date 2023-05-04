@@ -54,6 +54,8 @@
       * Scroll down to the system you would like to configure, press `B`, and select your preferred emulator 
 * If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
+* When reading a libretro wiki article, the `System` directory refers to `Emulation/bios`. Treat the `Emulation/bios` folder as the `System` directory and either place your files or create a folder according to the instructions on the various libetro wiki pages
+
 
 ***
 
