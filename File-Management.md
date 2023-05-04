@@ -46,10 +46,11 @@ Fortunately these M3U files are easy to create.
 
 1. In your ROM folder, right click, click `Create New Text File`
 2. Name it `GAMENAME.m3u`
-   * The M3U name can be anything, casing, spelling, etc, are not relevant in the M3U file name
+   * The file name of the M3U file is up to you. However, it is recommended you match the M3U file as closely as possible to the game name so Steam ROM Manager and EmulationStation-DE can scrape the appropriate game art or game info
+   * For example, with the game: `The Legend of Dragoon`, you can name the M3U file, `The Legend of Dragoon.m3u` so Steam ROM Manager or EmulationStation-DE can locate the appropriate art. However, if you name it `LoD.m3u`, neither tool will know how to match `LoD` to `Legend of Dragoon`
 3. Right click the text file, click `Open with Kate` or a text editor of your choice
 4. Place the full file name of each ROM disc including the file extension on a separate line
-   * **IMPORTANT:** If you are using both `.bin` and `.cue` files, only place the `.cue` files in the M3U file. It is recommended you use the EmuDeck compression tool for easier file management. 
+   * **IMPORTANT:** If you are using both `.bin` and `.cue` files, only place the `.cue` files in the M3U file. It is recommended you use the EmuDeck compression tool for easier file management 
    * Example (Using D2 for the Dreamcast):
       * Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
       * M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
