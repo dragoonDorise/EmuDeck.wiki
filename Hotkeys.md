@@ -561,4 +561,9 @@ Previously, if you used ES-DE, you had to manually go into the steam input contr
 
 With the ES-DE profile, you can just select all of those different profiles directly from ES-DE.
 
+**Video Showcase**
+
+https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05-9317-566d39212ac2.mp4
+
+
 ***
