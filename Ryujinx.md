@@ -112,6 +112,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## How to Manage DLC and Updates
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
+**IMPORTANT:** Do not keep your DLC and Update Files in the ROM folder. Steam ROM Manager will try to parse them and the Steam shortcuts created will not work.
+
 1. Place updates and DLC files in `Emulation/storage/ryujinx/patchesAndDlc`
 2. Open Ryujinx, right click the ROM, and click `Manage Title Updates` or `Manage DLC`
    * <img src="https://user-images.githubusercontent.com/108900299/219142644-504c87d3-16a0-44a1-9a18-61c34439120e.png" height="300">
@@ -123,8 +125,6 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
    * DLC: <img src="https://user-images.githubusercontent.com/108900299/219144575-1a3cbe4c-4639-4638-977e-09a700f2dd8d.png" height="300">
 5. Updates will be reflected under the ROM name in the game list, DLC will automatically be applied in-game
    * <img src="https://user-images.githubusercontent.com/108900299/219145134-32c7e4f5-2ad0-4686-a7b1-27ebd49b565a.png" width="500">
-
-**IMPORTANT:** Do not keep your DLC and Update Files in the ROM folder. Steam ROM Manager will try to parse them and the Steam shortcuts created will not work.
 
 ***
 
