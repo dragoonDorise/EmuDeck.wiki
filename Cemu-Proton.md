@@ -16,7 +16,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 ***
 
 
-# Cemu Table of Contents
+# Cemu Proton Table of Contents
 
 1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton-proton#getting-started-with-cemu)
       - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#setting-up-cemu-questionnaire)
@@ -41,7 +41,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 ***
 
 # Getting started with Cemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
@@ -60,7 +60,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## Setting up Cemu Questionnaire
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue. If you use decrypted ROMs, you do not need the following questionnaire. 
 
@@ -86,7 +86,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
@@ -124,7 +124,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 ***
 
 ## The Dangers of Proton
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **IMPORTANT:**
 
@@ -139,7 +139,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Update Cemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **How to Update Cemu**
 
@@ -150,7 +150,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 ***
 
 ## How to Switch Between Cemu Versions
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1.27, and 2.x. 
 
@@ -171,7 +171,7 @@ EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1
 ***
 
 ## How to Launch Cemu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **How to Launch Cemu in Desktop Mode**
 
@@ -182,7 +182,7 @@ EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 * Loadiine (rpx)
     * Three folders (code, content, meta) 
@@ -210,7 +210,7 @@ EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1
 ***
 
 ## How to Convert to WUA
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 The WUA format is a compressed version of the Loadiine format. It contains your base game, DLC, and updates all in one single file. The WUA format is a lot less fuss than the other formats, requires no keys, and is the most friendly format for EmulationStation-DE.
 
@@ -238,7 +238,7 @@ Here's how to convert to WUA:
 ***
 
 ## How to Manage DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 ### Preface
 
@@ -288,7 +288,7 @@ US Breath of the wild for example:
 ***
 
 ## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 Cemu comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cemu`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -310,7 +310,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## Known Issues:
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 * Xenoblade Chronicles X crashes on `1.27.1` with high frequency.
 * Cemu will fail to launch on versions `1.27.1` through `2.0-16` when there's no internet and Gyro is enabled.
@@ -320,12 +320,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # Cemu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
@@ -337,7 +337,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **Prerequisites**
 
@@ -368,7 +368,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 1. Open Cemu
 2. It's recommended you enable multiplayer on a per-game basis. Turning on additional controllers can disable single player controls in a handful of games
@@ -381,7 +381,7 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 ***
 
 ## How to Use the Wii U Pro Controller Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 In some some games, the initial screen will prompt for a controller configuration: `Wii U Gamepad` or `Wii U Pro Controller`. 
 
@@ -403,7 +403,7 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 ***
 
 ## How to Optimize Breath of the Wild
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-proton-table-of-contents)
 
 **IMPORTANT:** You need Version 208 of Breath of the Wild to use FPS++. Read [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-manage-dlc-and-updates) to learn how to install game updates for Cemu. 
 
