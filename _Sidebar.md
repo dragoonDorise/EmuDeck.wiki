@@ -26,7 +26,7 @@
       * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
       * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
       * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
-      * [Cemu (Landing Page)]((https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
+      * [Cemu (Landing Page)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
       * [Cemu (Wii U) (Proton)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Proton)
       * [Cemu (Wii U) (Native)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Native)
       * [Ryujinx (Switch)](https://github.com/dragoonDorise/EmuDeck/wiki/Ryujinx)
