@@ -29,7 +29,7 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 # EmuDeck Cemu Wiki Links
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
-**Looking for the Cemu wiki pages? Select a wiki page below, corresponding to which version of Cemu you are using.**
+**Looking for the Cemu wiki pages? Select a wiki page below. Each correspond to the two different versions of Cemu bundled with EmuDeck.**
 
 **Cemu Proton:** https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Proton
 
