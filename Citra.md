@@ -234,7 +234,7 @@ Here's how to install custom textures for Citra:
 5. Put your texture files directly into this folder
 6. Your texture pack should now be installed
 
-**IMPORTANT:** Outdated guides will recommend enabling `Preload Custom Textures`. Turning on `Preload Textures is no longer recommended and will cause a severe performance hit. 
+**IMPORTANT:** Outdated guides will recommend enabling `Preload Custom Textures`. Turning on `Preload Textures` is no longer recommended and will cause a severe performance hit. 
 
 For a visual on how to install custom textures, watch the following GIF:
 
