@@ -36,7 +36,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-optimize-performance-power-tools)
       - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-configure-multiplayer)
       - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-use-the-wii-u-pro-controller-configuration)
-      - [Breath of the Wild Optimization](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#breath-of-the-wild-optimization)
+      - [How to Optimize Breath of the Wild](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-optimize-breath-of-the-wild)
 
 ***
 
@@ -402,23 +402,27 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 
 ***
 
-## Breath of the Wild Optimization
+## How to Optimize Breath of the Wild
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#cemu-table-of-contents)
 
-1. Open Cemu
-2. Right click `Breath of the Wild`, click "Edit graphic packs"
-3. Open the Mods drop down list
-4. Toggle on FPS++
-5. Select FPS++
-6. Change the mode to "Advanced Settings"
-7. Change the Framerate Limit to 40FPS
+**IMPORTANT:** You need Version 208 of Breath of the Wild to use FPS++. Read [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-manage-dlc-and-updates) to learn how to install game updates for Cemu. 
+
+### How to Configure Cemu
+
+1. In Desktop Mode, open `Cemu (Proton)`
+2. Right click `Breath of the Wild`, click `Edit graphic packs`
+    * <img src="https://user-images.githubusercontent.com/108900299/236599757-fe0abb1f-2228-43f8-af5d-0aa0270df2cb.png" height="300">  
+3. Click the `+` to the left of `Mods` 
+4. Check the box to the left of `FPS++`
+5. Change the mode to `Advanced Settings`
+7. Change the `Framerate Limit` to `40FPS`
+    * <img src="https://user-images.githubusercontent.com/108900299/236599850-75b95b08-252d-467a-b586-4c12f079bb12.png" height="300">
 8. Close out of Cemu
-9. Open Breath of the Wild in game mode
-10. Click the "..." (the QAM) button
-11. Click the battery icon
-12. Click "Advanced View"
-13. Turn on "Use per-game profile"
-14. Set the refresh rate to 40
-15. Your game should now be running at a stable 40 FPS (with temporary occasional hiccups in new areas while it compiles shaders)
+
+### How to Configure Game Mode
+
+* Read [How to Optimize Performance](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild. 
+
+After doing the steps in the above two sections, Breath of the Wild will run at a stable 40 FPS with temporary occasional hiccups in new areas while it compiles shaders.
 
 ***
