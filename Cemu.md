@@ -19,6 +19,7 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 - [EmuDeck Cemu Wiki Links](#emudeck-cemu-wiki-links)
 - [How do I download Native Cemu?](#how-do-i-download-native-cemu)
 - [What is the difference between the proton and the native version?](#what-is-the-difference-between-the-proton-and-the-native-version)
+- [Which Cemu version should I use?](#which-cemu-version-should-i-use)
 - [How do I know which Cemu is which?](#how-do-i-know-which-cemu-is-which)
 - [How do I select which version of Cemu to use in Game Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-game-mode)
 - [How do I select which version of Cemu to use in Desktop Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-desktop-mode)
@@ -64,6 +65,15 @@ The foreseeable future should see improvements and eventual parity with native C
 
 * Read: https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#game-compatibility
 
+
+*** 
+
+### Which Cemu version should I use?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
+
+It is up to you. Both versions of Cemu are bundled with EmuDeck to allow the user to choose. Be sure to read [What is the difference between the proton and the native version?](#what-is-the-difference-between-the-proton-and-the-native-version) as well.
+
+Generally, it is **recommended** to select Cemu Native over Cemu Proton. There is less fuss with Proton layers and prefixes and the two versions are mostly similar at this point. 
 
 *** 
 
