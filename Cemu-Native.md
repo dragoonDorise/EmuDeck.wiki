@@ -414,7 +414,7 @@ In order to use Cemu Native through EmulationStation-DE, you will have to enable
 ### How to Configure Game Mode
 
 1. In Game Mode, open Breath of the Wild
-2.  the "..." (the QAM) button
+2. Click the "..." (the QAM) button
 3. Click the battery icon
 4. Click "Advanced View"
 5. Turn on "Use per-game profile"
