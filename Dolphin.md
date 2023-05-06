@@ -97,9 +97,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **How to Update Dolphin**
 
-* Update through `Discover` (Shopping bag icon)
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
-
+* Run `Update Emulators & Tools` in `EmuDeck`
 
 ***
 
@@ -139,14 +138,13 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
+
 | Hotkey                       | Dolphin                             |
 |------------------------------|-------------------------------------|
 | Menu                         | N/A                                 |
 | Exit                         | `Select` + `Start`                  |
 | Pause/Unpause                | `Select` + `A`                      |
-| Fast Forward (Hold)          | `Start` + `R2`                      |
-| Increase Emulator Speed      | `Select` + `R2`                     |
-| Decrease Emulator Speed      | `Select` + `L2`                     |
+| Fast Forward (Hold)          | `Select` + `R2`                     |
 | Save State                   | `Select` + `R1`                     |
 | Load State                   | `Select` + `L1`                     |
 | Next Save Slot               | `Start` + `R1`                      |
@@ -164,6 +162,13 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 | Increase Internal Resolution | `Start` + `DPAD Up`                 |
 | Decrease Internal Resolution | `Start` + `DPAD Down`               |
 | Reset                        | `A` + `B` + `X` + `Y` + `L1` + `R1` |
+| Unlock FPS*                  | `Start` +  `R2`                     |
+| Increase Emulator Speed*     | `Select` + `R2`                     |
+| Decrease Emulator Speed*     | `Select` + `L2`                     |
+
+**IMPORTANT**
+
+* A `*` next to the hotkey means it is only mapped in the EmuDeck Beta
 
 **List of Wii Profiles Included with EmuDeck**
 
@@ -462,30 +467,35 @@ AspectRatio = 2
 
 **Tutorial**
 
-1. Place your Riivolution patch in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Riivolution/`
-   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.   
+**Note:** You will need the base game of the respective Riivolution patch to apply the patch. For example, the Riivolution patch `Newer Super Mario Bros. Wii.` requires a copy of the `New Super Mario Bros. Wii` ROM in `Emulation/roms/wii`. 
+
+## Riivolution Patch - Content
+
+If your Riivolution patch includes additional content, follow the below steps. If not, skip to the next section. 
+
+1. Place your Riivolution content folder in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load`
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+
+**This may not apply to all Riivolution patches, read any attached instructions or the associated website for further help.**
+
+## Riivolution Patch - XML File
+
+1. Place your Riivolution patch file in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Riivolution/`
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+   * A Riivolution patch file is generally a `.xml` file
 2. Open the Dolphin Emulator 
 3. Right click the base game and select `Start with Riivolution patches...`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005481-c5f7922b-e5b4-4f94-96ab-e3f281648f5d.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/209005481-c5f7922b-e5b4-4f94-96ab-e3f281648f5d.png" height="300">
 4. Click `Open Riivolution XML...` and select a Riivolution patch
 5. Click `Save as Preset...`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005702-5af85a1e-52cb-4e6a-999b-5a5210acfecc.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/209005702-5af85a1e-52cb-4e6a-999b-5a5210acfecc.png" height="300">
 6. Name the preset with a `.json` file extension
-   1. The name of the preset itself does not matter
-   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
+   * The file name of the JSON file is up to you. However, it is recommended you match the JSON file as closely as possible to the Riivolution patch name so Steam ROM Manager and EmulationStation-DE can scrape the appropriate game art or game info
+   * <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
 7. Save your preset file with a `.json` file extension to `Emulation/roms/wii`
-8. Your Riivolution patch should now be playable as a stand-alone game
-
-**Optional - Steam ROM Manager**
-
-1. Open Steam ROM Manager
-2. Select the `Nintendo Wii - Dolphin` Parser on the left
-3. Under `User's Glob`, add a `|` at the end, add a `.json` after the `|`, everything should be inside of the parentheses
-    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/209006289-301c548c-bf1d-4691-97bc-8bdb3a2358ee.png" height="300">
-4. Save the parser
-5. Generate and save an app list
-   1. Verify that your Riivolution patch is in the app list
-6. Return to Game Mode and your Riivolution patch should now be playable
+   * <img src="https://user-images.githubusercontent.com/108900299/236645287-aceeabe8-c7dc-4770-af5d-ea32ac6aab8f.png" height="300">
+8. Your Riivolution patch will now be playable as a stand-alone game
+   * Parse it through Steam ROM Manager or play it through EmulationStation-DE
 
 ***
 
