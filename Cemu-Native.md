@@ -29,6 +29,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 2. [Common Issues](#common-issues)
       - [Game Compatibility](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#game-compatibility)
+      - [Cemu Version Issues](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-version-issues)
 
 3. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-tips-and-tricks)
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-gyro)
@@ -281,6 +282,17 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 This section collects which games currently do not work on the native version of Cemu. These games likely work on the proton version of Cemu.
 
 * Tekken Tag Tournament 2 
+  * Date added to this page: May 6th, 2023 
+
+***
+
+## Cemu Version Issues
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#table-of-contents)
+
+This section collects a version history of Cemu and seeks to detail compatibility and general issues with the emulator
+
+* Cemu Version 2.0.36
+  * No Known Issues
   * Date added to this page: May 6th, 2023 
 
 ***
