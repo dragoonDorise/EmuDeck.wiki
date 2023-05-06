@@ -421,7 +421,13 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 
 ### How to Configure Game Mode
 
-* Read [How to Optimize Performance](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild. 
+1. In Game Mode, open Breath of the Wild
+2. Click the "..." (the QAM) button
+3. Click the battery icon
+4. Click "Advanced View"
+5. Turn on "Use per-game profile"
+6. Set the refresh rate to 40
+7. Read [How to Optimize Performance](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-proton#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild
 
 After doing the steps in the above two sections, Breath of the Wild will run at a stable 40 FPS with temporary occasional hiccups in new areas while it compiles shaders.
 
