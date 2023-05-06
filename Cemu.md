@@ -22,7 +22,7 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 
 ***
 
-## What's the difference between the proton and the native version?
+## What is the difference between the proton and the native version?
 
 Up until the end of 2022, Cemu only provided a Windows version. EmuDeck bundled this windows version and created a script to run it through Proton. At the end of 2022, Cemu released a native Linux version as an AppImage. The AppImage released in a beta state and still had issues, both with general emulation and game compatibility. 
 
