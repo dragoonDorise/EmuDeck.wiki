@@ -23,7 +23,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
       - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-update-cemu)
-      - [How to Swap out Cemu Versions](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-swap-out-cemu-versions)
+      - [How to Switch Between Cemu Versions](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-switch-between-cemu-versions)
       - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
@@ -149,7 +149,7 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 
 ***
 
-## How to Swap out Cemu Versions
+## How to Switch Between Cemu Versions
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1.27, and 2.x. 
