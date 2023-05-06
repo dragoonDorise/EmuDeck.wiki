@@ -1,5 +1,7 @@
 # Cemu is a Wii U Emulator.
 
+# Welcome to the landing page for Cemu. 
+
 Website: https://cemu.info/
 
 Github: https://github.com/cemu-project/Cemu
