@@ -99,8 +99,8 @@ Select the corresponding parsers.
 
 **Cemu Proton Parsers:**
 
-* `Nintendo WiiU - Cemu (.rpx)`
-* `Nintendo WiiU - Cemu (.wud, .wux, .wua)`
+* `Nintendo WiiU - Cemu (.rpx) - Proton`
+* `Nintendo WiiU - Cemu (.wud, .wux, .wua) - Proton`
 
 **Cemu Native Parsers:**
 
