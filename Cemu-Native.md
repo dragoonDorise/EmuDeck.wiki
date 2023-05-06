@@ -289,7 +289,7 @@ This section collects which games currently do not work on the native version of
 ## Cemu Version Issues
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#table-of-contents)
 
-This section collects a version history of Cemu and seeks to detail compatibility and general issues with the emulator
+This section collects a version history of Cemu and seeks to detail compatibility and general issues with the emulator.
 
 * Cemu Version 2.0.36
   * No Known Issues
