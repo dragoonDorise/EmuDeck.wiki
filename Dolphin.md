@@ -465,11 +465,9 @@ AspectRatio = 2
 ## How to Use Riivolution Patches
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
-**Tutorial**
-
 **Note:** You will need the base game of the respective Riivolution patch to apply the patch. For example, the Riivolution patch `Newer Super Mario Bros. Wii.` requires a copy of the `New Super Mario Bros. Wii` ROM in `Emulation/roms/wii`. 
 
-## Riivolution Patch - Content
+### Riivolution Patch - Content
 
 If your Riivolution patch includes additional content, follow the below steps. If not, skip to the next section. 
 
@@ -478,7 +476,7 @@ If your Riivolution patch includes additional content, follow the below steps. I
 
 **This may not apply to all Riivolution patches, read any attached instructions or the associated website for further help.**
 
-## Riivolution Patch - XML File
+### Riivolution Patch - XML File
 
 1. Place your Riivolution patch file in  `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load/Riivolution/`
    * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
