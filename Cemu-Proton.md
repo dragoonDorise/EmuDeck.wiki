@@ -23,6 +23,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
       - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#configuration)
       - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#the-dangers-of-proton)
       - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-update-cemu)
+      - [How to Swap out Cemu Versions](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-swap-out-cemu-versions)
       - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-launch-cemu-in-desktop-mode)
       - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#file-formats)
       - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#how-to-convert-to-wua)
@@ -145,6 +146,27 @@ Do not open the `Compatibility` screen in `Game Mode`. Do not touch any of the s
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `Cemu.exe` 
   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-swap-out-appimages-and-binaries for instructions. 
+
+***
+
+## How to Swap out Cemu Versions
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
+
+EmuDeck includes a feature that allows you to swap between Cemu 1.26 (stable), 1.27, and 2.x. 
+
+**To swap between versions**
+
+1. Open EmuDeck
+2. Click the `Manage Emulators` button
+3. Click `Update your Emulators`
+4. Click `Update AppImages and Binaries`
+   * This includes the Windows version of Cemu
+5. Check `Nintendo WiiU Emu (Proton)`
+   * <img src="https://user-images.githubusercontent.com/108900299/236591838-e15dccf3-d001-423d-8357-a20e7b4ec028.png" height="300">
+6. Select which Cemu version you would like to use
+   * <img src="https://user-images.githubusercontent.com/108900299/236591942-ff2bedcc-f45e-44bb-8216-edfb21967fb7.png" height="300">
+   * **IMPORTANT:** The GitHub link is the latest 2.x version of Cemu (version 2.0.36 in this image)
+   * **IMPORTANT:** The GitHub link/2.x version of Cemu is still the Windows version of Cemu, the link does not refer to the native version
 
 ***
 
