@@ -14,15 +14,6 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 
 ***
 
-# EmuDeck Cemu Wiki Links
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
-
-**Cemu Proton:** https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Proton
-
-**Cemu Native:** https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Native
-
-***
-
 # Cemu Table of Contents
 
 - [EmuDeck Cemu Wiki Links](#emudeck-cemu-wiki-links)
@@ -31,6 +22,17 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 - [How do I know which Cemu is which?](#how-do-i-know-which-cemu-is-which)
 - [How do I select which version of Cemu to use in Game Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-game-mode)
 - [How do I select which version of Cemu to use in Desktop Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-desktop-mode)
+
+***
+
+# EmuDeck Cemu Wiki Links
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
+
+**Cemu Proton:** https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Proton
+
+**Cemu Native:** https://github.com/dragoonDorise/EmuDeck/wiki/Cemu-Native
+
+
 
 ***
 
