@@ -83,12 +83,12 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 Select the corresponding parsers. 
 
-**Cemu Native Parsers:**
+**Cemu Proton Parsers:**
 
 * `Nintendo WiiU - Cemu (.rpx)`
 * `Nintendo WiiU - Cemu (.wud, .wux, .wua)`
 
-**Cemu Proton Parsers:**
+**Cemu Native Parsers:**
 
 * `Nintendo WiiU - Cemu (.rpx) - Native`
 * `Nintendo WiiU - Cemu (.wud, .wux, .wua) - Native`
