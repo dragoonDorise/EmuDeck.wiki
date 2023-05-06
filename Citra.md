@@ -25,6 +25,7 @@ Compatibility List: https://citra-emu.org/game/
       - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
       - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
       - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
+      - [How to Use Cheats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-use-cheats)
       - [How to Configure Bottom Screen as PiP](#how-to-configure-bottom-screen-as-pip)
       - [How to Configure Bottom Screen With Opacity](#how-to-configure-bottom-screen-with-opacity)
 
@@ -222,27 +223,48 @@ Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via E
 
 Here's how to install custom textures for Citra:
 
-1. Open the Citra emulator. Click `Emulation` in the top left. Click `Configuration`, `Graphics`, and check `Use Custom Textures`
-   1. `Preload Custom Textures` is generally recommended as well but in the current version of Citra, it crashes the emulator. Read the explanation below the tutorial for additional detail.
-   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196013341-d75408b8-2295-4946-a315-10c2186c90f2.png" height="300">
-2. Open https://3ds.jdbye.com/?details=USA&split=0&display=0 in a browser, and note down the `Title ID` for the game you would like to install custom textures for. 
+1. Open the Citra emulator. Click `Emulation` in the top left. Click `Configuration`, `Graphics`, and check both `Use Custom Textures` and `Async Custom Texture Loading`
+   1. `Preload Custom Textures` is no longer recommended. Leave `Preload Custom Textures` off
+   2. <img src="https://user-images.githubusercontent.com/108900299/236593948-5a918187-27a7-4f5f-ac64-3b3147be8825.png" height="300">
+2. Open https://3ds.jdbye.com/?details=USA&split=0&display=0 in a browser, and note down the `Title ID` for the game you would like to install custom textures for
 3. Open `/home/deck/.var/app/org.citra_emu.citra/data/citra-emu/load/textures`
-   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.  
-   2. If the `load` and `textures` folder do not exist, create them.
-4. In the `textures` folder from Step 3, create a folder matching the `TitleID` from Step 2.
-5. Put your texture files directly into this folder.
-6. Your texture pack should now be installed. 
+   1. `~/.var` is an invisible folder by default. In Dolphin (file manager), click the `☰` (hamburger menu) in the top right, click "view hidden files" to see these folders.
+   2. If the `load` and `textures` folder do not exist, create them
+4. In the `textures` folder from Step 3, create a folder matching the `TitleID` from Step 2
+5. Put your texture files directly into this folder
+6. Your texture pack should now be installed
 
-**IMPORTANT:** There is a current bug where turning on `Preload Textures` will crash the game if it is being launched from a shortcut made by Steam ROM Manager or EmulationStation-DE. 
-
-There are two workarounds:
-
-* Turn off `Preload Textures`. Turning off `Preload Textures` may negatively impact performance.
-* Turn on `Preload Textures` and launch your game directly from Citra instead of through a shortcut made by Steam ROM Manager or EmulationStation-DE. 
+**IMPORTANT:** Outdated guides will recommend enabling `Preload Custom Textures`. Turning on `Preload Textures is no longer recommended and will cause a severe performance hit. 
 
 For a visual on how to install custom textures, watch the following GIF:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/81df29947ca5665637ea98df4d02630a37bf07ea/GIFs/How%20to%20Install%20Custom%20Textures%20for%20Citra.gif" height="400">
+
+***
+
+## How to Use Cheats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+
+
+**Cheat Sources**
+
+_This list is not exhaustive_
+
+* https://github.com/iSharingan/CTRPF-AR-CHEAT-CODES/tree/master/Cheats
+
+### How to Use Cheats
+
+1. In Desktop Mode, open Citra
+2. Right click a game of your choice, click `Properties`
+   * <img src="https://user-images.githubusercontent.com/108900299/236593492-91df7ce3-efae-4bb7-a559-7c252637a2e4.png" height="300">
+3. Click the `Cheats` tab
+   * <img src="https://user-images.githubusercontent.com/108900299/236593531-c045ab6e-3779-4c5a-b6ce-0af4a243f121.png" height="300">
+4. Click `Add Cheat`
+5. Name the cheat and add the code to the box under `Code:`
+   * <img src="https://user-images.githubusercontent.com/108900299/236593755-85163908-cc80-4684-a343-01f180f14365.png" height="300">
+6. Click Save in the top right
+7. Check the box to the left of the cheat to enable it
+   * <img src="https://user-images.githubusercontent.com/108900299/236593806-1f8973a4-cd67-4c35-b18e-14a5fbb30105.png" height="300"> 
 
 ***
 
@@ -255,31 +277,103 @@ Citra allows you to configure the bottom screen as a sort of PiP (Picture in Pic
 
 **Here's How**
 
-(Add specific steps)
+1. Open the folder: `/home/deck/.var/app/org.citra_emu.citra/config/citra-emu/`
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+2. Right click `qt-config.ini`, and click `Open with Kate` or a text editor of your choice
+3. Locate the `[Layout]` section
+4. Replace the content of the `[Layout]` section with the below text:
+```
+[Layout]
+anaglyph_shader_name=dubois (builtin)
+anaglyph_shader_name\default=true
+custom_bottom_bottom=800
+custom_bottom_bottom\default=true
+custom_bottom_left=520
+custom_bottom_left\default=true
+custom_bottom_right=760
+custom_bottom_right\default=true
+custom_bottom_top=620
+custom_bottom_top\default=true
+custom_layout=true
+custom_layout\default=true
+custom_second_layer_opacity=33
+custom_second_layer_opacity\default=true
+custom_top_bottom=784
+custom_top_bottom\default=true
+custom_top_left=0
+custom_top_left\default=true
+custom_top_right=1280
+custom_top_right\default=true
+custom_top_top=16
+custom_top_top\default=true
+factor_3d=0
+factor_3d\default=true
+filter_mode=true
+filter_mode\default=true
+large_screen_proportion=@Variant(\0\0\0\x87@\x80\0\0)
+large_screen_proportion\default=true
+layout_option=1
+layout_option\default=false
+mono_render_option=0
+mono_render_option\default=true
+pp_shader_name=none (builtin)
+pp_shader_name\default=true
+render_3d=0
+render_3d\default=true
+swap_screen=false
+swap_screen\default=true
+upright_screen=false
+upright_screen\default=true
+```
+5. (Optional) To move the PiP screen up, try setting `custom_top_top=0` and `custom_top_bottom=768`
+6. Save and exit out of the text file, Citra will now be using the bottom screen as PiP
 
-1.
-
-qt-config: 
+**Note:** To revert back to defaults, the default `[Layout]` section is: 
 
 ```
 [Layout]
-custom_top_bottom=784
+anaglyph_shader_name=dubois (builtin)
+anaglyph_shader_name\default=true
+custom_bottom_bottom=480
+custom_bottom_bottom\default=true
+custom_bottom_left=40
+custom_bottom_left\default=true
+custom_bottom_right=360
+custom_bottom_right\default=true
+custom_bottom_top=240
+custom_bottom_top\default=true
+custom_layout=false
+custom_layout\default=true
+custom_second_layer_opacity=100
+custom_second_layer_opacity\default=true
+custom_top_bottom=240
+custom_top_bottom\default=true
 custom_top_left=0
-custom_top_right=1280
-custom_top_top=16
-custom_bottom_bottom=800
-custom_bottom_left=520
-custom_bottom_right=760
-custom_bottom_top=620
-custom_second_layer_opacity=33
-custom_layout=true
-layout_option=1
+custom_top_left\default=true
+custom_top_right=400
+custom_top_right\default=true
+custom_top_top=0
+custom_top_top\default=true
+factor_3d=0
+factor_3d\default=true
+filter_mode=true
+filter_mode\default=true
+large_screen_proportion=@Variant(\0\0\0\x87@\x80\0\0)
+large_screen_proportion\default=true
+layout_option=2
 layout_option\default=false
+mono_render_option=0
+mono_render_option\default=true
+pp_shader_name=none (builtin)
+pp_shader_name\default=true
+render_3d=0
+render_3d\default=true
+swap_screen=false
+swap_screen\default=true
+upright_screen=false
+upright_screen\default=true
 ```
 
-```
-yup you can move up the screen a bit. if you want to keep the same 5:3 aspect ratio, set custom_top_top=0 and custom_top_bottom=768
-```
 
 ***
 
@@ -296,28 +390,101 @@ A recent update of Citra allows the ability to set the opacity on the bottom scr
  
 **Here's How**
 
-(Add specific steps)
+1. Open the folder: `/home/deck/.var/app/org.citra_emu.citra/config/citra-emu/`
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+2. Right click `qt-config.ini`, and click `Open with Kate` or a text editor of your choice
+3. Locate the `[Layout]` section
+4. Replace the content of the `[Layout]` section with the below text:
+```
+[Layout]
+anaglyph_shader_name=dubois (builtin)
+anaglyph_shader_name\default=true
+custom_bottom_bottom=800
+custom_bottom_bottom\default=true
+custom_bottom_left=520
+custom_bottom_left\default=true
+custom_bottom_right=760
+custom_bottom_right\default=true
+custom_bottom_top=620
+custom_bottom_top\default=true
+custom_layout=true
+custom_layout\default=true
+custom_second_layer_opacity=33
+custom_second_layer_opacity\default=true
+custom_top_bottom=784
+custom_top_bottom\default=true
+custom_top_left=0
+custom_top_left\default=true
+custom_top_right=1280
+custom_top_right\default=true
+custom_top_top=16
+custom_top_top\default=true
+factor_3d=0
+factor_3d\default=true
+filter_mode=true
+filter_mode\default=true
+large_screen_proportion=@Variant(\0\0\0\x87@\x80\0\0)
+large_screen_proportion\default=true
+layout_option=1
+layout_option\default=false
+mono_render_option=0
+mono_render_option\default=true
+pp_shader_name=none (builtin)
+pp_shader_name\default=true
+render_3d=0
+render_3d\default=true
+swap_screen=false
+swap_screen\default=true
+upright_screen=false
+upright_screen\default=true
+```
+5. To adjust the PiP opacity, the opacity can be any integer between 1-100
+6. Save and exit out of the text file, Citra will now be using the bottom screen as PiP with custom opacity
 
-qt-config: 
+**Note:** To revert back to defaults, the default `[Layout]` section is: 
 
 ```
 [Layout]
-custom_top_bottom=784
+anaglyph_shader_name=dubois (builtin)
+anaglyph_shader_name\default=true
+custom_bottom_bottom=480
+custom_bottom_bottom\default=true
+custom_bottom_left=40
+custom_bottom_left\default=true
+custom_bottom_right=360
+custom_bottom_right\default=true
+custom_bottom_top=240
+custom_bottom_top\default=true
+custom_layout=false
+custom_layout\default=true
+custom_second_layer_opacity=100
+custom_second_layer_opacity\default=true
+custom_top_bottom=240
+custom_top_bottom\default=true
 custom_top_left=0
-custom_top_right=1280
-custom_top_top=16
-custom_bottom_bottom=800
-custom_bottom_left=520
-custom_bottom_right=760
-custom_bottom_top=620
-custom_second_layer_opacity=33
-custom_layout=true
-layout_option=1
+custom_top_left\default=true
+custom_top_right=400
+custom_top_right\default=true
+custom_top_top=0
+custom_top_top\default=true
+factor_3d=0
+factor_3d\default=true
+filter_mode=true
+filter_mode\default=true
+large_screen_proportion=@Variant(\0\0\0\x87@\x80\0\0)
+large_screen_proportion\default=true
+layout_option=2
 layout_option\default=false
-```
-
-```
-here is my layout config as shown in the screenshots. the opacity can be any integer between 1-100. be sure to remove the default=true lines
+mono_render_option=0
+mono_render_option\default=true
+pp_shader_name=none (builtin)
+pp_shader_name\default=true
+render_3d=0
+render_3d\default=true
+swap_screen=false
+swap_screen\default=true
+upright_screen=false
+upright_screen\default=true
 ```
 
 ***
