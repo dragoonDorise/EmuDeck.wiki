@@ -16,27 +16,27 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 # Cemu Native Table of Contents
 
-1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#getting-started-with-cemu)
-      - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#setting-up-cemu-questionnaire)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#configuration)
-      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#the-dangers-of-proton)
-      - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-update-cemu)
-      - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-launch-cemu-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#file-formats)
-      - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-convert-to-wua)
-      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-manage-dlc-and-updates)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#hotkeys)
+1. [Getting started with Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#getting-started-with-cemu)
+      - [Setting up Cemu Questionnaire](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#setting-up-cemu-questionnaire)
+      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#configuration)
+      - [The Dangers of Proton](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#the-dangers-of-proton)
+      - [How to Update Cemu](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-update-cemu)
+      - [How to Launch Cemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-launch-cemu-in-desktop-mode)
+      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#file-formats)
+      - [How to Convert to WUA](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-convert-to-wua)
+      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-manage-dlc-and-updates)
+      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#hotkeys)
 
 2. [Common Issues](#common-issues)
-      - [Game Compatibility](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#game-compatibility)
+      - [Game Compatibility](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#game-compatibility)
 
-3. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#cemu-tips-and-tricks)
-      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-optimize-performance-power-tools)
-      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-configure-multiplayer)
-      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-use-the-wii-u-pro-controller-configuration)
+3. [Cemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#cemu-tips-and-tricks)
+      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-gyro)
+      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-performance-power-tools)
+      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-configure-multiplayer)
+      - [How to Use the Wii U Pro Controller Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-use-the-wii-u-pro-controller-configuration)
       - [How to Configure Cemu Native to Work With EmulationStation-DE](#how-to-configure-cemu-native-to-work-with-emulationstation-de)
-      - [How to Optimize Breath of the Wild](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-optimize-breath-of-the-wild)
+      - [How to Optimize Breath of the Wild](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-breath-of-the-wild)
 ***
 
 # Getting started with Cemu
@@ -385,7 +385,7 @@ In order to use Cemu Native through EmulationStation-DE, you will have to enable
 ## How to Optimize Breath of the Wild
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-proton#cemu-table-of-contents)
 
-**IMPORTANT:** You need Version 208 of Breath of the Wild to use FPS++. Read [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-manage-dlc-and-updates) to learn how to install game updates for Cemu. 
+**IMPORTANT:** You need Version 208 of Breath of the Wild to use FPS++. Read [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-manage-dlc-and-updates) to learn how to install game updates for Cemu. 
 
 ### How to Configure Cemu
 
@@ -401,7 +401,7 @@ In order to use Cemu Native through EmulationStation-DE, you will have to enable
 
 ### How to Configure Game Mode
 
-* Read [How to Optimize Performance](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native-native#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild. 
+* Read [How to Optimize Performance](https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild. 
 
 After doing the steps in the above two sections, Breath of the Wild will run at a stable 40 FPS with temporary occasional hiccups in new areas while it compiles shaders.
 
