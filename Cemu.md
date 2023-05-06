@@ -26,7 +26,7 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 # Cemu Table of Contents
 
 - [EmuDeck Cemu Wiki Links](#emudeck-cemu-wiki-links)
-- [How do I download Native Cemu?](#how-do-i-download-native-cemu)
+- [How do I download native Cemu?](#how-do-i-download-native-cemu)
 - [What is the difference between the proton and the native version?](#what-is-the-difference-between-the-proton-and-the-native-version)
 - [How do I know which Cemu is which?](#how-do-i-know-which-cemu-is-which)
 - [How do I choose which version of Cemu to use in Game Mode?](#how-do-i-choose-which-version-of-cemu-to-use-in-game-mode)
@@ -34,7 +34,7 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 
 ***
 
-### How do I download Native Cemu?
+### How do I download native Cemu?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 1. In Desktop Mode, open the EmuDeck Application
