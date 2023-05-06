@@ -465,7 +465,7 @@ AspectRatio = 2
 ## How to Use Riivolution Patches
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
 
-**Note:** You will need the base game of the respective Riivolution patch to apply the patch. For example, the Riivolution patch `Newer Super Mario Bros. Wii.` requires a copy of the `New Super Mario Bros. Wii` ROM in `Emulation/roms/wii`. 
+**Note:** You will need the base game of the respective Riivolution patch to apply the patch. For example, the Riivolution patch `Newer Super Mario Bros. Wii` requires a copy of the `New Super Mario Bros. Wii` ROM in `Emulation/roms/wii`. 
 
 ### Riivolution Patch - Content
 
@@ -492,6 +492,7 @@ If your Riivolution patch includes additional content, follow the below steps. I
    * <img src="https://user-images.githubusercontent.com/108900299/209005860-46fa8e50-97d8-4174-ad04-350928e3d789.png" height="300">
 7. Save your preset file with a `.json` file extension to `Emulation/roms/wii`
    * <img src="https://user-images.githubusercontent.com/108900299/236645287-aceeabe8-c7dc-4770-af5d-ea32ac6aab8f.png" height="300">
+   * If the bottom left box to append `.json` does not exist, you can instead type the full name and add `.json` manually at the end of the full name. For example, `Newer Super Mario Bros. Wii`, type `Newer Super Mario Bros. Wii.json` into the box
 8. Your Riivolution patch will now be playable as a stand-alone game
    * Parse it through Steam ROM Manager or play it through EmulationStation-DE
 
