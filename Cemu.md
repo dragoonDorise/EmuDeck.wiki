@@ -26,15 +26,15 @@ To try out the native version of Cemu, open the EmuDeck application, click the `
 # Cemu Table of Contents
 
 - [EmuDeck Cemu Wiki Links](#emudeck-cemu-wiki-links)
-- [How do I download native Cemu?](#how-do-i-download-native-cemu)
+- [How do I download Native Cemu?](#how-do-i-download-native-cemu)
 - [What is the difference between the proton and the native version?](#what-is-the-difference-between-the-proton-and-the-native-version)
 - [How do I know which Cemu is which?](#how-do-i-know-which-cemu-is-which)
-- [How do I select which version of Cemu to use in Game Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-game-mode)
-- [How do I select which version of Cemu to use in Desktop Mode?](#how-do-i-select-which-version-of-cemu-to-use-in-desktop-mode)
+- [How do I choose which version of Cemu to use in Game Mode?](#how-do-i-choose-which-version-of-cemu-to-use-in-game-mode)
+- [How do I choose which version of Cemu to use in Desktop Mode?](#how-do-i-choose-which-version-of-cemu-to-use-in-desktop-mode)
 
 ***
 
-### How do I download native Cemu?
+### How do I download Native Cemu?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 1. In Desktop Mode, open the EmuDeck Application
@@ -56,6 +56,11 @@ EmuDeck only started to bundle the native version of Cemu with EmuDeck 2.1, rele
 
 The foreseeable future should see improvements and eventual parity with native Cemu and a full migration in EmuDeck from the Windows version. 
 
+**Cemu Native Game Compatibility**
+
+* Read: https://github.com/dragoonDorise/EmuDeck/wiki/cemu-native#game-compatibility
+
+
 *** 
 
 ### How do I know which Cemu is which?
@@ -69,7 +74,7 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 ***
 
-### How do I select which version of Cemu to use in Game Mode?
+### How do I choose which version of Cemu to use in Game Mode?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 #### Steam ROM Manager
@@ -96,7 +101,7 @@ Select the corresponding parsers.
 
 ***
 
-### How do I select which version of Cemu to use in Desktop Mode?
+### How do I choose which version of Cemu to use in Desktop Mode?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
 
 1. In Desktop Mode, press the Steam icon in the bottom left of the taskbar to open the Applications Launcher
