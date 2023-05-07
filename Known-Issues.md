@@ -2,7 +2,7 @@
 
 ***
 
-## RPCS3 - games do not launch from Steam - May 2nd, 2023
+## RPCS3 - games do not launch from Steam - May 7th, 2023
 
 A recent update of RPCS3 (Flatpak) broke RPCS3.
  
