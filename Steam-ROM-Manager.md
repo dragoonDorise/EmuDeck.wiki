@@ -124,7 +124,7 @@ If you used the remove all button and entries weren't removed, but they were unc
 This is due to some backend changes in a recent Steam Rom Manager update. The easiest way to deal with this will be to use the remove function.
 Open Steam Rom Manager, make sure all parsers are enabled. Parse, then hit `Remove from Steam`. This should take care of it. For any stragglers you can remove them manually.
 
-The other option (removes non-steam all entries, regardless as to how they were added):
+The other option (removes all non-steam entries, regardless as to how they were added):
 1. Exit steam
 2. Navigate to `~/.steam/steam/userdata/YOURSTEAMUSERID/`
 3. Delete the `config` folder
