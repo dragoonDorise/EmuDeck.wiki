@@ -15,6 +15,8 @@ The latest update (May 7th) of the RPCS3 Flatpak is not behaving as expected due
 2. In Desktop Mode, open Konsole
 3. Paste the below line, and press enter
    * `flatpak update --commit=5e4c8f25c5c274f071ff35ee417961253b2f8105cfafa89c9ef10247a8248579 net.rpcs3.RPCS3`
+   * <img src="https://user-images.githubusercontent.com/108900299/236891303-43322a07-4e79-4df7-ad50-2cde155eaea3.png" height="300">
+
 
 
 ***
