@@ -1,12 +1,14 @@
 # Known Issues: What's wrong with my emulator?!
 
+**Note:** Each section of this page includes the date it was added to this page in its header. 
+
 ***
 
-## RPCS3 - games do not launch from Steam - May 7th, 2023
+## RPCS3 - emulator does not work - May 7th, 2023
 
-A recent update of RPCS3 (Flatpak) broke RPCS3.
- 
-To fix this, you will need to roll-back to the April 28th, 2023 update of RPCS3.
+The latest update (May 7th) of the RPCS3 Flatpak is not behaving as expected due to a missing dependency. If you recently updated RPCS3 and the emulator no longer launches, you will need to roll-back to the April 28th, 2023 update of RPCS3.  
+
+**Here's How**
 
 1. (Optional), if you have not updated EmuDeck or run a custom reset, you will need to open the EmuDeck application, click `Manage Emulators`, click `RPCS3`, and click `ReInstall/Update`
    * This will not touch any of your RPCS3 configurations. This will switch RPCS3 from a system installed Flatpak to a user installed Flatpak
