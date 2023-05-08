@@ -41,7 +41,7 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
           * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
       * [Neko Project II Kai](#neko-project-ii-kai)
           * [Configuring controls](#configuring-controls)
-      * [PPSSPP RetroArch Core](#ppsspp-retroarch-core]
+      * [PPSSPP RetroArch Core](#ppsspp-retroarch-core)
           * [How to Download Asset Files (Required)](#how-to-download-asset-files-required)
       * [PX68k](#px68k)
           * [Section 1](#section-1)
