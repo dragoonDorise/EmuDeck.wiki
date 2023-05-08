@@ -21,7 +21,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
 2. [Common Issues](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-issues)
-      - [i-hit-remove-all-from-settings-but-the-entries-werent-removed](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
+      - [I hit the Remove All button in settings but it didn't work](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
       - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
@@ -118,7 +118,8 @@ A backup of your original Steam ROM Manager configurations is automatically crea
 
 If you used the remove all button and entries weren't removed, but they were uncategorized:
 
-![image](https://user-images.githubusercontent.com/1683513/236879948-2b1efe0e-c8d5-4697-bdaa-e64d49b3b843.png)
+<img src="https://user-images.githubusercontent.com/1683513/236879948-2b1efe0e-c8d5-4697-bdaa-e64d49b3b843.png" height="300">
+
 
 This is due to some backend changes in a recent Steam Rom Manager update. The easiest way to deal with this will be to use the remove function.
 Open Steam Rom Manager, make sure all parsers are enabled. Parse, then hit `Remove from Steam`. This should take care of it. For any stragglers you can remove them manually.
