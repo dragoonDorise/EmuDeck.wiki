@@ -41,6 +41,8 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
           * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
       * [Neko Project II Kai](#neko-project-ii-kai)
           * [Configuring controls](#configuring-controls)
+      * [PPSSPP RetroArch Core](#ppsspp-retroarch-core]
+          * [How to Download Asset Files (Required)](#how-to-download-asset-files-required)
       * [PX68k](#px68k)
           * [Section 1](#section-1)
 ***
@@ -438,6 +440,27 @@ Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
 
 Neko Project II Kai, soon:tm:
+
+***
+
+## PPSSPP RetroArch Core
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+
+PPSSPP is a Playstation Portable Core for RetroArch. For the standalone emulator, visit https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp.
+
+***
+
+### How to Download Asset Files (Required)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+
+The PPSSPP RetroArch core requires assets files to be fully functional.
+
+To download these asset files:
+
+1. Open `RetroArch`
+2. Click `Online Updater`
+3. Click `Core System Files Downloader` to download `ppsspp.zip`     
+4. `ppsppp.zip` will be downloaded to `Emulation/bios`, no additional steps are required
 
 ***
 
