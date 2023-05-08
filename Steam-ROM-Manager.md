@@ -21,7 +21,7 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
       - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
 2. [Common Issues](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-issues)
-      - [i-hit-remove-all-from-settings-but-the-entries-werent-removed]{https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
+      - [i-hit-remove-all-from-settings-but-the-entries-werent-removed](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
       - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
       - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
       - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
