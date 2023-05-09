@@ -56,8 +56,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Executable Location: `/home/deck/Applications/publish/Ryujinx`
 * Config Location: `/home/deck/.config/Ryujinx/`
 * Storage: `Emulation/storage/Ryujinx`
-  * It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `Emulation/roms/switch`.
-  * Contains: `games`
+  * Contains the following folders: 
+      * `games`
+      * `patchesAndDlc`
+* DLC and Updates: `Emulation/storage/Ryujinx/`patchesAndDlc`
+  * It's recommended that you place your DLC and Updates directly in this folder. However, you can create any folder for Ryujinx DLC and Updates as long as it is not `Emulation/roms/switch`
+  * For more detail, read: [How To Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#how-to-manage-dlc-and-updates)
 * ROMs: `Emulation/roms/switch/`
 * Keys: `Emulation/bios/ryujinx/keys/`
 * Firmware: Install through Ryujinx GUI
