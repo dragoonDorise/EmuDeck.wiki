@@ -39,17 +39,16 @@
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
      - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
+     - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
      
 
 3. [Steam ROM Manager FAQ](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager-faq)
      - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
-4. [Current Bugs and Issues](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#current-bugs-and-issues)
+4. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
 
-5. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
-
-6. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
+5. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
      - [Understanding What You Are Using](#understanding-what-you-are-using)
      - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
      - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
@@ -1147,10 +1146,22 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 
 ***
 
-# Current Bugs and Issues
+## For systems with multiple emulators, how do I select which emulator to use?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
-No known bugs at the moment!
+### Steam ROM Manager
+
+These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core. For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the Sony PlayStation - DuckStation parser and make sure the SwanStation and Beetle PSX parsers are disabled
+
+### EmulationStation-DE
+
+These systems will have a set default. However, you can change which emulator or RetroArch core is used:
+
+1. In EmulationStation-DE, press the Start button
+2. Scroll down and select Other Settings
+3. Select Alternative Emulators
+4. Scroll down to the system you would like to configure, press B, and select your preferred emulator
+
 
 ***
 
