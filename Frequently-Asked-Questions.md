@@ -934,8 +934,6 @@ These systems will have a set default. However, you can change which emulator or
 
 ***
 
-***
-
 # EmuDeck Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
