@@ -26,6 +26,7 @@
      - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile) 
      - [How to Verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
      - [Why is my emulator or game muted?](#why-is-my-emulator-or-game-muted)
+     - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
 
 
 2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
@@ -39,7 +40,7 @@
      - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
      - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
      - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
-     - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
+
      
 
 3. [Steam ROM Manager FAQ](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager-faq)
@@ -914,6 +915,27 @@ There is no one known reason why an emulator or ROM (run through an emulator) ca
 
 ***
 
+## For systems with multiple emulators, how do I select which emulator to use?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+
+### Steam ROM Manager
+
+These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core. For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the Sony PlayStation - DuckStation parser and make sure the SwanStation and Beetle PSX parsers are disabled
+
+### EmulationStation-DE
+
+These systems will have a set default. However, you can change which emulator or RetroArch core is used:
+
+1. In EmulationStation-DE, press the Start button
+2. Scroll down and select Other Settings
+3. Select Alternative Emulators
+4. Scroll down to the system you would like to configure, press B, and select your preferred emulator
+
+
+***
+
+***
+
 # EmuDeck Tips and Tricks
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
@@ -1143,25 +1165,6 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 **Tips** 
 
 * Some systems have multiple tabs for hotkeys. For example, Dolphin has a `Hotkeys` tab and a `Hotkeys - Expert` tab. 
-
-***
-
-## For systems with multiple emulators, how do I select which emulator to use?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
-
-### Steam ROM Manager
-
-These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core. For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the Sony PlayStation - DuckStation parser and make sure the SwanStation and Beetle PSX parsers are disabled
-
-### EmulationStation-DE
-
-These systems will have a set default. However, you can change which emulator or RetroArch core is used:
-
-1. In EmulationStation-DE, press the Start button
-2. Scroll down and select Other Settings
-3. Select Alternative Emulators
-4. Scroll down to the system you would like to configure, press B, and select your preferred emulator
-
 
 ***
 
