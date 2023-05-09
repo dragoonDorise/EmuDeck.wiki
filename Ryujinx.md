@@ -54,7 +54,16 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 * Type of Emulator: Binary Package
 * Executable Location: `/home/deck/Applications/publish/Ryujinx`
-* Config Location: `/home/deck/.config/Ryujinx/`
+* Emulator Configuration Location: 
+  * `/home/deck/.config/Ryujinx/` 
+     * Contains the following folders and files: 
+        * `bis`
+        * `games`
+        * `mods`
+        * `profiles
+        * `sdcard`
+        * `system`
+        * `Config.json`
 * Storage: `Emulation/storage/Ryujinx`
   * Contains the following folders: 
       * `games`
