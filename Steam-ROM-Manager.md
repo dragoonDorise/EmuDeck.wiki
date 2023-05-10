@@ -461,6 +461,8 @@ If you are using ROMs with multiple discs, it is recommended to create an M3U fi
 
 However, your M3U file and disc files will parse as separate entries in Steam ROM Manager. Fortunately, it is easy to hide the discs and only parse the M3U file to keep your Steam library neat and tidy.
 
+**Note:** PCSX2 **does not** support M3U files. You can still use this section to hide any additional discs and only parse Disc 1. Read       [PCSX2 - How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT/how-to-manage-multiple-discs) for additional information. 
+
 **Here's How**
 
 1. Generate an app list
