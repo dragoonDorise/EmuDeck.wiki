@@ -86,9 +86,9 @@ Xenia cannot be installed on your initial installation of EmuDeck. It can only b
 2. Click the `Manage Emulators` button
 3. Click `Xenia`
 4. Click `Install`
-  * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/084ab99a-8a3c-4c58-8772-321700a2f3f0" height="300">
+   * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/084ab99a-8a3c-4c58-8772-321700a2f3f0" height="300">
 5. Xenia will be installed to `Emulation/roms/xbox360`
-  * Place your Xbox 360 ROMs in `Emulation/roms/xbox360` and Xbox Live Arcade ROMs in `Emulation/roms/xbox360/xbla`
+   * Place your Xbox 360 ROMs in `Emulation/roms/xbox360` and Xbox Live Arcade ROMs in `Emulation/roms/xbox360/xbla`
 
 **No** additional setup is required with Steam ROM Manager and EmulationStation-DE. If you do not have the latest Steam ROM Manager configurations, either run a `Custom Reset` or click the `Reset configuration` button on the Steam ROM Manager page within the EmuDeck application. 
 
