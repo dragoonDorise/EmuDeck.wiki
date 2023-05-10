@@ -80,7 +80,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 Xenia cannot be installed on your initial installation of EmuDeck. It can only be installed through the `Manage Emulators` page. It is recommended to not follow online guides you intend on using EmuDeck. Any deviations from EmuDeck configurations to Steam ROM Manager, or Xenia's general setup **will not** be supported. 
 
-**Here's How to Install Xenia**
+**Here's How to Download Xenia**
 
 1. In Desktop Mode, open the EmuDeck application
 2. Click the `Manage Emulators` button
