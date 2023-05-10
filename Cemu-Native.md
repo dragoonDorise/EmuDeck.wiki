@@ -105,6 +105,9 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
         * `memorySearcher`
         * `log.txt`
         * `title_list_cache.xml`
+ * `/home/deck/.cache/Cemu`
+     * Contains the following folders and files: 
+        * `shaderCache`
 * Persistent Storage: `Emulation/roms/wiiu/mlc01/`
 * ROM Location: `Emulation/roms/wiiu/roms` 
   * Note the second `roms` folder in the path. 
