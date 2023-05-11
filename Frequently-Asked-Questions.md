@@ -559,8 +559,12 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 
 Do one of the following options to disable `sshd` (not necessary until after you've completed one of the three tutorials below):
 
-* Enter this command: `sudo systemctl disable sshd --now` to disable it 
-* Install `System Toolbox`, a plugin for Deckyloader (refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader). You can use the QAM ("...") button to disable `sshd` in `Game Mode`
+* In Desktop Mode, enter the below command in Konsole to disable it 
+    * `sudo systemctl disable sshd --now`
+* Install `System Toolbox`, a plugin for Deckyloader
+    * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader. After installing Deckyloader, use the plugin store to install `System Toolbox`
+    * After installing `System Toolbox`: In Game Mode, press the QAM (`...`) button, press the socket icon (Decky Loader's icon), select `System Toolbox` and disable `Remote Terminal Access`. Enable it when you ready to transfer files again
+         * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c3828e0a-0cb8-481b-9271-13f04150d825" height="300">
 
 ***
 
