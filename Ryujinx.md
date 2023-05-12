@@ -60,7 +60,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
         * `bis`
         * `games`
         * `mods`
-        * `profiles
+        * `profiles`
         * `sdcard`
         * `system`
         * `Config.json`
