@@ -34,7 +34,7 @@
 
 #### How to Use the Cheat Sheets Table of Contents
 
-- [How to Use the Tables](#how-to-use-the-cheat-sheets)
+- [How to Use the Tables](#how-to-use-the-tables)
 - [How do I play a game through a RetroArch core or a Standalone emulator?](#how-do-i-play-a-game-through-a-retroarch-core-or-a-standalone-emulator)
 - [A Breakdown of Libretro Wiki Pages](#a-breakdown-of-libretro-wiki-pages)
 - [What is the difference between a RetroArch core and a standalone emulator?](#what-is-the-difference-between-a-retroarch-core-and-a-standalone-emulator)
