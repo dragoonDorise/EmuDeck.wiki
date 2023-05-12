@@ -131,6 +131,8 @@ The other option (removes all non-steam entries, regardless as to how they were 
 4. Delete the `760` folder
 5. reopen steam and validate it's all clean.
 
+***
+
 ## Help, I just opened Steam ROM Manager and I have no controls!
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
