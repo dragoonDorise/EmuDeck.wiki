@@ -15,8 +15,8 @@
 
 # Cheat Sheet Table of Contents
 
-1. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
-      - [How to Use the Cheat Sheets](#how-to-use-the-cheat-sheets)
+1. [How to Use the Cheat Sheets](#how-to-use-the-cheat-sheets)
+2. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
       - [Arcade Cheat Sheet](#arcade-cheat-sheet)
       - [Atari Cheat Sheet](#atari-cheat-sheet)
       - [Microsoft Cheat Sheet](#microsoft-cheat-sheet)
@@ -29,36 +29,77 @@
 
 ***
 
-# Cheat Sheets
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
-
-***
-
 ## How to Use the Cheat Sheets
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
+#### How to Use the Cheat Sheets Table of Contents
+
+- [How to Use the Tables](#how-to-use-the-cheat-sheets)
+- [How do I play a game through a RetroArch core or a Standalone emulator?](#how-do-i-play-a-game-through-a-retroarch-core-or-a-standalone-emulator)
+- [A Breakdown of Libretro Wiki Pages](#a-breakdown-of-libretro-wiki-pages)
+- [What is the difference between a RetroArch core and a standalone emulator?](#what-is-the-difference-between-a-retroarch-core-and-a-standalone-emulator)
+
+***
+
+#### How to Use The Tables
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
 
 * BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system
 * The chart can be scrolled horizontally
 * In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart 
 * In some cases, BIOS must be named a specific way. Match the file name to the `BIOS` column in the chart
-* To distinguish from RetroArch cores, standalone emulators are indicated in bold and are written with: `(Standalone)` 
-* For systems with both standalone and RetroArch core options, or multiple standalone options:
-   * Steam ROM Manager: These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core
-      * For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the `Sony PlayStation - DuckStation` parser and make sure the `SwanStation` and `Beetle PSX` parsers are disabled 
-   * EmulationStation-DE: These systems will have a set default. However, you can change which emulator or RetroArch core is used:
-      * In `EmulationStation-DE`, press the `Start` button
-      * Scroll down and select `Other Settings`
-      * Select `Alternative Emulators`
-      * Scroll down to the system you would like to configure, press `B`, and select your preferred emulator 
+* To distinguish from RetroArch cores, standalone emulators are indicated in bold and are written with: `(Standalone)`
 * If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
-* When reading a libretro wiki article, the `System` directory refers to `Emulation/bios`. Treat the `Emulation/bios` folder as the `System` directory and either place your files or create a folder according to the instructions on the various libetro wiki pages
-* What is the difference between a RetroArch core and a standalone emulator?
-   * It mostly comes down to preference. 
-       * **RetroArch:** RetroArch comes with a suite of shaders, bezels, cohesive hotkeys across the cores. A lot of small general emulator enhancements with an emphasis on a cohesive experience (for better or for worse).
-       * **Standalone emulators:** Standalone emulators tend to be more up to date, more bleeding edge with the latest improvements to whatever that emulator emulates. Standalone emulators tend to come with a lot of additional features for the specific console it emulates. For example, melonDS features native microphone support. In the case of systems with both RetroArch cores and standalone emulators available, the standalone emulator usually also provides better overall performance than the RetroArch core.
+
+***
+
+#### How do I play a game through a RetroArch core or a Standalone emulator?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+
+For systems with both standalone and RetroArch core options, or multiple standalone options:
+
+##### Steam ROM Manager
+
+These systems will have multiple parsers, each corresponding to a different emulator or RetroArch core.
+
+For example: PSX can be played through DuckStation (Standalone), SwanStation, or Beetle PSX. If you prefer to use DuckStation (Standalone) for PSX, enable the `Sony PlayStation - DuckStation` parser and make sure the `SwanStation` and `Beetle PSX` parsers are disabled.
+
+
+##### EmulationStation-DE
+
+These systems will have a set default.
+
+ However, you can change which emulator or RetroArch core is used:
+
+1. In `EmulationStation-DE`, press the `Start` button
+2. Scroll down and select `Other Settings`
+3. Select `Alternative Emulators`
+4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator 
+
+***
+
+#### A Breakdown of Libretro Wiki Pages
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+
+When reading a Libretro wiki article, the `System` directory refers to `Emulation/bios`. Treat the `Emulation/bios` folder as the `System` directory and either place your files or create a folder according to the instructions on the various Libretro wiki pages.
+
+***
+
+#### What is the difference between a RetroArch core and a standalone emulator?
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+
+It mostly comes down to preference. 
+
+**RetroArch:** RetroArch comes with a suite of shaders, bezels, cohesive hotkeys across the cores. A lot of small general emulator enhancements with an emphasis on a cohesive experience (for better or for worse).
+
+**Standalone emulators:** Standalone emulators tend to be more up to date, more bleeding edge with the latest improvements to whatever that emulator emulates. Standalone emulators tend to come with a lot of additional features for the specific console it emulates. For example, melonDS features native microphone support. In the case of systems with both RetroArch cores and standalone emulators available, the standalone emulator usually also provides better overall performance than the RetroArch core.
+
+***
+
+# Cheat Sheets
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ***
 
