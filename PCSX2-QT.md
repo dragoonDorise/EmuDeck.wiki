@@ -33,7 +33,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
       - [How to use Cheats](#how-to-use-cheats)
       - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
-      - [How to Use Custom Textures Packs](#how-to-use-custom-texture-packs)
+      - [How to Install Custom Textures](#how-to-install-custom-textures)
 ***
 
 ## Getting Started with PCSX2
@@ -322,7 +322,7 @@ Cheat files have a `.pnach` file extension. Sometimes websites will provide the 
 
 ***
 
-## How to Use Custom Textures Packs
+## How to Install Custom Textures
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
 **Texture Pack Sources**
