@@ -350,7 +350,7 @@ _This list is not exhaustive_
 5. Click `Game Properties`
 6. Click `Graphic Settings`
    * <img src="https://user-images.githubusercontent.com/108900299/232942780-09e56c2b-53d1-4d11-aee2-e9add3e9d15b.png" height="30">
-7. Scroll down to `Texture Replacements` and toggle `Load Textures
+7. Scroll down to `Texture Replacements` and toggle `Load Textures`
    * Optionally, toggle `Asynchronous Texture Loading`
    * <img src="https://user-images.githubusercontent.com/108900299/232942987-8c49715d-3ff6-441a-90f2-507fde73a58a.png" height="300">
 8. Your game will now be using the custom texture pack
