@@ -56,6 +56,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
+* Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
+* Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
 * ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
 * ROM location (Wii): `Emulation/roms/wii`
   * No BIOS are required to play Gamecube or Wii ROMs
