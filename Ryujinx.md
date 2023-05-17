@@ -74,7 +74,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * ROMs: `Emulation/roms/switch/`
 * Keys: `Emulation/bios/ryujinx/keys/`
 * Firmware: Install through Ryujinx GUI
-* Saves: `Emulation/saves/ryujinx/`
+* Saves:
+  * Symlink: `Emulation/saves/ryujinx/saves`
+  * Target: `/home/deck/.config/Ryujinx/bis/user/save`
+* saveMeta:
+  * Symlink: `Emulation/saves/Ryujinx/saveMeta`
+  * Target: `/home/deck/.config/Ryujinx/bis/user/saveMeta`
 
 **Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
 
