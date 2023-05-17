@@ -71,8 +71,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Persistent Storage: `Emulation/storage/yuzu`
   * Contains: `dump`, `load`, `nand`, `screenshots`, `sdmc`, and `tas`
 * ROMs: `Emulation/roms/switch/`
-* Firmware: `Emulation/bios/yuzu/firmware/`
-* Keys: `Emulation/bios/yuzu/keys/`
+* Firmware: `Emulation/bios/yuzu/firmware/` (symlink folder to the proper place. DO NOT OVERWRITE THE FOLDER or it won't work)
+* Keys: `Emulation/bios/yuzu/keys/` (symlink folder to the proper place. DO NOT OVERWRITE THE FOLDER or it won't work)
 * Saves:
   * Symlink: `Emulation/saves/yuzu/`
   * Target: `Emulation/storage/yuzu/nand/user/save/`
