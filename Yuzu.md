@@ -44,7 +44,7 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 # Getting Started with Yuzu
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
-In order to play Nintendo Switch games on Yuzu, you will need a `prod.keys` file to decrypt your ROMs. The `title.keys` file is auto-generated. You will need to continue to keep your `prod.keys` up to date as new Nintendo Switch firmware releases. 
+In order to play Nintendo Switch games on Yuzu, you will need a `prod.keys` file and `title.keys` to decrypt your ROMs. You will need to continue to keep your `prod.keys` and `title.keys` up to date as new Nintendo Switch firmware releases. 
 
 If you play a Nintendo Switch game with Miis (for example - Mario Kart 8 Deluxe), you will need firmware files. 
 
