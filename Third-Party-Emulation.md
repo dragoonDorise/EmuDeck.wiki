@@ -17,7 +17,6 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 2. [Emulators](#emulators)
       - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
       - [Hypseus Singe](#hypseus-singe)
-      - [Model 2 Emulator](#model-2-emulator)
       - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
       - [Super Smash Bros: Project+](#super-smash-bros-project)
 
@@ -49,28 +48,45 @@ Source: https://github.com/Render96/Render96ex/wiki
 3. Exit out of Konsole
 
 
-### Install Distrobox
+### How to Install Distrobox
 
 This will require your sudo password for the setup
 
+1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
+
 ```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+```
+
+```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
-Add these lines to `/home/deck/.bashrc` and reload your terminal
+### How to Configure bashrc
+
+1. In Desktop Mode, open the `/home/deck` folder
+   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
+2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
+3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
+4. Add these three lines to the bottom of the `.bashrc` file
+
 ```
-export PATH=$HOME/.local/bin:$PATH
-export PATH=$HOME/.local/podman/bin:$PATH
 xhost +si:localuser:$USER
+export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/.local/podman/bin
 ```
 
-### Setting Up Distrobox
+5. Save the `.bashrc` file and exit
+5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
+
+### How to Set Up Distrobox
 
 1. Open Konsole
 2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-4. Enter the following: `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils libglew-dev`
+3. Type in `y` to confirm and press enter
+4. Press enter on the `docker.io...` line, typically the first line
+5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+6. Enter the following: `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils libglew-dev`
 
 ## Setting Up Render96ex
 
@@ -138,28 +154,45 @@ Source: https://github.com/MorsGames/sm64plus
 3. Exit out of Konsole
 
 
-### Install Distrobox
+### How to Install Distrobox
 
 This will require your sudo password for the setup
 
+1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
+
 ```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+```
+
+```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
-Add these two lines to `/home/deck/.bashrc` and reload your terminal
+### How to Configure bashrc
+
+1. In Desktop Mode, open the `/home/deck` folder
+   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
+2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
+3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
+4. Add these three lines to the bottom of the `.bashrc` file
+
 ```
-export PATH=$HOME/.local/bin:$PATH
-export PATH=$HOME/.local/podman/bin:$PATH
 xhost +si:localuser:$USER
+export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/.local/podman/bin
 ```
 
-## Setting Up Distrobox
+5. Save the `.bashrc` file and exit
+5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
+
+### How to Set Up Distrobox
 
 1. Open Konsole
 2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Enter this distrobox: `distrobox enter ubuntu`
-4. Enter the following: 
+3. Type in `y` to confirm and press enter
+4. Press enter on the `docker.io...` line, typically the first line
+5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+6. Enter the following: 
    * `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils`
 
 ### Setting Up Super Mario 64 Plus
@@ -241,24 +274,38 @@ This will require your sudo password for the setup
 
 ```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+```
+
+```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
-1.Add these two lines to `/home/deck/.bashrc` and reload your terminal
+### How to Configure bashrc
+
+1. In Desktop Mode, open the `/home/deck` folder
+   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
+2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
+3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
+4. Add these three lines to the bottom of the `.bashrc` file
 
 ```
-export PATH=$HOME/.local/bin:$PATH
-export PATH=$HOME/.local/podman/bin:$PATH
 xhost +si:localuser:$USER
+export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/.local/podman/bin
 ```
+
+5. Save the `.bashrc` file and exit
+5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
 
 ### How to Set Up Distrobox
 
 1. Open Konsole
 2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-4. Enter the following: 
-   * `sudo apt install libsdl2-dev python3-pip make`
+3. Type in `y` to confirm and press enter
+4. Press enter on the `docker.io...` line, typically the first line
+5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+6. Enter the following: 
+  * `sudo apt install libsdl2-dev python3-pip make`
 
 ### How to Set Up zelda3
 
@@ -269,6 +316,7 @@ xhost +si:localuser:$USER
    * `git clone https://github.com/snesrev/zelda3`
 4. A `zelda3` folder will be created, place your US Link to the Past ROM in `/home/deck/Applications/zelda3/tables`
    * SHA256 Hash: `66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb`
+   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
 5. Rename the Link to the Past ROM to `zelda3.sfc`
 
 ### How to Build zelda3
@@ -354,28 +402,45 @@ Source: https://github.com/snesrev/sm
 2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
 3. Exit out of Konsole
 
-### Install Distrobox
+### How to Install Distrobox
 
 This will require your sudo password for the setup
 
+1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
+
 ```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+```
+
+```
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
-Add these two lines to `/home/deck/.bashrc` and reload your terminal
+### How to Configure bashrc
+
+1. In Desktop Mode, open the `/home/deck` folder
+   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
+2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
+3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
+4. Add these three lines to the bottom of the `.bashrc` file
+
 ```
-export PATH=$HOME/.local/bin:$PATH
-export PATH=$HOME/.local/podman/bin:$PATH
 xhost +si:localuser:$USER
+export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/.local/podman/bin
 ```
 
-### Setting Up Distrobox
+5. Save the `.bashrc` file and exit
+5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
+
+### How to Set Up Distrobox
 
 1. Open Konsole
 2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-4. Enter the following: 
+3. Type in `y` to confirm and press enter
+4. Press enter on the `docker.io...` line, typically the first line
+5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+6. Enter the following: 
    * `sudo apt install libsdl2-dev python3-pip make`
 
 ### Setting Up Super Metroid
@@ -543,58 +608,6 @@ Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hypseus-singe-daphne
 
-***
-
-## Model 2 Emulator
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
-
-**Note:** The following folder locations are recommendations. You can choose a different folder location.
-
-### Setting up Lutris Folders
-
-1. In `/home/deck/Games`, create a `Lutris` folder
-2. In `/home/deck/Games/Lutris`, create two folders, `Games` and `Prefixes`
-3. In `/home/deck/Games/Lutris/Games`, create a `Model2` folder
-4. In `/home/deck/Games/Lutris/Prefixes`, create a `Model2` folder
-
-### Setting up Lutris
-
-1. Open Discover, and install Lutris
-2. Open Lutris, click the icon to the right of the `Wine` button under `Runners` on the left 
-3. Install `lutris-GE-Proton7-35`
-
-### Setting up Model 2
-
-1. Download the Model 2 emulator from here: https://www.mediafire.com/file/luw7g37xsvzklvu/Model2.zip/file, place it in `/home/deck/Games/Lutris/Games`
-2. Right click `Model2.zip`, click `Extract > Extract archive here`
-
-### Adding Model 2 to Lutris
-
-1. Open Lutris
-2. Click the `+` icon in the top left
-3. Click `Add locally installed game`
-4. `Game info` Tab:
-   * Name: `Model 2`
-   * Runner: `Wine (Runs Windows games)`
-5. `Game options` Tab
-   * Executable: `/home/deck/Games/Lutris/Games/Model2/Sega Model 2 UI.exe`
-   * Arguments: Leave blank
-   * Working directory: Leave blank
-   * Wine prefix: `/home/deck/Games/Lutris/Prefixes/Model2`
-   * Prefix architecture: `Auto (default)`
-6. `Runner options` tab
-   * `Wine Version`: `lutris-GE-Proton7-35`
-   * Leave everything else as is
-7. Click `Save` in the top right
-8. In Lutris, select your Model 2 shortcut, and click `Play` in the bottom left, wait, it'll take a moment while it creates a Wine prefix
-9. After placing ROMs in `/home/deck/Games/Lutris/Games/Model2/ROMs`, you can launch ROMs using the `Load ROM` option on the right side of the GUI
-
-### How to add Model 2 to Steam
-
-1. Open Lutris
-2. Right click `Model 2`
-3. Click `Create Steam shortcut`
-
 
 ***
 
@@ -606,15 +619,6 @@ Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hy
 Prerequisites: 
 
 * EmulationStation-DE 2.0
-
-### Updating EmulationStation-DE to 2.0
-
-1. Download `EmulationStation-DE-2.0.0-beta-2023-02-20-x64_SteamDeck.AppImage` from: https://es-de.org/#Download
-   * The version number may look different depending on when you are reading this
-2. In `Emulation/tools`, delete `EmulationStation-DE-x64_SteamDeck.AppImage`
-3. Move the AppImage you downloaded in Step 1 to `Emulation/tools`
-4. Rename it to `EmulationStation-DE-x64_SteamDeck.AppImage`
-5. Right click `EmulationStation-DE-x64_SteamDeck.AppImage`, click `Properties`, click `Permissions`, click `Is Executable`
 
 ### Setting up Supermodel
 
