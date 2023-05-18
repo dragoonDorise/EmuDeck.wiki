@@ -305,7 +305,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 4. Press enter on the `docker.io...` line, typically the first line
 5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
 6. Enter the following: 
-  * `sudo apt install libsdl2-dev python3-pip make`
+   * `sudo apt install libsdl2-dev python3-pip make`
 
 ### How to Set Up zelda3
 
