@@ -10,6 +10,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
       - [Render96ex](#render96ex)
       - [Super Mario 64 Plus](#super-mario-64-plus)
       - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+      - [Super Mario World](#super-mario-world)
       - [Super Metroid](#super-metroid)
       - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
       - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
@@ -381,6 +382,106 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 1. In `/home/deck/Applications/Distrobox/zelda3`, right click `zelda3`, click `Add to Steam`
 2. After adding it to Steam, you may rename the shortcut in Steam directly
 
+
+***
+
+## Super Mario World 
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+
+### How to Compile zelda3 on the Steam Deck
+
+### What is this?
+
+`A reverse engineered clone of Super Mario World.`
+
+Source: https://github.com/snesrev/smw
+
+### Prerequisites: Sudo Password
+
+**Note:** Skip this section if you have already set a sudo password
+
+1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
+2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
+3. Exit out of Konsole
+
+### How to Install Distrobox
+
+This will require your sudo password for the setup
+
+1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
+```
+
+```
+curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
+```
+
+### How to Configure bashrc
+
+1. In Desktop Mode, open the `/home/deck` folder
+   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
+2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
+3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
+4. Add these three lines to the bottom of the `.bashrc` file
+
+```
+xhost +si:localuser:$USER
+export PATH=$PATH:$HOME/.local/bin
+export PATH=$PATH:$HOME/.local/podman/bin
+```
+
+5. Save the `.bashrc` file and exit
+5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
+
+### How to Set Up Distrobox
+
+1. Open Konsole
+2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
+3. Type in `y` to confirm and press enter
+4. Press enter on the `docker.io...` line, typically the first line
+5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+6. Enter the following commands one at a time: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+   * `python3 -m pip install --upgrade pip pillow pyyaml`
+
+### How to Set Up Super Mario World
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/smw`
+4. A `smw` folder will be created, place your Super Mario World ROM in `/home/deck/Applications/smw`
+   * SHA256 Hash: `6b47bb75d16514b6a476aa0c73a683a2a4c18765`
+   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
+5. Rename the Super Mario World ROM to `smw.sfc`
+
+### How to Build Super Mario World
+
+1. In `/home/deck/Applications/Distrobox/smw/`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make`
+3. Wait for it to finish building
+4. To play Super Mario World, open `smw` in `/home/deck/Applications/Distrobox/smw/`
+
+### How to Configure Super Mario World
+
+1. In `/home/deck/Applications/Distrobox/smw/`, right click `smw.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
+
+**Recommended** 
+
+* Set `Fullscreen` to `1`
+
+***
+
+### How to Add Super Mario World to Steam
+
+1. In `/home/deck/Applications/Distrobox/smw`, right click `smw`, click `Add to Steam`
+2. After adding it to Steam, you may rename the shortcut in Steam directly
 
 ***
 
