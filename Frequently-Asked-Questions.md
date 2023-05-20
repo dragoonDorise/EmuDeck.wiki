@@ -645,7 +645,7 @@ With a weak sudo password, leaving SSH enabled **may** be a security risk if you
 Select **one** of the two and follow the respective section below. 
 
 * [Option 1: Terminal Command](#option-1-terminal-command)
-* [Option 2: How to Use WinSCP](#option-2-decky-loader-plugin)
+* [Option 2: Decky Loader Plugin](#option-2-decky-loader-plugin)
 
 #### Option 1: Terminal Command
 
