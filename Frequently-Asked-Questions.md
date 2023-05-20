@@ -553,25 +553,19 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 ### Method 1: SSH
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
-**Tutorials (Pick one)**
+Select **one** of the two tutorials below:
 
-**Preface:** These tutorials require you to turn on `sshd`. If you decide to enable `sshd`, make sure to use a strong password. If you do decide to use a weak password, do not use your Steam Deck on public wifi without turning `sshd` off first. 
+* [Tutorial 1: Text](#tutorial-1-text)
+* [Tutorial 2: Video](#tutorial-2-video)
 
-Do one of the following options to disable `sshd` (not necessary until after you've completed one of the three tutorials below):
-
-* In Desktop Mode, enter the below command in Konsole to disable it 
-    * `sudo systemctl disable --now sshd`
-* Install `System Toolbox`, a plugin for Deckyloader
-    * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader on how to install Deckyloader. After installing Deckyloader, use the plugin store to install `System Toolbox`
-    * After installing `System Toolbox`: In Game Mode, press the QAM (`...`) button, press the socket icon (Decky Loader's icon), select `System Toolbox` and disable `Remote Terminal Access`. Enable it when you ready to transfer files again
-         * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c3828e0a-0cb8-481b-9271-13f04150d825" height="300">
+Although the below guide may look lengthy, SSH is a quick and easy process to set up. Once you have it set up, you can transfer files with ease in both Desktop Mode and Game Mode, no additional storage device needed. 
 
 ***
 
 ### Tutorial 1: Text
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
 
-#### On the Steam Deck
+#### Part 1 of 2: On the Steam Deck
 
 1. Open `Konsole`
 2. In Konsole, type  `passwd` and follow the prompts to set a password for the account
@@ -581,9 +575,9 @@ Do one of the following options to disable `sshd` (not necessary until after you
 
 ***
 
-#### On the Non-Steam Deck PC
+#### Part 2 of 2: On the Non-Steam Deck PC
 
-Install Filezilla or WinSCP on your computer (No additional program is needed on the Steam Deck). Select one of the two and follow the respective guide below. 
+Install Filezilla or WinSCP on your computer. No additional program is needed on the Steam Deck. 
 
 WinSCP is only available on Windows: https://winscp.net/eng/download.php
 
@@ -592,9 +586,14 @@ Filezilla is available on Linux, Mac, and Windows:
 * Windows: https://filezilla-project.org/download.php?platform=win64
 * Mac: https://filezilla-project.org/download.php?platform=osx 
 
+Select **one** of the two and follow the respective guide below. 
+
+* [Option 1: How to Use Filezilla](#option-1-how-to-use-filezilla)
+* [Option 2: How to Use WinSCP](#option-2-how-to-use-winscp)
+
 ***
 
-#### How to Use Filezilla 
+#### Option 1: How to Use Filezilla 
 
 1. Install FileZilla: https://filezilla-project.org/ on your non-Steam Deck PC
    * No additional program is needed on the Steam Deck
@@ -615,7 +614,7 @@ Filezilla is available on Linux, Mac, and Windows:
 
 ***
 
-#### How to Use WinSCP  
+#### Option 2: How to Use WinSCP  
 
 1. Install WINSCP: https://winscp.net/eng/index.php on your non-Steam Deck PC
    * No additional program is needed on the Steam Deck
@@ -634,6 +633,41 @@ Filezilla is available on Linux, Mac, and Windows:
 5. Click `Login`
 6. (Optional) To browse to your SD Card, click the `..` at the top two times, select the `run` folder, `media`, `mmcblk0p1`
 7. Drag files between the two windows or use the context menu (`Right Click`) to transfer files
+
+***
+
+### Post File Transfer
+
+After you are finished setting up SSH and you have transferred your files, you may want to consider disabling SSH.
+
+With a weak sudo password, leaving SSH enabled **may** be a security risk if you take your Steam Deck outside of your home and connect it to public Wi-Fi. With a strong sudo password, this risk is less apparent. Regardless, this section will cover how to disable SSH. 
+
+Select **one** of the two and follow the respective section below. 
+
+* [Option 1: Terminal Command](#option-1-terminal-command)
+* [Option 2: How to Use WinSCP](#option-2-decky-loader-plugin)
+
+#### Option 1: Terminal Command
+
+1. In Desktop Mode, enter the below command in Konsole to disable SSH 
+    * `sudo systemctl disable --now sshd`
+2. To re-enable SSH, enter the below command in Konsole
+    * `sudo systemctl enable --now sshd`
+
+#### Option 2: Decky Loader Plugin
+
+Skip Steps 1-4 if you have already installed Decky Loader
+
+1. Open `EmuDeck` on your desktop
+2. Select `Power Tools` 
+3. Enter your password, and click `Install PowerTools`
+   * If you have not set a password, this page will prompt you to create one
+4. Restart your Steam Deck
+5. In Game Mode, press the `...` button, press the Socket icon
+6. Click the store icon in the top right, install `System Toolbox`
+7. After installing `System Toolbox`: In Game Mode, press the QAM (`...`) button, press the socket icon (Decky Loader's icon), select `System Toolbox` and disable `Remote Terminal Access`
+         * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c3828e0a-0cb8-481b-9271-13f04150d825" height="300">
+8. When you would like to transfer files again, re-enable `Remote Terminal Access`
 
 ***
 
