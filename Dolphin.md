@@ -195,7 +195,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 **IMPORTANT** 
 
-Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
+Gyro for Dolphin is not mapped out of the box. You will need to open the Dolphin emulator and configure gyro controls after installing SteamDeckGyroDSU. 
 
 You can also find community controller profiles configured for gyro here: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations
 
