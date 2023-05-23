@@ -29,11 +29,12 @@ Updating this Emulator:
 
 3. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
       - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
-          - [Method 1: Use XDVDMulleter (Windows)](#method-1-use-xdvdmulleter-windows)
-          - [Method 2: extract-iso (Windows)](#method-2-extract-iso-windows)
-          - [Method 3: extract-iso (Linux)](#method-3-extract-iso-linux)
-          - [Method 4: extract-iso (Mac)](#method-4-extract-iso-mac)
-          - [Method 5: dd](#method-5-dd-linux)
+          - [Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
+          - [Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
+          - [Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
+          - [Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
+          - [Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
+          - [Method 6: dd](#method-6-dd-linux)
       - [How to Apply Zink](#how-to-apply-zink)
           - [How to Apply Zink to Steam ROM Manager Shortcuts](#how-to-apply-zink-to-steam-rom-manager-shortcuts)
           - [How to Apply Zink to EmulationStation-DE Games](#how-to-apply-zink-to-emulationstation-de-games)
@@ -135,16 +136,27 @@ Try restarting Xemu. If you continue to get the message, your ISO may not be dum
 
 ### List of Methods
 
-- [Method 1: Use XDVDMulleter (Windows)](#method-1-use-xdvdmulleter-windows)
-- [Method 2: extract-iso (Windows)](#method-2-extract-iso-windows)
-- [Method 3: extract-iso (Linux)](#method-3-extract-iso-linux)
-- [Method 4: extract-iso (Mac)](#method-4-extract-iso-mac)
-- [Method 5: dd](#method-5-dd-linux)
+[Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
+[Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
+[Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
+[Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
+[Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
+[Method 6: dd](#method-6-dd-linux)
 
 
 ***
 
-### Method 1: Use XDVDMulleter (Windows)
+### Method 1: Use the xiso Website (Steam Deck)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+
+Instructions provided on website.
+
+**Link:** https://xiso.antangelo.com/
+
+
+***
+
+### Method 2: Use XDVDMulleter (Windows)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Link: https://archive.org/details/xdvdmulleterv10.2beta
@@ -156,7 +168,7 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 
 ***
 
-### Method 2: extract-iso (Windows)
+### Method 3: extract-iso (Windows)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Link: https://github.com/XboxDev/extract-xiso
@@ -176,7 +188,7 @@ Xemu's Tutorial: https://xemu.app/docs/disc-images/
 
 ***
 
-### Method 3: extract-iso (Linux)
+### Method 4: extract-iso (Linux)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 Note: Cannot be *built* on the Steam Deck, but can be built elsewhere and copied. Then, it is usable on Steam Deck.
@@ -208,7 +220,7 @@ make
 
 ***
 
-### Method 4: extract-iso (Mac)
+### Method 5: extract-iso (Mac)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 1. ⁠Open terminal
@@ -221,7 +233,7 @@ make
 
 ***
 
-### Method 5: dd (Linux)
+### Method 6: dd (Linux)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
 
 **Note:** May not work on Steam Deck, needs testing.
