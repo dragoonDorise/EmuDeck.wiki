@@ -35,6 +35,8 @@ Updating this Emulator:
           - [Method 4: extract-iso (Mac)](#method-4-extract-iso-mac)
           - [Method 5: dd](#method-5-dd-linux)
       - [How to Apply Zink](#how-to-apply-zink)
+          - [How to Apply Zink to Steam ROM Manager Shortcuts](#how-to-apply-zink-to-steam-rom-manager-shortcuts)
+          - [How to Apply Zink to EmulationStation-DE Games](#how-to-apply-zink-to-emulationstation-de-games)
 
 ***
 
