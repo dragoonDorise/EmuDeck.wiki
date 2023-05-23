@@ -241,7 +241,15 @@ However, Zink can also cause performance hits in certain games. Apply it on a pe
 
 You can read more about the issue here: https://github.com/xemu-project/xemu/issues/1279#issuecomment-1381015271. 
 
+Read one of the below sections to learn how to apply Zink to your Xbox games:
+
+- [How to Apply Zink to Steam ROM Manager Shortcuts](#how-to-apply-zink-to-steam-rom-manager-shortcuts)
+- [How to Apply Zink to EmulationStation-DE Games](#how-to-apply-zink-to-emulationstation-de-games)
+
+
+
 ### How to Apply Zink to Steam ROM Manager Shortcuts
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-apply-zink)
 
 1. In Desktop Mode, open Steam
 2. Select an Xbox Game shortcut in Steam
@@ -253,6 +261,7 @@ You can read more about the issue here: https://github.com/xemu-project/xemu/iss
 6. Zink will now be applied to this specific game's Steam shortcut, repeat for each game you would like to apply Zink
 
 ### How to Apply Zink to EmulationStation-DE Games
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-apply-zink)
 
 1. In Desktop Mode, open the `Emulation/roms/xbox` folder
 2. Right click anywhere in the folder, click `Create New --> Text File`
