@@ -136,12 +136,12 @@ Try restarting Xemu. If you continue to get the message, your ISO may not be dum
 
 ### List of Methods
 
--[Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
--[Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
--[Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
--[Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
--[Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
--[Method 6: dd](#method-6-dd-linux)
+- [Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
+- [Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
+- [Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
+- [Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
+- [Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
+- [Method 6: dd](#method-6-dd-linux)
 
 
 ***
