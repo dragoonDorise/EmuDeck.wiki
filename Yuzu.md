@@ -335,7 +335,7 @@ _This list is not comprehensive_
 
 Read Yuzu's instructions on how to install mods here: https://yuzu-emu.org/help/feature/game-modding/
 
-The folder structure of a mod is important. It should generally look like the following:
+The **folder structure** of a mod **is important**. It should generally look like the following:
 
 ```
 mod_directory
@@ -343,6 +343,37 @@ mod_directory
   - romfs
   - romfs_ext
 ```
+
+A few examples:
+
+```
+# Blur Removal Mod for The Legend of Zelda: Link's Awakening
+
+Blur Removal
+  - exefs
+      - Zelda-Links Awakening v1.0.1 - DOF.pchtxt
+```
+
+```
+# 60 FPS Mod for The Legend of Zelda: Link's Awakening
+
+Blur Removal
+  - exefs
+      - 1.0.0.pchtxt
+```
+
+```
+# Faster Battles Mod for Pokemon Brilliant Diamond
+
+Faster Battles
+  - romfs
+      - Data
+         - StreamingAssets
+             - AssetAssistant
+                 - Battle
+                     - battle_masterdatas
+```
+
 
 ***
 
