@@ -357,7 +357,7 @@ Blur Removal
 ```
 # 60 FPS Mod for The Legend of Zelda: Link's Awakening
 
-Blur Removal
+Stable-60fps-v2
   - exefs
       - 1.0.0.pchtxt
 ```
