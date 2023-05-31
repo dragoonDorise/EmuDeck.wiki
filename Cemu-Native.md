@@ -351,10 +351,7 @@ Some external controllers, including the Sony DualSense and the Nintendo Switch 
 12. Click the `OK` button 
 13. Give the profile a unique name under the `Profile` drop-down box at the top and click `Save`
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/5c64751c-041f-40a5-86a5-bc8c6615eb58" height="300">
-14. To switch between your controller profile and the Steam Deck controller profile, select your preferred option in the `Profile` drop-down menu and click `Load`
-    * To switch back to the Steam Deck controls, select the `Deck-Gamepad-Gyro` profile:
-        * <img src="https://github-production-user-asset-6210df.s3.amazonaws.com/108900299/242173410-54e3d6fb-a38b-499e-ba1a-f65e809ef439.png" height="300">
-15. Your controller is now configured with gyro, proceed to the `Game Mode` section to start using your controller in `Game Mode`
+14. Your controller is now configured with gyro, proceed to the `Game Mode` section to start using your controller in `Game Mode`
 
 ### Game Mode
 
