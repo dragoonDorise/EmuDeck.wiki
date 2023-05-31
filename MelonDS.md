@@ -101,15 +101,17 @@ melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input p
 
 | Hotkey         | melonDS                   |
 |----------------|---------------------------|
-| Full Screen    | Left Trackpad Radial Menu |
-| Save State Menu| Left Trackpad Radial Menu |
-| Load State Menu| Left Trackpad Radial Menu |
-| Pause          | Left Trackpad Radial Menu |
-| Cheats         | Left Trackpad Radial Menu |
-| Microphone     | Left Trackpad Radial Menu |
-| Close Lid      | Left Trackpad Radial Menu |
-| Swap Screens   | Left Trackpad Radial Menu |
-| Reset          | Left Trackpad Radial Menu |
+| Full Screen      | Left Trackpad Radial Menu or Tilt `Right Joystick` `Left` |
+| Save State Menu  | Left Trackpad Radial Menu        |
+| Load State Menu  | Left Trackpad Radial Menu        |
+| Pause            | Left Trackpad Radial Menu        |
+| Cheats           | Left Trackpad Radial Menu        |
+| Microphone       | Left Trackpad Radial Menu or `R3`|
+| Close/Open Lid   | Left Trackpad Radial Menu or `L3`|
+| Swap Screens     | Left Trackpad Radial Menu or `R2`|
+| Reset            | Left Trackpad Radial Menu        |
+| Toggle FPS Limit | Tilt `Right Joystick` `Right`    |
+
 
 For a tutorial on how to select Steam Input Profiles, refer to: https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile.
 
