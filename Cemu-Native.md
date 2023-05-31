@@ -338,7 +338,7 @@ Some external controllers, including the Sony DualSense and the Nintendo Switch 
 4. At the top of the Cemu GUI, click `Options`, click `Input settings`
 5. Under the `Controller 1` tab, press the `-` button to the right of the `Controller` drop-down twice
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/d2b7eb25-e5a2-4140-9c8e-069e5c465ab5" height="300">
-6. The drop-down box will be empty and your controls will no longer be mapped, this is expecte
+6. The drop-down box will be empty and your controls will no longer be mapped, this is expected behavior
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c38668d2-a128-415a-b4fa-756e4e254c53" height="300">
 7. Under the `Controller 1` tab, press the `+` button to the right of the `Controller` drop-down
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3f0e4a6b-5355-420f-9def-5423cc1c0116" height="300">
