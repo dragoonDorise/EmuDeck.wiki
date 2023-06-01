@@ -170,7 +170,7 @@ A backup of your original Steam ROM Manager configurations is automatically crea
 
 ### Method 2: Custom Reset
 
-* Open EmuDeck on your desktop and run through a `Custom ResetUpdate`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Update emulator configurations` screen. Any de-selected icons will not be set up by EmuDeck
+* Open EmuDeck on your desktop and run through a `Custom Reset`. This may be recommended over Method 1 in case you accidentally de-selected any other icons on the `Emulator Configurations` screen. Any de-selected icons on this screen **will not** be set up by EmuDeck
    * **You do not need to uninstall EmuDeck to do this method**
 
 ***
