@@ -388,7 +388,7 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 ## Super Mario World 
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
 
-### How to Compile zelda3 on the Steam Deck
+### How to Compile Super Mario World on the Steam Deck
 
 ### What is this?
 
