@@ -17,11 +17,11 @@
 
 1. [How to Use the Cheat Sheets](#how-to-use-the-cheat-sheets)
 2. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
-      - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-cheat-sheet)
+      - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-and-mame-related-emulation-cheat-sheet)
       - [Atari Cheat Sheet](#atari-cheat-sheet)
       - [Game Engine Recreations Cheat Sheet](#game-engine-recreations)
       - [Microsoft Cheat Sheet](#microsoft-cheat-sheet) 
-      - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-systems-cheat-sheet)
+      - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-consoles-and-handhelds-cheat-sheet)
          * Includes: 3DO, TurboGrafx, and Wonderswan
       - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
       - [Personal Computers Cheat Sheet](#personal-computers-cheat-sheet)
