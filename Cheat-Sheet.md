@@ -108,14 +108,13 @@ It mostly comes down to preference.
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ***
-
 | Console/System | ROM Folder Name | Emulator (Click for Link) | File Types | BIOS Files |
 |:---:|:---:|:---:|:---:|:---:|
-| Final Burn Neo | fbneo | [RetroArch FinalBurn Neo](https://docs.libretro.com/library/fbneo/) | .zip  .7z | * BIOS will be searched through 3 folders:   * `Emulation/roms/arcade/`   * `Emulation/bios/mame/`   * `Emulation/bios/`   * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder |
+| Final Burn Neo | fbneo | [RetroArch FinalBurn Neo](https://docs.libretro.com/library/fbneo/) | .zip  .7z | * BIOS will be searched through 3 folders: <br>  * `Emulation/roms/arcade/` <br>  * `Emulation/bios/mame/` <br>  * `Emulation/bios/` <br>  * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder |
 | MAME 2003 Plus | mame2003 | [RetroArch MAME 2003 Plus](https://docs.libretro.com/library/mame2003_plus/) | .zip | N/A |
 | MAME 2010 | mame2010 | [RetroArch MAME 2010](https://docs.libretro.com/library/mame_2010/) | .zip | N/A |
 | MAME Current | arcade | [RetroArch MAME Current](https://docs.libretro.com/development/cores/core-specific/mame/) | .zip | N/A |
-| **MAME (Standalone)** | arcade | [**MAME (Standalone)**](https://www.mamedev.org/) | .zip   .chd | * BIOS will be searched through 3 folders:   * `Emulation/roms/arcade/`   * `Emulation/bios/mame/`   * `Emulation/bios/`   * EmulationStation-DE will ONLY work with the BIOS in the `Emulation/roms/arcade/` folder |
+| **MAME (Standalone)** | arcade | [**MAME (Standalone)**](https://www.mamedev.org/) | .zip   .chd | * BIOS will be searched through 3 folders: <br>  * `Emulation/roms/arcade/` <br>  * `Emulation/bios/mame/` <br>  * `Emulation/bios/` <br>  * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder |
 | Neo Geo Pocket & Color | ngp | [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z  .ngp  .ngc .zip | N/A |
 | Philips CD-i | cdimono1 | [RetroArch SAME CDi](https://docs.libretro.com/library/same_cdi/) | .iso .chd | * Place `cdibios.zip` in `Emulation/bios/same_cdi` <br> * May substitute `cdibios.zip` with `cdimono.zip` or `cdimono2.zip` |
 
@@ -157,7 +156,7 @@ It mostly comes down to preference.
 
 ***
 
-## Miscellaneous Systems Cheat Sheet
+## Miscellaneous Consoles and Handhelds Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ***
