@@ -17,11 +17,12 @@
 
 1. [How to Use the Cheat Sheets](#how-to-use-the-cheat-sheets)
 2. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
-      - [Arcade Cheat Sheet](#arcade-cheat-sheet)
+      - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-cheat-sheet)
       - [Atari Cheat Sheet](#atari-cheat-sheet)
-      - [Microsoft Cheat Sheet](#microsoft-cheat-sheet)
-      - [Miscellaneous Systems Cheat Sheet](#miscellaneous-systems-cheat-sheet)
-         * Includes: 3DO, EasyRPG, Neo Geo, Pico-8, TurboGrafx, and Wonderswan
+      - [Game Engine Recreations Cheat Sheet](#game-engine-recreations)
+      - [Microsoft Cheat Sheet](#microsoft-cheat-sheet) 
+      - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-systems-cheat-sheet)
+         * Includes: 3DO, TurboGrafx, and Wonderswan
       - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
       - [Personal Computers Cheat Sheet](#personal-computers-cheat-sheet)
       - [Sega Cheat Sheet](#sega-cheat-sheet)
@@ -103,19 +104,20 @@ It mostly comes down to preference.
 
 ***
 
-## Arcade Cheat Sheet
+## Arcade and MAME Related Emulation Cheat Sheet
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
 
 ***
 
-|     Console/System     | ROM Folder Name |                        RetroArch Core (Click for Libretro Article)                        |      File Types      |                                                                                                      BIOS Files                                                                                                     |
-|:----------------------:|:-----------:|:-----------------------------------------------------------------------------------------:|:--------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|     Final Burn Neo     |    fbneo    |            [RetroArch FinalBurn Neo](https://docs.libretro.com/library/fbneo/)            |       .zip  .7z      | * BIOS will be searched through 3 folders: <br> * `Emulation/roms/arcade/` <br> * `Emulation/bios/mame/` <br> * `Emulation/bios/` <br> * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder               |
-|     MAME 2003 Plus     |   mame2003  |        [RetroArch MAME 2003 Plus](https://docs.libretro.com/library/mame2003_plus/)       |         .zip         |                                                                                                         N/A                                                                                                         |
-|        MAME 2010       |   mame2010  |            [RetroArch MAME 2010](https://docs.libretro.com/library/mame_2010/)            |         .zip         |                                                                                                         N/A                                                                                                         |
-|      MAME Current      |     arcade    | [RetroArch MAME Current](https://docs.libretro.com/development/cores/core-specific/mame/) |         .zip         |                                                                                                         N/A                                                                                                         |
-|    **MAME (Standalone)**   |    arcade   |                        [**MAME (Standalone)**](https://www.mamedev.org/)                       |      .zip   .chd     | * BIOS will be searched through 3 folders: <br> * `Emulation/roms/arcade/` <br> * `Emulation/bios/mame/` <br> * `Emulation/bios/` <br> * EmulationStation-DE will ONLY work with the BIOS in the `Emulation/roms/arcade/` folder |
-| Neo Geo Pocket & Color |     ngp     |        [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/)        | .7z  .ngp  .ngc .zip |                                                                                                         N/A                                                                                                         |
+| Console/System | ROM Folder Name | Emulator (Click for Link) | File Types | BIOS Files |
+|:---:|:---:|:---:|:---:|:---:|
+| Final Burn Neo | fbneo | [RetroArch FinalBurn Neo](https://docs.libretro.com/library/fbneo/) | .zip  .7z | * BIOS will be searched through 3 folders:   * `Emulation/roms/arcade/`   * `Emulation/bios/mame/`   * `Emulation/bios/`   * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder |
+| MAME 2003 Plus | mame2003 | [RetroArch MAME 2003 Plus](https://docs.libretro.com/library/mame2003_plus/) | .zip | N/A |
+| MAME 2010 | mame2010 | [RetroArch MAME 2010](https://docs.libretro.com/library/mame_2010/) | .zip | N/A |
+| MAME Current | arcade | [RetroArch MAME Current](https://docs.libretro.com/development/cores/core-specific/mame/) | .zip | N/A |
+| **MAME (Standalone)** | arcade | [**MAME (Standalone)**](https://www.mamedev.org/) | .zip   .chd | * BIOS will be searched through 3 folders:   * `Emulation/roms/arcade/`   * `Emulation/bios/mame/`   * `Emulation/bios/`   * EmulationStation-DE will ONLY work with the BIOS in the `Emulation/roms/arcade/` folder |
+| Neo Geo Pocket & Color | ngp | [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z  .ngp  .ngc .zip | N/A |
+| Philips CD-i | cdimono1 | [RetroArch SAME CDi](https://docs.libretro.com/library/same_cdi/) | .iso .chd | * Place `cdibios.zip` in `Emulation/bios/same_cdi` <br> * May substitute `cdibios.zip` with `cdimono.zip` or `cdimono2.zip` |
 
 ***
 
@@ -128,6 +130,17 @@ It mostly comes down to preference.
 |:--------------:|:-----------:|:-----------------------------------------------------------------------:|:------------------------:|:--------------:|
 | Atari 2600     | atari2600   | [RetroArch Stella](https://docs.libretro.com/library/stella/)           | .7z .a26   .bin   .zip   | N/A            |
 | Atari Lynx     | lynx        | [RetroArch Beetle Lynx](https://docs.libretro.com/library/beetle_lynx/) | .7z   .lnx   .bin   .zip | `lynxboot.img` |
+
+***
+
+## Game Engine Recreations Cheat Sheet
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+
+| Console/System | ROM Folder Name | Emulator (Click for link) | File Types | BIOS Files | Additional Notes |
+|:---:|:---:|:---:|:---:|:---:|---|
+| EasyRPG | easyrpg | [RetroArch EasyRPG](https://docs.libretro.com/library/easyrpg/) | .ldb .easyrpg | N/A |  |
+| Pico-8 | pico8 | [RetroArch Pico-8](https://github.com/Jakz/retro8) | .7z .zip .p8 .png | N/A | EmulationStation-DE does not currently support RetroArch Pico-8 |
+| **ScummVM (Standalone)** | scummvm | [ScummVM (Standalone)](https://www.scummvm.org/) | Varies | N/A | * [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager) <br> * [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) |
 
 ***
 
@@ -149,15 +162,12 @@ It mostly comes down to preference.
 
 ***
 
-|     Console/System     |    ROM Folder Name    |                 RetroArch Core (Click for Libretro Article)                 |                      File Types                      |                            BIOS Files                           |
-|:----------------------:|:-----------------:|:---------------------------------------------------------------------------:|:----------------------------------------------------:|:---------------------------------------------------------------:|
-|           3DO          |        3do        |         [RetroArch Opera](https://docs.libretro.com/library/opera/)         |               .iso .chd `.cue and bin`               |                          `panafz1.bin`                          |
-|         EasyRPG        |      easyrpg      |       [RetroArch EasyRPG](https://docs.libretro.com/library/easyrpg/)       |                     .ldb .easyrpg                    |                               N/A                               |
-|    NEC TurboGrafx-16 / PC Engine   |   `tg16` or `pcengine`  |  [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
-|  NEC TurboGrafx-16 CD / PC Engine CD  | `tg-cd` or `pcenginecd` |  [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd |`syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
-| Neo Geo Pocket & Color |        ngp        | [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) |                 .7z  .ngp  .ngc .zip                 |                               N/A                               |
-|         Pico-8         |       pico8       |              * [RetroArch Pico-8](https://github.com/Jakz/retro8) <br> * EmulationStation-DE does not currently support RetroArch Pico-8             |                   .7z .zip .p8 .png                  |                               N/A                               |
-|   Wonderswan & Color   |     wonderswan    |  [RetroArch Beetle Cygne](https://docs.libretro.com/library/beetle_cygne/)  |              .7z  .pc2  .ws  .wsc  .zip              |                               N/A                               |
+| Console/System | ROM Folder Name | RetroArch Core (Click for Libretro Article) | File Types | BIOS Files |
+|:---:|:---:|:---:|:---:|:---:|
+| 3DO | 3do | [RetroArch Opera](https://docs.libretro.com/library/opera/) | .iso .chd `.cue and bin` | `panafz1.bin` |
+| NEC TurboGrafx-16 / PC Engine | `tg16` or `pcengine` | [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
+| NEC TurboGrafx-16 CD / PC Engine CD | `tg-cd` or `pcenginecd` | [RetroArch Beetle PCE](https://docs.libretro.com/library/beetle_pce_fast/) | .pce  `.cue and .bin`  .ccd  .iso   .img  .bin  .chd | `syscard1.pce` `syscard2.pce` `syscard3.pce` `gexpress.pce` |
+| Wonderswan & Color | wonderswan | [RetroArch Beetle Cygne](https://docs.libretro.com/library/beetle_cygne/) | .7z  .pc2  .ws  .wsc  .zip | N/A |
 
 ***
 
@@ -254,4 +264,4 @@ It mostly comes down to preference.
 | Sony Playstation Portable | psp         | [RetroArch PPSSPP](https://docs.libretro.com/library/ppsspp/)                     | .7z  .elf  .cso   .iso   .pbp   .prx                                                                            | * The RetroArch core requires `ppsspp.zip` in:  `Emulation/bios` <br>  * `ppsspp.zip` is provided through RetroArch's downloader. Open `RetroArch`, click `Online Updater` > `Core System Files Downloader` to download `ppsspp.zip`                                                                                                                           |
 | **Sony Playstation Vita (Standalone)**     | psvita      | [**Vita3K (Standalone)**](https://vita3k.org/)                                                     | * Game Folder in `Emulation/roms/psvita/ux0` <br> * A valid installed ROM file through Vita3K                   | * Firmware installation required through Vita3K directly <br> * Read the [Quickstart Guide](https://vita3k.org/quickstart.html) for more information                                                                                                                                                                            |
 
-*** 
+***  
