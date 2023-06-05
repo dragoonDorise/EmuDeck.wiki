@@ -36,7 +36,7 @@
 #### How to Use the Cheat Sheets Table of Contents
 
 - [How to Use the Tables](#how-to-use-the-tables)
-- [How do I play a game through a RetroArch core or a Standalone emulator?](#how-do-i-play-a-game-through-a-retroarch-core-or-a-standalone-emulator)
+- [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
 - [A Breakdown of Libretro Wiki Pages](#a-breakdown-of-libretro-wiki-pages)
 - [What is the difference between a RetroArch core and a standalone emulator?](#what-is-the-difference-between-a-retroarch-core-and-a-standalone-emulator)
 
@@ -56,7 +56,7 @@
 
 ***
 
-#### How do I play a game through a RetroArch core or a Standalone emulator?
+#### For systems with multiple emulators, how do I select which emulator to use?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
 
 For systems with both standalone and RetroArch core options, or multiple standalone options:
