@@ -9,24 +9,28 @@
 * Expected ROM file types
 * Expected BIOS (if required)
 * Expected BIOS location
-  * Typically, BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
+    * Typically, BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 
 ***
 
 # Cheat Sheet Table of Contents
 
 1. [How to Use the Cheat Sheets](#how-to-use-the-cheat-sheets)
+    - [How to Use the Tables](#how-to-use-the-tables)
+    - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
+    - [A Breakdown of Libretro Wiki Pages](#a-breakdown-of-libretro-wiki-pages)
+    - [What is the difference between a RetroArch core and a standalone emulator?](#what-is-the-difference-between-a-retroarch-core-and-a-standalone-emulator)
 2. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
-      - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-and-mame-related-emulation-cheat-sheet)
-      - [Atari Cheat Sheet](#atari-cheat-sheet)
-      - [Game Engine Recreations Cheat Sheet](#game-engine-recreations-cheat-sheet)
-      - [Microsoft Cheat Sheet](#microsoft-cheat-sheet) 
-      - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-consoles-and-handhelds-cheat-sheet)
-         * Includes: 3DO, TurboGrafx, and Wonderswan
-      - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
-      - [Personal Computers Cheat Sheet](#personal-computers-cheat-sheet)
-      - [Sega Cheat Sheet](#sega-cheat-sheet)
-      - [Sony Cheat Sheet](#sony-cheat-sheet)
+    - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-and-mame-related-emulation-cheat-sheet)
+    - [Atari Cheat Sheet](#atari-cheat-sheet)
+    - [Game Engine Recreations Cheat Sheet](#game-engine-recreations-cheat-sheet)
+    - [Microsoft Cheat Sheet](#microsoft-cheat-sheet) 
+    - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-consoles-and-handhelds-cheat-sheet)
+        * Includes: 3DO, TurboGrafx, and Wonderswan
+    - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
+    - [Personal Computers Cheat Sheet](#personal-computers-cheat-sheet)
+    - [Sega Cheat Sheet](#sega-cheat-sheet)
+    - [Sony Cheat Sheet](#sony-cheat-sheet)
 
 ***
 
