@@ -328,13 +328,12 @@ For example, a `Controllable Party Members` cheat for Persona 3 FES could be nam
                 ```
 4. If the cheat file does not have headers, you can manually add them
     * The header is not required but allows you to toggle cheats on a per cheat basis in PCSX2
-    * To add headers, use the following format:
-        * For Example: 
-            * ```
-                [NAMEOFCHEAT]
-                author=NAMEOFAUTHOR
-                description=DESCRIPTIONOFCHEAT
-                ```
+    * To add headers, use the following format, note that the author and description fields are optional:
+        * ```
+            [NAMEOFCHEAT]
+            author=NAMEOFAUTHOR
+            description=DESCRIPTIONOFCHEAT
+            ```
 
 #### How to Use the Cheat File
 
