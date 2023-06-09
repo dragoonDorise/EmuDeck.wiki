@@ -342,7 +342,7 @@ For example, a `Controllable Party Members` cheat for Persona 3 FES could be nam
 2. Open PCSX2-QT
 3. Right click the game you are adding cheats for, click `Properties..`, click `Emulation` and check `Enable Cheats`
 4. Toggle the cheats you would like to use
-    * Visual Reference: <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
 4. Repeat for each game
 
 ***
@@ -363,6 +363,7 @@ For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-
 3. Click `View` at the top, click `Game List`
 4. Right click a game, click `Properties`
 5. Click `Patches` on the left, and check the `Enabled` box for the respective cheats you would like to enable
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/1df8bae8-219d-4c69-85ae-df9c604a5f47" height="300">
 
 ***
 
