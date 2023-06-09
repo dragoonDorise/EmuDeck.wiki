@@ -316,6 +316,8 @@ For example, a `Controllable Party Members` cheat for Persona 3 FES could be nam
 
 #### Preparing the Cheat File
 
+This section goes over identifying and creating headers for your cheats. Creating headers is not necessary to do but allows for easier cheat management in PCSX2. Headers allow you to toggle cheats on a per-cheat basis and allow you to identify your various cheats directly in PCSX2's GUI. 
+
 1. Download the cheat file
 2. Open it in a text editor of your choice
 3. Check to see if the cheat file has headers at the top of each cheat bundled in the file. 
@@ -334,6 +336,9 @@ For example, a `Controllable Party Members` cheat for Persona 3 FES could be nam
             author=NAMEOFAUTHOR
             description=DESCRIPTIONOFCHEAT
             ```
+
+For an example of a full cheat file with a header: https://gist.githubusercontent.com/rawdatafeel/5bd0f5698d3a896ab2c7fd3612b5afda/raw/bd5e313371ab238d3655cc64fe7af28271ff1012/Controllable%2520Party%2520Members
+
 
 #### How to Use the Cheat File
 
