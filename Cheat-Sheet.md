@@ -24,7 +24,7 @@
     - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-and-mame-related-emulation-cheat-sheet)
     - [Atari Cheat Sheet](#atari-cheat-sheet)
     - [Game Engine Recreations Cheat Sheet](#game-engine-recreations-cheat-sheet)
-    - [Microsoft Cheat Sheet](#microsoft-cheat-sheet) 
+    - [Microsoft Cheat Sheet](#microsoft-cheat-sheet)
     - [Miscellaneous Consoles and Handhelds Cheat Sheet](#miscellaneous-consoles-and-handhelds-cheat-sheet)
         * Includes: 3DO, TurboGrafx, and Wonderswan
     - [Nintendo Cheat Sheet](#nintendo-cheat-sheet)
@@ -52,10 +52,10 @@
 * BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system
 * The chart can be scrolled horizontally
-* In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart 
+* In many cases, BIOS names are case sensitive. Match the casing to the `BIOS` column in the chart
 * In some cases, BIOS must be named a specific way. Match the file name to the `BIOS` column in the chart
 * To distinguish from RetroArch cores, standalone emulators are indicated in bold and are written with: `(Standalone)`
-* If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart 
+* If you are on a computer, press `CTRL` + `F` or `CMD` + `F` together to search the chart
    * <img src="https://user-images.githubusercontent.com/108900299/215289134-a79b8b74-2317-4128-a1d6-4e51fe046b88.png" height="300">
 
 ***
@@ -81,7 +81,7 @@ These systems will have a set default.
 1. In `EmulationStation-DE`, press the `Start` button
 2. Scroll down and select `Other Settings`
 3. Select `Alternative Emulators`
-4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator 
+4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator
 
 ***
 
@@ -95,7 +95,7 @@ When reading a Libretro wiki article, the `System` directory refers to `Emulatio
 #### What is the difference between a RetroArch core and a standalone emulator?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
 
-It mostly comes down to preference. 
+It mostly comes down to preference.
 
 **RetroArch:** RetroArch comes with a suite of shaders, bezels, cohesive hotkeys across the cores. A lot of small general emulator enhancements with an emphasis on a cohesive experience (for better or for worse).
 
@@ -141,9 +141,10 @@ It mostly comes down to preference.
 
 | Console/System | ROM Folder Name | Emulator (Click for link) | File Types | BIOS Files | Additional Notes |
 |:---:|:---:|:---:|:---:|:---:|---|
+| Doom | doom | [RetroArch PrBoom](https://docs.libretro.com/library/prboom/) | .7z .wad .iwad .pwad .zip | `prboom.wad` |  |
 | EasyRPG | easyrpg | [RetroArch EasyRPG](https://docs.libretro.com/library/easyrpg/) | .ldb .easyrpg | N/A |  |
 | Pico-8 | pico8 | [RetroArch Pico-8](https://github.com/Jakz/retro8) | .7z .zip .p8 .png | N/A | EmulationStation-DE does not currently support RetroArch Pico-8 |
-| **ScummVM (Standalone)** | scummvm | [ScummVM (Standalone)](https://www.scummvm.org/) | Varies | N/A | * [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager) <br> * [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) |
+| **ScummVM (Standalone)** | scummvm | [ScummVM (Standalone)](https://www.scummvm.org/) | Varies | N/A | * [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)   * [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) |
 
 ***
 
@@ -267,4 +268,4 @@ It mostly comes down to preference.
 | Sony Playstation Portable | psp         | [RetroArch PPSSPP](https://docs.libretro.com/library/ppsspp/)                     | .7z  .elf  .cso   .iso   .pbp   .prx                                                                            | * The RetroArch core requires `ppsspp.zip` in:  `Emulation/bios` <br>  * `ppsspp.zip` is provided through RetroArch's downloader. Open `RetroArch`, click `Online Updater` > `Core System Files Downloader` to download `ppsspp.zip`                                                                                                                           |
 | **Sony Playstation Vita (Standalone)**     | psvita      | [**Vita3K (Standalone)**](https://vita3k.org/)                                                     | * Game Folder in `Emulation/roms/psvita/ux0` <br> * A valid installed ROM file through Vita3K                   | * Firmware installation required through Vita3K directly <br> * Read the [Quickstart Guide](https://vita3k.org/quickstart.html) for more information                                                                                                                                                                            |
 
-***  
+***
