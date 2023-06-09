@@ -78,7 +78,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Saves: `Emulation/saves/pcsx2/saves`
 * Savestates `Emulation/saves/pcsx2/states`
 
-**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.  
 
 **Important Info:** Prior to version 0.17.6 of EmuDeck, we used the Flatpak version of PCSX2. This was installed from the discover store. We have since moved away from this release for performance reasons, and usability reasons (menus not opening).
 
@@ -339,11 +339,16 @@ For example, a `Controllable Party Members` cheat for Persona 3 FES could be nam
 #### How to Use the Cheat File
 
 1. Place your cheat file, with a `.pnach` file extension in `/home/deck/.config/PCSX2/cheats`
+    * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
 2. Open PCSX2-QT
-3. Right click the game you are adding cheats for, click `Properties..`, click `Emulation` and check `Enable Cheats`
-4. Toggle the cheats you would like to use
+3. Click the fullscreen button in the top right
+4. Click `View` at the top, click `Game List`
+5. Right click a game, click `Properties`
+6. Click `Cheats` on the left
+7. Check `Enable Cheats` at the top
+8. Toggle the cheats you would like to use
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
-4. Repeat for each game
+9. Repeat for each game
 
 ***
 
