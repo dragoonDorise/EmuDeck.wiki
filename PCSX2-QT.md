@@ -32,6 +32,7 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
       - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
       - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
       - [How to use Cheats](#how-to-use-cheats)
+      - [How to use Widescreen or No Interlace Cheats](#how-to-use-widescreen-or-no-interlace-cheats)
       - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
       - [How to Install Custom Textures](#how-to-install-custom-textures)
 ***
@@ -287,24 +288,81 @@ PCSX2 will now give each game it's own separate memory card automatically.
 ## How to use Cheats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
+**Important**
+
+Individual Widescreen and "No Interlace" cheats are no longer supported. These are now officially bundled with PCSX2 and can be enabled in the per-game settings menu. 
+
+For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-Notes-1-7-4546-Pnach-2-0
+
 **Cheat Resources**
 
 _This list is not comprehensive_
 
 * https://forums.pcsx2.net/Thread-Post-your-PCSX2-cheats-patches-here
 * https://gamehacking.org/system/ps2
-* https://forums.pcsx2.net/Thread-No-interlacing-codes
 * https://forums.pcsx2.net/Thread-Fixing-unplayable-games
 
-Cheat files have a `.pnach` file extension. Sometimes websites will provide the raw content of a cheats file. You can copy and paste these contents into a text file, and save the file as `<crc>.pnach`. The website will usually provide the crc as an 8 character long alphanumerical string. You can find more information about PCSX2 cheats here: https://wiki.pcsx2.net/Game_cheats. 
+You can find more information about PCSX2 cheats here: https://wiki.pcsx2.net/Game_cheats. 
 
 **Tutorial**
+
+#### Information on Cheats
+
+Cheat files have a `.pnach` file extension. Sometimes websites will provide the raw content of a cheats file. You can copy and paste these contents into a text file, and save the file as `CRC-descriptivename.pnach`.  
+
+The website will usually provide the crc as an 8 character long alphanumerical string. Replace the `CRC` with the alphanumerical string and replace the descriptive name with the function of the cheat.
+
+For example, a `Controllable Party Members` cheat for Persona 3 FES could be named: `94A82AAA-Controllable Party Members.pnach`
+
+#### Preparing the Cheat File
+
+1. Download the cheat file
+2. Open it in a text editor of your choice
+3. Check to see if the cheat file has headers at the top of each cheat bundled in the file. 
+    * The header is typically the name of the cheat in `[]` with an optional description or author
+        * For example: 
+            * ```
+                [Controllable Party Members]
+                author=TGE
+                description=This cheat allows you to control your party members in Persona 3 FES
+                ```
+4. If the cheat file does not have headers, you can manually add them
+    * The header is not required but allows you to toggle cheats on a per cheat basis in PCSX2
+    * To add headers, use the following format:
+        * For Example: 
+            * ```
+                [NAMEOFCHEAT]
+                author=NAMEOFAUTHOR
+                description=DESCRIPTIONOFCHEAT
+                ```
+
+#### How to Use the Cheat File
 
 1. Place your cheat file, with a `.pnach` file extension in `/home/deck/.config/PCSX2/cheats`
 2. Open PCSX2-QT
 3. Right click the game you are adding cheats for, click `Properties..`, click `Emulation` and check `Enable Cheats`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/203470189-f81311b4-912d-488a-b0c8-48eecf24c037.png" height="300">
+4. Toggle the cheats you would like to use
+    * Visual Reference: <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
 4. Repeat for each game
+
+***
+
+## How to use Widescreen or No Interlace Cheats
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+**Important**
+
+Individual Widescreen and "No Interlace" cheats are no longer supported. These are now officially bundled with PCSX2 and can be enabled in the per-game settings menu. This section will go over how to apply the included cheats. 
+
+For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-Notes-1-7-4546-Pnach-2-0
+
+**Tutorial**
+
+1. In Desktop Mode, open PCSX2
+2. Click the fullscreen button in the top right
+3. Click `View` at the top, click `Game List`
+4. Right click a game, click `Properties`
+5. Click `Patches` on the left, and check the `Enabled` box for the respective cheats you would like to enable
 
 ***
 
@@ -355,4 +413,4 @@ _This list is not exhaustive_
    * <img src="https://user-images.githubusercontent.com/108900299/232942987-8c49715d-3ff6-441a-90f2-507fde73a58a.png" height="300">
 8. Your game will now be using the custom texture pack
   
-***
+*** 
