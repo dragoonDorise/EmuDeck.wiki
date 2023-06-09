@@ -99,7 +99,7 @@ Watch the following GIF for a visual:
 ## Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
-EmulationStation-DE with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
+EmulationStation-DE comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
 
 | Hotkey         | EmulationStation-DE       |
 |----------------|---------------------------|
@@ -118,11 +118,11 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 **An explanation of this new profile**
 
-Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you can't do combo hotkeys easily. 
+Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you cannot do combo hotkeys easily. 
 
-Previously, if you used ES-DE, you had to manually go into the steam input controller menu and select the profile, change it to a new one whenever you were playing a new system.
+Previously you had to manually go into the Steam Input controller menu and change it to the respective emulator profile whenever you were playing a new system.
 
-With the ES-DE profile, you can just select all of those different profiles directly from ES-DE.
+With the EmulationStation-DE profile, you can select all of those different profiles directly from EmulationStation-DE.
 
 **Video Showcase**
 
