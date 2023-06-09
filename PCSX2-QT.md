@@ -290,7 +290,7 @@ PCSX2 will now give each game it's own separate memory card automatically.
 
 **Important**
 
-Individual Widescreen and "No Interlace" cheats are no longer supported. These are now officially bundled with PCSX2 and can be enabled in the per-game settings menu. 
+Individual Widescreen and "No Interlace" cheats are no longer supported. These are now officially bundled with PCSX2 and can be enabled in the per-game settings menu. For a tutorial on how to use these in PCSX2, read https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT#how-to-use-widescreen-or-no-interlace-cheats. 
 
 For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-Notes-1-7-4546-Pnach-2-0
 
