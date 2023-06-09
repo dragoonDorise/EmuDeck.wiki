@@ -144,7 +144,7 @@ It mostly comes down to preference.
 | Doom | doom | [RetroArch PrBoom](https://docs.libretro.com/library/prboom/) | .7z .wad .iwad .pwad .zip | `prboom.wad` |  |
 | EasyRPG | easyrpg | [RetroArch EasyRPG](https://docs.libretro.com/library/easyrpg/) | .ldb .easyrpg | N/A |  |
 | Pico-8 | pico8 | [RetroArch Pico-8](https://github.com/Jakz/retro8) | .7z .zip .p8 .png | N/A | EmulationStation-DE does not currently support RetroArch Pico-8 |
-| **ScummVM (Standalone)** | scummvm | [ScummVM (Standalone)](https://www.scummvm.org/) | Varies | N/A | * [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager)   * [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) |
+| **ScummVM (Standalone)** | scummvm | [ScummVM (Standalone)](https://www.scummvm.org/) | Varies | N/A | * [How to Configure ScummVM to Work With Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-steam-rom-manager) <br>   * [How to Configure ScummVM to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/scummvm#how-to-configure-scummvm-to-work-with-emulationstation-de) |
 
 ***
 
