@@ -152,7 +152,7 @@ N/A
 
 **Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "%RPCS3_GAMEID%:BLUS30443"`
  
-8. Your game should now show launch directly from EmulationStation-DE
+8. Your game should now show up in and launch directly from EmulationStation-DE
 
 If you get an error message about "Invalid file or folder" you need to change Alternative Emulator for ps3 to RPCS3 Shortcut [Standalone]. If all your game as shortcuts you can make this change in the main settings to apply for all games. If you have a mix of directory based and shortcut games you can change the setting on a game by game basis in the games metadata.
 
