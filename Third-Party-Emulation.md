@@ -562,9 +562,9 @@ export PATH=$PATH:$HOME/.local/podman/bin
 2. Enter: 
    * `make`
 3. Wait for it to finish building
-4. To play Supet Metroid, open `sm` in `/home/deck/Applications/Distrobox/sm/`
+4. To play Super Metroid, open `sm` in `/home/deck/Applications/Distrobox/sm/`
 
-### How to Configure Supet Metroid
+### How to Configure Super Metroid
 
 1. In `/home/deck/Applications/Distrobox/sm/`, right click `sm.ini`, click `Open with Kate` or a text editor of your choice
 2. Customize settings
