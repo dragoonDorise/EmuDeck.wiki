@@ -187,7 +187,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 * You can rename the ROM file from `00000000.app` to `GAMENAME.app` so it can be parsed by Steam ROM Manager and EmulationStation-DE
    * [SteamGridDB](https://www.steamgriddb.com/) (Steam ROM Manager's source) may not have a game page available for your respective DSIWare game, you can request to create a page here: https://www.steamgriddb.com/request-game
       * You will need to login to view this page
-   * [TheGamesDB](https://thegamesdb.net/) and [ScreenScraper](https://www.screenscraper.fr/) (EmulationStation-DE's) sources may not have a game page available for your respective DSIWare game. You may sign up for either website to create a page
+   * [TheGamesDB](https://thegamesdb.net/) and [ScreenScraper](https://www.screenscraper.fr/) (EmulationStation-DE's sources) may not have a game page available for your respective DSIWare game. You may sign up for either website to create a page
 
 ***
 
