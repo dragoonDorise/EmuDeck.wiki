@@ -476,7 +476,7 @@ _This list is not exhaustive_
 ### Setting up Cheats
 
 1. Download the attached cheat file by right clicking anywhere on the page and clicking `Save Page As`
-    * https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/6fdf06cf7f51c1387bc576e765fd8cd72e009806/94A82AAA-Controllable%2520Party%2520Members.pnach
+    * https://gist.githubusercontent.com/rawdatafeel/4326c619c2361bb6feaae2a395167459/raw/7d63d4e3d6d2dc64e9cbdc15b73c633913488c88/94A82AAA-hostFS.pnach
 2. Name the downloaded file `94A82AAA-hostFS.pnach`
 3. Place the cheat file in `/home/deck/.config/PCSX2/cheats/`
     * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
@@ -505,5 +505,9 @@ If you would like to launch Persona 3 FES directly in Game Mode, follow the belo
 9. Click `Save to Steam`
 10. You can now launch a modded version of Persona 3 FES directly in `Game Mode`
 
+### Optional Cheats
+
+* Controllable Party Members, file name: `94A82AAA-Controllable Party Members.pnach`
+    * https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/6fdf06cf7f51c1387bc576e765fd8cd72e009806/94A82AAA-Controllable%2520Party%2520Members.pnach
 
 ***
