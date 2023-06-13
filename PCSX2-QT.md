@@ -470,7 +470,8 @@ _This list is not exhaustive_
 3. Enable `Cheats` and `Host Filesystem`
     * <img src="https://user-images.githubusercontent.com/108900299/209885037-cbd110a8-9091-4b7e-9902-ada8ed860ea3.png" height="300">
 4. On the `Disc Path` field, select your Persona 3 FES ISO
-    * <img src="https://user-images.githubusercontent.com/108900299/222878617-5c529ccf-99bf-4dee-833d-1ad1002897fb.png" height="300">
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/cd7e3ab2-6520-4aeb-b62f-fd9ee9f3297a" height="300">
+
 
 ### Setting up Cheats
 
