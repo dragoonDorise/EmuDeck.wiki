@@ -15,26 +15,27 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 # PCSX2-QT Table of Contents
 
 1. [Getting Started with PCSX2](#getting-started-with-pcsx2)
-      - [Configuration](#configuration)
-      - [How to Update PCSX2](#how-to-update-pcsx2)
-      - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
-      - [File Formats](#file-formats)
-      - [Hotkeys](#hotkeys)
+    - [Configuration](#configuration)
+    - [How to Update PCSX2](#how-to-update-pcsx2)
+    - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
+    - [File Formats](#file-formats)
+    - [Hotkeys](#hotkeys)
       
 2. [Common Issues](#common-issues)
-      - [Controller isn't working?](#controller-isnt-working)
-      - [Black screen immediately or just after the game boots?](#black-screen-immediately-or-just-after-the-game-boots)
-      - [After starting a game it goes back to Steam or EmulationStation-DE?](#after-starting-a-game-it-goes-back-to-steam-or-emulationstation-de)
-      - [Why do some of my multi-disc games not show up in Steam ROM Manager?](#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
+    - [Controller isn't working?](#controller-isnt-working)
+    - [Black screen immediately or just after the game boots?](#black-screen-immediately-or-just-after-the-game-boots)
+    - [After starting a game it goes back to Steam or EmulationStation-DE?](#after-starting-a-game-it-goes-back-to-steam-or-emulationstation-de)
+    - [Why do some of my multi-disc games not show up in Steam ROM Manager?](#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
 3. [PCSX2 Tips and Tricks](#pcsx2-tips-and-tricks)
-      - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
-      - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
-      - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
-      - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
-      - [How to use Cheats](#how-to-use-cheats)
-      - [How to use Widescreen or No Interlace Cheats](#how-to-use-widescreen-or-no-interlace-cheats)
-      - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
-      - [How to Install Custom Textures](#how-to-install-custom-textures)
+    - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
+    - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
+    - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
+    - [How to Switch to Folder Memory Cards](#how-to-switch-to-folder-memory-cards)
+    - [How to use Cheats](#how-to-use-cheats)
+    - [How to use Widescreen or No Interlace Cheats](#how-to-use-widescreen-or-no-interlace-cheats)
+    - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
+    - [How to Install Custom Textures](#how-to-install-custom-textures)
+    - [How to Mod Persona 3 FES](#how-to-mod-persona-3-fes)
 ***
 
 ## Getting Started with PCSX2
@@ -424,3 +425,84 @@ _This list is not exhaustive_
 8. Your game will now be using the custom texture pack
   
 *** 
+
+## How to Mod Persona 3 FES
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+
+**Prerequisites**
+
+* Windows PC
+    * The mod manager used in this guide does not work properly through Wine
+* Aemulus Mod Manager: https://github.com/TekkaGB/AemulusModManager/releases/tag/6.4.0
+* Persona 3 FES ISO
+
+### On Windows (Non-Steam Deck PC)
+
+1. Download Aemulus Mod Manager: https://github.com/TekkaGB/AemulusModManager/releases/tag/6.4.0 
+2. Build a mod loadout: https://aemulus.cep.one/install/getting-started
+    * This guide will not go into detail on how to do this
+3. Your mod loadout will look similar to the below image: 
+    * <img src="https://user-images.githubusercontent.com/108900299/209884556-357ce98f-3e43-45ca-8c19-5bcd2c46630f.png" height="300">
+4. Transfer this folder to your Steam Deck
+
+### On the Steam Deck
+
+####
+
+1. In `Emulation/roms/ps2`, create a `P3FES` folder
+    * This is a recommendation, you may either use a different folder name or place the files directly into `Emulation/roms/ps2`
+2. Place your Persona 3 FES ISO in the `P3FES` folder
+3. Right click your Persona 3 FES ISO and click `Open with Ark`
+    * <img src="https://user-images.githubusercontent.com/108900299/209884682-8757752f-025a-4d12-aa7f-c4d1df88cc2d.png" height="300">
+4. Extract these files to `Emulation/roms/ps2/P3FES`
+5. Delete everything except `SLUS_216.21`
+6. Rename `SLUS_216.21` to `SLUS_216.21.ELF`
+
+### Setting up the Mod Folders on the Steam Deck
+
+1. Move your mod folders to the extracted Persona 3 FES Extracted ISO Folder, `Emulation/roms/ps2/P3FES`
+    * <img src="https://user-images.githubusercontent.com/108900299/222878348-24cb6ad3-ac9f-4554-b3d7-e121fb5973e8.png" height="300">
+
+### Setting up PCSX2
+
+1. In Desktop Mode, Open PCSX2
+2. Right click `SLUS_216.21` in the game list, click properties
+3. Enable `Cheats` and `Host Filesystem`
+    * <img src="https://user-images.githubusercontent.com/108900299/209885037-cbd110a8-9091-4b7e-9902-ada8ed860ea3.png" height="300">
+4. On the `Disc Path` field, select your Persona 3 FES ISO
+    * <img src="https://user-images.githubusercontent.com/108900299/222878617-5c529ccf-99bf-4dee-833d-1ad1002897fb.png" height="300">
+
+### Setting up Cheats
+
+1. Download the attached cheat file by right clicking anywhere on the page and clicking `Save Page As`
+    * https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/6fdf06cf7f51c1387bc576e765fd8cd72e009806/94A82AAA-Controllable%2520Party%2520Members.pnach
+2. Name the downloaded file `94A82AAA-hostFS.pnach`
+3. Place the cheat file in `/home/deck/.config/PCSX2/cheats/`
+    * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
+4. In Desktop Mode, Open PCSX2
+5. Click the fullscreen button in the top right
+6. Click `View` at the top, click `Game List`
+7. Right click `SLUS_216.21` in the game list, click `Properties`
+8. Click `Cheats` on the left and enable all 3 cheats, `[Expand executable memory size (Required)]`, `[Jump to loader entrypoint (Required)]`, and `[HostFS (Required)]`
+
+### Setting up Steam ROM Manager
+
+If you would like to launch Persona 3 FES directly in Game Mode, follow the below steps. You may also choose to open PCSX2 in Game Mode and open the `SLUS_216.21` from the PCSX2 GUI instead. 
+
+1. In Desktop Mode, open Steam ROM Manager
+2. Select the PCSX2 parser on the left and add `|.ELF` to the end of the `User's glob` box. Click `Save` in the bottom left
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/a4fb0a11-476e-4690-8d8d-f1377c6c9330" height="300">
+3. Turn on the PCSX2 parser and parse your games
+4. You will see a large amount of seemingly junk entries from your mod folder, this is expected behavior. You can identify what each entry is by hovering over the text in the top left
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/45f3cee4-b05a-4349-988a-839bf1f097ec" height="300">
+5. Click the `Exclude` button at the bottom
+6. Select all of the entries generated from your mod folder as well as the Persona 3 FES entry and click `Save` in the top right
+    * **Do not** exclude `SLUS_216.21`
+7. On the `SLUS_216.21` entry, click the magnifying glass in the bottom left 
+8. Search for `Persona 3 FES` in the search box, select it, and click `Save and close`
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/1dbbccb4-0bd3-45ec-a2d7-2f13f622e521" height="300">
+9. Click `Save to Steam`
+10. You can now launch a modded version of Persona 3 FES directly in `Game Mode`
+
+
+***
