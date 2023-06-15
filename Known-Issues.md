@@ -4,20 +4,27 @@
 
 ***
 
+## Gyro suddenly stopped working - June 15th, 2023
+
+The latest Steam Client update on June 14th, https://store.steampowered.com/oldnews/195171, adjusted how gyro works on the Steam Deck. 
+
+Gyro, through SteamDeckGyroDSU, now requires a few additional steps to enable in Game Mode. 
+
+To enable gyro, follow the below steps. This assumes you have already installed SteamDeckGyroDSU through EmuDeck (or by manually installing it).
+
+1. In Game Mode, while in a game, press the `STEAM` button
+2. Open Controller Settings
+3. Edit layout
+4. Go to Gyro
+5. Select Gyro Behavior -> Directional Pad
+
+***
+
 ## RPCS3 - emulator does not work - May 7th, 2023
 
-The latest update (May 7th) of the RPCS3 Flatpak is not behaving as expected due to a missing dependency. If you recently updated RPCS3 and the emulator no longer launches, you will need to roll-back to the April 28th, 2023 update of RPCS3.  
+The update May 7th update of the RPCS3 Flatpak did not behave as expected due to a missing dependency. If you have not recently updated RPCS3 and the emulator no longer launches, you will need to open Discover in Desktop Mode and update RPCS3. 
 
-**Here's How**
-
-1. (Optional), if you have not updated EmuDeck or run a custom reset, you will need to open the EmuDeck application, click `Manage Emulators`, click `RPCS3`, and click `ReInstall/Update`
-   * This will not touch any of your RPCS3 configurations. This will switch RPCS3 from a system installed Flatpak to a user installed Flatpak
-2. In Desktop Mode, open Konsole
-3. Paste the below line, and press enter
-   * `flatpak update --commit=5e4c8f25c5c274f071ff35ee417961253b2f8105cfafa89c9ef10247a8248579 net.rpcs3.RPCS3`
-   * <img src="https://user-images.githubusercontent.com/108900299/236891303-43322a07-4e79-4df7-ad50-2cde155eaea3.png" height="300">
-
-
+There are **no currently known** issues with the latest version of RPCS3.   
 
 ***
 
