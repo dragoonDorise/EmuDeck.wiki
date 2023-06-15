@@ -1,8 +1,8 @@
-# EmulationStation-DE is a frontend application to manage all of your ROMs. 
+# EmulationStation-DE is a front-end application to manage all of your ROMs.
 
 ## Introduction
 
-EmuDeck installs EmulationStation-DE, which allows you to manage your ROMs through a single frontend application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMs as game shortcuts to your Steam Library).
+EmuDeck installs EmulationStation-DE, which allows you to manage your ROMs through a single front-end application. It can either be used as an alternative or in tandem with Steam Rom Manager (an application that adds ROMs as game shortcuts to your Steam Library).
 
 Website: https://es-de.org/
 
@@ -82,15 +82,15 @@ In Desktop Mode, you can open `EmulationStation-DE` by opening the executable he
 
 **Here's How**
 
-1. In Desktop Mode, open Steam Rom Manager 
+1. In Desktop Mode, open Steam Rom Manager
 2. Turn all the parsers off except for `EmulationStation-DE`
    * It's recommended to turn on the `Emulators` parser as well so you can configure your Emulators directly in `Game Mode`
 3. Click `Preview` in the top left of the application
 4. Click `Generate app list`, wait a moment
 5. Click `Save app list`, wait for a message to pop up: `Done adding/removing entries`
-6. EmulationStation-DE will now be added to your Steam Library. 
+6. EmulationStation-DE will now be added to your Steam Library.
 
-Watch the following GIF for a visual: 
+Watch the following GIF for a visual:
 
 <img src="https://github.com/rawdatafeel/Emudeck-GIFS/blob/c165d87500dd88a51b8ec80c5173e0950aebfe25/GIFs/Adding%20EmulationStation-DE%20to%20Steam.gif" height="400">
 
@@ -116,13 +116,17 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
-**An explanation of this new profile**
+**An explanation of the EmulationStation-DE Profile**
 
-Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you cannot do combo hotkeys easily. 
+Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you cannot do combo hotkeys easily. These emulators use a Steam Input profile to bind keyboard keys to buttons on a radial or touch menu.
 
-Previously you had to manually go into the Steam Input controller menu and change it to the respective emulator profile whenever you were playing a new system.
+The EmulationStation-DE combines all of these different profiles into a single menu and allows you to select your emulator profile on the fly. For emulators without a Steam Input profile, use combo hotkeys. Visit https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for both a list of the specific buttons on the various radial and touch menus as well as the combo hotkeys.
 
-With the EmulationStation-DE profile, you can select all of those different profiles directly from EmulationStation-DE.
+**How to Use the EmulationStation-DE Profile**
+
+The EmulationStation-DE profile will be automatically applied to your EmulationStation-DE shortcut. If you have an older install of EmuDeck, you may need to re-run Steam ROM Manager with the EmulationStation-DE parser toggled to apply this profile.
+
+After your profile is applied, use the left trackpad to pull up the menu and long-press an icon to switch into the respective profile. All of the profiles include a `Return to Main Menu` button allowing you to return to the profile switcher menu.
 
 **Video Showcase**
 
@@ -139,7 +143,7 @@ https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05
 
 ### Quick-Jumping Through Menus
 
-* If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus. 
+* If you use the shoulder and trigger buttons, you can quick-jump through all menus, including the gamelist view menus.
 
 ***
 
@@ -149,7 +153,7 @@ https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05
 1. In EmulationStation-DE, press the `Start` button
 2. Scroll down and select `Other Settings`
 3. Select `Alternative Emulators`
-4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator. 
+4. Scroll down to the system you would like to configure, press `B`, and select your preferred emulator.
 
 Watch the following GIF for a visual:
 
@@ -160,9 +164,9 @@ Watch the following GIF for a visual:
 ## How to Select a Different Emulator on a Per-Game Basis
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
 
-EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch. 
+EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch.
 
-On a game in a console list, press the `select ` button, scroll down and select `EDIT THIS GAME'S METADATA`, scroll down and select `ALTERNATIVE EMULATOR`, pick which emulator you would like to use for that game. 
+On a game in a console list, press the `select ` button, scroll down and select `EDIT THIS GAME'S METADATA`, scroll down and select `ALTERNATIVE EMULATOR`, pick which emulator you would like to use for that game.
 
 **Note:** This feature is also required to get PrimeHack to work through EmulationStation-DE. For Primehack, place your `Metroid Prime Trilogy` ROM in the `wii` folder. Follow the above steps, and choose `PrimeHack [Standalone] ` for `Metroid Prime Trilogy`.
 
@@ -185,9 +189,9 @@ Watch the following GIF for a visual:
 3. Rename the folder to match the M3U file exactly including the file extension `.m3u`
    * Example: <img src="https://user-images.githubusercontent.com/108900299/220529984-3a333b70-ad70-4815-8490-45236414cd9a.png" height="300">
 
-**Note:** 
+**Note:**
 
-* This method is not compatible with Steam ROM Manager. 
+* This method is not compatible with Steam ROM Manager.
 * Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files for additional details.
 
 ***
@@ -229,11 +233,11 @@ Watch the following GIF for a visual:
 
 #### Method 2: Manual
 
-MiSTer Menu will be used as an example in the below guide. 
+MiSTer Menu will be used as an example in the below guide.
 
 1. From the themes list: https://gitlab.com/es-de/themes/themes-list, select a theme under `EmulationStation Desktop Edition (ES-DE) - Themes`
    * <img src="https://user-images.githubusercontent.com/108900299/224575757-623672e6-12ff-4afc-80e3-230cc0ca8ac3.png" height="300">
-2. Open the link for the respective theme, it will take you the respective theme section on the EmulationStation-DE themes page 
+2. Open the link for the respective theme, it will take you the respective theme section on the EmulationStation-DE themes page
 3. Open the Github link, it will take you to a Github repository
    * <img src="https://user-images.githubusercontent.com/108900299/224561154-a4085184-0601-4b2e-9e6d-9fe69bebbcf9.png" height="300">
 4. On the Github repository, press the green `Code` button in the top right
