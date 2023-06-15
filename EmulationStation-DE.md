@@ -126,9 +126,12 @@ The EmulationStation-DE combines all of these different profiles into a single m
 
 The EmulationStation-DE profile will be automatically applied to your EmulationStation-DE shortcut. If you have an older install of EmuDeck, you may need to re-run Steam ROM Manager with the EmulationStation-DE parser toggled to apply this profile.
 
-After your profile is applied, use the left trackpad to pull up the menu and **long-press** an icon to switch into the respective profile. The buttons on the various touch and radial menus use a **long-press** to activate the respective hotkey. 
+After the EmulationStation-DE profile is applied, use the left trackpad to pull up the menu and **long-press** an icon to switch into the respective profile. The buttons on the various touch and radial menus use a **long-press** to activate the respective hotkey. 
 
 All of the profiles include a `Return to Main Menu` button allowing you to return to the profile switcher menu.
+
+If you do not see an emulator on the EmulationStation-DE touch menu, it likely uses combo hotkeys. The [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys) page covers the combo hotkeys for the various emulators. 
+
 
 ### Video Showcase
 
