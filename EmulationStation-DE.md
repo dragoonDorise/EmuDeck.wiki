@@ -116,19 +116,19 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 **Steam Deck Button Layout:** https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys#steam-deck-button-layout
 
-**An explanation of the EmulationStation-DE Profile**
+### An explanation of the EmulationStation-DE Profile
 
 Some emulators set up by EmuDeck need a unique steam input profile (like Cemu or Citra) since you cannot do combo hotkeys easily. These emulators use a Steam Input profile to bind keyboard keys to buttons on a radial or touch menu.
 
 The EmulationStation-DE combines all of these different profiles into a single menu and allows you to select your emulator profile on the fly. For emulators without a Steam Input profile, use combo hotkeys. Visit https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for both a list of the specific buttons on the various radial and touch menus as well as the combo hotkeys.
 
-**How to Use the EmulationStation-DE Profile**
+### How to Use the EmulationStation-DE Profile
 
 The EmulationStation-DE profile will be automatically applied to your EmulationStation-DE shortcut. If you have an older install of EmuDeck, you may need to re-run Steam ROM Manager with the EmulationStation-DE parser toggled to apply this profile.
 
 After your profile is applied, use the left trackpad to pull up the menu and long-press an icon to switch into the respective profile. All of the profiles include a `Return to Main Menu` button allowing you to return to the profile switcher menu.
 
-**Video Showcase**
+### Video Showcase
 
 https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05-9317-566d39212ac2.mp4
 
