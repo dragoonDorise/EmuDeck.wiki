@@ -455,7 +455,7 @@ _This list is not exhaustive_
 3. Right click your Persona 3 FES ISO and click `Open with Ark`
     * <img src="https://user-images.githubusercontent.com/108900299/209884682-8757752f-025a-4d12-aa7f-c4d1df88cc2d.png" height="300">
 4. Extract these files to `Emulation/roms/ps2/P3FES`
-5. Delete everything except `SLUS_216.21`
+5. Delete all of the extracted files except `SLUS_216.21`
 6. Rename `SLUS_216.21` to `SLUS_216.21.ELF`
 
 ### Setting up the Mod Folders on the Steam Deck
