@@ -1,8 +1,11 @@
 # Frequently Asked Questions
 
 # Frequently Asked Questions: Table of Contents
+![image]()
 
 1. [Getting Started with the EmuDeck Basics](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-the-emudeck-basics)
+![image]()
+
 
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
@@ -1073,36 +1076,7 @@ You can view the community database here: https://docs.google.com/spreadsheets/d
 ## How do I install Power Tools and Deckyloader?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
-### Preface
-
-Deckyloader is a plugin manager, used in `Game Mode`. `Power Tools` is a plugin for Deckyloader that allows you to use additional power settings in the QAM (`...` button).
-
-**Why use Power Tools?** 
-
-Power Tools can negate stutters in many emulators (Including Citra, Dolphin, PCSX2, and Yuzu). In the Power Tools menu, you can turn off SMT, which reduces the amount of threads the Steam Deck uses, allowing for increased performance. 
-
-Deckyloader's Website: https://github.com/SteamDeckHomebrew/decky-loader
-
-Power Tools Website: https://github.com/NGnius/PowerTools
-
-**An Explanation of Power Tools:** 
-
-> The Steam Deck has a 4 Core and 8 threads CPU. A thread refers to multi threading. Multi threading in turn refers to virtual cores, which can handle two tasks per core. 
-> In game mode, the Steam Deck spoofs that it has a 8 core CPU, so a game can spawn more multi threaded jobs. If the game is optimized for more multi-threading jobs, it can be more energy efficient. 
-> Turning SMT off in Power Tools is the equivalent of turning multi threading off, which allows the CPU to become a 4 core CPU with 4 threads. This reduction allows for jobs to hit less cores which means that the clock curve clocks them higher, due to a higher load. As a result, the four cores are less energy efficient because the cores are higher clocked. In some emulators, turning off SMT leads to better performance.
-
-
-***
-
-### Installing Deckyloader and Power Tools
-
-1. Open `EmuDeck` on your desktop
-2. Select `Power Tools` 
-3. Enter your password, and click `Install PowerTools`
-   * If you have not set a password, this page will prompt you to create one
-4. Restart your Steam Deck
-5. If you click the "..." button (the QAM), you will see a new socket icon on the right
-6. In this menu, you should see Power Tools, allowing you to configure additional power settings for your games
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to both install Power Tools and optimize performance using Power Tools. 
 
 ***
 
@@ -1123,16 +1097,7 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 * [Ryujinx (Switch)](https://ryujinx.org/)
 
 
-***
-
-### Installing SteamDeckGyroDSU
-
-1. Open `EmuDeck` on your desktop
-2. Select `SteamDeckGyroDSU` 
-3. Enter your password, and click `Install GyroDSU`
-   * If you have not set a password, this page will prompt you to create one
-4. Restart your Steam Deck
-5. SteamDeckGyroDSU is now installed
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#steamdeckgyrodsu to learn how to install and utilize SteamDeckGyroDSU. 
 
 ***
 
@@ -1396,4 +1361,4 @@ The EmuDeck log can contain valuable information about why a certain EmuDeck fea
    * If you do not have a way of sharing URLs easily, share the alphanumerical string at the end of the URL with the person providing you support
       * You may need to type this manually, however the alphanumerical string is fairly short
 
-***
+*** 
