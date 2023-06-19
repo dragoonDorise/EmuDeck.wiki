@@ -1,6 +1,4 @@
-# EmuDeck Application 101: One Stop Shop for Emulation
-
-A breakdown of the EmuDeck Application and how to use its full suite of features. 
+# EmuDeck Application: One Stop Shop for Emulation
 
 ***
 
@@ -16,7 +14,7 @@ A breakdown of the EmuDeck Application and how to use its full suite of features
    - [Custom Reset](#custom-reset)
    - [Power Tools](#power-tools)
    - [DeckyControls](#decky-controls)
-   - [SteamDeckGyroDSU](#steamdeckgyrodsu)
+   - [Gyroscope](#gyroscope)
    - [EmuDeck Compressor](#emudeck-compressor)
    - [BIOS Checker](#bios-checker)
    - [Cloud Backup](#cloud-backup)
@@ -82,7 +80,7 @@ Features:
 ## EmuDeck Store
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application#emudeck-application-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games for more information. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store for more information. 
 
 ***
 
@@ -162,7 +160,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 
 ***
 
-## SteamDeckGyroDSU
+## Gyroscope
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application#emudeck-application-table-of-contents)
 
 SteamDeckGyroDSU is a tool that allows emulators to use Steam Deck's gyro. 
