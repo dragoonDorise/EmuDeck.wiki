@@ -1,6 +1,6 @@
 # EmuDeck Application 101: One Stop Shop for Emulation
 
-A breakdown of the EmuDeck application and how to use its full suite of features. 
+A breakdown of the EmuDeck application and how to use its full suite of features.
 
 ***
 
@@ -40,7 +40,7 @@ A breakdown of the EmuDeck application and how to use its full suite of features
 
 <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/6c6d2aaa-5dda-43ea-aeb1-c3bf2ed24e88" height="300">
 
-Use EmuDeck's USB Transfer Wizard to transfer files between your Steam Deck and another PC, using a USB stick. 
+Use EmuDeck's USB Transfer Wizard to transfer files between your Steam Deck and another PC, using a USB stick.
 
 ***
 
@@ -82,42 +82,42 @@ Features:
 ## EmuDeck Store
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store for more information. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store for more information.
 
 ***
 
 ## Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Use Steam ROM Manager to add ROMs, tools, and emulators to your Steam library as non-Steam shortcuts. Launching Steam ROM Manager through EmuDeck will exit out of Steam and revert your Steam Deck to "Lizard Mode". In "Lizard Mode", use L2 to right click, R2 to left click, and the trackpad to move your cursor. 
+Use Steam ROM Manager to add ROMs, tools, and emulators to your Steam library as non-Steam shortcuts. Launching Steam ROM Manager through EmuDeck will exit out of Steam and revert your Steam Deck to "Lizard Mode". In "Lizard Mode", use L2 to right click, R2 to left click, and the trackpad to move your cursor.
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager for more information. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager for more information.
 
 ***
 
 ## Quick Reset
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Quickly update or reset your entire installation to the latest EmuDeck version. 
+Quickly update or reset your entire installation to the latest EmuDeck version.
 
 ***
 
 ## Custom Reset
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Update or reset your entire installation to the latest EmuDeck version in custom mode. 
+Update or reset your entire installation to the latest EmuDeck version in custom mode.
 
 ***
 
 ## Power Tools
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Power Tools is a Decky Loader plugin that allows you to tweak power settings in Game Mode. 
+Power Tools is a Decky Loader plugin that allows you to tweak power settings in Game Mode.
 
 **How to Install Power Tools**
 
 1. Open `EmuDeck` on your desktop
-2. Select `Power Tools` 
+2. Select `Power Tools`
 3. Enter your password, and click `Install Power Tools`
     * If you have not set a password, this page will prompt you to create one
 4. Restart your Steam Deck
@@ -130,7 +130,7 @@ Power Tools is a Decky Loader plugin that allows you to tweak power settings in 
     * (Optional) Use the `Persistent` toggle to set these settings on a per-game basis
         * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207163585-3e3cb3a0-486e-4bf5-bbcd-b44e2f431b28.png" height="200">
 * Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
-    * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
+    * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200`
         * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
     * Toggle per game profiles
         * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
@@ -147,7 +147,7 @@ Power Tools is a Decky Loader plugin that allows you to tweak power settings in 
 
 DeckyControls is an EmuDeck plugin that allows you to view EmuDeck's hotkeys in Game Mode.
 
-After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mode is not equivalent to a restart). 
+After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mode is not equivalent to a restart).
 
 **How to Use DeckyControls**
 
@@ -157,7 +157,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 3. Select a system
     * <img src="https://user-images.githubusercontent.com/108900299/208507783-c920190d-b8ea-4c5f-8cba-b9b1d43095b3.png" height="300">
 4. A page with the hotkeys for that system will pop up on your screen
-    * Using Citra as an example: 
+    * Using Citra as an example:
         * <img src="https://user-images.githubusercontent.com/108900299/208507849-e9426d2b-ab3d-4e95-b7fc-be4fa880fec4.png" height="300">
 
 ***
@@ -165,23 +165,23 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 ## SteamDeckGyroDSU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-SteamDeckGyroDSU is a tool that allows emulators to use Steam Deck's gyro. 
+SteamDeckGyroDSU is a tool that allows emulators to use Steam Deck's gyro.
 
 SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 
-**Which emulators can use SteamDeckGyroDSU?** 
+**Which emulators can use SteamDeckGyroDSU?**
 
 * [Dolphin (Gamecube and Wii)](https://dolphin-emu.org/)
 * [Citra (3DS)](https://citra-emu.org/)
 * [Cemu (Wii U)](https://cemu.info/)
-* [Yuzu (Switch)](https://yuzu-emu.org/) 
+* [Yuzu (Switch)](https://yuzu-emu.org/)
 * [Ryujinx (Switch)](https://ryujinx.org/)
 
 
 #### How to Install SteamDeckGyroDSU
 
 1. Open `EmuDeck` on your desktop
-2. Select `SteamDeckGyroDSU` 
+2. Select `SteamDeckGyroDSU`
 3. Enter your password, and click `Install GyroDSU`
    * If you have not set a password, this page will prompt you to create one
 4. Restart your Steam Deck
@@ -222,21 +222,28 @@ Features:
 ## Cloud Backup
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves for more information. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves for more information.
 
 ***
 
 ## Cloud Services
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more information 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more information
 
 ***
 
 ## RetroAchievements
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Retroachievements adds "achievements to your favourite retro games since 2012." Visit the Retroachievements website for more information, https://retroachievements.org/. 
+Retroachievements adds "achievements to your favourite retro." Visit the Retroachievements website for more information, https://retroachievements.org/.
+
+**Which emulators include Retroachievements?**
+
+* [DuckStation (PlayStation 1)](https://www.duckstation.org/)
+* [PCSX2 (PlayStation 2)](https://pcsx2.net/)
+* [RetroArch (Multi-System Emulator)](https://www.retroarch.com/)
+    - [List of RetroArch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 
 <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/ee44756f-5612-43b0-ae85-688cdb37dce5" height="300">
 
@@ -246,7 +253,9 @@ Retroachievements adds "achievements to your favourite retro games since 2012." 
 ## Migrate Installation
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-This feature migrates your EmuDeck install to your SD Card or vice versa. 
+This feature migrates your EmuDeck install to your SD Card or vice versa.
+
+The "Migrate Installation" utility does not delete your original installation. After you are finished migrating your EmuDeck installation, verify that it migrated successfully by checking the saves, BIOS, and ROMs. After you have verified your migration, you may delete the original installation.
 
 <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/909378f4-8b44-4244-be0c-7a8c5ce5892b" height="300">
 
@@ -255,7 +264,7 @@ This feature migrates your EmuDeck install to your SD Card or vice versa.
 ## Fetch Log File
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-This features uploads your EmuDeck log to sprunge, which you can share with the EmuDeck team to debug any issues with your EmuDeck install. 
+This features uploads your EmuDeck log to sprunge, which you may share with the EmuDeck team to debug any issues with your EmuDeck install.
 
 ***
 
@@ -266,10 +275,12 @@ Check what's new with EmuDeck.
 
 ***
 
-## Uninstall 
+## Uninstall
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
 Remove EmuDeck from your system entirely. 
+
+This feature **should not** be used to troubleshoot EmuDeck. Troubleshoot specific emulators or tools by visiting the respective GitHub Wiki pages, resetting the specific tool or emulator on the "Manage Emulators" page, or asking for support on EmuDeck's Discord or Reddit. 
 
 ***
 
@@ -278,5 +289,7 @@ Remove EmuDeck from your system entirely.
 
 Become a patron for early access to new features and a sneak peek of the Windows build.
 
+EmuDeck Patreon link: https://www.patreon.com/dragoonDorise
+
 ***
- 
+
