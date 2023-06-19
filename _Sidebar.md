@@ -41,7 +41,7 @@
     * [Cloud Saves](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves)
     * [Cloud Services](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
     * [EmuDeck Application 101](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101) 
-    * [Homebrew Games](https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games)
+    * [EmuDeck Store](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store)
 * ### Other
     * [Community Creations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations)
     * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
