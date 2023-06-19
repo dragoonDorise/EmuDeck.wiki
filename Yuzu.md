@@ -261,14 +261,14 @@ Once you have dumped your firmware with the proper Mii data and placed it in the
 
 Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#steamdeckgyrodsu to learn how to install and utilize SteamDeckGyroDSU. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#steamdeckgyrodsu to learn how to install and utilize SteamDeckGyroDSU. 
 
 ***
 
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#power-tools to learn how to optimize performance using Power Tools. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
