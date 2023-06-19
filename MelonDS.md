@@ -16,16 +16,17 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 # melonDS Table of Contents
 
 1. [Getting Started with melonDS](#getting-started-with-melonds)
-      - [Configuration](#configuration)
-      - [How to Update melonDS](#how-to-update-melonds)
-      - [How to Launch melonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
-      - [File Formats](#file-formats)
-      - [Hotkeys](#hotkeys)
+    - [Configuration](#configuration)
+    - [How to Update melonDS](#how-to-update-melonds)
+    - [How to Launch melonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
+    - [File Formats](#file-formats)
+    - [Hotkeys](#hotkeys)
 
 2. [melonDS Tips and Tricks](#melonds-tips-and-tricks)
-      - [How to Use Cheats](#how-to-use-cheats)
-      - [How to Set up DSIWare](#how-to-set-up-dsiware)
-      - [How to Play Nintendo DS Games in Book Mode](#how-to-play-nintendo-ds-games-in-book-mode)
+    - [How to Use Cheats](#how-to-use-cheats)
+    - [How to Set up DSIWare](#how-to-set-up-dsiware)
+    - [How to Play Nintendo DS Games in Book Mode](#how-to-play-nintendo-ds-games-in-book-mode)
+    - [How to Customize the Screen Layout](#how-to-customize-the-screen-layout)
 
 ***
 
@@ -55,7 +56,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Savestates: `Emulation/saves/melonds/states`
 * Cheats Location: `Emulation/storage/melonds/cheats`
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show hidden files` to see these folders.  
 
 ### Works With
 * Steam ROM Manager
@@ -210,5 +211,51 @@ A handful of Nintendo DS games require portrait orientation. For these games, yo
 Original: <img src="https://user-images.githubusercontent.com/108900299/224400685-7f8b98be-b75b-4758-9d84-07ae3e5f8179.png" height="300">
 
 Rotated: <img src="https://user-images.githubusercontent.com/108900299/224400804-2155e870-d6fd-4e3b-8b6b-2ecf47812db8.png" height="300">
+
+*** 
+
+## How to Customize the Screen Layout
+
+By default, EmuDeck configures melonDS' screens to use a hybrid layout, meaning there is a large top screen on the left side of the screen and a mini top and bottom screen of the Nintendo DS on the right. If you would rather a different layout, it is fairly easy to customize.
+
+**Here's How**
+
+1. In Game Mode, select the `EmuDeck - MelonDS` profile if you are playing a game directly from Game Mode or the `EmuDeck - EmulationStation-DE` profile if you are playing through EmulationStation-DE
+   * [How to Select A Steam Input Profile](https://github.com/dragoonDorise/EmuDeck/wiki/hotkeys#how-to-select-a-steam-input-profile)
+2. Open the game, use the Steam Input profile and select the `Fullscreen` hotkey
+3. At the top, press `Config`, and use `Screen size`, `Screen rotation`, `Screen layout`, `Screen sizing`, and `Aspect Ratio` to customize your layout 
+   * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/93413e6c-a704-48ea-aaca-565f54a85bb6" height="300">
+
+The `Screen layout` is where you can find the `Hybrid layout` option. Here, you can swap to `Natural`, `Vertical`, `Horizontal`, and `Hybrid`. 
+
+**How to Reset to EmuDeck Defaults**
+
+If you configured the settings and you decide you would like to reset to EmuDeck's defaults, you can do so by following the below:
+
+1. Open the EmuDeck application in Desktop Mode
+2. Click the `Manage Emulators` page
+3. Click `melonDS` and click `Reset Configurations`
+
+**How to Back Up your Screen Layout Configuration**
+
+1. In Desktop Dode, open `/home/deck/.var/app/net.kuribo64.melonDS/config/melonDS`
+    * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show hidden files` to see these folders
+2. Open `melonDS.ini` in Kate or a text editor of your choice
+3. Copy the following section to another file:
+    * For example:            
+        * ```   
+            WindowWidth=1280
+            WindowHeight=771
+            WindowMax=0
+            ScreenRotation=0
+            ScreenGap=0
+            ScreenLayout=3
+            ScreenSwap=0
+            ScreenSizing=3
+            IntegerScaling=0
+            ScreenAspectTop=4
+            ScreenAspectBot=4           
+            ```
+4. Back up this file to a secure location. If/when your melonDS configs are reset on an EmuDeck update, you may paste this section into the `melonDS.ini` to restore your custom layout
 
 ***
