@@ -14,7 +14,7 @@
    - [Custom Reset](#custom-reset)
    - [Power Tools](#power-tools)
    - [DeckyControls](#decky-controls)
-   - [Gyroscope](#gyroscope)
+   - [SteamDeckGyroDSU](#steamdeckgyrodsu)
    - [EmuDeck Compressor](#emudeck-compressor)
    - [BIOS Checker](#bios-checker)
    - [Cloud Backup](#cloud-backup)
@@ -160,7 +160,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 
 ***
 
-## Gyroscope
+## SteamDeckGyroDSU
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application#emudeck-application-table-of-contents)
 
 SteamDeckGyroDSU is a tool that allows emulators to use Steam Deck's gyro. 
