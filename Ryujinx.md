@@ -163,39 +163,16 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## How to Configure Gyro
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
-Gyro for Cemu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
+Gyro for Ryujinx requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
-**Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203438190-68cd4120-c416-4af0-a48f-069afeebe7f5.png" height="400"> 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#steamdeckgyrodsu to learn how to install and utilize SteamDeckGyroDSU.  
 
 ***
 
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/ryujinx#ryujinx-table-of-contents)
 
-**Prerequisites**
-
-* Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck, or it can be installed manually
-     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
-     * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
-  *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
-
-***
-
-**Recommended Settings**
-* Power Tools: Turn SMT off 
-  * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS`, turn off `SMT`
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160535-d57e2ecf-c4dc-499a-9682-16183000aff7.png" height="200">
-  * (Optional) Use the `Persistent` toggle to set these settings on a per-game basis
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207163585-3e3cb3a0-486e-4bf5-bbcd-b44e2f431b28.png" height="200">
-* Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
-  * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
-  * Toggle per game profiles
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
-* **IMPORTANT:** Some Nintendo Switch games will not perform well regardless and will require the Ryujinx team to improve compatibility 
-  * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
-  * Check the Ryujinx Compatibility List: https://github.com/Ryujinx/Ryujinx-Games-List/issues
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
