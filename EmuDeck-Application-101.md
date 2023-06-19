@@ -236,7 +236,7 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more info
 ## RetroAchievements
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101#emudeck-application-101-table-of-contents)
 
-Retroachievements adds "achievements to your favourite retro." Visit the Retroachievements website for more information, https://retroachievements.org/.
+Retroachievements adds "achievements to your favourite retro games." Visit the Retroachievements website for more information, https://retroachievements.org/.
 
 **Which emulators include Retroachievements?**
 
