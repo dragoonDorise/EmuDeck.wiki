@@ -1,5 +1,7 @@
 # EmuDeck Application: One Stop Shop for Emulation
 
+A breakdown of the EmuDeck application and how to use its full suite of features. 
+
 ***
 
 # EmuDeck Application Table of Contents
