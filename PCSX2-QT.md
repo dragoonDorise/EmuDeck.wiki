@@ -208,30 +208,7 @@ To fix this, do one of the following solutions:
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
 
-**Prerequisites**
-
-* Decky Loader and Power Tools
-  * Power Tools can be installed via EmuDeck in the `Tools & Stuff` menu, or it can be installed manually
-     * **Visual Reference:** <img src="https://user-images.githubusercontent.com/108900299/203443895-be44fb04-e855-4cdf-a45e-23e339ac5fc9.png" height="400"> 
-     * Although this screen does not explicitly state Decky Loader, Decky Loader is included in this installation
-  *  **Step by Step Instructions on How to Install Power Tools:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader
-
-***
-
-**Recommended Settings**
-* Power Tools: Turn SMT off     
-  * Open the `QAM` ("..." button), select the `Socket` icon, select `POWERTOOLS`, turn off `SMT`
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160535-d57e2ecf-c4dc-499a-9682-16183000aff7.png" height="200">
-  * (Optional) Use the `Persistent` toggle to set these settings on a per-game basis
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207163585-3e3cb3a0-486e-4bf5-bbcd-b44e2f431b28.png" height="200">
-* Steam Deck Performance Menu: Set Manual GPU Clock Control to 1200 frequency
-  * Open the `QAM` ("..." button), select the `Battery` icon, enable `Advance View`, scroll down, enable `Manual GPU Clock Control`, and set it to `1200` 
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
-  * Toggle per game profiles
-      * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
-* **IMPORTANT:** Some Playstation 2 games will not perform well regardless and will require the PCSX2 team to improve compatibility
-  * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
-  * Check the PCSX2 Compatibility list: https://pcsx2.net/compat/
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
