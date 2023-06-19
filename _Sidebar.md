@@ -8,6 +8,11 @@
     * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
     * [Updating](https://github.com/dragoonDorise/EmuDeck/wiki/Updating)
     * [Controls 101](https://github.com/dragoonDorise/EmuDeck/wiki/Controls-101)
+* ### EmuDeck Application
+    * [Cloud Saves](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves)
+    * [Cloud Services](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
+    * [EmuDeck Application 101](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101) 
+    * [EmuDeck Store](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store)
 * ### Tools
     * [EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE)
     * [Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager)
@@ -37,11 +42,6 @@
     * [Duckstation (PSX)](https://github.com/dragoonDorise/EmuDeck/wiki/Duckstation)
     * [PCSX2-QT (PS2)](https://github.com/dragoonDorise/EmuDeck/wiki/PCSX2-QT)
     * [RPCS3 (PS3)](https://github.com/dragoonDorise/EmuDeck/wiki/RPCS3)
-* ### EmuDeck Application
-    * [Cloud Saves](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves)
-    * [Cloud Services](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
-    * [EmuDeck Application 101](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-application-101) 
-    * [EmuDeck Store](https://github.com/dragoonDorise/EmuDeck/wiki/emudeck-store)
 * ### Other
     * [Community Creations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations)
     * [File Management](https://github.com/dragoonDorise/EmuDeck/wiki/File-Management)
