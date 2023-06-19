@@ -1,4 +1,4 @@
-# Homebrew Games, retro gaming with a twist.
+# EmuDeck Store: Install and discover homebrew games, retro games with a twist. 
 
 This is a collection of free non-commercial games. 
 
