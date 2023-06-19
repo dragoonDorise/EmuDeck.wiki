@@ -166,7 +166,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## How to Optimize Performance (Power Tools)
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/primehack#primehack-table-of-contents)
 
-Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application#power-tools to learn how to optimize performance using Power Tools. 
+Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
