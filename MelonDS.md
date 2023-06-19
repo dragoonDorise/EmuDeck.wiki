@@ -238,7 +238,7 @@ If you configured the settings and you decide you would like to reset to EmuDeck
 
 **How to Back Up your Screen Layout Configuration**
 
-1. In Desktop Dode, open `/home/deck/.var/app/net.kuribo64.melonDS/config/melonDS`
+1. In Desktop Mode, open `/home/deck/.var/app/net.kuribo64.melonDS/config/melonDS`
     * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show hidden files` to see these folders
 2. Open `melonDS.ini` in Kate or a text editor of your choice
 3. Copy the following section to another file:
