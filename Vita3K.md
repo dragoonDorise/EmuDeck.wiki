@@ -261,7 +261,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 1. In Desktop Mode, open Vita3K
 2. Right click a game of your choice, and click `Copy app info` --> `Title ID`
-    * You may also click `Infomration` to see the `Title ID`  and note down the Game ID next to the game name
+    * You may also click `Information` to see the `Title ID`  and note down the Game ID next to the game name
     *  Example 1:
         * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/acf8a386-da99-4700-a6eb-af4cefd502c9" height="300">
     * Example 2:
