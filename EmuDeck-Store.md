@@ -1,6 +1,6 @@
 # EmuDeck Store: Install and discover homebrew games, retro games with a twist. 
 
-This is a collection of free non-commercial games. 
+The EmuDeck store is a collection of free non-commercial games. 
 
 Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if: 
 
@@ -34,7 +34,7 @@ Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if:
 **In Desktop Mode**
 
 1. Open the EmuDeck application on your desktop
-2. Click the `Homebrew Store` button
+2. Click the `EmuDeck Store` button
 3. Select your homebrew gams
 
 **In Game Mode**
@@ -44,7 +44,7 @@ Please contact us on on our [Discord](https://discord.gg/b9F7GpXtFP), if:
    1. Refer to the chart for a list of which systems include `Homebrew Games`: https://github.com/dragoonDorise/EmuDeck/wiki/homebrew-games#list-of-homebrew-games
 3. Select a game
 
-Enabling `Homebrew Games` will add a `Homebrew` folder for several systems in `Emulation/roms`. Steam ROM Manager is automatically configured to not search for these games. You will need to use EmulationStation-DE to play EmuDeck's collection of `Homebrew Games`. You can add EmulationStation-DE to Steam by using the `EmulationStation-DE` parser in Steam ROM Manager.
+Downloading a Homebrew games will add a homebrew folder and the respective ROM to its system folder in `Emulation/roms`. Steam ROM Manager is automatically configured to not search for these games. You will need to use EmulationStation-DE to play EmuDeck's collection of `Homebrew Games`. You can add EmulationStation-DE to Steam by using the `EmulationStation-DE` parser in Steam ROM Manager.
 
 ***
 
