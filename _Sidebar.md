@@ -8,7 +8,7 @@
     * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
     * [Updating](https://github.com/dragoonDorise/EmuDeck/wiki/Updating)
     * [Controls 101](https://github.com/dragoonDorise/EmuDeck/wiki/Controls-101)
-    * [EmuDeck Compatibility List](https://brantje.github.io/emudeck-compatibility-list/)
+    * [EmuDeck Community Games Compatibility List](https://brantje.github.io/emudeck-compatibility-list/)
 * ### EmuDeck Application
     * [Cloud Saves](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-saves)
     * [Cloud Services](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services)
