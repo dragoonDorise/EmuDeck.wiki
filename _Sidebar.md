@@ -5,8 +5,8 @@
     * [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/Known-Issues)
 * ### EmuDeck Essentials
     * [Cheat Sheet (Your Tool to Success)](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
-    * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
     * [Updating](https://github.com/dragoonDorise/EmuDeck/wiki/Updating)
+    * [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys)
     * [Controls 101](https://github.com/dragoonDorise/EmuDeck/wiki/Controls-101)
     * [EmuDeck Community Games Compatibility List](https://brantje.github.io/emudeck-compatibility-list/)
 * ### EmuDeck Application
