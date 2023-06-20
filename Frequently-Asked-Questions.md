@@ -1,12 +1,8 @@
 # Frequently Asked Questions
 
 # Frequently Asked Questions: Table of Contents
-![image]()
 
 1. [Getting Started with the EmuDeck Basics](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-the-emudeck-basics)
-![image]()
-
-
      - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
      - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
      - [How are the various emulators and tools installed or downloaded?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-are-the-various-emulators-and-tools-installed-or-downloaded)
