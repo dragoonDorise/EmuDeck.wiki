@@ -416,7 +416,7 @@ _This list is not exhaustive_
 ### On Windows (Non-Steam Deck PC)
 
 1. Download Aemulus Mod Manager: https://github.com/TekkaGB/AemulusModManager/releases/tag/6.4.0 
-2. Build a mod loadout: https://aemulus.cep.one/install/getting-started
+2. Build a mod loadout: https://persona-3-fes-modding-guide.readthedocs.io/en/latest/installingmods.html
     * This guide will not go into detail on how to do this
 3. Your mod loadout will look similar to the below image: 
     * <img src="https://user-images.githubusercontent.com/108900299/209884556-357ce98f-3e43-45ca-8c19-5bcd2c46630f.png" height="300">
@@ -433,7 +433,8 @@ _This list is not exhaustive_
     * <img src="https://user-images.githubusercontent.com/108900299/209884682-8757752f-025a-4d12-aa7f-c4d1df88cc2d.png" height="300">
 4. Extract these files to `Emulation/roms/ps2/P3FES`
 5. Delete all of the extracted files except `SLUS_216.21`
-6. Rename `SLUS_216.21` to `SLUS_216.21.ELF`
+6. Rename `SLUS_216.21` to `Shin Megami Tensei - Persona 3 FES - Modded.ELF`
+    * The important part here is the file extension. You may rename the file to whatever you would like, but for the sake of differentiating the ELF and the base game in Steam ROM Manager, this section adds a ` - Modded` to the end of the file name
 
 ### Setting up the Mod Folders on the Steam Deck
 
@@ -472,15 +473,16 @@ If you would like to launch Persona 3 FES directly in Game Mode, follow the belo
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/a4fb0a11-476e-4690-8d8d-f1377c6c9330" height="300">
 3. Turn on the PCSX2 parser and parse your games
 4. You will see a large amount of seemingly junk entries from your mod folder, this is expected behavior. You can identify what each entry is by hovering over the text in the top left
-    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/45f3cee4-b05a-4349-988a-839bf1f097ec" height="300">
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fa607c6-7545-4410-8d3d-7274bfd89826" height="300">
 5. Click the `Exclude` button at the bottom
 6. Select all of the entries generated from your mod folder as well as the Persona 3 FES entry and click `Save` in the top right
-    * **Do not** exclude `SLUS_216.21`
-7. On the `SLUS_216.21` entry, click the magnifying glass in the bottom left 
-8. Search for `Persona 3 FES` in the search box, select it, and click `Save and close`
+    * **Do not** exclude `Shin Megami Tensei - Persona 3 FES - Modded.ELF`
+7. If `Shin Megami Tensei - Persona 3 FES - Modded.ELF` does not match properly, read Steps 8-10. If it matches properly, skip to Step 11 
+8. On the `Shin Megami Tensei - Persona 3 FES - Modded.ELF` entry, click the magnifying glass in the bottom left 
+9. Search for `Persona 3 FES` in the search box, select it, and click `Save and close`
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/1dbbccb4-0bd3-45ec-a2d7-2f13f622e521" height="300">
-9. Click `Save to Steam`
-10. You can now launch a modded version of Persona 3 FES directly in `Game Mode`
+10. Click `Save to Steam`
+11. You can now launch a modded version of Persona 3 FES directly in `Game Mode`
 
 ### Optional Cheats
 
