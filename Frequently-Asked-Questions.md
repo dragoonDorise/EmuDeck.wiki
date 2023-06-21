@@ -87,8 +87,6 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [Decky Loader (Plugin Launcher)](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
 * [EmulationStation-DE (Emulator Front-End)](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
 * [Power Tools (Power Tweaks)](https://github.com/NGnius/PowerTools) *Optional
-* [RetroArch (Retro Systems)](https://github.com/libretro/RetroArch/)
-   * [List of RetroArch Cores Used by EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
 * [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
@@ -104,6 +102,8 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [PCSX2 (Playstation 2)](https://pcsx2.net/)
 * [PPSSP (Playstation Portable)](https://www.ppsspp.org/)
 * [Primehack (Metroid Prime Trilogy)](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [RetroArch (Retro Systems)](https://github.com/libretro/RetroArch/)
+   * [List of RetroArch Cores Used by EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 * [Rosalie's Mupen GUI (Nintendo 64)](https://github.com/Rosalie241/RMG)
 * [RPCS3 (Playstation 3)](https://rpcs3.net/)
 * [Ryujinx (Nintendo Switch)](https://ryujinx.org/)
