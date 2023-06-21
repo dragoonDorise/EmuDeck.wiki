@@ -461,7 +461,7 @@ _This list is not exhaustive_
 4. In Desktop Mode, Open PCSX2
 5. Click the fullscreen button in the top right
 6. Click `View` at the top, click `Game List`
-7. Right click `SLUS_216.21` in the game list, click `Properties`
+7. Right click `Shin Megami Tensei - Persona 3 FES - Modded` in the game list, click `Properties`
 8. Click `Cheats` on the left and enable all 3 cheats, `[Expand executable memory size (Required)]`, `[Jump to loader entrypoint (Required)]`, and `[HostFS (Required)]`
 
 ### Setting up Steam ROM Manager
