@@ -465,7 +465,7 @@ _This list is not exhaustive_
 
 ### Setting up Steam ROM Manager
 
-If you would like to launch Persona 3 FES directly in Game Mode, follow the below steps. You may also choose to open PCSX2 in Game Mode and open the `SLUS_216.21` from the PCSX2 GUI instead. 
+If you would like to launch Persona 3 FES directly in Game Mode, follow the below steps. You may also choose to open PCSX2 in Game Mode and open the `Shin Megami Tensei - Persona 3 FES - Modded.ELF` from the PCSX2 GUI instead. 
 
 1. In Desktop Mode, open Steam ROM Manager
 2. Select the PCSX2 parser on the left and add `|.ELF` to the end of the `User's glob` box. Click `Save` in the bottom left
