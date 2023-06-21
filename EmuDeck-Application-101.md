@@ -203,7 +203,7 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c847a35d-d8fd-48db-9cb5-e5b57cc6b57c" height="300">
 
 Features:
-* Compresses PlayStation X, Sega CD, Sega Saturn, PC Engine CD, PCFX, Amiga CD, Neo Geo CD, Mega CD to CHD
+* Compresses PlayStation X, Sega CD, Sega Saturn, PC Engine CD, PCFX, Amiga CD, Neo Geo CD, and Mega CD games to CHD
 * Compresses Gamecube and Wii games to RVZ
 * Compresses PSP games to CSO
 
