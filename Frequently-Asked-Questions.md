@@ -82,7 +82,7 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 ## What Does EmuDeck Install?
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
 
-**List of Projects installed by EmuDeck**
+### List of Projects installed by EmuDeck
 
 * [Decky Loader (Plugin Launcher)](https://github.com/SteamDeckHomebrew/decky-loader) *Optional
 * [EmulationStation-DE (Emulator Front-End)](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md)
@@ -92,7 +92,7 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [SteamDeckGyroDSU](https://github.com/kmicki/SteamDeckGyroDSU) *Optional
 * [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
 
-**List of Standalone Emulators installed by EmuDeck**
+### List of Standalone Emulators installed by EmuDeck
 
 * [Cemu (Wii U)](https://cemu.info/)
 * [Citra (3DS)](https://citra-emu.org/)
