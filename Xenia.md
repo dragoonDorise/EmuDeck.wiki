@@ -154,7 +154,7 @@ To submit games to the EmuDeck community compatibility list: https://docs.google
 ***
 
 ## The Dangers of Proton
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cemu#cemu-table-of-contents)
+[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
 
 **IMPORTANT:**
 
