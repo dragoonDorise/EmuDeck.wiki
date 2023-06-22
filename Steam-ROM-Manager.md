@@ -15,40 +15,53 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE to learn 
 # Steam ROM Manager Table of Contents
 
 1. [Getting started with Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#getting-started-with-steam-rom-manager)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
-      - [How to Update Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-update-steam-rom-manager)
-      - [How to Launch Steam ROM Manager in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode)
-      - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
+   - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#configuration)
+   - [How to Update Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-update-steam-rom-manager)
+   - [How to Launch Steam ROM Manager in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-launch-steam-rom-manager-in-desktop-mode)
+   - [How to Reset Steam ROM Manager](#how-to-reset-steam-rom-manager) 
 
 2. [Common Issues](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#common-issues)
-      - [I hit the Remove All button in settings but it didn't work](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
-      - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
-      - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
-      - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
-      - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
-      - [Why are my games not showing up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
-      - [Why do some of my multi-disc games not show up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
-      - [Unexpected end of JSON input](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-input)
-      - [Error occurred while loading configuration presets](#error-occurred-while-loading-configuration-presets)
-      - [A JavaScript error occurred in the main process](#a-javascript-error-occurred-in-the-main-process)
+   - [I hit the Remove All button in settings but it didn't work](https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager#i-hit-remove-all-from-settings-but-the-entries-werent-removed)
+   - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+   - [Why does Steam ROM Manager have no parsers?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers)
+   - ["Please shutdown Steam if it is running"](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#please-shutdown-steam-if-it-is-running)
+   - [Large ROM Collections](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#large-rom-collections)
+   - [Why are my games not showing up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-are-my-games-not-showing-up-in-steam-rom-manager)
+   - [Why do some of my multi-disc games not show up in Steam ROM Manager?](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-do-some-of-my-multi-disc-games-not-show-up-in-steam-rom-manager)
+   - [Unexpected end of JSON input](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#Unexpected-end-of-JSON-input)
+   - [Error occurred while loading configuration presets](#error-occurred-while-loading-configuration-presets)
+   - [A JavaScript error occurred in the main process](#a-javascript-error-occurred-in-the-main-process)
 
 
 3. [Steam ROM Manager Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-tips-and-tricks)
-      - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
-      - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
-      - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
-      - [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs)
-      - [How to Hide ROMs on a Per Parser Basis](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-roms-on-a-per-parser-basis)
-      - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
-      - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
-      - [How to Change Themes](#how-to-change-themes)
-      - [How to Backup Your Image Choices](#how-to-backup-your-image-choices)
+   - [How to Generate and Save an App List](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list)
+   - [How to Fix a Mismatched Entry](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-fix-a-mismatched-entry)
+   - [How to Hide an Entry in Steam ROM Manager](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-an-entry-in-steam-rom-manager)
+   - [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs)
+   - [How to Hide ROMs on a Per Parser Basis](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-hide-roms-on-a-per-parser-basis)
+   - [How to Remove All Shortcuts From Your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-remove-all-shortcuts-from-your-steam-library)
+   - [How to Customize Artwork for your ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-customize-artwork-for-your-roms)
+   - [How to Change Themes](#how-to-change-themes)
+   - [How to Backup Your Image Choices](#how-to-backup-your-image-choices)
 
 ***
 
 # Getting started with Steam ROM Manager
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#steam-rom-manager-table-of-contents)
 
+Steam ROM Manager is a powerful tool used to add ROMs, emulators, and tools as non-Steam shortcuts to your Steam library. Fortunately, with EmuDeck, Steam ROM Manager comes fully pre-configured with a user friendly theme.
+
+Open Steam ROM Manager through the EmuDeck application on your desktop or through the applications launcher (Steam icon in the bottom left of your taskbar). Do note that it will exit out of Steam and switch your controls into "Lizard Mode". You will retain use of the trackpad but will need to use R2 to left click and L2 to right click instead of clicking with the trackpad. 
+
+First, place your ROMs with the expected file formats into their respective system folders in `Emulation/roms`. Read the the [Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) if you have not done so already, it will cover the expected file formats as well as expected BIOS for the various systems.
+
+After you place your ROMs in their respective system folders, learn how to generate and parse an app list here: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list. 
+
+If you open Steam ROM Manager, and you do not see any parsers, read this section: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#why-does-steam-rom-manager-have-no-parsers to fix the issue. 
+
+After you have parsed and saved an app list, your ROMs will be added to the non-Steam section. You will now be ready to play your games directly from Game Mode. 
+
+If you prefer, you may use the `EmulationStation-DE` parser to add `EmulationStation-DE` to Steam and play your ROMs directly from this all-in-one front-end. 
 
 ***
 
