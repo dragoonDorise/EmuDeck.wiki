@@ -14,40 +14,40 @@ RPCS3 Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page
 
 # RPCS3 Table of Contents
 
-1. [Getting Started with RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#getting-started-with-rpcs3)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#configuration)
-      - [How to Update RPCS3](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-update-rpcs3)
-      - [How to Launch RPCS3 in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-update-rpcs3)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#hotkeys)
+1. [Getting Started with RPCS3](#getting-started-with-rpcs3)
+    - [Configuration](#rpcs3-configuration)
+    - [How to Update RPCS3](#how-to-update-rpcs3)
+    - [How to Launch RPCS3 in Desktop Mode](#how-to-update-rpcs3)
+    - [File Formats](#rpcs3-file-formats)
+    - [Hotkeys](#rpcs3-hotkeys)
 
-2. [RPCS3 Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-tips-and-tricks)
-      - [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de)
-      - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#special-game-configurations)
+2. [RPCS3 Tips and Tricks](#rpcs3-tips-and-tricks)
+    - [How to Configure RPCS3 For EmulationStation-DE](#how-to-configure-rpcs3-for-emulationstation-de)
+    - [Special Game Configurations](#special-game-configurations)
 
 ***
 
 # Getting Started with RPCS3
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 In order to play a game on RPCS3, you need to install the firmware through the RPCS3 UI. In desktop mode, open RPCS3, either in the application menu or through its shortcut in `Emulation/tools/launchers/rpcs3.sh`. In RPCS3, click File, click Install Firmware. Firmware is provided legally by Sony.
 
 Follow RPCS3's Quickstart Guide for a step by step process on setting up RPCS3: https://rpcs3.net/quickstart
 
-Read the [Configuration](#configuration) section to learn more about RPCS3 and its folder locations. 
+Read the [Configuration](#rpcs3-configuration) section to learn more about RPCS3 and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Playstation 3 ROMs:
 
 * `EmulationStation-DE`
-  * To play PS3 games in EmulationStation-DE, read: [How to Configure RPCS3 For EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de) 
+  * To play PS3 games in EmulationStation-DE, read: [How to Configure RPCS3 For EmulationStation-DE](#how-to-configure-rpcs3-for-emulationstation-de) 
 * `Sony PlayStation 3 - RPCS3 (Extracted ISO/PSN)` or `Sony PlayStation 3 - RPCS3 (Installed PKG)`
    * Read the [File Formats](#file-formats) section to learn more about these various file formats
 * `Emulators`
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+## RPCS3 Configuration
+[Back to the Top](#rpcs3-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/net.rpcs3.RPCS3`
@@ -65,19 +65,18 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
    * Symlink: `Emulation/saves/rpcs3/saves`
    * Target: `Emulation/storage/rpcs3/dev_hdd0/home/00000001/savedata`
 
-**Note:** 
-* Firmware is required to play RPCS3
-* `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 * Your game will not show in the RPCS3 UI until you add it manually through the `Add Game` option under `File` in the top left. 
 
 ### Works With
 * Steam ROM Manager
-* EmulationStation-DE (Refer to https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#how-to-configure-rpcs3-for-emulationstation-de for instructions)
+* EmulationStation-DE (Refer to #how-to-configure-rpcs3-for-emulationstation-de for instructions)
 
 ***
 
 ## How to Update RPCS3
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 **How to Update RPCS3**
 
@@ -87,7 +86,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch RPCS3 in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 **How to Launch RPCS3 in Desktop Mode**
 
@@ -99,7 +98,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 * Folder Format: `/PS3_GAME/USRDIR/eboot.bin`
   * Place the folder in `Emulation/roms/ps3`
@@ -120,38 +119,35 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+## RPCS3 Hotkeys
+[Back to the Top](#rpcs3-table-of-contents)
 
 N/A
 
 # RPCS3 Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 ***
 
 ## How to Configure RPCS3 For EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 1. In `Desktop Mode`, open RPCS3
 2. Either: 
-   * In the top left click, `File`, click `Add Games`, locate your game
-   * In the top left click, `File`, click `Install Packages/Raps/Edats`, and install your PKG
-   * For more information, read the [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#file-formats) section
+    * In the top left click, `File`, click `Add Games`, locate your game
+    * In the top left click, `File`, click `Install Packages/Raps/Edats`, and install your PKG
+    * For more information, read the [File Formats](#file-formats) section
 3. Right click your game, click `Create Shortcut`, click `Create Desktop Shortcut`
 4. On your desktop, you should see an icon for your game. Move this icon to `Emulation/roms/ps3`
 5. Right click the shortcut, click `Open with Kate`
 6. Edit the `Exec=` line using the following template:
-   1. Replace `"/app/bin/rpcs3" --no-gui` with `"/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui`
-   2. Remove one `%` on each side of `"%%RPCS3_GAMEID%%:<yourgameID>"`
-       1. Do not edit `<yourgameID>`, this will be auto-generated by RPCS3
-       2. Output Example: `"%RPCS3_GAMEID%:BLUS30443"`
+    * Replace `"/app/bin/rpcs3" --no-gui` with `"/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui`
+    * Remove one `%` on each side of `"%%RPCS3_GAMEID%%:<yourgameID>"`
+        * Do not edit `<yourgameID>`, this will be auto-generated by RPCS3
+        * Output Example: `"%RPCS3_GAMEID%:BLUS30443"`
 7. Example, using Demon Souls: 
-
-**Original Line:** `Exec="/app/bin/rpcs3" --no-gui "%%RPCS3_GAMEID%%:BLUS30443"`
-
-**Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "%RPCS3_GAMEID%:BLUS30443"`
- 
+    * **Original Line:** `Exec="/app/bin/rpcs3" --no-gui "%%RPCS3_GAMEID%%:BLUS30443"`
+    * **Updated Line:** `Exec="/usr/bin/flatpak" run net.rpcs3.RPCS3 --no-gui "%RPCS3_GAMEID%:BLUS30443"`
 8. Your game should now show up in and launch directly from EmulationStation-DE
 
 If you get an error message about "Invalid file or folder" you need to change Alternative Emulator for ps3 to RPCS3 Shortcut [Standalone]. If all your game as shortcuts you can make this change in the main settings to apply for all games. If you have a mix of directory based and shortcut games you can change the setting on a game by game basis in the games metadata.
@@ -162,7 +158,7 @@ Refer to https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md
 ***
 
 ## Special Game Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rpcs3#rpcs3-table-of-contents)
+[Back to the Top](#rpcs3-table-of-contents)
 
 Some games will take additional setup, requiring mods or an extensive alteration of settings. The EmuDeck Community Creations page collects these configurations in one centralized location. 
 
