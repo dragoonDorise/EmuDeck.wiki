@@ -12,25 +12,25 @@ Quickstart Guide: https://vita3k.org/quickstart.html
 
 # Vita3K Table of Contents
 
-1. [Getting Started with Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#getting-started-with-vita3k)
-    - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#configuration)
-    - [How to Update Vita3K](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-update-vita3k)
-    - [How to Launch Vita3K in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-launch-vita3k-in-deskop-mode)
-    - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#file-formats)
+1. [Getting Started with Vita3K](#getting-started-with-vita3k)
+    - [Configuration](#vita3k-configuration)
+    - [How to Update Vita3K](#how-to-update-vita3k)
+    - [How to Launch Vita3K in Desktop Mode](#how-to-launch-vita3k-in-deskop-mode)
+    - [File Formats](#vita3k-file-formats)
 
-2. [Vita3K Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-tips-and-tricks)
-    - [How to Configure Vita3K to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de)
+2. [Vita3K Tips and Tricks](#vita3k-tips-and-tricks)
+    - [How to Configure Vita3K to Work With EmulationStation-DE](#how-to-configure-vita3k-to-work-with-emulationstation-de)
 
 ***
 
 # Getting Started with Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+[Back to the Top](#vita3k-table-of-contents)
 
 In order to play a game on Vita3K, you will need to install firmware through the Vita3K UI. In desktop mode, open Vita3K, either in the application menu or through its shortcut in `Emulation/tools/launchers/vita3k.sh`. In Vita3K, click  `File`, click `Install Firmware`. Firmware is provided legally by Sony. 
 
 Follow Vita3K's quickstart guide: https://vita3k.org/quickstart.html
 
-Read the [Configuration](#configuration) section to learn more about Vita3K and its folder locations. 
+Read the [Configuration](#vita3k-configuration) section to learn more about Vita3K and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PSVita ROMs:
 
@@ -40,8 +40,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+## Vita3K Configuration
+[Back to the Top](#vita3k-table-of-contents)
 
 * Type of Emulator: Binary Package
 * Config Location: `/home/deck/Applications/Vita3K`
@@ -54,12 +54,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ### Works With
 * Steam ROM Manager
 * EmulationStation-DE
-    * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#how-to-configure-vita3k-to-work-with-emulationstation-de for instructions
+    * Refer to #how-to-configure-vita3k-to-work-with-emulationstation-de for instructions
 
 ***
 
 ## How to Update Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+[Back to the Top](#vita3k-table-of-contents)
 
 **How to Update Vita3K**
 
@@ -81,8 +81,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+## Vita3K File Formats
+[Back to the Top](#vita3k-table-of-contents)
 
 * .pkg
 * NoNpDrm
@@ -94,7 +94,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## Updating and Launching Vita3K
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+[Back to the Top](#vita3k-table-of-contents)
 
 ### How to Update Vita3K
 
@@ -112,12 +112,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 
 # Vita3K Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+[Back to the Top](#vita3k-table-of-contents)
 
 ***
 
 ## How to Configure Vita3K to Work With EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/vita3k#vita3k-table-of-contents)
+[Back to the Top](#vita3k-table-of-contents)
 
 1. In Desktop Mode, open Vita3K
 2. Right click a game of your choice, and click `Copy app info` --> `Title ID`
