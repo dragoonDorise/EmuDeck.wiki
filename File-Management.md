@@ -5,21 +5,21 @@
 # File Management Table of Contents
 
 
-1. [Managing ROM Files](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#managing-rom-files)
-      - [How to Manage ROMs with Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-manage-roms-with-multiple-discs)
+1. [Managing ROM Files](#managing-rom-files)
+    - [How to Manage ROMs with Multiple Discs](#how-to-manage-roms-with-multiple-discs)
 
-2. [Managing Emulators and Tools](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#managing-emulators-and-tools)
-      - [How to Swap out AppImages and Binaries](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries)
+2. [Managing Emulators and Tools](#managing-emulators-and-tools)
+    - [How to Swap out AppImages and Binaries](#how-to-swap-out-appimages-and-binaries)
 
 ***
 
 # Managing ROM Files
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
+[Back to the Top](#file-management-table-of-contents)
 
 ***
 
 ## How to Manage ROMs with Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
+[Back to the Top](#file-management-table-of-contents)
 
 ***
 
@@ -46,22 +46,22 @@ Fortunately these M3U files are easy to create.
 
 1. In your ROM folder, right click, click `Create New Text File`
 2. Name it `GAMENAME.m3u`
-   * The file name of the M3U file is up to you. However, it is recommended you match the M3U file as closely as possible to the game name so Steam ROM Manager and EmulationStation-DE can scrape the appropriate game art or game info
-   * For example, with the game: `The Legend of Dragoon`, you may name the M3U file, `The Legend of Dragoon.m3u` so Steam ROM Manager or EmulationStation-DE can locate the appropriate art. However, if you name it `LoD.m3u` as an example, neither tool will know to match `LoD` to `Legend of Dragoon`
+    * The file name of the M3U file is up to you. However, it is recommended you match the M3U file as closely as possible to the game name so Steam ROM Manager and EmulationStation-DE can scrape the appropriate game art or game info
+    * For example, with the game: `The Legend of Dragoon`, you may name the M3U file, `The Legend of Dragoon.m3u` so Steam ROM Manager or EmulationStation-DE can locate the appropriate art. However, if you name it `LoD.m3u` as an example, neither tool will know to match `LoD` to `Legend of Dragoon`
 3. Right click the text file, click `Open with Kate` or a text editor of your choice
 4. Place the full file name of each ROM disc including the file extension on a separate line
-   * **IMPORTANT:** If you are using both `.bin` and `.cue` files, only place the `.cue` files in the M3U file. It is recommended you use the EmuDeck compression tool for easier file management 
-   * Example (Using D2 for the Dreamcast):
-      * Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
-      * M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
+    * **IMPORTANT:** If you are using both `.bin` and `.cue` files, only place the `.cue` files in the M3U file. It is recommended you use the EmuDeck compression tool for easier file management 
+      * Example (Using D2 for the Dreamcast):
+        * Folder: <img src="https://user-images.githubusercontent.com/108900299/211213411-713804bb-8d96-4b21-9b0a-afd40d461d3b.png" height="300">
+        * M3U File: <img src="https://user-images.githubusercontent.com/108900299/211213427-05c57715-8bc5-443d-9824-8ae410bc6859.png" height="300">
 5. Save and close out of the text file
 6. From now on, you can treat the M3U as the game file, and play the respective ROM discs by running the newly created M3U file through one of EmuDeck's included front-ends: Steam shortcuts created by Steam ROM Manager, EmulationStation-DE, or by running the emulator directly
-   * Steam ROM Manager:
-        * Steam ROM Manager will still parse all of your discs in addition to the M3U file. To solve this, you can hide each disc entry, and only allow Steam ROM Manager to parse the M3U file
-             * Learn more about this method here: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs
+    * Steam ROM Manager:
+      * Steam ROM Manager will still parse all of your discs in addition to the M3U file. To solve this, you can hide each disc entry, and only allow Steam ROM Manager to parse the M3U file
+        * Learn more about this method here: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-manage-roms-with-multiple-discs
     * EmulationStation-DE:
-        * EmulationStation-DE will display all of your discs in addition to the M3U file. To solve this issue, EmulationStation-DE allows you to treat directories as files. 
-             * Learn more about this method here: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
+      * EmulationStation-DE will display all of your discs in addition to the M3U file. To solve this issue, EmulationStation-DE allows you to treat directories as files. 
+        * Learn more about this method here: https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs
     * Alternatively, you can move all of your Multi-Disk games to a new folder, ie. `psx-multidisk`, and keep the .m3u files in the `psx` folder, changing the contents to point to the disks in their new location. This will prevent those disks from being read, as the parsers will not look in the new folders created. **Note:** Not all emulators support absolute pathing
 
 
@@ -72,12 +72,12 @@ https://user-images.githubusercontent.com/108900299/236058160-b4a3e6b9-042d-4d7a
 ***
 
 # Managing Emulators and Tools
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
+[Back to the Top](#file-management-table-of-contents)
 
 ***
 
 ## How to Swap out AppImages and Binaries
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/file-management#file-management-table-of-contents)
+[Back to the Top](#file-management-table-of-contents)
 
 #### Preface
 
@@ -125,14 +125,14 @@ For some emulators, your ROMs launch using a script created by EmuDeck, which lo
 #### How to Swap Out Emulators
 
 1. Download the version of the emulator you would like to use, from the list above to your `/home/deck/Downloads` folder
-2. Open the respective emulator folder location, using the list above: https://github.com/dragoonDorise/EmuDeck/wiki/file-management#list-of-supported-emulators-and-tools
+2. Open the respective emulator folder location, using the list above: #list-of-supported-emulators-and-tools
 3. Move the downloaded emulator from Step 1 to the folder in Step 2
 3. Rename or delete the original emulator file
-   * Rename it so it can be distinguished from your downloaded file
-   * A Few Examples: 
-        * Rename `Yuzu.AppImage` to `Yauzu.AppImage`
-        * Rename `Yuzu.AppImage` to add a `.bak` to the end of the file extension, `Yuzu.AppImage.bak` 
-        * Rename `Yuzu.AppImage` to add the version number. For example, if the latest version is 1351, rename it to `Yuzu-1351.AppImage`
+    * Rename it so it can be distinguished from your downloaded file
+    * A Few Examples: 
+      * Rename `Yuzu.AppImage` to `Yauzu.AppImage`
+      * Rename `Yuzu.AppImage` to add a `.bak` to the end of the file extension, `Yuzu.AppImage.bak` 
+      * Rename `Yuzu.AppImage` to add the version number. For example, if the latest version is 1351, rename it to `Yuzu-1351.AppImage`
 4. Right click the newly downloaded emulator, click `Properties`, click `Permissions`, check `Is executable`
 5. Your games will now launch using the version of the emulator you downloaded
 
