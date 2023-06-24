@@ -6,8 +6,8 @@
 
 - [EmuDeck](#1-emudeck)
 - [Emulators, EmulationStation-DE, or Steam ROM Manager](#2-emulators-emulationstation-de-or-steam-rom-manager)
-   - [How are the various emulators and tools installed or downloaded?](#how-are-the-various-emulators-and-tools-installed-or-downloaded)
-   - [How to Update Emulators, EmulationStation-DE, or Steam ROM Manager](#how-to-update-emulators-emulationstation-de-or-steam-rom-manager)
+    - [How are the various emulators and tools installed or downloaded?](#how-are-the-various-emulators-and-tools-installed-or-downloaded)
+    - [How to Update Emulators, EmulationStation-DE, or Steam ROM Manager](#how-to-update-emulators-emulationstation-de-or-steam-rom-manager)
         - [Flatpaks](#flatpaks)
         - [AppImages, Binaries, and Windows Executables](#appimages-binaries-and-windows-executables)
 - [RetroArch Cores](#3-retroarch-cores)
@@ -15,7 +15,7 @@
 ***
 
 ## 1) EmuDeck: 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 * Open the EmuDeck icon on your desktop. This will update you to the latest version of EmuDeck
 * To update to the latest **EmuDeck configurations**: 
@@ -29,12 +29,12 @@
 ***
 
 ## 2) Emulators, EmulationStation-DE, or Steam ROM Manager:
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 ***
 
 ### How are the various emulators and tools installed or downloaded?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and Windows Executable (through Proton).
 
@@ -60,11 +60,11 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 
 * [Citra](https://citra-emu.org/)
 * [Dolphin](https://dolphin-emu.org/)
-* [Duckstation](https://www.duckstation.org/)
+* [DuckStation](https://www.duckstation.org/)
 * [MAME](https://www.mamedev.org/)
 * [melonDS](https://melonds.kuribo64.net/)
 * [PPSSPP](https://www.ppsspp.org/)
-* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [PrimeHack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [RPCS3](https://rpcs3.net/)
 * [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
 * [Retroarch](https://github.com/libretro/RetroArch/)
@@ -88,18 +88,18 @@ The emulators and tools that come with EmuDeck come in four primary types: AppIm
 ***
 
 ### How to Update Emulators, EmulationStation-DE, or Steam ROM Manager
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 ***
 
 #### Flatpaks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 Some emulators come from the system repository as Flatpaks. Running an "Easy Reset" or "Custom Reset" will **NOT** update Flatpaks.
 
 **To update Flatpaks**: 
-   * Update through the **Discover store**
-   * Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click the "Update Flatpaks" button 
+* Update through the **Discover store**
+* Open the EmuDeck application, open the "Manage Emulators" page, click the "Update your Emulators & Tools" button, and click the "Update Flatpaks" button 
 
 
 It is recommended you monitor and **use the Discover store** to update any system libraries as well. Not updating these system libraries can cause Flatpak emulators to **stop working.**
@@ -107,7 +107,7 @@ It is recommended you monitor and **use the Discover store** to update any syste
 ***
 
 #### AppImages, Binaries, and Windows Executables
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 Some emulators are packaged as AppImages, Binaries, or Windows executables. You can update or change version for these tools and emulators through the EmuDeck application. Running an "Easy Reset" or "Custom Reset" will fetch you the latest version of these emulators and tools.
 
@@ -122,7 +122,7 @@ Some emulators are packaged as AppImages, Binaries, or Windows executables. You 
 ***
 
 ## 3) RetroArch Cores
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/updating#updating-table-of-contents)
+[Back to the Top](#updating-table-of-contents)
 
 **How to Update RetroArch Cores**
 
