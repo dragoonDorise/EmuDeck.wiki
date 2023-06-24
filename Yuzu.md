@@ -71,10 +71,22 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Config Location: `/home/deck/.config/yuzu/`
 * Default storage Location: `/home/deck/.share/local/yuzu/`
 * Persistent Storage: `Emulation/storage/yuzu`
-  * Contains: `dump`, `load`, `nand`, `screenshots`, `sdmc`, and `tas`
-* ROMs: `Emulation/roms/switch/`
-* Firmware: `Emulation/bios/yuzu/firmware/` (symlink folder to the proper place. DO NOT OVERWRITE THE FOLDER or it won't work)
-* Keys: `Emulation/bios/yuzu/keys/` (symlink folder to the proper place. DO NOT OVERWRITE THE FOLDER or it won't work)
+    * Contains the following folders: 
+        * `dump`
+        * `load`
+        * `nand`  
+            * Firmware: `Emulation/storage/yuzu/nand/system/Contents/registered`
+                * `Emulation/bios/yuzu/firmware` is a symlink to the above location
+        * `screenshots`
+        * `sdmc`
+        * `tas`
+ * ROMs: `Emulation/roms/switch/`
+* Firmware: `Emulation/bios/yuzu/firmware/` 
+    * Symlink folder to the proper place. **DO NOT OVERWRITE** THE FOLDER or it won't work
+    * Target Location: `Emulation/storage/yuzu/nand/system/Contents/registered`
+* Keys: `Emulation/bios/yuzu/keys/` 
+    * Ssymlink folder to the proper place. **DO NOT OVERWRITE** THE FOLDER or it won't work
+    * Target Location: `/home/deck/.local/share/yuzu/keys`
 * Saves:
   * Symlink: `Emulation/saves/yuzu/`
   * Target: `Emulation/storage/yuzu/nand/user/save/`
@@ -397,4 +409,4 @@ EmuDeck 2.1 added an option to enable Yuzu (Early Access).
 5. Enter your token
 6. Whenever you launch Yuzu, it will now use the `Early Access` version
 
-***
+*** 
