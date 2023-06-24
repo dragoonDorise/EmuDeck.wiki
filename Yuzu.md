@@ -15,34 +15,34 @@ Quickstart guide: https://yuzu-emu.org/help/quickstart/
 
 # Yuzu Table of Contents
 
-1. [Getting Started with Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#getting-started-with-yuzu)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#configuration)
-      - [How to Update Yuzu](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-update-yuzu)
-      - [How to Launch Yuzu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-launch-yuzu-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#file-formats)
-      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-manage-dlc-and-updates)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#hotkeys)
-      - [Known Issues](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#known-issues)
+1. [Getting Started with Yuzu](#getting-started-with-yuzu)
+  - [Configuration](#yuzu-configuration)
+  - [How to Update Yuzu](#how-to-update-yuzu)
+  - [How to Launch Yuzu in Desktop Mode](#how-to-launch-yuzu-in-desktop-mode)
+  - [File Formats](#yuzu-file-formats)
+  - [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates)
+  - [Hotkeys](#yuzu-hotkeys)
+  - [Known Issues](#known-issues)
 
-2. [Common Issues](#common-issues)
-      - [Special Characters](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-characters)
-      - [Combined XCI Files](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#combined-xci-files)
-      - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
-      - [Why is New Super Mario Bros U Deluxe stuck on a black screen?](#why-is-new-super-mario-bros-u-deluxe-stuck-on-a-black-screen)
+2. [Common Issues](#yuzu-common-issues)
+  - [Special Characters](#special-characters)
+  - [Combined XCI Files](#combined-xci-files)
+  - [Why is Mario Kart 8 stuck on the Mii selection screen?](#why-is-mario-kart-8-stuck-on-the-mii-selection-screen)
+  - [Why is New Super Mario Bros U Deluxe stuck on a black screen?](#why-is-new-super-mario-bros-u-deluxe-stuck-on-a-black-screen)
 
-2. [Yuzu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-tips-and-tricks)
-      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-optimize-performance-power-tools)
-      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-configure-multiplayer)
-      - [How to Install Mods](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#how-to-install-mods)
-      - [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#special-game-configurations)
-      - [How to Set Up Early Access](#how-to-set-up-early-access)
+2. [Yuzu Tips and Tricks](#yuzu-tips-and-tricks)
+  - [How to Configure Gyro](#how-to-configure-gyro)
+  - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
+  - [How to Configure Multiplayer](#how-to-configure-multiplayer)
+  - [How to Install Mods](#how-to-install-mods)
+  - [Special Game Configurations](#special-game-configurations)
+  - [How to Set Up Early Access](#how-to-set-up-early-access)
 
 
 ***
 
 # Getting Started with Yuzu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 In order to play Nintendo Switch games on Yuzu, you will need a `prod.keys` file and `title.keys` to decrypt your ROMs. You will need to continue to keep your `prod.keys` and `title.keys` up to date as new Nintendo Switch firmware releases. 
 
@@ -52,7 +52,7 @@ Read Yuzu's Quick Start guide to learn how to dump Nintendo Switch keys, firmwar
 
 Place your ROMs in `Emulation/roms/switch`. Place your `prod.keys` file in `Emulation/bios/yuzu/keys`. Place your firmware files in `Emulation/bios/yuzu/firmware`. 
 
-Read the [Configuration](#configuration) section to learn more about Yuzu and its folder locations. 
+Read the [Configuration](#yuzu-configuration) section to learn more about Yuzu and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Nintendo Switch ROMs:
 
@@ -63,8 +63,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration:
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+## Yuzu Configuration:
+[Back to the Top](#yuzu-table-of-contents)
 
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/yuzu.AppImage`
@@ -79,7 +79,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
   * Symlink: `Emulation/saves/yuzu/`
   * Target: `Emulation/storage/yuzu/nand/user/save/`
 
-**Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.local` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 
 ### Works with:
 * Steam ROM Manager
@@ -88,7 +88,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Yuzu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 **How to Update Yuzu**
 
@@ -101,7 +101,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Yuzu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 **How to Launch Yuzu in Desktop Mode**
 
@@ -112,8 +112,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+## Yuzu File Formats
+[Back to the Top](#yuzu-table-of-contents)
 
 * .kp 
 * .nca 
@@ -125,7 +125,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Manage DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 **Preface:** Do not keep your DLC or update files in the `Emulation/roms/switch` folder. Steam ROM Manager will parse your updates and DLC and create broken shortcuts. After installing your DLC or updates, you can discard them or save them for Ryujinx. 
 
@@ -138,15 +138,15 @@ DLC and Updates are installed directly through the Yuzu menu.
 1. In Desktop Mode, open Yuzu
 2. Click `File`
 3. Click `Install Files to NAND..`
-   * <img src="https://user-images.githubusercontent.com/108900299/221684457-9e642cec-06bc-4acb-b6ba-ec7acf8b3539.png" height="300">
+  * <img src="https://user-images.githubusercontent.com/108900299/221684457-9e642cec-06bc-4acb-b6ba-ec7acf8b3539.png" height="300">
 4. (Optional) If your DLC or update files are on your SD Card, your path is: `/run/media/...`. To navigate here, click `Computer` on the left, open the `/` folder, open the `run` folder, then the `media` folder, and follow the path to the files on your SD Card. 
 5. Locate your DLC or update files in your directory
 6. Your DLC or update files are now installed
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+## Yuzu Hotkeys
+[Back to the Top](#yuzu-table-of-contents)
 
 Combo hotkeys have been mapped for this emulator.
 
@@ -165,43 +165,42 @@ Combo hotkeys have been mapped for this emulator.
 ***
 
 ## Known Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 * Files with special characters in the name will not launch from shortcuts created by Steam ROM Manager in Steam or EmulationStation-DE. Rename your ROMs if they contain any of the following characters.
-     * Known Cases: 
-         * `é` in Pokémon
-         * `'` in Link's Awakening
+  * Known Cases: 
+    * `é` in Pokémon
+    * `'` in Link's Awakening
 * The 3.4.6 SteamOS Stable Update on March 13th updated Mesa to 23.1. Some games may be affected. 
-     * Known Issues: 
-         * Super Mario 3D World has flicking textures in snow levels. 
-     * Recommended Workarounds:
-         * Use the Yuzu Flatpak
-         * Test older Yuzu versions
-     * Date added to this page: March 14th, 2023
+  * Known Issues: 
+    * Super Mario 3D World has flicking textures in snow levels. 
+  * Recommended Workarounds:
+    * Use the Yuzu Flatpak
+    * Test older Yuzu versions
+  * Date added to this page: March 14th, 2023
 * Yuzu Mainline 1296 merged YFC 1.5. Recent versions of Yuzu may have some stability issues or regressions. 
-     * Recommended Versions: 
-         * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
-     * Date added to this page: January 19th, 2023
+  * Recommended Versions: 
+    * Mainline 1295: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1295
+  * Date added to this page: January 19th, 2023
 * Shin Megami Tensei V may have some performance regressions in recent versions of Yuzu. 
-     * Recommended Versions: 
-         * Mainline 1069: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1069
-     * Date added to this page: January 19th, 2023
+  * Recommended Versions: 
+    * Mainline 1069: https://github.com/yuzu-emu/yuzu-mainline/releases/tag/mainline-0-1069
+  * Date added to this page: January 19th, 2023
 * Pokemon Legends Arceus may have some crashes in recent versions of Yuzu.
-     * Recommended Versions: 
-         * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
-     * Date added to this page: Jun 16, 2022
+  * Recommended Versions: 
+    * Mainline 984: https://github.com/yuzu-emu/yuzu-mainline/releases/download/mainline-0-984/yuzu-20220414-0d81d4395.AppImage
 
 
 
 ***
 
-# Common Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+# Yuzu Common Issues
+[Back to the Top](#yuzu-table-of-contents)
 
 ***
 
 ## Special Characters 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Files with special characters in the ROM name will not launch from Steam. Rename your ROMs and remove the special character.
 
@@ -224,7 +223,7 @@ It is recommended you do not use combined games if you want to use shortcuts cre
 ***
 
 ## Why is Mario Kart 8 stuck on the Mii selection screen?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Dump and use your firmware and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
 
@@ -239,7 +238,7 @@ Once you have dumped your firmware with the proper Mii data and placed it in the
 ***
 
 ## Why is New Super Mario Bros U Deluxe stuck on a black screen?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Dump and use your firmware and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
 
@@ -252,12 +251,12 @@ Once you have dumped your firmware with the proper Mii data and placed it in the
 ***
 
 # Yuzu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Gyro for Yuzu requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
@@ -266,14 +265,14 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#stea
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Multiplayer for Yuzu is configured out of the box, no additional configuration is needed. 
 
@@ -281,7 +280,7 @@ You may need to set the `Controller Order` in the Steam QAM (`...` button).
 
 ***
 ## How to Install Mods
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 **Mod Resources**
 
@@ -297,8 +296,8 @@ _This list is not comprehensive_
   * Search by game name
 * GBAtemp: https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=56
   * Use https://gbatemp.net/search/?type=post to search
-      * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
-      * To narrow search results, use the `Search titles only` toggle
+    * Sort by `ROM Hack` in the prefixes list and `Nintendo Switch` in the `Search in forums` list
+    * To narrow search results, use the `Search titles only` toggle
 * SweetFX: http://sfx.thelazy.net/games/
   * Search by game name
 * theboy181
@@ -359,19 +358,19 @@ Faster Battles
 1. In Desktop Mode, open Yuzu
 2. Right click a game you intend on modding
 3. Click `Open Mod Data Location`
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798674-bdc115fd-b6f9-465f-a9d3-39374e756a97.png" height="300">
+  1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798674-bdc115fd-b6f9-465f-a9d3-39374e756a97.png" height="300">
 4. Place your mod folder in the opened folder
-   1. You may need to extract the mod first
-   2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798900-ec578de7-de6f-45f7-b5a4-dfc2fd82b4c3.png" height="300">
+  1. You may need to extract the mod first
+  2. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201798900-ec578de7-de6f-45f7-b5a4-dfc2fd82b4c3.png" height="300">
 5. In Yuzu, right click the same game, open `Properties`, click the `Add-Ons` tab
 6. Check the box to the left of your mod(s)
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201799059-bd2e8a1a-0549-47ea-9d7b-1b5b75807f8d.png" height="300">
+  1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/201799059-bd2e8a1a-0549-47ea-9d7b-1b5b75807f8d.png" height="300">
 7. Your mod is now installed
 
 ***
 
 ## Special Game Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 Some games will take additional setup, requiring mods or an extensive alteration of settings. The EmuDeck Community Creations page collects these configurations in one centralized location. 
 
@@ -385,7 +384,7 @@ You can submit or view special game configurations here: https://github.com/drag
 ***
 
 ## How to Set Up Early Access
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/yuzu#yuzu-table-of-contents)
+[Back to the Top](#yuzu-table-of-contents)
 
 EmuDeck 2.1 added an option to enable Yuzu (Early Access).
 
