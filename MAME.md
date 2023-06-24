@@ -18,41 +18,40 @@ Updating this Emulator:
 
 # MAME Table of Contents
 
-1. [Getting Started with MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#getting-started-with-mame)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/mame#configuration)
-      - [How to Update MAME](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-update-mame)
-      - [How to Launch MAME in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-launch-mame-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/mame#file-formats)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/mame#hotkeys)
+1. [Getting Started with MAME](#getting-started-with-mame)
+      - [Configuration](#mame-configuration)
+      - [How to Update MAME](#how-to-update-mame)
+      - [How to Launch MAME in Desktop Mode](#how-to-launch-mame-in-desktop-mode)
+      - [File Formats](#mame-file-formats)
+      - [Hotkeys](#mame-hotkeys)
 
-2. [MAME Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-tips-and-tricks)
-      - [Maintaining ROM Versions](https://github.com/dragoonDorise/EmuDeck/wiki/mame#maintaining-rom-versions)
-      - [How to Add Custom Bezels](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-add-custom-bezels)
+2. [MAME Tips and Tricks](#mame-tips-and-tricks)
+      - [Maintaining ROM Versions](#maintaining-rom-versions)
+      - [How to Add Custom Bezels](#how-to-add-custom-bezels)
       - [How to Enable Shaders/Scanlines in MAME (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/MAME#how-to-enable-shadersscanlines-in-mame-standalone)
-      - [How to Configure MAME to Work With EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/mame#how-to-configure-mame-to-work-with-emulationstation-de)
+      - [How to Configure MAME to Work With EmulationStation-DE](#how-to-configure-mame-to-work-with-emulationstation-de)
 
 ***
 
 # Getting Started with MAME
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+## MAME Configuration
+[Back to the Top](#mame-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.mame`
 * Storage: `Emulation/storage/mame`
-  * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
+      * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
 * ROM Location: `Emulation/roms/arcade`
 * BIOS Location: `Emulation/roms/arcade`
 * Saves: `Emulation/saves/MAME/saves`
 * Savestates: `Emulation/saves/MAME/states`
 
 
-**Note:** 
-* `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.mame` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 * `MAME [Standalone]` shares its `Emulation/roms/arcade` folder with `Arcade - RetroArch MAME Current`. Turning both of these parsers on in Steam ROM Manager will cause duplicates in your App List. 
 
 ### Works With
@@ -62,7 +61,7 @@ Updating this Emulator:
 ***
 
 ## How to Update MAME
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 **How to Update MAME**
 
@@ -72,7 +71,7 @@ Updating this Emulator:
 ***
 
 ## How to Launch MAME in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 **How to Launch MAME in Desktop Mode**
 
@@ -83,8 +82,8 @@ Updating this Emulator:
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+## MAME File Formats
+[Back to the Top](#mame-table-of-contents)
 
 ### ROMs
 
@@ -102,8 +101,8 @@ BIOS will be searched through 3 folders:
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+## MAME Hotkeys
+[Back to the Top](#mame-table-of-contents)
 
 
 | Hotkey           | MAME               |
@@ -120,12 +119,12 @@ BIOS will be searched through 3 folders:
 ***
 
 # MAME Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 ***
 
 ## Maintaining ROM Versions
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 Ideally use ROMs that are the same version as MAME's version. MAME often releases improved versions of ROMs to fix issues. Issues are less of a concern with the most popular classics because most of those haven't changed in years. But to avoid having to track multiple different versions of your ROMs, most people just keep their ROM sets updated as  the emulator updates. 
 
@@ -138,7 +137,7 @@ Reference image: <img src="https://user-images.githubusercontent.com/108900299/2
 ***
 
 ## How to Add Custom Bezels
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 1. Open `Emulation/storage/mame`
 2. Copy bezel files, in .zip format, into this folder, named the same as the ROM. 
@@ -149,7 +148,7 @@ Reference image: <img src="https://user-images.githubusercontent.com/108900299/2
 ***
 
 ## How to Enable Shaders/Scanlines in MAME (Standalone)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 1. In Desktop Mode, open `/home/deck/.mame/mame.ini`
 2. Under the `OSD VIDEO OPTIONS` section, set `video` to `bgfx`
@@ -161,7 +160,7 @@ Reference image: <img src="https://user-images.githubusercontent.com/108900299/2
 ***
 
 ## How to Configure MAME to Work With EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mame#mame-table-of-contents)
+[Back to the Top](#mame-table-of-contents)
 
 EmuDeck installs both MAME (Standalone, installed as a flatpak), and Retroarch's MAME core. 
 
