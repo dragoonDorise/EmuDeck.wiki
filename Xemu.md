@@ -17,34 +17,34 @@ Updating this Emulator:
 
 # Xemu Table of Contents
 
-1. [Getting Started with Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#getting-started-with-xemu)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#configuration)
-      - [How to Update Xemu](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-update-xemu)
-      - [How to Launch Xemu in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-update-xemu)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats)
+1. [Getting Started with Xemu](#getting-started-with-xemu)
+   - [Configuration](#xemu-configuration)
+   - [How to Update Xemu](#how-to-update-xemu)
+   - [How to Launch Xemu in Desktop Mode](#how-to-update-xemu)
+   - [File Formats](#xemu-file-formats)
 
-2. [Common Issues](#common-issues)
-      - ["The guest has not initialized the display"](#the-guest-has-not-initialized-the-display)
-      - ["Please insert an Xbox disc"](#please-insert-an-xbox-disc)
+2. [Common Issues](#xemu-common-issues)
+   - ["The guest has not initialized the display"](#the-guest-has-not-initialized-the-display)
+   - ["Please insert an Xbox disc"](#please-insert-an-xbox-disc)
 
-3. [Xemu Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-tips-and-tricks)
-      - [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-convert-roms-to-xiso-format)
-          - [Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
-          - [Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
-          - [Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
-          - [Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
-          - [Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
-          - [Method 6: dd](#method-6-dd-linux)
-      - [How to Apply Zink](#how-to-apply-zink)
-          - [How to Apply Zink to Steam ROM Manager Shortcuts](#how-to-apply-zink-to-steam-rom-manager-shortcuts)
-          - [How to Apply Zink to EmulationStation-DE Games](#how-to-apply-zink-to-emulationstation-de-games)
+3. [Xemu Tips and Tricks](#xemu-tips-and-tricks)
+   - [How to Convert ROMs to XISO Format](#how-to-convert-roms-to-xiso-format)
+      - [Method 1: Use the xiso Website (Steam Deck)](#method-1-use-the-xiso-website-steam-deck)
+      - [Method 2: Use XDVDMulleter (Windows)](#method-2-use-xdvdmulleter-windows)
+      - [Method 3: extract-iso (Windows)](#method-3-extract-iso-windows)
+      - [Method 4: extract-iso (Linux)](#method-4-extract-iso-linux)
+      - [Method 5: extract-iso (Mac)](#method-5-extract-iso-mac)
+      - [Method 6: dd](#method-6-dd-linux)
+   - [How to Apply Zink](#how-to-apply-zink)
+      - [How to Apply Zink to Steam ROM Manager Shortcuts](#how-to-apply-zink-to-steam-rom-manager-shortcuts)
+      - [How to Apply Zink to EmulationStation-DE Games](#how-to-apply-zink-to-emulationstation-de-games)
 
 ***
 
 # Getting Started with Xemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
-Xemu is a fairly straight-forward emulator to set up. Place your xiso formatted ROMs in `Emulation/roms/xbox`. Read the [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#file-formats) section to learn more about xiso formatted ROMs. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
+Xemu is a fairly straight-forward emulator to set up. Place your xiso formatted ROMs in `Emulation/roms/xbox`. Read the [File Formats](#xemu-file-formats) section to learn more about xiso formatted ROMs. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#xemu-configuration) section to learn more about Xemu, the expected BIOS and naming conventions, and Xemu's folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox (OG) ROMs:
 
@@ -54,19 +54,19 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+## Xemu Configuration
+[Back to the Top](#xemu-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/app.xemu.xemu`
 * ROM location: `Emulation/roms/xbox`
 * BIOS location: `Emulation/bios` (Do not create any additional folders in this folder for Xbox BIOS)
 * Required BIOS: 
-    * MCPX Boot ROM Image: `mcpx_1.0.bin`
-    * Flash ROM Image:  `Complex_4627v1.03.bin`
-    * These are EmuDeck's pre-configured file names, you must name the files exactly as written above. If you choose to provide a different Flash ROM Image, you can either rename the file or open Xemu and change the settings to point to the file directly. 
+   * MCPX Boot ROM Image: `mcpx_1.0.bin`
+   * Flash ROM Image:  `Complex_4627v1.03.bin`
+   * These are EmuDeck's pre-configured file names, you must name the files exactly as written above. If you choose to provide a different Flash ROM Image, you can either rename the file or open Xemu and change the settings to point to the file directly. 
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders. 
 
 ### Works With
 * Steam ROM Manager
@@ -75,7 +75,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Xemu
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 **How to Update Xemu**
 
@@ -86,7 +86,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Xemu in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 **How to Launch Xemu in Desktop Mode**
 
@@ -97,28 +97,28 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+## Xemu File Formats
+[Back to the Top](#xemu-table-of-contents)
 
 * .iso (xiso formatted)
    * [How to Convert ROMs to XISO Format](https://github.com/dragoonDorise/EmuDeck/wiki/Xemu#how-to-convert-roms-to-xiso-format)
 
 ***
 
-# Common Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+# Xemu Common Issues
+[Back to the Top](#xemu-table-of-contents)
 
 ***
 
 ## "The guest has not initialized the display"
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 This is likely due to a mismatch of MCPX and BIOS images, or a corrupt MCPX boot ROM.
 
 ***
 
 ## "Please insert an Xbox disc"
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 Try restarting Xemu. If you continue to get the message, your ISO may not be dumped in a compatible way. Try using extract-xiso to pack your ISO. 
 
@@ -127,12 +127,12 @@ Try restarting Xemu. If you continue to get the message, your ISO may not be dum
 ***
 
 # Xemu Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 ***
 
 ## How to Convert ROMs to XISO Format
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 ### List of Methods
 
@@ -147,7 +147,7 @@ Try restarting Xemu. If you continue to get the message, your ISO may not be dum
 ***
 
 ### Method 1: Use the xiso Website (Steam Deck)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 Instructions provided on website.
 
@@ -161,7 +161,7 @@ Instructions provided on website.
 ***
 
 ### Method 2: Use XDVDMulleter (Windows)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 Link: https://archive.org/details/xdvdmulleterv10.2beta
 
@@ -173,7 +173,7 @@ Link: https://archive.org/details/xdvdmulleterv10.2beta
 ***
 
 ### Method 3: extract-iso (Windows)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 Link: https://github.com/XboxDev/extract-xiso
 
@@ -193,7 +193,7 @@ Xemu's Tutorial: https://xemu.app/docs/disc-images/
 ***
 
 ### Method 4: extract-iso (Linux)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 Note: Cannot be *built* on the Steam Deck, but can be built elsewhere and copied. Then, it is usable on Steam Deck.
 
@@ -225,7 +225,7 @@ make
 ***
 
 ### Method 5: extract-iso (Mac)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 1. ⁠Open terminal
 2. In terminal type the following: `Xcode-select --install`
@@ -238,7 +238,7 @@ make
 ***
 
 ### Method 6: dd (Linux)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#list-of-methods)
+[Back to the Top](#list-of-methods)
 
 **Note:** May not work on Steam Deck, needs testing.
 
@@ -247,7 +247,7 @@ Refer to Xemu's wiki for instructions, https://xemu.app/docs/disc-images/#about-
 ***
 
 ## How to Apply Zink
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#xemu-table-of-contents)
+[Back to the Top](#xemu-table-of-contents)
 
 ### Preface
 
@@ -265,7 +265,7 @@ Read one of the below sections to learn how to apply Zink to your Xbox games:
 
 
 ### How to Apply Zink to Steam ROM Manager Shortcuts
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-apply-zink)
+[Back to the Top](#how-to-apply-zink)
 
 1. In Desktop Mode, open Steam
 2. Select an Xbox Game shortcut in Steam
@@ -277,15 +277,15 @@ Read one of the below sections to learn how to apply Zink to your Xbox games:
 6. Zink will now be applied to this specific game's Steam shortcut, repeat for each game you would like to apply Zink
 
 ### How to Apply Zink to EmulationStation-DE Games
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xemu#how-to-apply-zink)
+[Back to the Top](#how-to-apply-zink)
 
 1. In Desktop Mode, open the `Emulation/roms/xbox` folder
 2. Right click anywhere in the folder, click `Create New --> Text File`
    * <img src="https://user-images.githubusercontent.com/108900299/226739494-0e7b44c7-0fcf-4f9b-820a-8fa3351cfcfc.png" height="300">
 3. Match the name of the text file to the game you are applying Zink to and change the file extension to `.esprefix`
    * For example: 
-       * ROM Name: `Conker - Live & Reloaded.iso`
-       * New text file name: `Conker - Live & Reloaded.esprefix`
+      * ROM Name: `Conker - Live & Reloaded.iso`
+      * New text file name: `Conker - Live & Reloaded.esprefix`
    * <img src="https://user-images.githubusercontent.com/108900299/226740001-1738684d-854c-4466-86f3-96e14ac1bfb0.png" height="300">
 4. Open the newly created text file in Kate or a text editor of your choice
 5. Enter: `__GLX_VENDOR_LIBRARY_NAME=mesa MESA_LOADER_DRIVER_OVERRIDE=zink GALLIUM_DRIVER=zink` on a single line
