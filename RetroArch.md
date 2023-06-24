@@ -12,53 +12,54 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
 
 # RetroArch Table of Contents
 
-1. [Getting Started with RetroArch](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#getting-started-with-retroarch)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#configuration)
-      - [How to Update RetroArch And Its Cores](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-update-retroarch-and-its-cores)
-      - [How to Launch RetroArch in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-launch-retroarch-in-desktop-mode)
-      - [A Breakdown of Overrides](#a-breakdown-of-overrides)
-      - [Common Pitfalls](#common-pitfalls)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#hotkeys)
-      - [List of RetroArch Cores Used by Emudeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
+1. [Getting Started with RetroArch](#getting-started-with-retroarch)
+    - [Configuration](#retroarch-configuration)
+    - [How to Update RetroArch And Its Cores](#how-to-update-retroarch-and-its-cores)
+    - [How to Launch RetroArch in Desktop Mode](#how-to-launch-retroarch-in-desktop-mode)
+    - [A Breakdown of Overrides](#a-breakdown-of-overrides)
+    - [Hotkeys](#retroarch-hotkeys)
+    - [List of RetroArch Cores Used by Emudeck](#list-of-retroarch-cores-used-by-emudeck)
+
+2. [Common Issues](#common-issues)
 
 
-2. [RetroArch Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-tips-and-tricks)
-      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-optimize-storage-compression-tool)   
-      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-manage-multiple-discs)
-      - [How to Change Shaders](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-shaders)
-      - [How to Change Controller Layouts on a Per Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-layouts-on-a-per-game-basis)
-      - [How to Change Controller Layouts for a System](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-change-controller-for-a-system)
-      - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#how-to-set-game-settings-on-a-per-game-basis)
+3. [RetroArch Tips and Tricks](#retroarch-tips-and-tricks)
+    - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)   
+    - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
+    - [How to Change Shaders](#how-to-change-shaders)
+    - [How to Change Controller Layouts on a Per Game Basis](#how-to-change-controller-layouts-on-a-per-game-basis)
+    - [How to Change Controller Layouts for a System](#how-to-change-controller-for-a-system)
+    - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
 
-3. [RetroArch Cores](#retroarch-cores)
-      * [Flycast](#flycast)
-          * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
-      * [Fuse](#fuse)
-          * [How to Configure Controls For Fuse](#how-to-configure-controls-for-fuse)
-      * [MelonDS](#melonds)
-          * [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
-      * [Mupen64Plus-Next](#mupen64Plus-next)
-          * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
-      * [Neko Project II Kai](#neko-project-ii-kai)
-          * [Configuring controls](#configuring-controls)
-      * [PPSSPP RetroArch Core](#ppsspp-retroarch-core)
-          * [How to Download Asset Files (Required)](#how-to-download-asset-files-required)
-      * [PX68k](#px68k)
-          * [Section 1](#section-1)
+4. [RetroArch Cores](#retroarch-cores)
+    * [Flycast](#flycast)
+        * [How to Install Custom Textures For Flycast](#how-to-install-custom-textures-for-flycast)
+    * [Fuse](#fuse)
+        * [How to Configure Controls For Fuse](#how-to-configure-controls-for-fuse)
+    * [MelonDS](#melonds)
+        * [How to Use the Trackpad for the Touch Screen](#how-to-use-the-trackpad-for-the-touch-screen)
+    * [Mupen64Plus-Next](#mupen64Plus-next)
+        * [How to Install Custom Textures for Mupen64Plus-Next](#how-to-install-custom-textures-for-mupen64plus-next)
+    * [Neko Project II Kai](#neko-project-ii-kai)
+        * [Configuring controls](#configuring-controls)
+    * [PPSSPP RetroArch Core](#ppsspp-retroarch-core)
+        * [How to Download Asset Files (Required)](#how-to-download-asset-files-required)
+    * [PX68k](#px68k)
+        * [Section 1](#section-1)
 ***
 
 # Getting Started with RetroArch
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+## RetroArch Configuration
+[Back to the Top](#retroarch-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.libretro.RetroArch`
 * Storage: `Emulation/storage/retroarch`
-  * Contains: `cheats`
+    * Contains: `cheats`
 * ROMs: Refer to https://github.com/dragoonDorise/EmuDeck/wiki/RetroArch#list-of-retroarch-cores-used-by-emudeck for a full list of RetroArch folders.
 * BIOS: `Emulation/bios`
 * Saves:
@@ -68,7 +69,7 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
     * Symlink: `Emulation/saves/retroarch/states`
     * Target Location: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/states/`
    
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 
 ### Works With
 * Steam Rom Manager
@@ -77,7 +78,7 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
 ***
 
 ## How to Update RetroArch And Its Cores
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ### How to Update RetroArch
 
@@ -98,7 +99,7 @@ https://user-images.githubusercontent.com/108900299/235380638-913726b9-b186-41cd
 ***
 
 ## How to Launch RetroArch in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **How to Launch RetroArch in Desktop Mode**
 
@@ -110,7 +111,7 @@ https://user-images.githubusercontent.com/108900299/235380638-913726b9-b186-41cd
 ***
 
 ## A Breakdown of Overrides
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 1. Global = Everything.
 1. Core = Anything run by a specfic cores.
@@ -123,15 +124,8 @@ For more information: https://docs.libretro.com/guides/overrides/
 
 ***
 
-## Common Pitfalls
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
-
-* Shaders will only apply if your ROMs are directly in their respective ROM folder. Shaders will not apply if you place your ROMs in sub-folders
-
-***
-
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+## RetroArch Hotkeys
+[Back to the Top](#retroarch-table-of-contents)
 
 |       Hotkeys      |        RetroArch        |
 |:------------------:|:-----------------------:|
@@ -160,7 +154,7 @@ For more information: https://docs.libretro.com/guides/overrides/
 ***
 
 ## List of RetroArch Cores Used by EmuDeck
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 | Console/System            | RetroArch Core (Click for Libretro Article)                                                                               |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------|
@@ -217,13 +211,16 @@ For more information: https://docs.libretro.com/guides/overrides/
 
 ***
 
+# Common Issues
+[Back to the Top](#retroarch-table-of-contents)
+
 # RetroArch Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ***
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
@@ -236,7 +233,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 M3U files can be used to manage multiple discs for RetroAarch. When the time comes to switch discs:
 
@@ -248,17 +245,17 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 ***
 
 ## How to Change Shaders
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 1. Load content that has a shader applied automatically. 
 2. Go to the quick menu via both sticks in retroarch. from there, navigate to shaders (~/.var/app/org.libretro.RetroArch/config/retroarch/shaders).
-   * <img src="https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/1683513/174447565-be119f1e-38a3-4297-9248-ae3fcc48ee0f.png" height="300">
 2. In shaders find remove, and select it.
-   * <img src="https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png" height="300">
-4. Hit the button that says remove content directory preset
-   * <img src="https://user-images.githubusercontent.com/1683513/174447596-38bc3c39-d667-4c5a-8b06-8cc8c3b9505b.png" height="300">
-5. close retroarch, reload content. no shaders applied (yes it's hard to see, but no more lcd squares)
-   * <img src="https://user-images.githubusercontent.com/1683513/174447652-b4ca78d1-7b5a-4ae9-b3f9-120a5b16f3cc.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/1683513/174447588-6390f58b-2606-4f10-9935-3f82acbf3ad1.png" height="300">
+3. Hit the button that says remove content directory preset
+    * <img src="https://user-images.githubusercontent.com/1683513/174447596-38bc3c39-d667-4c5a-8b06-8cc8c3b9505b.png" height="300">
+4. close retroarch, reload content. no shaders applied (yes it's hard to see, but no more lcd squares)
+    * <img src="https://user-images.githubusercontent.com/1683513/174447652-b4ca78d1-7b5a-4ae9-b3f9-120a5b16f3cc.png" height="300">
 
 1. Conversely in that same shader menu - if you want to set up a different shader you would make the changes and apply them. When satistified you go to save:
    * <img src="https://user-images.githubusercontent.com/1683513/174447945-3929b8d0-cb9f-45f8-9e15-18d172703cd7.png" height="300">
@@ -276,7 +273,7 @@ As you get lower in this list it takes precedence, so if you do nothing but set 
 ***
 
 ## How to Change Controller Layouts on a Per Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ```
 How to remap the controls for a single game:
@@ -292,7 +289,7 @@ Copied From: https://docs.libretro.com/guides/input-and-controls/#remapping-cont
 *** 
 
 ## How to Change Controller Layouts for a System
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ```
 How to remap the controls for a single core:
@@ -308,7 +305,7 @@ Copied From: https://docs.libretro.com/guides/input-and-controls/#remapping-cont
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ```
 How to Set Game Settings On a Per-Game Basis:
@@ -322,12 +319,12 @@ How to Set Game Settings On a Per-Game Basis:
 ***
 
 # RetroArch Cores
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ***
 
 ## Flycast
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **Flycast is a Dreamcast Core for RetroArch.**
 
@@ -336,12 +333,12 @@ Wiki Link: https://docs.libretro.com/library/flycast/
 ***
 
 ### How to Install Custom Textures For Flycast
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 1. In `Emulation/bios`, create a `dc` folder
 2. In `Emulation/bios/dc`, create 3 folders: `texdump`, `textures`, and `skins` folder
-   * `texdump` - Dumped Textures Folder
-   * `textures` - Texture Pack Folder
+    * `texdump` - Dumped Textures Folder
+    * `textures` - Texture Pack Folder
 3. Place texture packs in `Emulation/bios/dc/textures`
 4. Open a game, press `L3` and `R3`, open the settings menu and enable `Load Custom Textures`
 
@@ -350,7 +347,7 @@ Texture Pack Resources: https://old.reddit.com/r/Flycast_texture_packs/
 ***
 
 ## Fuse
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **Fuse is a ZX Spectrum Core for RetroArch.**
 
@@ -359,7 +356,7 @@ Wiki Link: https://docs.libretro.com/library/fuse/
 ***
 
 ### How to Configure Controls for Fuse
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 You will want to set a joystick in the quick menu/controls/port one. 
 
@@ -378,7 +375,7 @@ Bear in mind though the speccy was a computer, and some games will be keyboard o
 ***
 
 ## MelonDS
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **MelonDS is a Nintendo DS Core for RetroArch.**
 
@@ -387,7 +384,7 @@ Wiki Link: https://docs.libretro.com/library/melonds/
 ***
 
 ### How to Use the Trackpad for the Touch Screen
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **Description:** This allows you to use one of the trackpads as a touch screen for a Nintendo DS game. 
 
@@ -404,7 +401,7 @@ Wiki Link: https://docs.libretro.com/library/melonds/
 ***
 
 ## Mupen64Plus-Next
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **Mupen64Plus-Next is a Nintendo 64 Core for RetroArch.**
 
@@ -413,22 +410,22 @@ Wiki Link: https://docs.libretro.com/library/mupen64plus/
 ***
 
 ### How to Install Custom Textures for Mupen64Plus-Next
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 1. In `Emulation/hdpacks/Mupen64plus_next`, create two folders, `cache` and `hires_texture`
 2. A breakdown of which folder to use: 
-   * .png textures stored in hires_texture/ should generate a cache when loading a matching game and then work
-   * .htc/.hts textures in cache/ should work but the RA settings need to match the settings used when generating the cache
+    * .png textures stored in hires_texture/ should generate a cache when loading a matching game and then work
+    * .htc/.hts textures in cache/ should work but the RA settings need to match the settings used when generating the cache
 3. Open a game, access the Quick Menu > Options > GlideN64 > Use High-Res textures
-   * Enable:
-     * Cache Textures
-     * Use High-Res Full Alpha Channel
-     * Use Hi-Res Storage
+    * Enable:
+        * Cache Textures
+        * Use High-Res Full Alpha Channel
+        * Use Hi-Res Storage
 
 ***
 
 ## Neko Project II Kai
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **Neko Project II Kai is a NEC PC-98 Core for RetroArch.**
 
@@ -437,21 +434,21 @@ Wiki Link: https://docs.libretro.com/library/neko_project_ii_kai/
 ***
 
 ### Configuring controls
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 Neko Project II Kai, soon:tm:
 
 ***
 
 ## PPSSPP RetroArch Core
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 PPSSPP is a Playstation Portable Core for RetroArch. For the standalone emulator, visit https://github.com/dragoonDorise/EmuDeck/wiki/ppsspp.
 
 ***
 
 ### How to Download Asset Files (Required)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 The PPSSPP RetroArch core requires assets files to be fully functional.
 
@@ -465,13 +462,13 @@ To download these asset files:
 ***
 
 ## PX68k
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 **PX68k is a Sharp - X68000 Core for RetroArch.**
 
 ***
 
 ### Section 1
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#retroarch-table-of-contents)
+[Back to the Top](#retroarch-table-of-contents)
 
 ***
