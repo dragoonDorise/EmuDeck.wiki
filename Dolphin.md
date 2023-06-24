@@ -13,35 +13,35 @@ Updating this Emulator:
 
 # Dolphin Table of Contents
 
-1. [Getting Started with Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#getting-started-with-dolphin)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#configuration)
-      - [How to Update Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-update-dolphin)
-      - [How to Launch Dolphin in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-launch-dolphin-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#file-formats)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys)
+1. [Getting Started with Dolphin](#getting-started-with-dolphin)
+   - [Configuration](#dolphin-configuration)
+   - [How to Update Dolphin](#how-to-update-dolphin)
+   - [How to Launch Dolphin in Desktop Mode](#how-to-launch-dolphin-in-desktop-mode)
+   - [File Formats](#dolphin-file-formats)
+   - [Hotkeys](#dolphin-hotkeys)
 
-2. [Dolphin Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-tips-and-tricks)
-      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-performance-power-tools)
-      - [How to Optimize Storage (Compression Tool)](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-optimize-storage-compression-tool)
-      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-manage-multiple-discs)
-      - [How to Configure Multiplayer](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-configure-multiplayer)
-      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-install-custom-textures)
-      - [How to Create Dolphin Controller Profiles](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles)
-      - [How to Share Your Dolphin Controller Profile](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-share-your-dolphin-controller-profile)
-      - [How to Set Dolphin Controller Profiles On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
-      - [How to Configure Wii Games To Use A Gamecube Controller](#how-to-configure-wii-games-to-use-a-gamecube-controller)
-      - [How to Set Game Settings On a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-game-settings-on-a-per-game-basis)
-      - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
-      - [How to Configure Real Wiimotes](#how-to-configure-real-wiimotes)
-      - [How to Use a Mayflash DolphinBar in Game Mode](#how-to-use-a-mayflash-dolphinbar-in-game-mode)
+2. [Dolphin Tips and Tricks](#dolphin-tips-and-tricks)
+   - [How to Configure Gyro](#how-to-configure-gyro)
+   - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
+   - [How to Optimize Storage (Compression Tool)](#how-to-optimize-storage-compression-tool)
+   - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
+   - [How to Configure Multiplayer](#how-to-configure-multiplayer)
+   - [How to Install Custom Textures](#how-to-install-custom-textures)
+   - [How to Create Dolphin Controller Profiles](#how-to-create-dolphin-controller-profiles)
+   - [How to Share Your Dolphin Controller Profile](#how-to-share-your-dolphin-controller-profile)
+   - [How to Set Dolphin Controller Profiles On a Per-Game Basis](#how-to-set-dolphin-controller-profiles-on-a-per-game-basis)
+   - [How to Configure Wii Games To Use A Gamecube Controller](#how-to-configure-wii-games-to-use-a-gamecube-controller)
+   - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
+   - [How to use Riivolution Patches](#how-to-use-riivolution-patches)
+   - [How to Configure Real Wiimotes](#how-to-configure-real-wiimotes)
+   - [How to Use a Mayflash DolphinBar in Game Mode](#how-to-use-a-mayflash-dolphinbar-in-game-mode)
 
 ***
 
 # Getting Started with Dolphin
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
-Dolphin is a fairly straight-forward emulator to set up. Place your Wii ROMs in `Emulation/roms/wii` and your `Gamecube` ROMs in either `Emulation/roms/gc` or `Emulation/roms/gamecube`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Dolphin and its folder locations. 
+Dolphin is a fairly straight-forward emulator to set up. Place your Wii ROMs in `Emulation/roms/wii` and your `Gamecube` ROMs in either `Emulation/roms/gc` or `Emulation/roms/gamecube`. No additional setup is required. Read the [Configuration](#dolphin-configuration) section to learn more about Dolphin and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Gamecube or Wii ROMs:
 
@@ -51,8 +51,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+## Dolphin Configuration
+[Back to the Top](#dolphin-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu`
@@ -60,30 +60,30 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Wii Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote`
 * ROM location (Gamecube): `Emulation/roms/gc` or `Emulation/roms/gamecube`
 * ROM location (Wii): `Emulation/roms/wii`
-  * No BIOS are required to play Gamecube or Wii ROMs
+   * No BIOS are required to play Gamecube or Wii ROMs
 * Dolphin does not need any additional BIOS files to run
 * Saves (Wii):
-  * Symlink: `Emulation/saves/dolphin/Wii`
-  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Wii`
+   * Symlink: `Emulation/saves/dolphin/Wii`
+   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Wii`
 * Saves (Gamecube):
-  * Symlink: `Emulation/saves/dolphin/GC`
-  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC`
+   * Symlink: `Emulation/saves/dolphin/GC`
+   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC`
 * Savestates (Wii):
-  * Symlink: `Emulation/saves/dolphin/StateSaves`
-  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
+   * Symlink: `Emulation/saves/dolphin/StateSaves`
+   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
 * Savestates (Gamecube):
-  * Symlink: `Emulation/saves/dolphin/StateSaves`
-  * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
+   * Symlink: `Emulation/saves/dolphin/StateSaves`
+   * Target: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/StateSaves`
 * Gamecube BIOS (Optional): `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/GC/USA/IPL.bin`
-  * After placing the `IPL.bin` here, you will need to:
+   * After placing the `IPL.bin` here, you will need to:
       1. Open the Dolphin emulator
       2. Open the `Configuration` settings
       3. Click the `Gamecube` tab 
       4. uncheck `Skip Main Menu`
 * Wii Menu (Optional): Open the Dolphin emulator, click `Tools` at the top, click `Perform System Update`, select a Region
-  * To use: Click `Tools`, click `Load Wii System Menu...`
-  * The Wii Menu is not required to play Wii ROMs
-  * For further reading: https://wiki.dolphin-emu.org/index.php?title=Wii_Menu
+   * To use: Click `Tools`, click `Load Wii System Menu...`
+   * The Wii Menu is not required to play Wii ROMs
+   * For further reading: https://wiki.dolphin-emu.org/index.php?title=Wii_Menu
 
 
 **Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
@@ -95,7 +95,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Dolphin
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **How to Update Dolphin**
 
@@ -105,20 +105,20 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch Dolphin in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **How to Launch Dolphin in Desktop Mode**
 
 * Launch `Dolphin Emulator` (Blue Dolphin Icon) from the Applications Launcher (Steam Deck icon in the bottom left of the taskbar)
-  * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756381-6fec2182-e673-465a-ac7b-76cc22598d6d.png" height="25"> 
+   * Icon: <img src="https://user-images.githubusercontent.com/108900299/195756381-6fec2182-e673-465a-ac7b-76cc22598d6d.png" height="25"> 
 * Launch the script from `Emulation/tools/launchers`, `dolphin-emu.sh`
 * Launch the emulator from `Steam` after adding it via the `Emulators` parser in `Steam ROM Manager`
 
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+## Dolphin File Formats
+[Back to the Top](#dolphin-table-of-contents)
 
 * .ciso 
 * .dol 
@@ -135,8 +135,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+## Dolphin Hotkeys
+[Back to the Top](#dolphin-table-of-contents)
 
 **Important Note:** Dolphin does not have a way of opening the menu if you are launching the game directly. It is recommended that you change any settings in the Dolphin UI itself before launching a game. 
 
@@ -185,13 +185,13 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 # Dolphin Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 Gyro for Dolphin requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
@@ -205,14 +205,14 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#stea
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
@@ -225,7 +225,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 M3U files can be used to manage multiple discs for Dolphin. With the `Change Discs Automatically` option toggled (turned on by default with EmuDeck), Dolphin will automatically switch discs in combination with an M3U file. 
 
@@ -235,7 +235,7 @@ Learn how to create an M3U File: https://github.com/dragoonDorise/EmuDeck/wiki/f
 ***
 
 ## How to Configure Multiplayer
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 EmuDeck configures multiplayer out of the box. You do not need to configure the controls. However, to properly setup multiplayer, you will need to enable the additional ports.
 
@@ -251,7 +251,7 @@ EmuDeck configures multiplayer out of the box. You do not need to configure the 
 
 ***
 ## How To Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 Here's how to install custom textures for Dolphin: 
 
@@ -263,8 +263,8 @@ Here's how to install custom textures for Dolphin:
    * If the `Load` and `Textures` folder do not exist, create them.
 4. In the `Textures` folder from Step 2, create a folder matching the first 3 characters of the `GameID` from Step 1.
    * Example: `Pokémon XD: Gale of Darkness`
-       * Original Game ID: `GXXP01` (PAL Region)
-       * Folder Name: `GXX`  
+      * Original Game ID: `GXXP01` (PAL Region)
+      * Folder Name: `GXX`  
 5. Put your texture files directly into this folder.
 6. Your texture pack should now be installed. 
    * If the game crashes with custom textures, it is likely too demanding for the Steam Deck. You can turn off `Prefetch Custom Textures` as a workaround, but performance will still take a hit. 
@@ -277,17 +277,17 @@ For a visual, watch the following GIF:
 ***
 
 ## How to Create Dolphin Controller Profiles
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **Preface** 
 
 1. This section goes over how to create a Dolphin controller profile and set it for a specific game. However, you can use this profile for any Gamecube/Wii game. While in game, you can use the following hotkeys to cycle through profiles: 
-      1. Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
-      2. Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down
+   1. Wii: `Select` + tilt the `Left Joystick` `Left` or `Right`
+   2. Gamecube: `Select` + tilt the `Left Joystick` `Up` or `Down
 2. EmuDeck currently comes with 6 profiles for Wii and 2 profiles for Gamecube. You can use these as a base to create a profile for your game of choice, using this section's tutorial. 
-      1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
-      2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
-      3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
+   1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
+   2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
+   3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
 3. **Warning:** Creating too many controller configurations may make it difficult to cycle through and pick the one you would like to use. 
 
 ***
@@ -295,42 +295,42 @@ For a visual, watch the following GIF:
 **Tutorial**
 
 1. Open the Dolphin emulator, click `Options` at the top, click `Controller Settings`.
-2. 
+2. Select a system:
    1. For Gamecube: Click `Configure` to the right of `Port 1 Standard Controller`
    2. For Wii: Click `Configure` to the right of `Wii Remote 1 Emulated Wii Remote`
-   3. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016641-eb5d4e25-048e-480e-8c06-50767f3a3542.png" height="300">
+   3. <img src="https://user-images.githubusercontent.com/108900299/196016641-eb5d4e25-048e-480e-8c06-50767f3a3542.png" height="300">
 3. On this screen, configure your controllers however you like. 
 4. After you have finished configuring your controls, in the top right under `Profile`, enter the profile name you would like to use. 
 5. Click `Save` to the right.
-   1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196016662-edbef7c2-5e3e-4280-8efb-d1a9eda9df59.png" height="300">
-   2. I named my profile `EXAMPLE`.
+   1. <img src="https://user-images.githubusercontent.com/108900299/196016662-edbef7c2-5e3e-4280-8efb-d1a9eda9df59.png" height="300">
+   2. I named my profile `EXAMPLE`
 6. Close out of the `Controller Settings` menu. 
 7. To use this profile, choose one of the following methods:
-   1. Set it for a specific game: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-set-dolphin-controller-profiles-on-a-per-game-basis
+   1. Set it for a specific game: #how-to-set-dolphin-controller-profiles-on-a-per-game-basis
    2. Select the profile in game, by tilting the `Left Joystick`, `Left` or `Right` (For Wii) or `Up` or `Down` (For Gamecube), until your profile name appears in the top left. 
-      1. View the full list of Dolphin hotkeys here: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#hotkeys
+      1. View the full list of Dolphin hotkeys here: [Hotkeys](#dolphin-hotkeys)
 
 ***
 
 ## How to Share Your Dolphin Controller Profile
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#sharing-dolphin-profiles, for instructions and a page to collect Dolphin profiles. 
 
 ***
 
 ## How to Set Dolphin Controller Profiles On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 1. Choose a controller profile (use one of the following methods): 
-    1. Download a controller profile with an `.ini` extension type
-        1. View community layouts: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin
-    2. Use one of EmuDeck's included layouts
-        1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
-        2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
-        3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
+   1. Download a controller profile with an `.ini` extension type
+      1. View community layouts: https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin
+   2. Use one of EmuDeck's included layouts
+      1. For a list of EmuDeck's profiles (you do not need to download any of these, use the links as a reference): 
+      2. Wii: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/Wiimote
+      3. Gamecube: https://github.com/dragoonDorise/EmuDeck/tree/main/configs/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad
    3. Create a controller profile in the Dolphin GUI
-        1. Tutorial: https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#how-to-create-dolphin-controller-profiles
+      1. Tutorial: #how-to-create-dolphin-controller-profiles
 2. (Optional) Place your controller profile in either the Gamecube or the Wii Profile folder
    1. Skip this step if you are using an EmuDeck included layout or a profile you created in the Dolphin GUI
    2. Gamecube Profiles: `/home/deck/.var/app/org.DolphinEmu.dolphin-emu/config/dolphin-emu/Profiles/GCPad`
@@ -339,7 +339,7 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#shari
 4. Right click the game you would like to use this controller profile for, and click `Properties`
 5. On the `Game Config` tab, press the `Editor` sub-tab
 6. Under `User Config`, enter a controller profile using the following template:
-   - For `SelectedProfileName`, only type the name of the profile, not the file path to the profile
+   * For `SelectedProfileName`, only type the name of the profile, not the file path to the profile
 
 **Wii:**
 ``` 
@@ -360,7 +360,7 @@ For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki 
 ***
 
 ## How to Configure Wii Games To Use A Gamecube Controller
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 1. Right click a Wii game
 2. Click `Properties`
@@ -401,7 +401,7 @@ For additional information, read Dolphin's `GameINI (Controller Settings)` Wiki 
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 1. In Desktop Mode, Open the Dolphin emulator
 2. Right click a game
@@ -434,7 +434,7 @@ AspectRatio = 2
 
 ***
 ## How to Use Riivolution Patches
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **Note:** You will need the base game of the respective Riivolution patch to apply the patch. For example, the Riivolution patch `Newer Super Mario Bros. Wii` requires a copy of the `New Super Mario Bros. Wii` ROM in `Emulation/roms/wii`. 
 
@@ -488,7 +488,7 @@ If your Riivolution patch includes additional content, follow the below steps. I
 ***
 
 ## How to Configure Real Wiimotes
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **How to Configure Real Wiimotes**
 
@@ -508,11 +508,11 @@ If your Riivolution patch includes additional content, follow the below steps. I
 ***
 
 ## How to Use a Mayflash DolphinBar in Game Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/dolphin#dolphin-table-of-contents)
+[Back to the Top](#dolphin-table-of-contents)
 
 **Preface:** To use the Mayflash DolphinBar, you need to blacklist it from Steam to properly allow it to work with Dolphin in Game Mode.
 
-**Note:** This section is specifically for the Mayflash Dolphinbar. Read: https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin#how-to-configure-real-wiimotes, for information on how to configure `Real Wiimotes`. 
+**Note:** This section is specifically for the Mayflash Dolphinbar. Read: #how-to-configure-real-wiimotes, for information on how to configure `Real Wiimotes`. 
 
 #### How to Use a Mayflash DolphinBar in Game Mode
 
