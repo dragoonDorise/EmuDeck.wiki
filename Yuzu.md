@@ -239,13 +239,15 @@ It is recommended you do not use combined games if you want to use shortcuts cre
 
 Dump and use your firmware and keys from your console following Yuzu's [quickstart guide](https://yuzu-emu.org/help/quickstart/). 
 
-The firmware must contain Mii data. Without it, the game will get stuck on the Mii selection screen.
+The firmware **must contain** Mii data. Without it, the game will get stuck on the Mii selection screen.
+
+If the game is stuck on a Mii selection screen, that means your firmware does not contain Mii data. You will need to re-dump your firmware. 
 
 Reference Image: <img src="https://user-images.githubusercontent.com/108900299/229313988-00e1529b-636d-43bf-989b-49c44ba82a10.png" height="300">
 
 After you dump your firmware with Mii data, place it in `Emulation/bios/yuzu/firmware`.
 
-Once you have dumped your firmware with the proper Mii data and placed it in the correct folder, you will be able to proceed through the Mii selection menu.  
+Once you have dumped your firmware with the proper Mii data and place it in the correct folder, you will be able to proceed through the Mii selection menu.  
 
 ***
 
@@ -256,9 +258,11 @@ Dump and use your firmware and keys from your console following Yuzu's [quicksta
 
 The firmware must contain Mii data. Without it, the game will launch into a black screen. 
 
+If the game is stuck on a black screen, that means your firmware **does not** contain Mii data. You will need to re-dump your firmware. 
+
 After you dump your firmware with Mii data, place it in `Emulation/bios/yuzu/firmware`.
 
-Once you have dumped your firmware with the proper Mii data and placed it in the correct folder, the game will proceed and you will be able to play.  
+Once you have dumped your firmware with the proper Mii data and place it in the correct folder, the game will proceed and you will be able to play.  
 
 ***
 
