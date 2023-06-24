@@ -10,31 +10,31 @@ Compatibility List: https://citra-emu.org/game/
 
 # Citra Table of Contents
 
-1. [Getting Started with Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#getting-started-with-citra)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/citra#configuration)
-      - [How to Update Citra](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-update-citra)
-      - [How to Launch Citra in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-launch-citra-in-desktop-mode)
-      - [File Formats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#file-formats)
-      - [How to Manage DLC and Updates](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-manage-dlc-and-updates)
-      - [Hotkeys](https://github.com/dragoonDorise/EmuDeck/wiki/citra#hotkeys)
+1. [Getting Started with Citra](#getting-started-with-citra)
+   - [Configuration](#citra-configuration)
+   - [How to Update Citra](#how-to-update-citra)
+   - [How to Launch Citra in Desktop Mode](#how-to-launch-citra-in-desktop-mode)
+   - [File Formats](#citra-file-formats)
+   - [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates)
+   - [Hotkeys](#citra-hotkeys)
 
-2. [Common Issues](#common-issues)
-      - [Why did my game suddenly stop working?](#why-did-my-game-suddenly-stop-working)
+2. [Common Issues](#citra-common-issues)
+   - [Why did my game suddenly stop working?](#why-did-my-game-suddenly-stop-working)
 
-2. [Citra Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-tips-and-tricks)
-      - [How to Configure Gyro](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-configure-gyro)
-      - [How to Optimize Performance (Power Tools)](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-optimize-performance-power-tools)
-      - [How to Install Custom Textures](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-install-custom-textures)
-      - [How to Use Cheats](https://github.com/dragoonDorise/EmuDeck/wiki/citra#how-to-use-cheats)
-      - [How to Configure Bottom Screen as PiP](#how-to-configure-bottom-screen-as-pip)
-      - [How to Configure Bottom Screen With Opacity](#how-to-configure-bottom-screen-with-opacity)
+2. [Citra Tips and Tricks](#citra-tips-and-tricks)
+   - [How to Configure Gyro](#how-to-configure-gyro)
+   - [How to Optimize Performance (Power Tools)](#how-to-optimize-performance-power-tools)
+   - [How to Install Custom Textures](#how-to-install-custom-textures)
+   - [How to Use Cheats](#how-to-use-cheats)
+   - [How to Configure Bottom Screen as PiP](#how-to-configure-bottom-screen-as-pip)
+   - [How to Configure Bottom Screen With Opacity](#how-to-configure-bottom-screen-with-opacity)
 
 ***
 
 # Getting Started with Citra
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
-Citra is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/n3ds` or `Emulation/roms/3ds`. No additional setup is required if you are using decrypted ROMs. Read the [Configuration](#configuration) section to learn more about Citra and its folder locations. The [Configuration](#configuration) section covers where to place your `aes_keys.txt` if you are using encrypted ROMs. 
+Citra is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/n3ds` or `Emulation/roms/3ds`. No additional setup is required if you are using decrypted ROMs. Read the [Configuration](#citra-configuration) section to learn more about Citra and its folder locations. The [Configuration](#citra-configuration) section covers where to place your `aes_keys.txt` if you are using encrypted ROMs. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Citra ROMs:
 
@@ -45,8 +45,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+## Citra Configuration
+[Back to the Top](#citra-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/org.citra_emu.citra`
@@ -70,7 +70,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update Citra
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 **How to Update Citra**
 
@@ -91,8 +91,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+## Citra File Formats
+[Back to the Top](#citra-table-of-contents)
 
 * .3ds 
 * .3dsx 
@@ -108,7 +108,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Manage DLC and Updates
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Read: https://citra-emu.org/wiki/dumping-updates-and-dlcs/ to learn how to properly dump your DLC and update files from your 3DS.
 
@@ -123,10 +123,8 @@ DLC and update files typically are .CIAs, an installable file format through Cit
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
-
-# Hotkeys
+## Citra Hotkeys
+[Back to the Top](#citra-table-of-contents)
 
 Citra comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Citra 3DS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -151,13 +149,13 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 
 ***
 
-# Common Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+# Citra Common Issues
+[Back to the Top](#citra-table-of-contents)
 
 ***
 
 ## Why did my game suddenly stop working? 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 A recent update to some back-end changes may cause some crashing with games that were working previously. To fix this issue, you will need to delete the `shaders` folder.
 
@@ -173,12 +171,12 @@ This should be a one-time fix and your games should work again moving forward.
 ***
 
 # Citra Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 ***
 
 ## How to Configure Gyro
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Gyro for Citra requires SteamDeckGyroDSU. SteamDeckGyroDSU can be installed via EmuDeck, or it can be installed manually.
 
@@ -187,14 +185,14 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#stea
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
 ***
 
 ## How to Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Here's how to install custom textures for Citra:
 
@@ -218,7 +216,7 @@ For a visual on how to install custom textures, watch the following GIF:
 ***
 
 ## How to Use Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 
 **Cheat Sources**
@@ -244,7 +242,7 @@ _This list is not exhaustive_
 ***
 
 ## How to Configure Bottom Screen as PiP
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Credit: `NexLevel`
 
@@ -353,7 +351,7 @@ upright_screen\default=true
 ***
 
 ## How to Configure Bottom Screen With Opacity
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/citra#citra-table-of-contents)
+[Back to the Top](#citra-table-of-contents)
 
 Credit: `NexLevel`
 
