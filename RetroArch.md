@@ -28,7 +28,7 @@ RetroArch FAQ: https://www.retroarch.com/?page=faq
     - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
     - [How to Change Shaders](#how-to-change-shaders)
     - [How to Change Controller Layouts on a Per Game Basis](#how-to-change-controller-layouts-on-a-per-game-basis)
-    - [How to Change Controller Layouts for a System](#how-to-change-controller-for-a-system)
+    - [How to Change Controller Layouts for a System](#how-to-change-controller-layouts-for-a-system)
     - [How to Set Game Settings On a Per-Game Basis](#how-to-set-game-settings-on-a-per-game-basis)
 
 4. [RetroArch Cores](#retroarch-cores)
