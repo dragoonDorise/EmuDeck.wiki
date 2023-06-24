@@ -72,7 +72,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
    3. `keys.txt` Location: `Emulation/roms/wiiu`
    4. If your ROM is NUS Format (a folder with .h3 and .app files), you will need to decrypt your ROM into the Loadiine format (folder format with three subfolders - code, content, meta). Decryption methods cannot be discussed here or on the EmuDeck discord.
 2. Is your ROM decrypted?
-   1. Which Cemu ROM Formats are decrypted?: #file-formats
+   1. Which Cemu ROM Formats are decrypted?: [File Formats](#cemu-proton-file-formats)
    2. If your ROM is decrypted, place the ROM in `Emulation/roms/wiiu/roms`. Your game should launch without needing any keys. 
 3. If you are getting an `Unable to launch game` error, did you place the `keys.txt` in the right place?
    1. `keys.txt` Location: `Emulation/roms/wiiu`
