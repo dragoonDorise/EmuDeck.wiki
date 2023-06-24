@@ -29,7 +29,7 @@
     * [RMG (N64) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/RMG)
     * [mGBA (GB, GBC, and GBA) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/mGBA)
     * [melonDS (NDS) (Standalone)](https://github.com/dragoonDorise/EmuDeck/wiki/melonDS)
-    * [Primehack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/Primehack)
+    * [PrimeHack (Metroid Prime Trilogy)](https://github.com/dragoonDorise/EmuDeck/wiki/PrimeHack)
     * [Dolphin (Gamecube and Wii)](https://github.com/dragoonDorise/EmuDeck/wiki/Dolphin)
     * [Citra (3DS)](https://github.com/dragoonDorise/EmuDeck/wiki/Citra)
     * [Cemu (Wii U) (Landing Page)](https://github.com/dragoonDorise/EmuDeck/wiki/Cemu)
