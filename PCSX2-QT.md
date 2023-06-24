@@ -15,11 +15,11 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 # PCSX2-QT Table of Contents
 
 1. [Getting Started with PCSX2](#getting-started-with-pcsx2)
-    - [Configuration](#configuration)
+    - [Configuration](#pcsx2-configuration)
     - [How to Update PCSX2](#how-to-update-pcsx2)
     - [How to Launch PCSX2 in Desktop Mode](#how-to-launch-pcsx2-in-desktop-mode)
-    - [File Formats](#file-formats)
-    - [Hotkeys](#hotkeys)
+    - [File Formats](#pcsx2-file-formats)
+    - [Hotkeys](#pcsx2-hotkeys)
       
 2. [Common Issues](#common-issues)
     - [Controller isn't working?](#controller-isnt-working)
@@ -39,9 +39,9 @@ PCSX2 Wiki: https://wiki.pcsx2.net/Main_Page
 ***
 
 ## Getting Started with PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
-PCSX2 is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/ps2`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#configuration) section to learn more about PCSX2 and its folder locations. 
+PCSX2 is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/ps2`. Place your BIOS directly in `Emulation/bios`. Read the [Configuration](#pcsx2-configuration) section to learn more about PCSX2 and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your PS2 ROMs:
 
@@ -52,30 +52,30 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+## PCSX2 Configuration
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 * Type of Emulator: AppImage
 * Executable Location: `/home/deck/Applications/pcsx2-Qt.AppImage`
 * Config Location: `/home/deck/.config/PCSX2`
-  * Contains the following folders: 
-     * `cheats`
-     * `cheats_ni`
-     * `cheats_ws`
-     * `gamesettings`
-     * `inis`
-     * `inputprofiles`
-     * `logs`
+    * Contains the following folders: 
+        * `cheats`
+        * `cheats_ni`
+        * `cheats_ws`
+        * `gamesettings`
+        * `inis`
+        * `inputprofiles`
+        * `logs`
 * Storage Location: `Emulation/storage/PCSX2`
-  * Contains the following folders: 
-     * `cache`
-     * `covers`
-     * `snaps`
-     * `textures`
+    * Contains the following folders: 
+        * `cache`
+        * `covers`
+        * `snaps`
+        * `textures`
 * ROM location: `Emulation/roms/ps2/`
 * BIOS location: `Emulation/bios/`  
-  * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
-  * Required BIOS  - SEE: https://pcsx2.net/docs/usage/setup/#how-to-dump-your-ps2-bios
+    * **IMPORTANT:** Files go directly in this folder. Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your bios files if they are in a folder. 
+    * Required BIOS  - SEE: https://pcsx2.net/docs/usage/setup/#how-to-dump-your-ps2-bios
 * Saves: `Emulation/saves/pcsx2/saves`
 * Savestates `Emulation/saves/pcsx2/states`
 
@@ -90,18 +90,18 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update PCSX2
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **How to Update PCSX2**
 
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `pcsx2-Qt.AppImage` 
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
+    * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 
 ***
 
 ## How to Launch PCSX2 in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **How to Launch PCSX2 in Desktop Mode**
 
@@ -113,8 +113,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+## PCSX2 File Formats
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 * .iso 
 * .bin 
@@ -122,8 +122,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+## PCSX2 Hotkeys
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 |            Hotkey           |        PCSX2-QT        |
 |:---------------------------:|:----------------------:|
@@ -147,12 +147,12 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 # Common Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 ***
 
 ## Controller isn't working?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 Try turning off multitap. Certain games may not handle it.
 
@@ -165,7 +165,7 @@ Try turning off multitap. Certain games may not handle it.
 ***
 
 ## Black screen immediately or just after the game boots?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 This indicates a bad dump. Please validate and redump your game files.
 
@@ -174,39 +174,39 @@ How to validate your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/frequen
 ***
 
 ## After starting a game it goes back to Steam or EmulationStation-DE?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 This usually means you haven't placed your bios in the right place.
 
-Where to place your BIOS: https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#configuration
+Where to place your BIOS: #configuration
 
 ***
 
 ## Why do some of my multi-disc games not show up in Steam ROM Manager?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 Primarily with the Playstation 2 parser, turning on `Remove (...) and [...] brackets` will trim the ROM name and cause Steam ROM Manager to deem multiple discs of the same game as the same file. When you generate an app list, only one of your discs will show up. 
 
 To fix this, do one of the following solutions:
 * Remove the () in the file name
-  * Open the respective folder with the ROMs, and rename each disc to remove the ()
-  * Example: 
-      * Original File Name: `Xenosaga: Episode 2 (Disc 1)` and `Xenosaga: Episode 2 (Disc 2)`
-      * Updated File Name: `Xenosaga: Episode 2 Disc 1` and `Xenosaga: Episode 2 Disc 2`
+    * Open the respective folder with the ROMs, and rename each disc to remove the ()
+    * Example: 
+        * Original File Name: `Xenosaga: Episode 2 (Disc 1)` and `Xenosaga: Episode 2 (Disc 2)`
+        * Updated File Name: `Xenosaga: Episode 2 Disc 1` and `Xenosaga: Episode 2 Disc 2`
 * Turn off `Remove (...) and [...] brackets` in the respective parser
-   * Visual Reference (Using Playstation 2 as an example):  <img src="https://user-images.githubusercontent.com/108900299/206884232-b2b1ed76-6310-4586-8c75-b15c643e3f6a.png" height="300">
-   * **Note:** With this setting off, Steam ROM Manager will include any content in the parantheses of the file name when parsing ROMs. This means that if you include region names or any other information in parantheses, your ROM will include this information in a generated app list
+    * Visual Reference (Using Playstation 2 as an example):  <img src="https://user-images.githubusercontent.com/108900299/206884232-b2b1ed76-6310-4586-8c75-b15c643e3f6a.png" height="300">
+    * **Note:** With this setting off, Steam ROM Manager will include any content in the parantheses of the file name when parsing ROMs. This means that if you include region names or any other information in parantheses, your ROM will include this information in a generated app list
 
 ***
 
 
 # PCSX2 Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 ***
 
 ## How to Optimize Performance (Power Tools)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to optimize performance using Power Tools. 
 
@@ -214,7 +214,7 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#powe
 
 
 ## How to Optimize Storage (Compression Tool)
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 To optimize storage, you can use the `EmuDeck Compressor` within EmuDeck.  
 
@@ -227,7 +227,7 @@ After running the `EmuDeck Compression Tool`, re-run Steam ROM Manager to update
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 PCSX2 does not support M3U files. 
 
@@ -246,7 +246,7 @@ You can manage multiple discs two ways:
 ***
 
 ## How to Switch to Folder Memory Cards
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 By default PCSX2 stores each memory card as a single file. This doesn't have any compatibility problems, but means that once you hit the 8MB limit you'll have to start manually swapping cards. You can get around this by converting to folders for your memory cards:
 
@@ -255,7 +255,7 @@ By default PCSX2 stores each memory card as a single file. This doesn't have any
 3. Eject the memory cards you wish to convert, by clicking the appropriate eject icons near the top of the window
 4. Right click each card to convert, and select "Convert"
 5. Ensure the conversion type dropdown is set to "Folder" and click OK
-   1. This process will create a new folder that is a copy of the original memory card file. The file will be left intact as a backup.
+    1. This process will create a new folder that is a copy of the original memory card file. The file will be left intact as a backup.
 6. Right click the newly converted memory card folder, and select Use for slot 1/Use for slot 2 as appropriate
 7. At the bottom of the window, ensure "Automatically manage saves based on running game" is checked
 
@@ -264,7 +264,7 @@ PCSX2 will now give each game it's own separate memory card automatically.
 ***
 
 ## How to use Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **Important**
 
@@ -335,7 +335,7 @@ For an example of a full cheat file with a header: https://gist.githubuserconten
 ***
 
 ## How to use Widescreen or No Interlace Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **Important**
 
@@ -355,21 +355,21 @@ For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-
 ***
 
 ## How to Set Game Settings On a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 1. In either Desktop or Game Mode, open PCSX2
 2. (Optional) Exit out of PCSX2's big picture mode by clicking the square box in the top right
-   * <img src="https://user-images.githubusercontent.com/108900299/233122295-4c29bd44-e71c-4fbf-8e5a-7839d1eb80fb.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/108900299/233122295-4c29bd44-e71c-4fbf-8e5a-7839d1eb80fb.png" height="300">
 3. Right click a game
-   * In Game Mode, hold `Steam` and click `L2` to right click 
+    * In Game Mode, hold `Steam` and click `L2` to right click 
 4. Click `Properties`
-   * <img src="https://user-images.githubusercontent.com/108900299/233122582-9f29a2aa-6d61-4a10-ad01-0914954907ea.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/108900299/233122582-9f29a2aa-6d61-4a10-ad01-0914954907ea.png" height="300">
 5. Select your settings, any settings changed in this menu will only be applied for this specific game
 
 ***
 
 ## How to Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **Texture Pack Sources**
 
@@ -383,28 +383,28 @@ _This list is not exhaustive_
 
 1. Download a texture pack
 2. Place it here:`Emulation/storage/pcsx2/textures/GAMEID/replacements`
-   * The `GAMEID` will be unique to your game 
-   * Typically a texture pack download will come in this format: `GAMEID/replacements`
-   * If the texture pack does not come in the standard format, you can locate the `GAMEID` by doing the following:
-     * Open PCSX2
-     * Right click the game
-     * Click `Properties`
-     * The `GAMEID` will be in the `Serial` box
+    * The `GAMEID` will be unique to your game 
+    * Typically a texture pack download will come in this format: `GAMEID/replacements`
+    * If the texture pack does not come in the standard format, you can locate the `GAMEID` by doing the following:
+        * Open PCSX2
+        * Right click the game
+        * Click `Properties`
+        * The `GAMEID` will be in the `Serial` box
    * <img src="https://user-images.githubusercontent.com/108900299/232943226-21d9f542-3fff-4fbb-9c5a-05e1323f9926.png" height="300">
 3. Open PCSX2
 4. Right click the game
 5. Click `Game Properties`
 6. Click `Graphic Settings`
-   * <img src="https://user-images.githubusercontent.com/108900299/232942780-09e56c2b-53d1-4d11-aee2-e9add3e9d15b.png" height="30">
+    * <img src="https://user-images.githubusercontent.com/108900299/232942780-09e56c2b-53d1-4d11-aee2-e9add3e9d15b.png" height="30">
 7. Scroll down to `Texture Replacements` and toggle `Load Textures`
-   * Optionally, toggle `Asynchronous Texture Loading`
-   * <img src="https://user-images.githubusercontent.com/108900299/232942987-8c49715d-3ff6-441a-90f2-507fde73a58a.png" height="300">
+    * Optionally, toggle `Asynchronous Texture Loading`
+    * <img src="https://user-images.githubusercontent.com/108900299/232942987-8c49715d-3ff6-441a-90f2-507fde73a58a.png" height="300">
 8. Your game will now be using the custom texture pack
   
 *** 
 
 ## How to Mod Persona 3 FES
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/pcsx2-qt#pcsx2-qt-table-of-contents) 
+[Back to the Top](#pcsx2-qt-table-of-contents) 
 
 **Prerequisites**
 
