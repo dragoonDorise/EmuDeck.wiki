@@ -14,11 +14,11 @@ Github: https://github.com/mgba-emu/mgba
 # mGBA Table of Contents
 
 1. [Getting Started with mGBA](#getting-started-with-mgba)
-      - [Configuration](#configuration)
+      - [Configuration](#mgba-configuration)
       - [How to Update mGBA](#how-to-update-mgba)
       - [How to Launch mGBA in Desktop Mode](#how-to-launch-mgba-in-desktop-mode)
-      - [File Formats](#file-formats)
-      - [Hotkeys](#hotkeys)
+      - [File Formats](#mbga-file-formats)
+      - [Hotkeys](#mgba-hotkeys)
 
 2. [mGBA Tips and Tricks](#mgba-tips-and-tricks)
       - [How to Use the Gyro Sensor](#how-to-use-the-gyro-sensor)
@@ -31,7 +31,7 @@ Github: https://github.com/mgba-emu/mgba
 # Getting Started with mGBA
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
-mGBA is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/gb`, `Emulation/roms/gbc` or `Emulation/roms/gba`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about mGBA and its folder locations. 
+mGBA is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/gb`, `Emulation/roms/gbc` or `Emulation/roms/gba`. No additional setup is required. Read the [Configuration](#mgba-configuration) section to learn more about mGBA and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your GB, GBC, and GBA ROMs:
 
@@ -42,7 +42,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
+## mGBA Configuration
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 * Type of Emulator: AppImage
@@ -95,7 +95,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
+## mGBA File Formats
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 * .gb
@@ -107,7 +107,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Hotkeys
+## mGBA Hotkeys
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/mgba#mgba-table-of-contents)
 
 mGBA comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - mGBA`. The hotkeys below can only be used if you have the Steam Input profile active.
