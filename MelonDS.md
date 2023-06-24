@@ -16,24 +16,24 @@ Compatibility List: https://melonds.kuribo64.net/board/forum.php?id=3
 # melonDS Table of Contents
 
 1. [Getting Started with melonDS](#getting-started-with-melonds)
-    - [Configuration](#configuration)
-    - [How to Update melonDS](#how-to-update-melonds)
-    - [How to Launch melonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
-    - [File Formats](#file-formats)
-    - [Hotkeys](#hotkeys)
+   - [Configuration](#melonds-configuration)
+   - [How to Update melonDS](#how-to-update-melonds)
+   - [How to Launch melonDS in Desktop Mode](#how-to-launch-melonds-in-desktop-mode)
+   - [File Formats](#melonds-file-formats)
+   - [Hotkeys](#melonds-hotkeys)
 
 2. [melonDS Tips and Tricks](#melonds-tips-and-tricks)
-    - [How to Use Cheats](#how-to-use-cheats)
-    - [How to Set up DSIWare](#how-to-set-up-dsiware)
-    - [How to Play Nintendo DS Games in Book Mode](#how-to-play-nintendo-ds-games-in-book-mode)
-    - [How to Customize the Screen Layout](#how-to-customize-the-screen-layout)
+   - [How to Use Cheats](#how-to-use-cheats)
+   - [How to Set up DSIWare](#how-to-set-up-dsiware)
+   - [How to Play Nintendo DS Games in Book Mode](#how-to-play-nintendo-ds-games-in-book-mode)
+   - [How to Customize the Screen Layout](#how-to-customize-the-screen-layout)
 
 ***
 
 # Getting Started with melonDS
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
-melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about melonDS and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
+melonDS is a fairly straight-forward emulator to set up. Place your ROMs in `Emulation/roms/nds`. No additional setup is required. Read the [Configuration](#melonds-configuration) section to learn more about melonDS and its folder locations. BIOS are optional for both the Nintendo DS and Nintendo DSI. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your NDS ROMs:
 
@@ -43,8 +43,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+## melonDS Configuration
+[Back to the Top](#melonds-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/net.kuribo64.melonDS`
@@ -66,7 +66,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update melonDS
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 **How to Update melonDS**
 
@@ -76,7 +76,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch melonDS in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 **How to Launch melonDS in Desktop Mode**
 
@@ -87,16 +87,16 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+## melonDS File Formats
+[Back to the Top](#melonds-table-of-contents)
 
 * .nds
 * .app
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+## melonDS Hotkeys
+[Back to the Top](#melonds-table-of-contents)
 
 melonDS comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - melonDS`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -121,12 +121,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # melonDS Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 ***
 
 ## How to Use Cheats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 **Note:** melonDS does not currently support importing cheats from a database file.
 
@@ -135,13 +135,13 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 1. Open melonDS
 2. Click `System` at the top
 3. Check `Enable cheats`
-    * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
+   * <img src="https://user-images.githubusercontent.com/108900299/220514789-7511568d-4806-4528-8521-ea1d6e35b989.png" height="300">
 
 ### How to Download the Cheats Database
 
 1. Open https://db.universal-team.net/ds/ndsi-cheat-databases, right click `cheats.xml`, and click `Save As`
 2. Place it in `Emulation/storage/melonds/cheats`
-    * This folder placement is optional, you may place it wherever you want
+   * This folder placement is optional, you may place it wherever you want
 3. To view, right click `cheats.xml`, open with a text editor of your choice
 
 ### How to Use the Cheats Database
@@ -159,21 +159,21 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 8. Create a `New Category`, you may name it whatever you would like
 9. Click `New AR Code`
 10. Match the name of the AR Code to the cheat you located in Step 3
-    * The name is flexible, you may name it whatever you would like
+   * The name is flexible, you may name it whatever you would like
 11. Paste the code you copied from Step 3, it will appear as red text
 13. Format the cheat so there are two blocks of code per line
-    * Original: <img src="https://user-images.githubusercontent.com/108900299/220517044-dc4c547b-7a13-4a42-aa34-c3f36786c320.png" height ="300">
-    * Corrected: <img src="https://user-images.githubusercontent.com/108900299/220516960-47147c37-d914-4ced-9893-f5b9c9e47781.png" height="300">
+   * Original: <img src="https://user-images.githubusercontent.com/108900299/220517044-dc4c547b-7a13-4a42-aa34-c3f36786c320.png" height ="300">
+   * Corrected: <img src="https://user-images.githubusercontent.com/108900299/220516960-47147c37-d914-4ced-9893-f5b9c9e47781.png" height="300">
 14. Some cheats are automatically activated, others will require a button combo. Look at the `cheats.xml` file to see if a button combo is required to activate your cheat
 
 ***
 
 ## How to Set Up DSIWare
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 1. If you have a game that when extracted is just "00000000", change the extension to ".app" so it becomes "00000000.app". This makes the game recognizable in melonDS.
 2. Place your DSI BIOS in `Emulation/bios`.
-   * Read: https://github.com/dragoonDorise/EmuDeck/wiki/melonds#getting-started-with-melonds for additional detail
+   * Read: #getting-started-with-melonds for additional detail
 3. Open melonDS. At the main screen, select Config -> Emu Settings
 4. In General: Console type -> DSi (experimental)
 5. In DSi-mode: Point the ARM9 BIOS, ARM7 BIOS, Firmware, and NAND to the files you acquired
@@ -193,7 +193,7 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 ## How to Play Nintendo DS Games in Book Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/melonds#melonds-table-of-contents)
+[Back to the Top](#melonds-table-of-contents)
 
 A handful of Nintendo DS games require portrait orientation. For these games, you will need to rotate the Steam Deck screen in order to play them. Fortunately, it's a simple process.
 
@@ -239,11 +239,11 @@ If you configured the settings and you decide you would like to reset to EmuDeck
 **How to Back Up your Screen Layout Configuration**
 
 1. In Desktop Mode, open `/home/deck/.var/app/net.kuribo64.melonDS/config/melonDS`
-    * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show hidden files` to see these folders
+   * `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show hidden files` to see these folders
 2. Open `melonDS.ini` in Kate or a text editor of your choice
 3. Copy the following section to another file:
-    * For example:            
-        * ```   
+   * For example:            
+      * ```   
             WindowWidth=1280
             WindowHeight=771
             WindowMax=0
