@@ -2,62 +2,62 @@
 
 # Frequently Asked Questions: Table of Contents
 
-1. [Getting Started with the EmuDeck Basics](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-the-emudeck-basics)
-     - [What Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install)
-     - [Where Does EmuDeck install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-does-emudeck-install)
-     - [How are the various emulators and tools installed or downloaded?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-are-the-various-emulators-and-tools-installed-or-downloaded)
-     - [How do I open the various emulators and tools in Desktop Mode?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-open-the-various-emulators-and-tools-in-desktop-mode)
-     - [Why won't EmuDeck download?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-wont-emudeck-download)
-     - [Where do I get ROMs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-roms)
-     - [Where do I get BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-get-bios-files)
-     - [Which emulators require BIOS files or firmware?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-emulators-require-bios-files-or-firmware)
-     - [What are the expected file types for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-expected-file-types-for-the-various-emulators)
-     - [Which folders match which systems?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#which-folders-match-which-systems)
-     - [Where do I put my games?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-games)
-     - [Where do I put my BIOS files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-do-i-put-my-bios-files)
-     - [What are the hotkeys for the various emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-are-the-hotkeys-for-the-various-emulators)
-     - [If I install EmuDeck, will it clutter my Steam library?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#if-i-install-emudeck-will-it-clutter-my-steam-library)
-     - [How do I update EmuDeck and emulators?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-update-emudeck-and-emulators)
-     - [How do I choose which emulators to install?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-choose-which-emulators-to-install)
-     - [How do I remotely control my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck)
-     - [How do I transfer files to my Steam Deck?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-transfer-files-to-my-steam-deck)
-     - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
-     - [How do I change the Steam Input Controller Profile?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-change-the-steam-input-controller-profile) 
-     - [How to Verify ROMs](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-verify-roms)
-     - [Why is my emulator or game muted?](#why-is-my-emulator-or-game-muted)
-     - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
+1. [Getting Started with the EmuDeck Basics](#getting-started-with-the-emudeck-basics)
+   - [What Does EmuDeck install?](#what-does-emudeck-install)
+   - [Where Does EmuDeck install?](#where-does-emudeck-install)
+   - [How are the various emulators and tools installed or downloaded?](#how-are-the-various-emulators-and-tools-installed-or-downloaded)
+   - [How do I open the various emulators and tools in Desktop Mode?](#how-do-i-open-the-various-emulators-and-tools-in-desktop-mode)
+   - [Why won't EmuDeck download?](#why-wont-emudeck-download)
+   - [Where do I get ROMs?](#where-do-i-get-roms)
+   - [Where do I get BIOS files?](#where-do-i-get-bios-files)
+   - [Which emulators require BIOS files or firmware?](#which-emulators-require-bios-files-or-firmware)
+   - [What are the expected file types for the various emulators?](#what-are-the-expected-file-types-for-the-various-emulators)
+   - [Which folders match which systems?](#which-folders-match-which-systems)
+   - [Where do I put my games?](#where-do-i-put-my-games)
+   - [Where do I put my BIOS files?](#where-do-i-put-my-bios-files)
+   - [What are the hotkeys for the various emulators?](#what-are-the-hotkeys-for-the-various-emulators)
+   - [If I install EmuDeck, will it clutter my Steam library?](#if-i-install-emudeck-will-it-clutter-my-steam-library)
+   - [How do I update EmuDeck and emulators?](#how-do-i-update-emudeck-and-emulators)
+   - [How do I choose which emulators to install?](#how-do-i-choose-which-emulators-to-install)
+   - [How do I remotely control my Steam Deck?](#how-do-i-remotely-control-my-steam-deck)
+   - [How do I transfer files to my Steam Deck?](#how-do-i-transfer-files-to-my-steam-deck)
+   - [How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?](#how-do-I-transfer-my-initial-install-of-EmuDeck-to-my-SD-Card-and-Vice-Versa)
+   - [How do I change the Steam Input Controller Profile?](#how-do-i-change-the-steam-input-controller-profile) 
+   - [How to Verify ROMs](#how-to-verify-roms)
+   - [Why is my emulator or game muted?](#why-is-my-emulator-or-game-muted)
+   - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
 
 
-2. [EmuDeck Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#emudeck-tips-and-tricks)
-     - [How do I find .var, .config, or any folder with a period in front?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
-     - [How do I reset an emulator's configurations?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-reset-an-emulators-configurations)
-     - [How do I navigate to my SD Card through an emulator's menu?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
-     - [Why are my emulators stuttering? How do I improve emulator performance?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
-     - [Does EmuDeck have a community games database?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#does-emudeck-have-a-community-games-database)
-     - [How do I install Power Tools and Deckyloader?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-power-tools-and-deckyloader)
-     - [How do I install SteamDeckGyroDSU?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-install-SteamDeckGyroDSU)
-     - [How do I manage ROMs with multiple discs?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-manage-roms-with-multiple-discs)
-     - [How do I link folders or files?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-link-folders-or-files)
-     - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
+2. [EmuDeck Tips and Tricks](#emudeck-tips-and-tricks)
+   - [How do I find .var, .config, or any folder with a period in front?](#how-do-i-find-var-config-or-any-folder-with-a-period-in-front)
+   - [How do I reset an emulator's configurations?](#how-do-i-reset-an-emulators-configurations)
+   - [How do I navigate to my SD Card through an emulator's menu?](#how-do-i-navigate-to-my-sd-card-through-an-emulators-menu)
+   - [Why are my emulators stuttering? How do I improve emulator performance?](#why-are-my-emulators-stuttering-How-do-I-improve-emulator-performance)
+   - [Does EmuDeck have a community games database?](#does-emudeck-have-a-community-games-database)
+   - [How do I install Power Tools and Deckyloader?](#how-do-i-install-power-tools-and-deckyloader)
+   - [How do I install SteamDeckGyroDSU?](#how-do-i-install-SteamDeckGyroDSU)
+   - [How do I manage ROMs with multiple discs?](#how-do-i-manage-roms-with-multiple-discs)
+   - [How do I link folders or files?](#how-do-i-link-folders-or-files)
+   - [How do I use DeckyControls?](#how-do-i-use-deckycontrols)
 
      
 
-3. [Steam ROM Manager FAQ](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#steam-rom-manager-faq)
-     - [Where Did Steam ROM Manager Go?](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#where-did-steam-rom-manager-go)
-     - [Help, I just opened Steam ROM Manager and I have no controls!](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
+3. [Steam ROM Manager FAQ](#steam-rom-manager-faq)
+   - [Where Did Steam ROM Manager Go?](#where-did-steam-rom-manager-go)
+   - [Help, I just opened Steam ROM Manager and I have no controls!](#help-i-just-opened-steam-rom-manager-and-i-have-no-controls)
 
-4. [Common Words and Acronyms](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#common-words-and-acronyms)
+4. [Common Words and Acronyms](#common-words-and-acronyms)
 
-5. [How to Debug](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-to-debug)
-     - [Understanding What You Are Using](#understanding-what-you-are-using)
-     - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
-     - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
-     - [Debugging Through the EmuDeck Log](#debugging-through-the-emudeck-log)
+5. [How to Debug](#how-to-debug)
+   - [Understanding What You Are Using](#understanding-what-you-are-using)
+   - [Debugging Using Steam Shortcuts](#debugging-using-steam-shortcuts)
+   - [Debugging by Resetting Configurations](#debugging-by-resetting-configurations)
+   - [Debugging Through the EmuDeck Log](#debugging-through-the-emudeck-log)
 
 ***
 
 # Getting Started with the EmuDeck Basics
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 [EmuDeck](https://www.emudeck.com/) is a collection of scripts that allows you to autoconfigure your Steam Deck for emulation, it creates your ROMs directory structure and downloads all of the needed emulators for you along with optimized configurations.
 
@@ -80,7 +80,7 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 ***
 
 ## What Does EmuDeck Install?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### List of Projects installed by EmuDeck
 
@@ -95,13 +95,13 @@ Don't forget to join the [EmuDeck Discord!](https://discord.gg/b9F7GpXtFP)
 * [Cemu (Wii U)](https://cemu.info/)
 * [Citra (3DS)](https://citra-emu.org/)
 * [Dolphin (Gamecube and Wii)](https://dolphin-emu.org/)
-* [Duckstation (Playstation 1)](https://www.duckstation.org/)
+* [DuckStation (Playstation 1)](https://www.duckstation.org/)
 * [MAME (Arcade games and more)](https://www.mamedev.org/)
 * [melonDS (Nintendo DS) (Standalone)](https://melonds.kuribo64.net/)
 * [mGBA (Gameboy, Gameboy Color, and Gameboy Advance) (Standalone)](https://mgba.io/)
 * [PCSX2 (Playstation 2)](https://pcsx2.net/)
 * [PPSSP (Playstation Portable)](https://www.ppsspp.org/)
-* [Primehack (Metroid Prime Trilogy)](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [PrimeHack (Metroid Prime Trilogy)](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [RetroArch (Retro Systems)](https://github.com/libretro/RetroArch/)
    * [List of RetroArch Cores Used by EmuDeck](https://github.com/dragoonDorise/EmuDeck/wiki/retroarch#list-of-retroarch-cores-used-by-emudeck)
 * [Rosalie's Mupen GUI (Nintendo 64)](https://github.com/Rosalie241/RMG)
@@ -120,14 +120,14 @@ Refer to: https://github.com/dragoonDorise/EmuDeck/wiki/Retroarch#list-of-retroa
 ***
 
 ## Where Does EmuDeck install?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 When you install EmuDeck, EmuDeck prompts for an install location, either the SD Card or the Internal SSD. This install location contains the directory for your ROMs, BIOS, and storage files. Regardless of the location you choose, EmuDeck will install its suite of emulators and tools onto your internal SSD.
 
 ***
 
 ## How are the various emulators and tools installed or downloaded?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and EXE (through Proton).
 
@@ -162,11 +162,11 @@ Here's a full list breaking down each type:
 
 * [Citra](https://citra-emu.org/)
 * [Dolphin](https://dolphin-emu.org/)
-* [Duckstation](https://www.duckstation.org/)
+* [DuckStation](https://www.duckstation.org/)
 * [MAME](https://www.mamedev.org/)
 * [melonDS](https://melonds.kuribo64.net/)
 * [PPSSPP](https://www.ppsspp.org/)
-* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [PrimeHack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [RPCS3](https://rpcs3.net/)
 * [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
 * [Retroarch](https://github.com/libretro/RetroArch/)
@@ -204,7 +204,7 @@ Here's a full list breaking down each type:
 ***
 
 ## How do I open the various emulators and tools in Desktop Mode?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 The emulators and tools that come with EmuDeck come in four primary types: AppImage, Binary, Flatpak, and EXE (through Proton).
 
@@ -224,45 +224,45 @@ In Desktop Mode, click the `Steam` icon in the bottom left, and locate your appl
 Here's which applications can be opened this way:
 
 * [Cemu](https://cemu.info/)
-  * EXE (Through Proton)
+   * EXE (Through Proton)
 * [Cemu](https://cemu.info/)
-  * AppImage
+   * AppImage
 * [Citra](https://citra-emu.org/)
-  * Flatpak
+   * Flatpak
 * [Dolphin](https://dolphin-emu.org/)
-  * Flatpak
-* [Duckstation](https://www.duckstation.org/)
-  * Flatpak
+   * Flatpak
+* [DuckStation](https://www.duckstation.org/)
+   * Flatpak
 * [MAME](https://www.mamedev.org/)
-  * Flatpak
+   * Flatpak
 * [melonDS](https://melonds.kuribo64.net/)
-  * Flatpak
+   * Flatpak
 * [mGBA](https://mgba.io/)
-  * AppImage
+   * AppImage
 * [PCSX2](https://pcsx2.net/)
-  * AppImage
+* AppImage
 * [PPSSPP](https://www.ppsspp.org/)
-  * Flatpak
-* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
-  * Flatpak
+   * Flatpak
+* [PrimeHack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+   * Flatpak
 * [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
-  * Flatpak
+   * Flatpak
 * [RPCS3](https://rpcs3.net/)
-  * Flatpak
+   * Flatpak
 * [Ryujinx](https://ryujinx.org/)
-  * Binary
+   * Binary
 * [ScummVM](https://www.scummvm.org/)
-  * Flatpak
+   * Flatpak
 * [Steam ROM Manager](https://github.com/SteamGridDB/steam-rom-manager)
-  * AppImage
+   * AppImage
 * [Vita3K](https://vita3k.org/)
-  * Binary
+   * Binary
 * [Yuzu](https://yuzu-emu.org/)
-  * AppImage
+   * AppImage
 * [Xemu](https://xemu.app/)
-  * Flatpak
+   * Flatpak
 * [Xenia](https://xenia.jp/)
-  * EXE (Through Proton)
+   * EXE (Through Proton)
 
 ***
 
@@ -312,13 +312,13 @@ Here's which applications can be opened this way:
 * [Cemu](https://cemu.info/)
 * [Citra](https://citra-emu.org/)
 * [Dolphin](https://dolphin-emu.org/)
-* [Duckstation](https://www.duckstation.org/)
+* [DuckStation](https://www.duckstation.org/)
 * [MAME](https://www.mamedev.org/)
 * [melonDS](https://melonds.kuribo64.net/)
 * [mGBA](https://mgba.io/)
 * [PCSX2](https://pcsx2.net/)
 * [PPSSPP](https://www.ppsspp.org/)
-* [Primehack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
+* [PrimeHack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)
 * [Retroarch](https://github.com/libretro/RetroArch/)
 * [Rosalie's Mupen GUI](https://github.com/Rosalie241/RMG)
 * [RPCS3](https://rpcs3.net/)
@@ -333,7 +333,7 @@ Here's which applications can be opened this way:
 ***
 
 ## Why won't EmuDeck download?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Internet issues are an increasingly common issue among Steam Decks, even if your internet works perfectly fine on other devices, or you have the latest and fastest internet. You may notice that EmuDeck isn't installing properly, or is taking a long time time to install. You may notice these same internet issues when you try to browse the internet or download a game and the internet speeds are much slower than you would expect. 
 
@@ -355,7 +355,7 @@ You can fix these issues by adjusting your DNS, in System Settings within Deskto
 ***
 
 ## Where do I get ROMs?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Legally, ROMs must be obtained from your console. Various emulator websites have guides on how to dump games. Other methods are piracy and cannot be discussed here or on the EmuDeck Discord. 
 
@@ -364,14 +364,14 @@ Read this Reddit thread for additional information: https://www.reddit.com/r/Ret
 ***
 
 ## Which emulators require BIOS files or firmware?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of required BIOS files. 
 
 ***
 
 ## What are the expected file types for the various emulators?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a list of the expected file types. 
 
@@ -380,7 +380,7 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 
 
 ## Where do I get BIOS files?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 EmuDeck does not come with BIOS files, you must obtain these on your own. 
 
@@ -391,14 +391,14 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 ***
 
 ## Which folders match which systems?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet) for a mapping of the folders and their respective systems. 
 
 ***
 
 ## Where do I put my games?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### SD Card
 
@@ -417,7 +417,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 ***
 
 ## Where do I put my BIOS files?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ***
 
@@ -426,15 +426,15 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 If you installed EmuDeck to your SD Card (any of the following paths work): 
 
 * `/run/media/SDCARDNAME/Emulation/bios` 
-  * **Note:** To locate this file path, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
-  * **Note:** Your SD Card may be named: `mmcblk0p1`
+   * **Note:** To locate this file path, open Dolphin (file manager), click `rootfs` on the left, follow the above path. 
+   * **Note:** Your SD Card may be named: `mmcblk0p1`
 * In Dolphin (file manager), click `Primary` on the left. Open `Emulation/bios`
 
 **IMPORTANT:** 
 
 * Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
-* Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation and Beetle PSX will not be able to find your BIOS files if they are in a folder. 
+* Do not make or use a `PSX`, `PS1`, or any sort of folder here. DuckStation and Beetle PSX will not be able to find your BIOS files if they are in a folder. 
 
 ***
 
@@ -447,7 +447,7 @@ If you installed EmuDeck to your SD Card (any of the following paths work):
 
 * Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
-* Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your BIOS files if they are in a folder. 
+* Do not make or use a `PSX`, `PS1`, or any sort of folder here. DuckStation will not be able to find your BIOS files if they are in a folder. 
 
 ***
 
@@ -459,14 +459,14 @@ Refer to [The EmuDeck Cheat Sheet](https://github.com/dragoonDorise/EmuDeck/wiki
 
 * Files go directly in this folder. **Do not** make or use any additional folders unless otherwise specified on the [The EmuDeck Cheat Sheet.](https://github.com/dragoonDorise/EmuDeck/wiki/Cheat-Sheet)
 * Do not make or use a `PS2`, `PCSX2`, or any sort of folder here. PCSX2 will not be able to find your BIOS files if they are in a folder.
-  * **IMPORTANT:** PCSX2 will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders.   
-* Do not make or use a `PSX`, `PS1`, or any sort of folder here. Duckstation will not be able to find your BIOS files if they are in a folder. 
-  * **IMPORTANT:** Duckstation and Beetle PSX will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders. 
+   * **IMPORTANT:** PCSX2 will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders.   
+* Do not make or use a `PSX`, `PS1`, or any sort of folder here. DuckStation will not be able to find your BIOS files if they are in a folder. 
+   * **IMPORTANT:** DuckStation and Beetle PSX will not be able to find your files if they are in a sub-folder. Do not make or use any sub-folders. 
 
 ***
 
 ## What are the hotkeys for the various emulators?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for a list of hotkeys per system.
 
@@ -474,7 +474,7 @@ Refer to https://github.com/dragoonDorise/EmuDeck/wiki/Hotkeys for a list of hot
 ***
 
 ## If I install EmuDeck, will it clutter my Steam library?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 No! EmuDeck is a "dumb" script that installs a suite of tools and emulators to your Steam Deck. One tool that EmuDeck installs is "Steam ROM Manager", a tool that allows you to add ROMs as non-Steam game shortcuts to your library. You are not required to use Steam ROM Manager.
 
@@ -482,7 +482,7 @@ EmuDeck also installs EmulationStation-DE, a front-end that manages all of your 
 
 After you have installed EmuDeck, you can use Steam ROM Manager and select which parsers you would like to use. You can use the `Emulationstation-DE` parser and the `Emulators` parser to add EmulationStation-DE and EmuDeck's installed suite of emulators to your Steam library. Adding emulators to your library allows you to tweak settings directly in Game Mode. Turning on other parsers will add the respective system's ROMs to your library. Learn how to generate and save an app list here: https://github.com/dragoonDorise/EmuDeck/wiki/steam-rom-manager#how-to-generate-and-save-an-app-list. 
 
-**Read:** https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs.
+**Read:** #getting-started-with-emudeck, for a list of the tools and emulators EmuDeck installs.
 
 **Read:** https://github.com/dragoonDorise/EmuDeck/wiki/Steam-ROM-Manager for more information on Steam ROM Manager.
 
@@ -491,14 +491,14 @@ After you have installed EmuDeck, you can use Steam ROM Manager and select which
 ***
 
 ## How do I update EmuDeck and emulators?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/Updating for more information.
 
 ***
 
 ## How do I choose which emulators to install?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 You can run EmuDeck in `Custom Mode` for more granular options, including a prompt that allows you to select which emulators you would like to install.
 
@@ -508,7 +508,7 @@ You can run EmuDeck in `Custom Mode` for more granular options, including a prom
 ***
 
 ## How do I remotely control my Steam Deck?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Method 1: Anydesk 
 
@@ -531,7 +531,7 @@ In desktop mode, click the start menu, open Discover (an included flatpak store)
 ***
 
 ## How do I transfer files to my Steam Deck?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Preface
 
@@ -540,8 +540,8 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 ### List of File Transfer Methods
 
 - [Method 1: SSH](#method-1-ssh)
-    - [Tutorial 1: Text](#tutorial-1-text)
-    - [Tutorial 2: Video](#tutorial-2-video)
+   - [Tutorial 1: Text](#tutorial-1-text)
+   - [Tutorial 2: Video](#tutorial-2-video)
 - [Method 2: DeckMTP](#method-2-deckmtp)
 - [Method 3: Removable Storage Device ](#method-3-removable-storage-device)
 - [Method 4: AnyDesk](#method-4-anydesk)
@@ -550,7 +550,7 @@ By default, Steam Deck formats your SD card in ext4 format, which is not readabl
 ***
 
 ### Method 1: SSH
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 Select **one** of the two tutorials below:
 
@@ -562,7 +562,7 @@ Although the below guide may look lengthy, SSH is a quick and easy process to se
 ***
 
 ### Tutorial 1: Text
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 #### Part 1 of 2: On the Steam Deck
 
@@ -649,9 +649,9 @@ Select **one** of the two and follow the respective section below.
 #### Option 1: Terminal Command
 
 1. In Desktop Mode, enter the below command in Konsole to disable SSH 
-    * `sudo systemctl disable --now sshd`
+   * `sudo systemctl disable --now sshd`
 2. To re-enable SSH, enter the below command in Konsole
-    * `sudo systemctl enable --now sshd`
+   * `sudo systemctl enable --now sshd`
 
 #### Option 2: Decky Loader Plugin
 
@@ -665,20 +665,20 @@ Skip Steps 1-4 if you have already installed Decky Loader
 5. In Game Mode, press the `...` button, press the Socket icon
 6. Click the store icon in the top right, install `System Toolbox`
 7. After installing `System Toolbox`: In Game Mode, press the QAM (`...`) button, press the socket icon (Decky Loader's icon), select `System Toolbox` and disable `Remote Terminal Access`
-         * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c3828e0a-0cb8-481b-9271-13f04150d825" height="300">
+   * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/c3828e0a-0cb8-481b-9271-13f04150d825" height="300">
 8. When you would like to transfer files again, re-enable `Remote Terminal Access`
 
 ***
 
 ### Tutorial 2: Video
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 Watch: https://www.youtube.com/watch?v=F790rBfyAQM
 
 ***
 
 ### Method 2: DeckMTP
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 **Preface**
 
@@ -700,7 +700,7 @@ DeckMTP is a Decky Loader plugin that allows the Steam Deck to be detected as a 
 3. Install Decky Loader by choosing one of the two following ways:
    * Install through the EmuDeck application
    * Install from the DeckyLoader Github: https://github.com/SteamDeckHomebrew/decky-loader
-        * Press the big `Download` button at the top
+      * Press the big `Download` button at the top
 4. Restart the Steam Deck
 5. In Game Mode, press the QAM (`...`) button
 6. Press the `Socket` icon at the bottom of the list
@@ -731,14 +731,14 @@ For a Youtube Video, watch: https://www.youtube.com/watch?v=4GcbEWl12Uc
 ***
 
 ### Method 3: Removable Storage Device
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 Use a flash drive or a removable storage device that can be read on both Windows and Linux. You may need either a USB C adapter or a USB C Hub. 
 
 ***
 
 ### Method 4: AnyDesk
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 #### On the Steam Deck
 
@@ -769,7 +769,7 @@ Use a flash drive or a removable storage device that can be read on both Windows
 ***
 
 ### Method 5: SMB Shares
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#list-of-file-transfer-methods)
+[Back to the Top](#list-of-file-transfer-methods)
 
 Pick a tutorial: 
 
@@ -780,7 +780,7 @@ Pick a tutorial:
 ***
 
 ## How do I transfer my initial install of EmuDeck to my SD Card and Vice Versa?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Preface
 
@@ -802,7 +802,7 @@ _Note: If you haven't already, format your SD card in game mode._
    1. To locate this file path, either: 
    2. Open Dolphin (file manager), click Primary on the left.
    3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
-       1. Your SD Card may be named: `mmcblk0p1`
+      1. Your SD Card may be named: `mmcblk0p1`
 4. Open `EmuDeck` on your desktop. If you don't have this shortcut, you can also re-download it from EmuDeck's website: http://www.emudeck.com/.
    1. Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/196099299-afb63d83-5434-4822-bd6c-8d93d76cadcf.png" height="60"> 
 5. Re-run the EmuDeck installer, choose Custom Mode. 
@@ -825,7 +825,7 @@ _Note: If you haven't already, format your SD card in game mode._
    1. To locate this file path, either: 
    2. Open Dolphin (file manager), click Primary on the left.
    3. Open Dolphin (file manager), click rootfs on the left, follow this path, `/run/media/SDCARDNAME/`
-       1. Your SD Card may be named: `mmcblk0p1`
+      1. Your SD Card may be named: `mmcblk0p1`
 2. Locate the `/home/deck` folder, click paste.
    1. You will not see `deck` in the file path, this folder is the `home` folder for the user, `deck`.
 4. Open "EmuDeck" on your desktop. If you don't have this shortcut, you can also re-download it from EmuDeck's website: http://www.emudeck.com/.
@@ -844,7 +844,7 @@ _Note: If you haven't already, format your SD card in game mode._
 ***
 
 ## How do I change the Steam Input Controller Profile?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Preface 
 
@@ -856,7 +856,7 @@ EmuDeck comes with Steam Input Profiles for the following emulators:
   * The Steam Input Profile is necessary to switch screens
 * Citra
   * The Steam Input Profile is necessary to switch screens
-* Duckstation
+* DuckStation
 * melonDS
 * mGBA
 * PPSSPP
@@ -866,7 +866,7 @@ EmuDeck comes with Steam Input Profiles for the following emulators:
 
 In Game Mode, single click the game you would like to change the Steam Input Profile for, and click the `Controller Icon` on the right of the screen. Click the layout (whatever name it is currently set to) at the top, and you will see a drop-down menu. When playing a PSX, 3DS, or Wii U Game, switch to the respective Steam Input Profile.
 
-For a visual, watch the following GIF (Duckstation is being used as an example):
+For a visual, watch the following GIF (DuckStation is being used as an example):
 
 <img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
 
@@ -874,7 +874,7 @@ For a visual, watch the following GIF (Duckstation is being used as an example):
 ***
 
 ## How to Verify ROMs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### How to Verify a ROM Successfully Transferred 
 
@@ -925,14 +925,14 @@ For one reason or another, your ROM may be corrupt and may not work properly. On
    * For example, Vampire Night's page: http://redump.org/disc/13152/
 2. Note down the MD5 Checksum on the redump.org page and compare it to your ROM
    * Using Vampire Night as an example:
-        * MD5 Checksum on the ROM: <img src="https://user-images.githubusercontent.com/108900299/222926493-df0a8680-ba47-497c-a372-25905943d412.png" height="300">
-        * Redump's MD5 Checksum: <img src="https://user-images.githubusercontent.com/108900299/222926621-b1b64ee7-0ed4-4a37-b22c-109c851bd836.png" height="300">
+      * MD5 Checksum on the ROM: <img src="https://user-images.githubusercontent.com/108900299/222926493-df0a8680-ba47-497c-a372-25905943d412.png" height="300">
+      * Redump's MD5 Checksum: <img src="https://user-images.githubusercontent.com/108900299/222926621-b1b64ee7-0ed4-4a37-b22c-109c851bd836.png" height="300">
 3. The Vampire Night ISO MD5 Checksum matches to the MD5 Checksum on the redump page, meaning the ROM is valid
 
 ***
 
 ## Why is my emulator or game muted?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 There is no one known reason why an emulator or ROM (run through an emulator) can accidentally be muted. However, the fix is simple.
 
@@ -953,7 +953,7 @@ There is no one known reason why an emulator or ROM (run through an emulator) ca
 ***
 
 ## For systems with multiple emulators, how do I select which emulator to use?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Steam ROM Manager
 
@@ -972,12 +972,12 @@ These systems will have a set default. However, you can change which emulator or
 ***
 
 # EmuDeck Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 *** 
 
 ## How do I find .var, .config, or any folder with a period in front?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 **Tutorial**
 
@@ -993,7 +993,7 @@ These systems will have a set default. However, you can change which emulator or
 ***
 
 ## How do I reset an emulator's configurations?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Sometimes after installing EmuDeck, you may notice an emulator's configurations were not set properly or you tweaked something on accident and you do not remember the default settings. In the latest update of EmuDeck, there is a `Guides` section that allows you to pick which emulator you would like to reset. 
 
@@ -1011,7 +1011,7 @@ You can reset an emulator's configurations in the `Emulator Guides` page.
 ***
 
 ## How do I navigate to my SD Card through an emulator's menu?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 For some emulators, you may need to navigate to your SD Card to install updates/DLC or locate a file of some sort for the emulator. On Linux, your SD card is a file path, so navigating there through the menu will look different. 
 
@@ -1046,7 +1046,7 @@ Visual Reference (RPCS3):
 ***
 
 ## Why are my emulators stuttering? How do I improve emulator performance?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 There may be a number of reasons for this, but your first debugging tool should be to ensure that both the frame limiter and the refresh rate are off. Consider turning off half rate shading if you had it previously on. Half rate shading may cause visual glitches as well. 
 
@@ -1057,7 +1057,7 @@ To find these options, press the QAM ("..." button), press the battery icon, pre
 ***
 
 ## Does EmuDeck have a community games database?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Yes!
 
@@ -1070,14 +1070,14 @@ You can view the community database here: https://docs.google.com/spreadsheets/d
 ***
 
 ## How do I install Power Tools and Deckyloader?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#power-tools to learn how to both install Power Tools and optimize performance using Power Tools. 
 
 ***
 
 ## How do I install SteamDeckGyroDSU?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### Preface
 SteamDeckGyroDSU is a tool that allows some emulators to use Steam Deck's motion control/gyro. 
@@ -1098,14 +1098,14 @@ Visit https://github.com/dragoonDorise/EmuDeck/wiki/EmuDeck-Application-101#stea
 ***
 
 ## How do I manage ROMs with multiple discs?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/File-Management#how-to-manage-roms-with-multiple-discs 
 
 ***
 
 ## How do I link folders or files?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Use symlinks! 
 
@@ -1114,12 +1114,12 @@ Use symlinks!
 ***
 
 # Steam ROM Manager FAQ
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ***
 
 ## Where Did Steam ROM Manager Go?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 The latest EmuDeck update removed all of its shortcuts from your desktop except for EmuDeck itself. These shortcuts included: Steam ROM Manager, an Emulator Updater, and an uninstaller.
 
@@ -1130,18 +1130,18 @@ In addition to the above, you will also find Steam ROM Manager as a shortcut in 
 ***
 
 ## Help, I just opened Steam ROM Manager and I have no controls!
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 When you open Steam ROM Manager, it will exit out of Steam. Since your controls are tied to Steam being open, your controls will revert to `Lizard Mode`. You can use `L2` to right click, `R2` to left click, and the `Right Trackpad` to move the mouse.
 
 Alternatively, you can either use a mouse/keyboard (Bluetooth or through a USB-C Hub) or remote into your Steam Deck.
 
-Learn how to remotely control your Steam Deck: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#how-do-i-remotely-control-my-steam-deck
+Learn how to remotely control your Steam Deck: #how-do-i-remotely-control-my-steam-deck
 
 ***
 
 ## How do I use DeckyControls?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 DeckyControls is a plugin for Decky Loader, which allows you to view EmuDeck's hotkeys in Game Mode. 
 
@@ -1166,7 +1166,7 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 ***
 
 # Common Words and Acronyms
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 **Common Words**
 
@@ -1208,12 +1208,12 @@ After installing `DeckyControls`, restart your Steam Deck (Returning to Game Mod
 ***
 
 # How to Debug
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ***
 
 ## Understanding What You Are Using
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 ### EmuDeck
 
@@ -1229,7 +1229,7 @@ For example, if you are running a Gamecube game through a shortcut created by St
 
 Using a front-end like Steam shortcuts created by Steam ROM Manager or EmulationStation-DE means you are launching an emulator. If you have issues while in game, typically you want to debug what is going on with the emulator.
 
-For a full list of emulators installed by EmuDeck and their associated websites: https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#what-does-emudeck-install
+For a full list of emulators installed by EmuDeck and their associated websites: #what-does-emudeck-install
 
 Let's run through a few examples.
 
@@ -1238,7 +1238,7 @@ Let's run through a few examples.
 **Debugging Using Incomplete Information**
 
 * "I am using EmuDeck to launch my games."
-    * Remember, EmuDeck is only an installer. Once it finishes installing its suite of emulators and tools, it has no bearing on the actual launching of the ROM or the emulator.
+   * Remember, EmuDeck is only an installer. Once it finishes installing its suite of emulators and tools, it has no bearing on the actual launching of the ROM or the emulator.
 
 * "I am using EmulationStation-DE to launch my games."
    * The front-end can be helpful information to include and should be included when you're requesting support or understanding how to debug your game. However, you also need to understand what EmulationStation-DE is specifically launching, to then open your game. If you are playing a Gamecube game, EmulationStation-DE is launching the Dolphin emulator to play that Gamecube game. 
@@ -1258,7 +1258,7 @@ Let's run through a few examples.
 ***
 
 ## Debugging Using Steam Shortcuts
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 Testing shortcuts created by Steam ROM Manager in a terminal can provide you with output information. This information may be valuable in debugging specifically what's wrong with your ROM, in the case of corruption/file error, or some sort of setting gone awry in the emulator. 
 
@@ -1304,7 +1304,7 @@ Pick one of the below:
 ***
 
 ## Debugging by Resetting Configurations
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 A valuable part of the EmuDeck application is a feature to reset emulators and Steam ROM Manager to EmuDeck's defaults. Resetting will revert global configurations but keep any configurations made on a per-game level. Uninstalling EmuDeck is almost never required to debug. 
 
@@ -1323,7 +1323,7 @@ To reset an emulator's configurations, switch to Desktop Mode, open EmuDeck and 
 ***
 
 ## Debugging Through the EmuDeck Log
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/frequently-asked-questions#frequently-asked-questions-table-of-contents)
+[Back to the Top](#frequently-asked-questions-table-of-contents)
 
 The EmuDeck log can contain valuable information about why a certain EmuDeck feature is not working as expected. If you are receiving support through EmuDeck's Discord or Subreddit, you may be asked to share the log so the other individual can read it and figure out what is wrong. This section will go over how to both retrieve and share the log file.
 
