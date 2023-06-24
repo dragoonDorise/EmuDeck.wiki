@@ -138,7 +138,7 @@ DLC and Updates are installed directly through the Yuzu menu.
 1. In Desktop Mode, open Yuzu
 2. Click `File`
 3. Click `Install Files to NAND..`
-  * <img src="https://user-images.githubusercontent.com/108900299/221684457-9e642cec-06bc-4acb-b6ba-ec7acf8b3539.png" height="300">
+    * <img src="https://user-images.githubusercontent.com/108900299/221684457-9e642cec-06bc-4acb-b6ba-ec7acf8b3539.png" height="300">
 4. (Optional) If your DLC or update files are on your SD Card, your path is: `/run/media/...`. To navigate here, click `Computer` on the left, open the `/` folder, open the `run` folder, then the `media` folder, and follow the path to the files on your SD Card. 
 5. Locate your DLC or update files in your directory
 6. Your DLC or update files are now installed
