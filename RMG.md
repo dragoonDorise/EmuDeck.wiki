@@ -9,21 +9,21 @@ Github: https://github.com/Rosalie241/RMG
 # RMG Table of Contents
 
 1. [Getting Started with RMG](#getting-started-with-rmg)
-      - [Configuration](#configuration)
-      - [How to Update RMG](#how-to-update-rmg)
-      - [How to Launch RMG in Desktop Mode](#how-to-launch-rmg-in-desktop-mode)
-      - [File Formats](#file-formats)
-      - [Hotkeys](#hotkeys)
+   - [Configuration](#rmg-configuration)
+   - [How to Update RMG](#how-to-update-rmg)
+   - [How to Launch RMG in Desktop Mode](#how-to-launch-rmg-in-desktop-mode)
+   - [File Formats](#rmg-file-formats)
+   - [Hotkeys](#rmg-hotkeys)
 
 2. [RMG Tips and Tricks](#rmg-tips-and-tricks)
-      - [How to Install Custom Textures](#how-to-install-custom-textures)
+   - [How to Install Custom Textures](#how-to-install-custom-textures)
  
 ***
 
 # Getting Started with RMG
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+[Back to the Top](#rmg-table-of-contents)
 
-RMG is a fairly straight-forward emulator to set up. If you are strictly playing Nintendo 64 ROMs, place your ROMs in `Emulation/roms/n64`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about RMG and its folder locations. 
+RMG is a fairly straight-forward emulator to set up. If you are strictly playing Nintendo 64 ROMs, place your ROMs in `Emulation/roms/n64`. No additional setup is required. Read the [Configuration](#rmg-configuration) section to learn more about RMG and its folder locations. 
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your N64 ROMs:
 
@@ -33,8 +33,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+## RMG Configuration
+[Back to the Top](#rmg-table-of-contents)
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.var/app/com.github.Rosalie241.RMG`
@@ -46,11 +46,11 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Savestates: `Emulation/saves/RMG/states`
 * Storage Location: `Emulation/storage/RMG`
    * Contains the following folders: 
-        * `Emulation/storage/RMG/cache`
-        * `Emulation/storage/RMG/HiResTextures`
-        * `Emulation/storage/RMG/screenshots`
+      * `Emulation/storage/RMG/cache`
+      * `Emulation/storage/RMG/HiResTextures`
+      * `Emulation/storage/RMG/screenshots`
 
-**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.  
+**Note:** `~/.var` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders.
 
 ### Works With
 * Steam ROM Manager
@@ -59,7 +59,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Update RMG
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+[Back to the Top](#rmg-table-of-contents)
 
 **How to Update RMG**
 
@@ -70,7 +70,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Launch RMG in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+[Back to the Top](#rmg-table-of-contents)
 
 **How to Launch RMG in Desktop Mode**
 
@@ -81,8 +81,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+## RMG File Formats
+[Back to the Top](#rmg-table-of-contents)
 
 * .bin
 * .n64
@@ -94,8 +94,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+## RMG Hotkeys
+[Back to the Top](#rmg-table-of-contents)
 
 RMG comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - RMG`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -120,12 +120,12 @@ For a tutorial on how to select Steam Input Profiles, refer to: https://github.c
 ***
 
 # RMG Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+[Back to the Top](#rmg-table-of-contents)
 
 ***
 
 ## How to Install Custom Textures
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/rmg#rmg-table-of-contents)
+[Back to the Top](#rmg-table-of-contents)
 
 ### Preface
 
