@@ -21,52 +21,52 @@ Read https://github.com/dragoonDorise/EmuDeck/wiki/Steam-Rom-Manager to learn mo
 
 # Emulationstation-DE Table of Contents
 
-1. [Getting started with EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#getting-started-with-emulationstation-de)
-      - [Configuration](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#configuration)
-      - [How to Update EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-update-emulationstation-de)
-      - [How to Launch EmulationStation-DE in Desktop Mode](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-launch-emulationstation-de-in-desktop-mode)
-      - [How to add EmulationStation-DE to your Steam Library](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-add-emulationstation-de-to-your-steam-library)
-      - [Hotkeys](#hotkeys)
+1. [Getting started with EmulationStation-DE](#getting-started-with-emulationstation-de)
+   - [Configuration](#emulationstation-de-configuration)
+   - [How to Update EmulationStation-DE](#how-to-update-emulationstation-de)
+   - [How to Launch EmulationStation-DE in Desktop Mode](#how-to-launch-emulationstation-de-in-desktop-mode)
+   - [How to add EmulationStation-DE to your Steam Library](#how-to-add-emulationstation-de-to-your-steam-library)
+   - [Hotkeys](#emulationstation-de-hotkeys)
 
-2. [EmulationStation-DE Tips and Tricks](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-tips-and-tricks)
-      - [Tips for Navigating EmulationStation-DE](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#tips-for-navigating-emulationstation-de)
-      - [How to Select a Different Emulator for a System](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-for-a-system)
-      - [How to Select a Different Emulator on a Per-Game Basis](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-select-a-different-emulator-on-a-per-game-basis)
-      - [How to Manage Multiple Discs](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-manage-multiple-discs)
-      - [How to Download Themes](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#how-to-download-themes)
+2. [EmulationStation-DE Tips and Tricks](#emulationstation-de-tips-and-tricks)
+   - [Tips for Navigating EmulationStation-DE](#tips-for-navigating-emulationstation-de)
+   - [How to Select a Different Emulator for a System](#how-to-select-a-different-emulator-for-a-system)
+   - [How to Select a Different Emulator on a Per-Game Basis](#how-to-select-a-different-emulator-on-a-per-game-basis)
+   - [How to Manage Multiple Discs](#how-to-manage-multiple-discs)
+   - [How to Download Themes](#how-to-download-themes)
 
 ***
 
 # Getting started with EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+## Emulationstation-DE Configuration
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 * Executable Location: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`
 * Scraped Media Location: `Emulation/tools/downloaded_media`
 * Config Location: `/home/deck/.emulationstation`
-  * Contains: `collections`, `custom_systems`, `gamelists`, `scrapers`, `scripts`, and `themes`
+   * Contains: `collections`, `custom_systems`, `gamelists`, `scrapers`, `scripts`, and `themes`
 
 Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click "view hidden files" to see these folders.
 
 ***
 
 ## How to Update EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 **How to Update EmulationStation-DE**
 
 * Through the `Update your Emulators & Tools` section on the `Manage Emulators` page in the `EmuDeck` application
 * Manual file replacement of `EmulationStation-DE-x64_SteamDeck.AppImage`
-  * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
+   * Refer to https://github.com/dragoonDorise/EmuDeck/wiki/file-management#how-to-swap-out-appimages-and-binaries for instructions.
 
 ***
 
 ## How to Launch EmulationStation-DE in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 **How to Launch EmulationStation-DE in Desktop Mode**
 
@@ -76,7 +76,7 @@ Note: `~/.emulationstation` is an invisible folder by default. In Dolphin (file 
 ***
 
 ## How to Add EmulationStation-DE to your Steam Library
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 In Desktop Mode, you can open `EmulationStation-DE` by opening the executable here: `Emulation/tools/EmulationStation-DE-x64_SteamDeck.AppImage`. However, it's recommended you add EmulationStation-DE to Steam through Steam ROM Manager so you can use it in Game Mode as a front-end for your ROMs.
 
@@ -96,8 +96,8 @@ Watch the following GIF for a visual:
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+## Emulationstation-DE Hotkeys
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 EmulationStation-DE comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - EmulationStation-DE`. The hotkeys below can only be used if you have the Steam Input profile active.
 
@@ -141,10 +141,10 @@ https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05
 ***
 
 # EmulationStation-DE Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 ## Tips for Navigating EmulationStation-DE
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 ### Quick-Jumping Through Menus
 
@@ -153,7 +153,7 @@ https://user-images.githubusercontent.com/108900299/236106511-c24a2f7e-7b9d-4b05
 ***
 
 ## How to Select a Different Emulator for a System
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 1. In EmulationStation-DE, press the `Start` button
 2. Scroll down and select `Other Settings`
@@ -167,7 +167,7 @@ Watch the following GIF for a visual:
 ***
 
 ## How to Select a Different Emulator on a Per-Game Basis
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 EmulationStation-DE allows you to pick alternative emulators on a per-game basis. This may come in handy when different emulators have different levels of compatibility. You can use this option to switch between Yuzu and Ryujinx on a per-game basis for the Nintendo Switch.
 
@@ -182,7 +182,7 @@ Watch the following GIF for a visual:
 ***
 
 ## How to Manage Multiple Discs
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 
 ***
@@ -207,12 +207,12 @@ Watch the following GIF for a visual:
 2. In EmulationStation-DE, press `Start`, `Other Settings`, toggle `Show Hidden Games` off
    * <img src="https://user-images.githubusercontent.com/108900299/220525893-83723351-a594-4f40-b106-0170085139cd.png" height="300">
 3. For each disc entry, press select, press `Edit This Game's Metadata`, scroll down, toggle on `Hidden`, press `Save`, `Apply`
-3. Repeat for each disc entry
+4. Repeat for each disc entry
 
 ***
 
 ## How to Download Themes
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/EmulationStation-DE#emulationstation-de-table-of-contents)
+[Back to the Top](#emulationstation-de-table-of-contents)
 
 **Themes List:** https://gitlab.com/es-de/themes/themes-list
 
