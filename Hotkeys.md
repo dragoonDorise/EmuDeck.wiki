@@ -6,7 +6,7 @@
 
 1. [Configuration](#hotkeys-configuration)
    - [Steam Deck Button Layout](#steam-deck-button-layout)
-   - [How to Select A Steam Input Profile]([How to Select a Steam Input Profile](#how-to-select-a-steam-input-profile))
+   - [How to Select A Steam Input Profile](#how-to-select-a-steam-input-profile)
 
 2. [Hotkeys](#hotkeys)
    * [General](#general)
