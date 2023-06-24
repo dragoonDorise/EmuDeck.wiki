@@ -19,30 +19,30 @@ We HIGHLY suggest looking to see if a game you wish to emulate has a native PC v
 # Xenia Table of Contents
 
 1. [Getting Started with Xenia](#getting-started-with-xenia)
-      - [Configuration](#configuration)
-      - [How to Download Xenia](#how-to-download-xenia)
-      - [How to Update Xenia](#how-to-update-xenia)
-      - [How to Launch Xenia in Desktop Mode](#how-to-launch-xenia-in-desktop-mode)
-      - [File Formats](#file-formats)
-      - [Hotkeys](#hotkeys)
-      - [EmuDeck Compatibility List](#emudeck-compatibility-list)
+    - [Configuration](#xenia-configuration)
+    - [How to Download Xenia](#how-to-download-xenia)
+    - [How to Update Xenia](#how-to-update-xenia)
+    - [How to Launch Xenia in Desktop Mode](#how-to-launch-xenia-in-desktop-mode)
+    - [File Formats](#xenia-file-formats)
+    - [Hotkeys](#xenia-hotkeys)
+    - [EmuDeck Compatibility List](#emudeck-compatibility-list)
 
-2. [Common Issues](#common-issues)
-      - [The Dangers of Proton](#the-dangers-of-proton)
-      - [How to Fix !Status or GPU Command Error Messages](#how-to-fix-status-or-gpu-command-error-messages)
+2. [Common Issues](#xenia-common-issues)
+    - [The Dangers of Proton](#the-dangers-of-proton)
+    - [How to Fix !Status or GPU Command Error Messages](#how-to-fix-status-or-gpu-command-error-messages)
 
 3. [Xenia Tips and Tricks](#xenia-tips-and-tricks)
-      - [How to Swap Out Xenia Builds](#how-to-swap-out-xenia-builds)
+    - [How to Swap Out Xenia Builds](#how-to-swap-out-xenia-builds)
 
 
 ***
 
 # Getting Started with Xenia
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 **IMPORTANT:**  Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time. Xenia does not currently run well on Linux/SteamOS. Most games will not boot or will not be playable. This emulator is currently in an experimental state for Linux/SteamOS.
 
-Xenia is a fairly straight-forward emulator to set up. Place your Xbox 360 ROMs in `Emulation/roms/xbox360/roms` or Xbox Live Arcade ROMs in `Emulation/roms/xbox360/roms/xbla`. No additional setup is required. Read the [Configuration](#configuration) section to learn more about Xenia and its folder locations.
+Xenia is a fairly straight-forward emulator to set up. Place your Xbox 360 ROMs in `Emulation/roms/xbox360/roms` or Xbox Live Arcade ROMs in `Emulation/roms/xbox360/roms/xbla`. No additional setup is required. Read the [Configuration](#xenia-configuration) section to learn more about Xenia and its folder locations.
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Xbox 360 ROMs:
 
@@ -53,8 +53,8 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 
 ***
 
-## Configuration
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+## Xenia Configuration
+[Back to the Top](#xenia-table-of-contents)
 
 
 * Type of Emulator: Windows Executable through Proton
@@ -77,7 +77,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ***
 
 ## How to Download Xenia
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 Xenia cannot be installed on your initial installation of EmuDeck. It can only be installed through the `Manage Emulators` page. It is recommended to not follow online guides if you intend on using EmuDeck's set-up. Any deviations from EmuDeck configurations to Steam ROM Manager, or Xenia's general set-up **will not** be supported.
 
@@ -98,7 +98,7 @@ Xenia cannot be installed on your initial installation of EmuDeck. It can only b
 ***
 
 ## How to Update Xenia
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 **How to Update Xenia**
 
@@ -109,7 +109,7 @@ Xenia cannot be installed on your initial installation of EmuDeck. It can only b
 ***
 
 ## How to Launch Xenia in Desktop Mode
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 **How to Launch Xenia in Desktop Mode**
 
@@ -119,8 +119,8 @@ Xenia cannot be installed on your initial installation of EmuDeck. It can only b
 
 ***
 
-## File Formats
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+## Xenia File Formats
+[Back to the Top](#xenia-table-of-contents)
 
 * .iso
 * .xex
@@ -129,15 +129,15 @@ Xenia cannot be installed on your initial installation of EmuDeck. It can only b
 
 ***
 
-## Hotkeys
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+## Xenia Hotkeys
+[Back to the Top](#xenia-table-of-contents)
 
 N/A
 
 ***
 
 ## EmuDeck Compatibility List
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 Currently, Xbox Live Arcade games have the highest compatibility on Linux/SteamOS. Most Xbox 360 games do not run well on Xenia, on Linux/SteamOS at this time.
 
@@ -148,13 +148,13 @@ To submit games to the EmuDeck community compatibility list: https://docs.google
 
 ***
 
-# Common Issues
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+# Xenia Common Issues
+[Back to the Top](#xenia-table-of-contents)
 
 ***
 
 ## The Dangers of Proton
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 **IMPORTANT:**
 
@@ -182,12 +182,12 @@ To downgrade to build `e9d1e51_canary_experimental`, read: [How to Swap Out Xeni
 ***
 
 # Xenia Tips and Tricks
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 ***
 
 ## How to Swap Out Xenia Builds
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/xenia#xenia-table-of-contents)
+[Back to the Top](#xenia-table-of-contents)
 
 Xenia, through Proton/Wine, is currently in an experimental state. Updates may break or affect the emulator in unexpected ways. If an update does break certain games launching from Xenia, it is easy to swap out the build for an older one so you can continue playing.
 
