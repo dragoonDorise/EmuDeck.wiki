@@ -190,10 +190,12 @@ SteamDeckGyroDSU's website: https://github.com/kmicki/SteamDeckGyroDSU
 #### How to Use SteamDeckGyroDSU
 
 1. In Game Mode, while in a game, press the `STEAM` button
-2. Open Controller Settings
+2. Open Controller Settings 
 3. Edit layout
 4. Go to Gyro
 5. Select Gyro Behavior -> Directional Pad
+
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/0169e42f-242a-4c13-9cd1-68a55021325a" height="300">
 
 ***
 
@@ -294,3 +296,4 @@ EmuDeck Patreon link: https://www.patreon.com/dragoonDorise
 
 ***
 
+ 
