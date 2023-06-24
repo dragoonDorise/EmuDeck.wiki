@@ -7,30 +7,30 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 # Third Party Emulation Table of Contents
 
 1. [Decompilations and Reverse Engineered PC Ports](#decompilations-and-reverse-engineered-pc-ports)
-      - [Render96ex](#render96ex)
-      - [Super Mario 64 Plus](#super-mario-64-plus)
-      - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
-      - [Super Mario World](#super-mario-world)
-      - [Super Metroid](#super-metroid)
-      - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
-      - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+   - [Render96ex](#render96ex)
+   - [Super Mario 64 Plus](#super-mario-64-plus)
+   - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+   - [Super Mario World](#super-mario-world)
+   - [Super Metroid](#super-metroid)
+   - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
+   - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
 
 2. [Emulators](#emulators)
-      - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
-      - [Hypseus Singe](#hypseus-singe)
-      - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
-      - [Super Smash Bros: Project+](#super-smash-bros-project)
+   - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
+   - [Hypseus Singe](#hypseus-singe)
+   - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
+   - [Super Smash Bros: Project+](#super-smash-bros-project)
 
 
 ***
 
 ## Decompilations and Reverse Engineered PC Ports
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ***
 
 ## Render96ex
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### How to Compile Render96ex on the Steam Deck
 
@@ -136,7 +136,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 ***
     
 ## Super Mario 64 Plus 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### How to Compile Super Mario 64 Plus on the Steam Deck
 
@@ -249,7 +249,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 ***
 
 ## zelda3: A Link to the Past 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### How to Compile zelda3 on the Steam Deck
 
@@ -386,7 +386,7 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 ***
 
 ## Super Mario World 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### How to Compile Super Mario World on the Steam Deck
 
@@ -486,7 +486,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 ***
 
 ## Super Metroid
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
    
 ### How to Build Super Metroid on the Steam Deck
 
@@ -579,7 +579,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 *** 
 
 ## Ship of Harkinian: Ocarina of Time 
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### What is Ship of Harkinian?
 
@@ -638,7 +638,7 @@ sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
 ***
 
 ## OpenGOAL: Jak and Dexter: The Precursor Legacy
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ### What is OpenGOAL?
 
@@ -680,7 +680,7 @@ Source: https://opengoal.dev/
 5. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
    * If you have spaces, you will need to use quotes around the ROM name
    * If you placed your ROM in another directory, you will need to enter the full path
-        * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
+      * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
 6. Wait
 7. Your custom textures will now be installed
 
@@ -694,19 +694,19 @@ Source: https://opengoal.dev/
 ***
 
 ## Emulators
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 ***
 
 ## BlueMaxima's Flashpoint
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 Link: https://gist.github.com/parkerlreed/4bd1f5fa38f7ffa72f9ceacb7d7f636d
 
 ***
 
 ## Hypseus Singe
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hypseus-singe-daphne
 
@@ -714,7 +714,7 @@ Link: https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#hy
 ***
 
 ## Supermodel: Model 3 Emulator
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 **Note:** The following folder locations are required so EmulationStation-DE can properly recognize the emulator and your ROMs. 
 
@@ -739,7 +739,7 @@ Prerequisites:
 ***
 
 ## Super Smash Bros: Project+
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/third-party-emulation#third-party-emulation-table-of-contents)
+[Back to the Top](#third-party-emulation-table-of-contents)
 
 Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
 
