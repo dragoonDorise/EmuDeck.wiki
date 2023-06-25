@@ -309,7 +309,9 @@ This section goes over identifying and creating headers for your cheats. Creatin
                 ```
 4. If the cheat file does not have headers, you can manually add them
     * The header is not required but allows you to toggle cheats on a per cheat basis in PCSX2
-    * **Note:** If a cheat file has multiple sections, you can choose to add one header at the top of the file. This header will treat the cheat file as one cheat in PCSX2
+    * **Note:** If a cheat file has multiple sections **for the same cheat**, you can choose to add one header at the top of the file. This header will treat the cheat file as one cheat in PCSX2
+    * You can now split cheats out into multiple files
+        * Use the format: `CRC-descriptivename.pnach`
     * To add headers, use the following format, note that the author and description fields are optional:
         * ```
             [NAMEOFCHEAT]
