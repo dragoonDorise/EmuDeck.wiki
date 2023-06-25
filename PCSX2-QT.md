@@ -60,12 +60,11 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Config Location: `/home/deck/.config/PCSX2`
     * Contains the following folders: 
         * `cheats`
-        * `cheats_ni`
-        * `cheats_ws`
         * `gamesettings`
         * `inis`
         * `inputprofiles`
         * `logs`
+        * **Note:** If the `cheats_ni` and `cheats_ws` folder are here, do not use these folders. PCSX2 will not recognize any files placed in these folders
 * Storage Location: `Emulation/storage/PCSX2`
     * Contains the following folders: 
         * `cache`
@@ -272,6 +271,8 @@ Individual Widescreen and "No Interlace" cheats are no longer supported. These a
 
 For more detail, read https://forums.pcsx2.net/Thread-Sticky-Important-Patching-Notes-1-7-4546-Pnach-2-0
 
+**Note:** This change means that the `cheats_ni` and `cheats_ws` are no longer used by PCSX2. Do not use these folders. PCSX2 will not recognize any files placed in these folders.
+
 **Cheat Resources**
 
 _This list is not comprehensive_
@@ -308,6 +309,7 @@ This section goes over identifying and creating headers for your cheats. Creatin
                 ```
 4. If the cheat file does not have headers, you can manually add them
     * The header is not required but allows you to toggle cheats on a per cheat basis in PCSX2
+    * **Note:** If a cheat file has multiple sections, you can choose to add one header at the top of the file. This header will treat the cheat file as one cheat in PCSX2
     * To add headers, use the following format, note that the author and description fields are optional:
         * ```
             [NAMEOFCHEAT]
@@ -315,7 +317,7 @@ This section goes over identifying and creating headers for your cheats. Creatin
             description=DESCRIPTIONOFCHEAT
             ```
 
-For an example of a full cheat file with a header: https://gist.githubusercontent.com/rawdatafeel/5bd0f5698d3a896ab2c7fd3612b5afda/raw/bd5e313371ab238d3655cc64fe7af28271ff1012/Controllable%2520Party%2520Members
+For an example of a full cheat file with a header: https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/ddcacfaf9a0ebf930d27f95c86507cd89e2db704/94A82AAA-Controllable%2520Party%2520Members.pnach
 
 
 #### How to Use the Cheat File
