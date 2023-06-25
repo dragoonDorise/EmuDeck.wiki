@@ -324,13 +324,23 @@ For an example of a full cheat file with a header: https://gist.githubuserconten
     * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
 2. Open PCSX2-QT
 3. Click the fullscreen button in the top right
-4. Click `View` at the top, click `Game List`
-5. Right click a game, click `Properties`
-6. Click `Cheats` on the left
-7. Check `Enable Cheats` at the top
-8. Toggle the cheats you would like to use
+4. Right click a game, click `Properties`
+
+#### If you are using the Big Picture GUI:
+
+1. Click the frowny face
+2. Toggle the `Enable Cheats` button
+3. Toggle the cheats you would like to use
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/e2fae46b-b525-4591-a4b6-50c79962ee08" height="300">
+4. Repeat as needed
+
+#### If you are using the Desktop GUI:
+
+1. Click `Cheats` on the left
+2. Check `Enable Cheats` at the top
+3. Toggle the cheats you would like to use
     * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
-9. Repeat for each game
+4. Repeat as needed
 
 ***
 
@@ -457,11 +467,9 @@ _This list is not exhaustive_
 2. Name the downloaded file `94A82AAA-hostFS.pnach`
 3. Place the cheat file in `/home/deck/.config/PCSX2/cheats/`
     * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
-4. In Desktop Mode, Open PCSX2
-5. Click the fullscreen button in the top right
-6. Click `View` at the top, click `Game List`
-7. Right click `Shin Megami Tensei - Persona 3 FES - Modded` in the game list, click `Properties`
-8. Click `Cheats` on the left and enable all 3 cheats, `[Expand executable memory size (Required)]`, `[Jump to loader entrypoint (Required)]`, and `[HostFS (Required)]`
+4. Right click `Shin Megami Tensei - Persona 3 FES - Modded` in the game list, click `Properties`
+5. Click the `Cheats` tab and enable all 3 cheats, `[Expand executable memory size (Required)]`, `[Jump to loader entrypoint (Required)]`, and `[HostFS (Required)]`
+    * If you are in the Big Picture GUI, the cheats icon is a frowny face 
 
 ### Setting up Steam ROM Manager
 
@@ -488,4 +496,4 @@ If you would like to launch Persona 3 FES directly in Game Mode, follow the belo
 * Controllable Party Members, file name: `94A82AAA-Controllable Party Members.pnach`
     * https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/6fdf06cf7f51c1387bc576e765fd8cd72e009806/94A82AAA-Controllable%2520Party%2520Members.pnach
 
-***
+*** 
