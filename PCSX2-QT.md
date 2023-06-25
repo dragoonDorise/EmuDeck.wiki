@@ -468,7 +468,8 @@ _This list is not exhaustive_
 3. Place the cheat file in `/home/deck/.config/PCSX2/cheats/`
     * `~/.config` is an invisible folder by default. In Dolphin (file manager), click the hamburger menu in the top right, click `Show Hidden Files` to see these folders
 4. Right click `Shin Megami Tensei - Persona 3 FES - Modded` in the game list, click `Properties`
-5. Click the `Cheats` tab and enable all 3 cheats, `[Expand executable memory size (Required)]`, `[Jump to loader entrypoint (Required)]`, and `[HostFS (Required)]`
+5. Click the `Cheats` tab and enable `Cheats`
+6. Enable the following cheat: `hostFS Patch`
     * If you are in the Big Picture GUI, the cheats icon is a frowny face 
 
 ### Setting up Steam ROM Manager
@@ -493,7 +494,7 @@ If you would like to launch Persona 3 FES directly in Game Mode, follow the belo
 
 ### Optional Cheats
 
-* Controllable Party Members, file name: `94A82AAA-Controllable Party Members.pnach`
+* Controllable Party Members, file name: `94A82AAA_Direct_Commands.pnach`
     * https://gist.githubusercontent.com/rawdatafeel/4ac815f27ace770a84fe1ad7937355c7/raw/6fdf06cf7f51c1387bc576e765fd8cd72e009806/94A82AAA-Controllable%2520Party%2520Members.pnach
 
 *** 
