@@ -333,15 +333,16 @@ For an example of a full cheat file with a header: https://gist.githubuserconten
 1. Click the frowny face
 2. Toggle the `Enable Cheats` button
 3. Toggle the cheats you would like to use
-    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/e2fae46b-b525-4591-a4b6-50c79962ee08" height="300">
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/d93ef4b4-d451-48f1-a722-822e679eee3b" height="300">
 4. Repeat as needed
+
 
 #### If you are using the Desktop GUI:
 
 1. Click `Cheats` on the left
 2. Check `Enable Cheats` at the top
 3. Toggle the cheats you would like to use
-    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/3fb9cea8-eed3-4758-848a-2a6fe873d058" height="300">
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/e389b41e-b055-412e-96d1-53795b3a19f4" height="300">
 4. Repeat as needed
 
 ***
