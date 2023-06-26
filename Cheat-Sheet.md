@@ -20,7 +20,7 @@
     - [For systems with multiple emulators, how do I select which emulator to use?](#for-systems-with-multiple-emulators-how-do-i-select-which-emulator-to-use)
     - [A Breakdown of Libretro Wiki Pages](#a-breakdown-of-libretro-wiki-pages)
     - [What is the difference between a RetroArch core and a standalone emulator?](#what-is-the-difference-between-a-retroarch-core-and-a-standalone-emulator)
-2. [Cheat Sheets](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheets)
+2. [Cheat Sheets](#cheat-sheets)
     - [Arcade and MAME Related Emulation Cheat Sheet](#arcade-and-mame-related-emulation-cheat-sheet)
     - [Atari Cheat Sheet](#atari-cheat-sheet)
     - [Game Engine Recreations Cheat Sheet](#game-engine-recreations-cheat-sheet)
@@ -35,7 +35,7 @@
 ***
 
 ## How to Use the Cheat Sheets
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 #### How to Use the Cheat Sheets Table of Contents
 
@@ -47,7 +47,7 @@
 ***
 
 #### How to Use The Tables
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+[Back to the Top](#how-to-use-the-cheat-sheets-table-of-contents)
 
 * BIOS files are placed directly into the `Emulation/bios` folder. **Do not** make or use any additional folders unless otherwise specified on the charts below
 * If the BIOS box contains: `N/A`, BIOS files are not required to play the respective system
@@ -61,7 +61,7 @@
 ***
 
 #### For systems with multiple emulators, how do I select which emulator to use?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+[Back to the Top](#how-to-use-the-cheat-sheets-table-of-contents)
 
 For systems with both standalone and RetroArch core options, or multiple standalone options:
 
@@ -86,14 +86,14 @@ These systems will have a set default.
 ***
 
 #### A Breakdown of Libretro Wiki Pages
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+[Back to the Top](#how-to-use-the-cheat-sheets-table-of-contents)
 
 When reading a Libretro wiki article, the `System` directory refers to `Emulation/bios`. Treat the `Emulation/bios` folder as the `System` directory and either place your files or create a folder according to the instructions on the various Libretro wiki pages.
 
 ***
 
 #### What is the difference between a RetroArch core and a standalone emulator?
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#how-to-use-the-cheat-sheets-table-of-contents)
+[Back to the Top](#how-to-use-the-cheat-sheets-table-of-contents)
 
 It mostly comes down to preference.
 
@@ -104,12 +104,12 @@ It mostly comes down to preference.
 ***
 
 # Cheat Sheets
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
 ## Arcade and MAME Related Emulation Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 | Console/System | ROM Folder Name | Emulator (Click for Link) | File Types | BIOS Files |
@@ -125,7 +125,7 @@ It mostly comes down to preference.
 ***
 
 ## Atari Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -137,7 +137,7 @@ It mostly comes down to preference.
 ***
 
 ## Game Engine Recreations Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 | Console/System | ROM Folder Name | Emulator (Click for link) | File Types | BIOS Files | Additional Notes |
 |:---:|:---:|:---:|:---:|:---:|---|
@@ -149,7 +149,7 @@ It mostly comes down to preference.
 ***
 
 ## Microsoft Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -162,7 +162,7 @@ It mostly comes down to preference.
 ***
 
 ## Miscellaneous Consoles and Handhelds Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -176,7 +176,7 @@ It mostly comes down to preference.
 ***
 
 ## Nintendo Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -211,7 +211,7 @@ It mostly comes down to preference.
 ***
 
 ## Personal Computers Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -233,7 +233,7 @@ It mostly comes down to preference.
 ***
 
 ## Sega Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -253,7 +253,7 @@ It mostly comes down to preference.
 ***
 
 ## Sony Cheat Sheet
-[Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/cheat-sheet#cheat-sheet-table-of-contents)
+[Back to the Top](#cheat-sheet-table-of-contents)
 
 ***
 
@@ -269,3 +269,4 @@ It mostly comes down to preference.
 | **Sony Playstation Vita (Standalone)**     | psvita      | [**Vita3K (Standalone)**](https://vita3k.org/)                                                     | * Game Folder in `Emulation/roms/psvita/ux0` <br> * A valid installed ROM file through Vita3K                   | * Firmware installation required through Vita3K directly <br> * Read the [Quickstart Guide](https://vita3k.org/quickstart.html) for more information                                                                                                                                                                            |
 
 ***
+ 
