@@ -120,7 +120,7 @@ It mostly comes down to preference.
 | MAME Current | arcade | [RetroArch MAME Current](https://docs.libretro.com/development/cores/core-specific/mame/) | .zip | N/A |
 | **MAME (Standalone)** | arcade | [**MAME (Standalone)**](https://www.mamedev.org/) | .zip   .chd | * BIOS will be searched through 3 folders: <br>  * `Emulation/roms/arcade/` <br>  * `Emulation/bios/mame/` <br>  * `Emulation/bios/` <br>  * EmulationStation-DE will ONLY work with the BIOS in `Emulation/roms/arcade/` folder |
 | Neo Geo Pocket & Color | ngp | [RetroArch Beetle NeoPop](https://docs.libretro.com/library/beetle_neopop/) | .7z  .ngp  .ngc .zip | N/A |
-| Philips CD-i | cdimono1 | [RetroArch SAME CDi](https://docs.libretro.com/library/same_cdi/) | .iso .chd | * Create `same_cdi` folder <br> * Place `cdibios.zip` in `Emulation/bios/same_cdi` <br> * May substitute `cdibios.zip` with `cdimono.zip` or `cdimono2.zip` |
+| Philips CD-i | cdimono1 | [RetroArch SAME CDi](https://docs.libretro.com/library/same_cdi/) | .iso .chd | * Create `same_cdi` folder in `Emulation/bios` <br> * Place `cdibios.zip` in `Emulation/bios/same_cdi` <br> * May substitute `cdibios.zip` with `cdimono.zip` or `cdimono2.zip` |
 
 ***
 
