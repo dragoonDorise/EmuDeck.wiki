@@ -51,7 +51,7 @@
 
 **SNES Controller:**
 
-<img src="https://user-images.githubusercontent.com/108900299/230757614-0a928804-5ed3-4537-bc02-a97de16adf61.png" height="200">
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/6163730a-53eb-47a6-a7f7-e33a0f1eee6d" height="300">
 
 #### Chart
 
@@ -74,7 +74,7 @@
 ### Nintendo 64
 [Back to the Top](#controls-101-table-of-contents)
 
-**Front:** <img src="https://user-images.githubusercontent.com/108900299/230758135-6a4f6d60-9e8b-4539-a546-24632f652db6.png" height="300">
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/007898fc-3703-4de0-a111-1deca7e8af83" height="300">
 
 **Back:** <img src="https://user-images.githubusercontent.com/108900299/230758433-45ae5fab-c840-4f26-970d-fbe49cbb8dd7.png" height="300">
 
@@ -110,7 +110,8 @@
 ### Gamecube
 [Back to the Top](#controls-101-table-of-contents)
 
-**Gamecube Controller:** <img src="https://user-images.githubusercontent.com/108900299/230758558-f60ee41e-ff52-4d21-890d-69dbe501b5af.png" height="300">
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/55438467-0812-4a96-afc4-327d2e0c363c" height="300">
+
 
 #### Chart
 
@@ -136,7 +137,7 @@
 ### Wii
 [Back to the Top](#controls-101-table-of-contents)
 
-**Wiimote:** <img src="https://user-images.githubusercontent.com/108900299/230758802-59f30d16-d49f-4859-8458-fa5d79fc0a37.png" height="300">
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/7918e637-c028-45ff-8c88-59382b2fc49b" height="300">
 
 **Nunchuk:** <img src="https://user-images.githubusercontent.com/108900299/230758936-23debd00-ee76-4bd4-b89f-df8cbbf96b62.png" height="300">
 
