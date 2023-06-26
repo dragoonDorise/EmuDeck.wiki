@@ -26,7 +26,7 @@
 
 **Front:**
 
-<img src="https://user-images.githubusercontent.com/108900299/208781446-a65f52f0-2071-4d61-9830-9e56de92b5fb.png" height="400">
+<img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/801c7fdd-2a9b-4bd7-9f3c-0ffb7c8429a8" height="400">
 
 
 
