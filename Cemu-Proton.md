@@ -68,7 +68,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 
 1. Is your ROM encrypted? If yes, do you have a `keys.txt` in the right place with the correct keys for your games in the `keys.txt` file?
    1. What are keys?: Keys are required to decrypt Wii U ROMs. Your `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
-   2. Which Cemu ROM Formats are encrypted?: #file-formats 
+   2. Which Cemu ROM Formats are encrypted?: [File Formats](#cemu-proton-file-formats)
    3. `keys.txt` Location: `Emulation/roms/wiiu`
    4. If your ROM is NUS Format (a folder with .h3 and .app files), you will need to decrypt your ROM into the Loadiine format (folder format with three subfolders - code, content, meta). Decryption methods cannot be discussed here or on the EmuDeck discord.
 2. Is your ROM decrypted?
@@ -80,7 +80,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
    1. Even if you placed a key for your game in `keys.txt`, you may still have the incorrect key. 
 5. Did you transfer your ROM from another computer and did you compare file sizes to ensure it transferred successfully? 
 6. Did you turn on Proton in Steam? If yes, turn it off. If you are unsure, check.
-   1. How do I check?: #the-dangers-of-proton
+   1. How do I check?: [The Dangers of Proton](#the-dangers-of-proton)
 
 
 ***
