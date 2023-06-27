@@ -442,9 +442,10 @@ In order to use Cemu Native through EmulationStation-DE, you will have to enable
 1. In Desktop Mode, open `Cemu AppImage`
 2. Right click `Breath of the Wild`, click `Edit graphic packs`
     * <img src="https://user-images.githubusercontent.com/108900299/236599933-8b568386-64ca-4bf3-8573-96c2374c46ce.png" height="300">  
-3. Click the `⌄` to the left of `Mods` 
-4. Check the box to the left of `FPS++`
-5. Change the mode to `Advanced Settings`
+3. Click `Download latest community graphic packs`
+4. Click the `⌄` to the left of `Mods` 
+5. Check the box to the left of `FPS++`
+6. Change the mode to `Advanced Settings`
 7. Change the `Framerate Limit` to `40FPS`
     * <img src="https://user-images.githubusercontent.com/108900299/236599985-df1ac9fe-1c0f-48a0-8fcd-adb15688f71c.png" height="300">
 8. Close out of Cemu
