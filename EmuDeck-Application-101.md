@@ -134,7 +134,7 @@ Power Tools is a Decky Loader plugin that allows you to tweak power settings in 
         * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160899-88b5f89c-788d-480e-ba89-de9435d0b454.png" height="200">
     * Toggle per game profiles
         * Visual Reference: <img src="https://user-images.githubusercontent.com/108900299/207160776-07742e76-a082-4a91-b05f-193a42288662.png" height="200">
-* **IMPORTANT:** Some games will not perform well regardless and will require the Dolphin team to improve compatibility
+* **IMPORTANT:** Some games will not perform well regardless and will require the respective emulator team to improve compatibility
     * In some cases, these games may have workarounds through modifying settings or applying patches or mods. Search on Google for your respective game, and see if these workarounds exist
     * Visit the emulator's compatibility list to see if the game performs well on the respective emulator
 
