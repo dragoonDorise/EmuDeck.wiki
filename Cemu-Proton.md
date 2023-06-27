@@ -386,9 +386,10 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 1. In Desktop Mode, open `Cemu (Proton)`
 2. Right click `Breath of the Wild`, click `Edit graphic packs`
    * <img src="https://user-images.githubusercontent.com/108900299/236599757-fe0abb1f-2228-43f8-af5d-0aa0270df2cb.png" height="300">  
-3. Click the `+` to the left of `Mods` 
-4. Check the box to the left of `FPS++`
-5. Change the mode to `Advanced Settings`
+3. Click `Download latest community graphic packs`
+4. Click the `+` to the left of `Mods` 
+5. Check the box to the left of `FPS++`
+6. Change the mode to `Advanced Settings`
 7. Change the `Framerate Limit` to `40FPS`
    * <img src="https://user-images.githubusercontent.com/108900299/236599850-75b95b08-252d-467a-b586-4c12f079bb12.png" height="300">
 8. Close out of Cemu
@@ -402,7 +403,7 @@ If you prefer to use the `Wii U Pro Controller` layout, you need to change the c
 5. Enable `Use per-game profile`
 6. Set the refresh rate to 40
    * <img src="https://user-images.githubusercontent.com/108900299/236642316-5bafc264-6c82-479c-988a-b419515ee92b.png" height="300">
-7. Read [How to Optimize Performance](#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild
+7. Read [How to Optimize Performance](#how-to-optimize-performance-power-tools) to learn how to use the battery menu and `Power Tools` to further increase performance for Breath of the Wild 
 
 After doing the steps in the above two sections, Breath of the Wild will run at a stable 40 FPS with temporary occasional hiccups in new areas while it compiles shaders.
 
