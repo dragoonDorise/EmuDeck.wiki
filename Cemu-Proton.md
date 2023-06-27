@@ -109,7 +109,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 * Persistent Storage: `Emulation/roms/wiiu/mlc01/`
 * ROM Location: `Emulation/roms/wiiu/roms` 
    * Note the second `roms` folder in the path. 
-   * Do not put DLC / update files in the ROM path. Refer to #installing-dlc-and-updates for DLC and updates. 
+   * Do not put DLC / update files in the ROM path. Refer to [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates) for DLC and updates. 
 * `keys.txt` Location: `Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
@@ -229,7 +229,7 @@ Here's how to convert to WUA:
 3. Either search for your ROM or find it in the list
 4. Select the ROM with the word `base` in the `Type` column
 5. Verify the pop-up prompt has your base game, your update, and your DLC files
-   1. You can either place these update and DLC files in `Emulation/roms/wiiu/roms` temporarily or install them: #installing-dlc-and-updates
+   1. You can either place these update and DLC files in `Emulation/roms/wiiu/roms` temporarily or install them: [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates)
 6. Wait, it may take a while
 7. Right click in Cemu, and click `Refresh Game List` to refresh your file path in Cemu to the newly created WUA file
 
