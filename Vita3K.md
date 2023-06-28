@@ -48,8 +48,9 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 * Executable Location: `/home/deck/Applications/Vita3K/Vita3K`
 * Storage Location: `Emulation/storage/Vita3K`
     * Contains: `ux0`
-* ROM location: `Emulation/roms/psvita/InstalledGames` (`InstalledGames` is a symlink to `Emulation/storage/Vita3K/uxo/app`)
-* Firmware: Install the firmware through [The Quickstart Guide](https://vita3k.org/quickstart.html)
+* ROM location: `Emulation/roms/psvita/InstalledGames`
+    * `InstalledGames` is a symlink to `Emulation/storage/Vita3K/uxo/app`
+* Firmware: Install firmware through Vita3K. Read [The Quickstart Guide](https://vita3k.org/quickstart.html) for more information
 
 ### Works With
 * Steam ROM Manager
