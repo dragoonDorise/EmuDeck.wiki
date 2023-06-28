@@ -119,7 +119,7 @@ To launch your ROMs in game mode, use Steam ROM Manager and use one of the follo
 ## How to Configure Vita3K to Work With EmulationStation-DE
 [Back to the Top](#vita3k-table-of-contents)
 
-**Note:** This section requires you to install your PSVita games first through Vita3K. At this time, EmulationStation-DE only supports launching installed PSVita games. 
+**Note:** This section requires you to install your PlayStation Vita games first through Vita3K. At this time, EmulationStation-DE only supports launching installed PSVita games. 
 
 1. In Desktop Mode, open Vita3K
 2. Right click a game of your choice, and click `Copy app info` --> `Title ID`
