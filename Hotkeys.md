@@ -101,7 +101,8 @@ For a visual, watch the following GIF (DuckStation is being used as an example):
 If you would like to save a copy of the EmuDeck Hotkeys page to reference offline or locally, you may save a PDF of the page here:
 
  
-[EmuDeck-Hotkeys.pdf](https://github.com/dragoonDorise/EmuDeck/files/11900788/EmuDeck-Hotkeys.pdf)
+[EmuDeck-Hotkeys.pdf](https://github.com/dragoonDorise/EmuDeck/files/11900821/EmuDeck-Hotkeys.pdf)
+
 
 ***
 
