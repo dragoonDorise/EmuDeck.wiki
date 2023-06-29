@@ -213,7 +213,7 @@ N/A
 
 ***
 
-## ScummVM Family
+## ScummVM
 [Back to the Top](#hotkeys-table-of-contents)
 
 N/A
