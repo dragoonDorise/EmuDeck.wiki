@@ -7,6 +7,7 @@
 1. [Configuration](#hotkeys-configuration)
    - [Steam Deck Button Layout](#steam-deck-button-layout)
    - [How to Select A Steam Input Profile](#how-to-select-a-steam-input-profile)
+   - [EmuDeck Hotkeys Printout](#emudeck-hotkeys-printout)
 
 2. [Hotkeys](#hotkeys)
    * [General](#general)
@@ -92,6 +93,15 @@ For a visual, watch the following GIF (DuckStation is being used as an example):
 
 <img src="https://user-images.githubusercontent.com/108900299/194612525-670e56a1-a16a-4dbf-a03f-85d14e7f7b76.gif" height="300">
 
+***
+
+## EmuDeck Hotkeys Printout
+[Back to the Top](#hotkeys-table-of-contents)
+
+If you would like to save a copy of the EmuDeck Hotkeys page to reference offline or locally, you may save a PDF of the page here:
+
+ 
+[EmuDeck-Hotkeys.pdf](https://github.com/dragoonDorise/EmuDeck/files/11900788/EmuDeck-Hotkeys.pdf)
 
 ***
 
