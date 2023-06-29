@@ -101,7 +101,9 @@ For a visual, watch the following GIF (DuckStation is being used as an example):
 If you would like to save a copy of the EmuDeck Hotkeys page to reference offline or locally, you may save a PDF of the page here:
 
  
-[EmuDeck-Hotkeys.pdf](https://github.com/dragoonDorise/EmuDeck/files/11900821/EmuDeck-Hotkeys.pdf)
+[EmuDeck-Hotkeys.pdf](https://github.com/dragoonDorise/EmuDeck/files/11909550/EmuDeck-Hotkeys.pdf)
+
+
 
 
 ***
@@ -204,8 +206,10 @@ N/A
 
 
 **Note:** 
-* Screenshots are saved in: `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
-* The `Blow Mic` hotkey only blows white noise. It cannot be used to speak into the Steam Deck microphone. The white noise may not be strong enough to progress in some games. 
+
+* Screenshots are saved in:
+   * `/home/deck/.var/app/org.libretro.RetroArch/config/retroarch/screenshots`
+* The `Blow Mic` hotkey only blows white noise. It cannot be used to speak into the Steam Deck microphone. The white noise may not be strong enough to progress in some games
 
 ***
 
@@ -517,7 +521,7 @@ N/A
 ## Cloud Services
 [Back to the Top](#hotkeys-table-of-contents)
 
-These hotkeys are specifically for cloud services, refer to https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services for more information. 
+These hotkeys are specifically for cloud services, refer to the [Cloud Services](https://github.com/dragoonDorise/EmuDeck/wiki/cloud-services) page for more information.
 
 Cloud Services comes with a Steam Input profile for Hotkeys. Activate the Steam Input profile by clicking the `Game Controller` icon in `Game Mode`, change the template to `Emudeck - Cloud Services`. The hotkeys below can only be used if you have the Steam Input profile active.
 
