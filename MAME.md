@@ -43,8 +43,16 @@ Updating this Emulator:
 
 * Type of Emulator: Flatpak
 * Config Location: `/home/deck/.mame`
+    * Contains the following folders and files: 
+        * `mame.ini`
+        * `cfg`
+        * Plugin folders will appear here after enabling them in MAME
 * Storage: `Emulation/storage/mame`
-      * Contains: `artwork`, `ctrlr`, `ini`, and `samples`
+    * Contains the following folders: 
+        * `artwork`
+        * `ctrlr`
+        * `ini`
+        * `samples`
 * ROM Location: `Emulation/roms/arcade`
 * BIOS Location: `Emulation/roms/arcade`
 * Saves: `Emulation/saves/MAME/saves`
@@ -175,4 +183,4 @@ In order to use MAME (Standalone) for EmulationStation-DE, make sure you are sel
 3. Select `Alternative Emulators`
 4. Scroll down to `Arcade` and select `MAME [Standalone]`
 
-***
+*** 
