@@ -16,7 +16,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
     - [Super Mario World](#super-mario-world)
     - [Super Metroid](#super-metroid)
     - [Super Metroid Redux](#super-metroid-redux)
-    - [Cannonball - OutRun Engine](#cannonball---OutRun Engine)
+    - [Cannonball OutRun Engine](#cannonball---OutRun Engine)
     - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
     - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
     - [How to Add Decompilations and Reverse Engineered PC Ports to Steam](#how-to-add-decompilations-and-reverse-engineered-pc-ports-to-steam)
