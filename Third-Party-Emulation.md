@@ -736,7 +736,7 @@ This section will use a simple script file to launch the various decompilations 
 3. Enter the following:
     ```
     #!/bin/sh
-    "cd /path/to/game"
+    cd /path/to/game"
     "/path/to/gameexecutable"
     ```
 4. Edit the path to where your game executable is located
