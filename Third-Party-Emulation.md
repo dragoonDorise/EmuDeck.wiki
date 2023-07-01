@@ -1000,7 +1000,7 @@ Source: https://en.wikipedia.org/wiki/AM2R
     * Pokemon Emerald
     * Pokemon HeartGold or Pokemon SoulSilver
 
-# How to Install PokeMMO
+### How to Install PokeMMO
 
 1. In `/home/deck/Games`, create a `PokeMMO` folder
 2. In `/home/deck/Games/PokeMMO`, create a `jdk` folder
