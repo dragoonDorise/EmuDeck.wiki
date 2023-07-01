@@ -650,9 +650,9 @@ Source: https://github.com/djyt/cannonball
 
 ### Providing ROM Files for Super Cannonball
 
-You must provide particular versions of the OutRun ROM files to run Cannonball. OutRun Revision B Roms need to unpacked into the cannonball/build/roms folder. The [cannonball/roms/roms.txt](https://raw.githubusercontent.com/djyt/cannonball/master/roms/roms.txt) file lists the expected file names to help you check you've unpacked the correct files. 
+You must provide particular versions of the OutRun ROM files to run Cannonball. OutRun Revision B Roms need to unpacked into the cannonball/build/roms folder. The [cannonball/roms/roms.txt](https://raw.githubusercontent.com/djyt/cannonball/master/roms/roms.txt) file lists the expected file names to help you check that you have unpacked the correct files. 
 
-The location of suitable files cannot be linked here because they are copyright. When you have a suitable archive unpack it so that the from files are directly in cannonball/build/roms.
+The location of suitable files cannot be linked here because they are copyright. When you have a suitable archive unpack it so that the files are directly in cannonball/build/roms and not in any subdirectory.
 
 ### How to Configure Cannonball
 
