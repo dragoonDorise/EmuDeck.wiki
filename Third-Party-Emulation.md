@@ -509,9 +509,6 @@ Source: https://github.com/snesrev/smw
 
 ***
 
-
-***
-
 ## Super Metroid
 [Back to the Top](#third-party-emulation-table-of-contents)
    
