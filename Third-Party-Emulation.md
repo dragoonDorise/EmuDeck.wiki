@@ -16,6 +16,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
     - [Super Mario World](#super-mario-world)
     - [Super Metroid](#super-metroid)
     - [Super Metroid Redux](#super-metroid-redux)
+    - [Cannonball - OutRun Engine](#cannonball---OutRun Engine)
     - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
     - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
     - [How to Add Decompilations and Reverse Engineered PC Ports to Steam](#how-to-add-decompilations-and-reverse-engineered-pc-ports-to-steam)
@@ -192,7 +193,7 @@ Source: https://github.com/MorsGames/sm64plus
 1. In `/home/deck/Applications/Distrobox/sm64plus/`, right click `Open Terminal Here`, enter:
    * `distrobox enter ubuntu`
 2. Enter: 
-   * `make`
+   * `make -j4`
 3. Wait for it to finish building
 4. To play Super Mario 64 Plus, open `sm64.us` in `/home/deck/Applications/Distrobox/sm64plus/build/us_pc`
    * The game may have missing HUD UI textures, to fix these, read the next section
@@ -554,8 +555,6 @@ Source: https://github.com/snesrev/sm
 1. In `/home/deck/Applications/Distrobox/sm/`, right click `sm.ini`, click `Open with Kate` or a text editor of your choice
 2. Customize settings
 
-
-
 ***
 
 ## Super Metroid Redux
@@ -608,6 +607,66 @@ Source: https://github.com/snesrev/sm
 2. Customize settings
 
 *** 
+
+## Cannonball - OutRun Engine
+[Back to the Top](#third-party-emulation-table-of-contents)
+   
+### How to Build Cannonball on the Steam Deck
+
+### What is this?
+
+`CannonBall is a souped-up game engine for the OutRun arcade game.`
+
+Source: https://github.com/djyt/cannonball
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: 
+   * `sudo apt install -y sdl2-dev libboost-dev cmake make`
+
+### Setting Up Cannonball
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone --recursive https://github.com/djyt/cannonball.git`
+4. A `cannonball` folder will be created, `
+5. You  will add your ROM files will be added after the build is finished
+
+### Building Cannonball
+
+1. In `/home/deck/Applications/Distrobox/cannonball`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `mkdir build`
+   * `mkdir roms`
+   * `cd build`
+   * `cmake --fresh -DTARGET=linux.cmake -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE="Release" -S ../cmake/`
+  * `make -j4 VERBOSE=1`
+3. Wait for it to finish building
+
+### Providing ROM Files for Super Cannonball
+
+You must provide particular versions of the OutRun ROM files to run Cannonball. OutRun Revision B Roms need to unpacked into the cannonball/build/roms folder. The cannonball/roms/roms.txt file lists the expected file names to help you check you've unpacked the correct files. 
+
+The location of suitable files cannot be linked here because they are copyright. When you have a suitable archive unpack it so that the from files are directly in cannonball/build/roms.
+
+### How to Configure Cannonball
+
+See the Cannonball manual: 
+`https://github.com/djyt/cannonball/wiki/Cannonball-Manual`
+
+No particular reconfiguration is needed for the Steam Deck. The game will default to 16:9 widescreen, and has no 16:10 mode, so there will be small black bars at the top and bottom of the SteamDeck screen. Options can be changed inside the Cannonball UI.
+
+### How to Run Cannonball
+
+   * `cd ~/Applications/distrobox/cannonball/build`
+   * `./cannonball`
+
+***
 
 ## Ship of Harkinian: Ocarina of Time 
 [Back to the Top](#third-party-emulation-table-of-contents)
