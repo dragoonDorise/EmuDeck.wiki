@@ -78,7 +78,8 @@ curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install
 4. Add these three lines to the bottom of the `.bashrc` file
 
 ```
-xhost +si:localuser:$USER
+# Uncomment the line below if you know that you are using xhost
+#xhost +si:localuser:$USER
 export PATH=$PATH:$HOME/.local/bin
 export PATH=$PATH:$HOME/.local/podman/bin
 ```
