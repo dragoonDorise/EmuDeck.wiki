@@ -7,19 +7,28 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 # Third Party Emulation Table of Contents
 
 1. [Decompilations and Reverse Engineered PC Ports](#decompilations-and-reverse-engineered-pc-ports)
-   - [Render96ex](#render96ex)
-   - [Super Mario 64 Plus](#super-mario-64-plus)
-   - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
-   - [Super Mario World](#super-mario-world)
-   - [Super Metroid](#super-metroid)
-   - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
-   - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+    - [How to Set up Distrobox](#how-to-set-up-distrobox)
+    - [Render96ex](#render96ex)
+    - [Super Mario 64 Plus](#super-mario-64-plus)
+    - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+    - [Super Mario Bros](#super-mario-bros)
+    - [Super Mario Bros: The Lost Levels](#super-mario-bros-the-lost-levels)
+    - [Super Mario World](#super-mario-world)
+    - [Super Metroid](#super-metroid)
+    - [Super Metroid Redux](#super-metroid-redux)
+    - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
+    - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+    - [How to Add Decompilations and Reverse Engineered PC Ports to Steam](#how-to-add-decompilations-and-reverse-engineered-pc-ports-to-steam)
+    - [How to Update Decompilations and Reverse Engineered PC Ports](#how-to-update-decompilations-and-reverse-engineered-pc-ports)
 
 2. [Emulators](#emulators)
-   - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
-   - [Hypseus Singe](#hypseus-singe)
-   - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
-   - [Super Smash Bros: Project+](#super-smash-bros-project)
+    - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
+    - [Hypseus Singe](#hypseus-singe)
+    - [Supermodel: Model 3 Emulator](#supermodel-model-3-emulator)
+    - [Super Smash Bros: Project+](#super-smash-bros-project)
+
+3. [Emulation Related Games](#emulation-related-games)
+    - [AM2R](#am2r) 
 
 
 ***
@@ -29,16 +38,12 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 
 ***
 
-## Render96ex
+## How to Set up Distrobox
 [Back to the Top](#third-party-emulation-table-of-contents)
 
-### How to Compile Render96ex on the Steam Deck
+Many of the decompilations and reverse engineered PC ports must be compiled. To compile on the Steam Deck can be a bit tricky. Distrobox is one solution to make compiling these easy to do and any changes made within a Distrobox are retained on SteamOS updates.
 
-### What is Render96ex?
-
-`An "HD" version of Super Mario 64 based on the rendered advertisements and art published in Nintendo Power.`
-
-Source: https://github.com/Render96/Render96ex/wiki
+This section will go over setting up a Distrobox, which you will utilize throughout this page.
 
 ### Prerequisites: Sudo Password
 
@@ -86,8 +91,28 @@ export PATH=$PATH:$HOME/.local/podman/bin
 2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
 3. Type in `y` to confirm and press enter
 4. Press enter on the `docker.io...` line, typically the first line
-5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-6. Enter the following: `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils libglew-dev`
+5. To enter the distrobox, open Konsole and enter: `distrobox enter ubuntu`
+    * You will need to enter the distrobox when compiling the various games on this page. You can identify when you are in a distrobox by looking at the lefthand side of Konsole. Using the distrobox created by this guide, it will say `deck@ubuntu` 
+
+
+***
+
+## Render96ex
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+### How to Compile Render96ex on the Steam Deck
+
+### What is Render96ex?
+
+`An "HD" version of Super Mario 64 based on the rendered advertisements and art published in Nintendo Power.`
+
+Source: https://github.com/Render96/Render96ex/wiki
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils libglew-dev`
 
 ## Setting Up Render96ex
 
@@ -126,11 +151,6 @@ export PATH=$PATH:$HOME/.local/podman/bin
 1. While in game, press `Start`, press `R1`
 2. Configure settings
 
-### How to Add Render96ex to Steam
-
-1. In `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`, right click `sm64.us.f3dex2e`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
-
 
 
 ***
@@ -146,58 +166,14 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 Source: https://github.com/MorsGames/sm64plus
 
-### Prerequisites: Sudo Password
+### Installing Prerequisites
 
-**Note:** Skip this section if you have already set a sudo password
-
-1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
-3. Exit out of Konsole
-
-
-### How to Install Distrobox
-
-This will require your sudo password for the setup
-
-1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
-```
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
-```
-
-### How to Configure bashrc
-
-1. In Desktop Mode, open the `/home/deck` folder
-   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
-2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
-3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
-4. Add these three lines to the bottom of the `.bashrc` file
-
-```
-xhost +si:localuser:$USER
-export PATH=$PATH:$HOME/.local/bin
-export PATH=$PATH:$HOME/.local/podman/bin
-```
-
-5. Save the `.bashrc` file and exit
-5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
-
-### How to Set Up Distrobox
-
-1. Open Konsole
-2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Type in `y` to confirm and press enter
-4. Press enter on the `docker.io...` line, typically the first line
-5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-6. Enter the following: 
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: 
    * `sudo apt install -y git build-essential pkg-config libusb-1.0-0-dev libsdl2-dev bsdmainutils`
 
 ### Setting Up Super Mario 64 Plus
-
 
 **Note:** The following folder locations are recommendations. You can choose a different folder location. 
 
@@ -222,6 +198,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 1. Download attached `.sh` file
    * Link: https://gist.githubusercontent.com/rawdatafeel/b3933e82b913175f2b7cad60f9c6f2b5/raw/0f7e619465a4349da98b5c7899a8e998037a9876/SuperMario64Plus.sh
    * Right click anywhere on the page, click `Save Page As`
+   * **Note:** If you are using different folder locations, make sure to edit the above file and edit the paths
 2. Place in `/home/deck/Applications`
 3. Right click `SuperMario64Plus.sh`
 4. Click `Properties`
@@ -259,53 +236,11 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 Source: https://github.com/snesrev/zelda3
 
-### Prerequisites: Sudo Password
+### Installing Prerequisites
 
-**Note:** Skip this section if you have already set a sudo password
-
-1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
-3. Exit out of Konsole
-
-### How to Install Distrobox
-
-This will require your sudo password for the setup
-
-1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
-```
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
-```
-
-### How to Configure bashrc
-
-1. In Desktop Mode, open the `/home/deck` folder
-   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
-2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
-3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
-4. Add these three lines to the bottom of the `.bashrc` file
-
-```
-xhost +si:localuser:$USER
-export PATH=$PATH:$HOME/.local/bin
-export PATH=$PATH:$HOME/.local/podman/bin
-```
-
-5. Save the `.bashrc` file and exit
-5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
-
-### How to Set Up Distrobox
-
-1. Open Konsole
-2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Type in `y` to confirm and press enter
-4. Press enter on the `docker.io...` line, typically the first line
-5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-6. Enter the following commands one at a time: 
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following commands one at a time: 
    * `sudo apt install libsdl2-dev python3-pip make`
    * `python3 -m pip install --upgrade pip pillow pyyaml`
 
@@ -343,7 +278,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 ### How to Customize Sprites
 
 1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
-   * `git clone https://github.com/snesrev/sprites-gfx.git`
+   * `git clone --recursive https://github.com/snesrev/sprites-gfx.git`
 2. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
 3. Remove the `#` at the beginning of this line: `# LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr`
 4. Replace `megaman-x.2.zspr` with the sprite of your choice
@@ -377,11 +312,148 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 6. Edit the line: `EnableMSU = false` so it instead writes: `EnableMSU = true`
 7. MSU1 CD Soundtrack Files are now enabled
 
-### How to Add zelda3 to Steam
 
-1. In `/home/deck/Applications/Distrobox/zelda3`, right click `zelda3`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
 
+***
+
+## Super Mario Bros
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+### How to Compile Super Mario Bros on the Steam Deck
+
+**Note:** This section requires a legal copy of a `Super Mario All-Stars` ROM for the SNES. 
+
+### What is this?
+
+`A reverse engineered clone of Super Mario Bros.`
+
+Source: https://github.com/snesrev/smw/tree/smb1
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following commands one at a time: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+   * `python3 -m pip install --upgrade pip pillow pyyaml zstandard`
+
+### How to Set Up Super Mario Bros
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/smw.git smb1 -b smb1 --single-branch`
+4. A `smb1` folder will be created, place your `Super Mario All-Stars` ROM in `/home/deck/Applications/smb1/other`
+   * SHA256 Hash: `c05817c5b7df2fbfe631563e0b37237156a8f6b6`
+   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
+5. Rename the Super Mario World ROM to `smas.sfc`
+
+### How to Build Super Mario Bros
+
+1. In `/home/deck/Applications/Distrobox/smb1/other`, right click `Open Terminal Here`, enter:
+    * `distrobox enter ubuntu`
+2. Enter: 
+    * `python3 extract_smb1.py`
+3. Change directories to `/home/deck/Applications/Distrobox/smb1` by entering the following:
+    * `cd ..`  
+    * If you are not comfortable with the terminal, you may also open a terminal in `/home/deck/Applications/Distrobox/smb1`, enter the distrobox again by entering: `distrobox enter ubuntu`
+4. Enter:
+    * `make` 
+3. Wait for it to finish building
+
+### How to Play Super Mario Bros
+
+1. Download attached `.sh` file
+   * Link: https://gist.githubusercontent.com/rawdatafeel/2dcf2e3a19d42fab86c1c67590d51025/raw/bf8010ff9a055acb478462c5da5b5329e4a3fca4/smb1.sh
+   * Right click anywhere on the page, click `Save Page As`
+   * **Note:** If you are using different folder locations, make sure to edit the above file and edit the paths
+2. Place in `/home/deck/Applications`
+3. Right click `smb1.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Use `smb1.sh` to open Super Mario Bros
+
+### How to Configure Super Mario Bros
+
+1. In `/home/deck/Applications/Distrobox/smb1/`, right click `smw.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
+
+**Recommended** 
+
+* Set `Fullscreen` to `1`
+
+
+***
+
+## Super Mario Bros: The Lost Levels
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+### How to Compile Super Mario Bros: The Lost Levels on the Steam Deck
+
+**Note:** This section requires a legal copy of a `Super Mario All-Stars` ROM for the SNES. 
+
+### What is this?
+
+`A reverse engineered clone of Super Mario Bros: The Lost Levels.`
+
+Source: https://github.com/snesrev/smw
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following commands one at a time: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+   * `python3 -m pip install --upgrade pip pillow pyyaml zstandard`
+
+### How to Set Up Super Mario Bros: The Lost Levels
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone https://github.com/snesrev/smw.git smbll -b smb1 --single-branch`
+4. A `smbll` folder will be created, place your `Super Mario All-Stars ROM` in `/home/deck/Applications/smbll/other`
+   * SHA256 Hash: `c05817c5b7df2fbfe631563e0b37237156a8f6b6`
+   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
+5. Rename the Super Mario World ROM to `smas.sfc`
+
+### How to Build Super Mario Bros: The Lost Levels
+
+1. In `/home/deck/Applications/Distrobox/smbll/other`, right click `Open Terminal Here`, enter:
+    * `distrobox enter ubuntu`
+2. Enter: 
+    * `python3 extract.py`
+3. Change directories to `/home/deck/Applications/Distrobox/smbll` by entering the following:
+    * `cd ..`  
+    * If you are not comfortable with the terminal, you may also open a terminal in `/home/deck/Applications/Distrobox/smbll`, enter the distrobox again by entering: `distrobox enter ubuntu`
+4. Enter:
+    * `make` 
+3. Wait for it to finish building
+
+### How to Play Super Mario Bros: The Lost Levels
+
+1. Download attached `.sh` file
+   * Link: https://gist.githubusercontent.com/rawdatafeel/279ab67a552f665599b8cbda530a6cfa/raw/bda47aaf27d35501c2c32f95d2b3cfe811cfb345/smbll.sh
+   * Right click anywhere on the page, click `Save Page As`
+   * **Note:** If you are using different folder locations, make sure to edit the above file and edit the paths
+2. Place in `/home/deck/Applications`
+3. Right click `smbll.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Use `smbll.sh` to open Super Mario Bros: The Lost Levels
+
+### How to Configure Super Mario Bros: The Lost Levels
+
+1. In `/home/deck/Applications/Distrobox/smbll/`, right click `smw.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
+
+**Recommended** 
+
+* Set `Fullscreen` to `1`
 
 ***
 
@@ -396,53 +468,11 @@ Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link
 
 Source: https://github.com/snesrev/smw
 
-### Prerequisites: Sudo Password
+### Installing Prerequisites
 
-**Note:** Skip this section if you have already set a sudo password
-
-1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
-3. Exit out of Konsole
-
-### How to Install Distrobox
-
-This will require your sudo password for the setup
-
-1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
-```
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
-```
-
-### How to Configure bashrc
-
-1. In Desktop Mode, open the `/home/deck` folder
-   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
-2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
-3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
-4. Add these three lines to the bottom of the `.bashrc` file
-
-```
-xhost +si:localuser:$USER
-export PATH=$PATH:$HOME/.local/bin
-export PATH=$PATH:$HOME/.local/podman/bin
-```
-
-5. Save the `.bashrc` file and exit
-5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
-
-### How to Set Up Distrobox
-
-1. Open Konsole
-2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Type in `y` to confirm and press enter
-4. Press enter on the `docker.io...` line, typically the first line
-5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-6. Enter the following commands one at a time: 
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following commands one at a time: 
    * `sudo apt install libsdl2-dev python3-pip make`
    * `python3 -m pip install --upgrade pip pillow pyyaml`
 
@@ -478,10 +508,6 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 ***
 
-### How to Add Super Mario World to Steam
-
-1. In `/home/deck/Applications/Distrobox/smw`, right click `smw`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
 
 ***
 
@@ -496,53 +522,11 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 Source: https://github.com/snesrev/sm
 
-### Prerequisites: Sudo Password
+### Installing Prerequisites
 
-**Note:** Skip this section if you have already set a sudo password
-
-1. In Desktop Mode, open `Konsole`, type in `passwd`, and press enter
-2. You'll be prompted to create a password. Your text will not be visible. After you press enter, you will need to type your password again to confirm
-3. Exit out of Konsole
-
-### How to Install Distrobox
-
-This will require your sudo password for the setup
-
-1. In Desktop Mode, open Konsole and enter the following two lines, one at a time
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -s -- --prefix ~/.local
-```
-
-```
-curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
-```
-
-### How to Configure bashrc
-
-1. In Desktop Mode, open the `/home/deck` folder
-   * You may not see the word `deck` in the file path at the top, this is the `home` folder for the `deck` user
-2. Click the hamburger menu in the top right, `☰`, click `Show Hidden Files`
-3. Right click `.bashrc`, click `Open with Kate` or a file editor of your choice
-4. Add these three lines to the bottom of the `.bashrc` file
-
-```
-xhost +si:localuser:$USER
-export PATH=$PATH:$HOME/.local/bin
-export PATH=$PATH:$HOME/.local/podman/bin
-```
-
-5. Save the `.bashrc` file and exit
-5. If you had a terminal open previously (Konsole), close out of it and re-open before proceeding to the next section
-
-### How to Set Up Distrobox
-
-1. Open Konsole
-2. Create an Ubuntu distrobox: `distrobox create --name ubuntu -i ubuntu:22.10`
-3. Type in `y` to confirm and press enter
-4. Press enter on the `docker.io...` line, typically the first line
-5. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-6. Enter the following: 
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: 
    * `sudo apt install libsdl2-dev python3-pip make`
 
 ### Setting Up Super Metroid
@@ -551,7 +535,7 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
-   * `git clone https://github.com/snesrev/sm`
+   * `git clone --recursive https://github.com/snesrev/sm`
 4. A `sm` folder will be created, place your US Super Metroid ROM in `/home/deck/Applications/sm`
 5. Rename the Super Metroid ROM to `sm.smc`
 
@@ -569,12 +553,58 @@ export PATH=$PATH:$HOME/.local/podman/bin
 1. In `/home/deck/Applications/Distrobox/sm/`, right click `sm.ini`, click `Open with Kate` or a text editor of your choice
 2. Customize settings
 
-### How to Add Super Metroid to Steam
-
-1. In `/home/deck/Applications/Distrobox/sm`, right click `sm`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
 
 
+***
+
+## Super Metroid Redux
+[Back to the Top](#third-party-emulation-table-of-contents)
+   
+### How to Build Super Metroid Redux on the Steam Deck
+
+### What is this?
+
+A port of `Super Metroid Redux`: https://www.romhacking.net/hacks/4963/, using `a reverse engineered clone of Super Metroid.`
+
+Source: https://github.com/testyourmine/sm-redux
+
+Source: https://github.com/snesrev/sm
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+
+### Patching Super Metroid Redux
+
+1. Download the patch here: https://www.romhacking.net/hacks/4963/
+2. Use the romhacking website here to patch your ROM: https://www.romhacking.net/patch/ 
+
+### Setting Up Super Metroid Redux
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone --recursive https://github.com/testyourmine/sm-redux`
+4. A `sm-redux` folder will be created, place your patched US Super Metroid ROM in `/home/deck/Applications/sm-redux`
+5. Rename the patched Super Metroid ROM to `sm.smc`
+
+### Building Super Metroid Redux
+
+1. In `/home/deck/Applications/Distrobox/sm-redux`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `make`
+3. Wait for it to finish building
+4. To play Super Metroid Redux, open `sm` in `/home/deck/Applications/Distrobox/sm-redux/`
+
+### How to Configure Super Metroid Redux
+
+1. In `/home/deck/Applications/Distrobox/sm-redux/`, right click `sm.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
 
 *** 
 
@@ -629,10 +659,7 @@ sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
 2. Open `soh.AppImage`, wait
 3. To play Ship of Harkinian, open `soh.AppImage`
 
-### How to Add Ship of Harkinian to Steam
 
-1. In `/home/deck/Applications/ShipofHarkinian/` right click `soh.appimage`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
 
 
 ***
@@ -684,11 +711,204 @@ Source: https://opengoal.dev/
 6. Wait
 7. Your custom textures will now be installed
 
-### How to Add OpenGoal to Steam
+***
 
-1. In `/home/deck/Applications/OpenGOAL`, right click `gk`, click `Add to Steam`
-2. After adding it to Steam, you may rename the shortcut in Steam directly
+## How to Add Decompilations and Reverse Engineered PC Ports to Steam
+[Back to the Top](#third-party-emulation-table-of-contents)
 
+This section will use a simple script file to launch the various decompilations and reverse engineered ports on this page. You will need to create a script file per game. 
+
+
+### How to Create Script Files
+
+**Here's How:**
+
+**For the following games:**
+
+- [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+- [Super Mario Bros](#super-mario-bros)
+- [Super Mario Bros: The Lost Levels](#super-mario-bros-the-lost-levels)
+- [Super Mario World](#super-mario-world)
+- [Super Metroid](#super-metroid)
+- [Super Metroid Redux](#super-metroid-redux)
+
+1. In a folder of your choice, create a text file and give it a descriptive name (matching the game name typically) with a `.sh` file extension
+    * For example: `Super Metroid.sh` or `The Legend of Zelda: A Link to the Past.sh`
+2. Open the text file in a text editor of your choice
+3. Enter the following:
+    ```
+    #!/bin/sh
+    cd /path/to/game
+    /path/to/gameexecutable
+    ```
+4. Edit the path to where your game executable is located
+
+For example:
+
+```
+#!/bin/bash
+cd "/home/deck/Applications/Distrobox/sm"
+"/home/deck/Applications/Distrobox/sm/sm"
+```
+
+**For the following games:**
+
+- [Super Mario 64 Plus](#super-mario-64-plus)
+
+1. Download attached `.sh` file
+   * Link: https://gist.githubusercontent.com/rawdatafeel/b3933e82b913175f2b7cad60f9c6f2b5/raw/0f7e619465a4349da98b5c7899a8e998037a9876/SuperMario64Plus.sh
+   * Right click anywhere on the page, click `Save Page As`
+   * **Note:** If you are using different folder locations, make sure to edit the above file and edit the paths
+2. Place in `/home/deck/Applications`
+3. Right click `SuperMario64Plus.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Use `SuperMario64Plus.sh` to open SM64Plus
+
+**For the following games:**
+
+- [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
+- [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+- [Render96ex](#render96ex)
+
+1. In a folder of your choice, create a text file and give it a descriptive name (matching the game name typically) with a `.sh` file extension
+    * For example: `Ship of Harkinian` or `Jak and Dexter: The Precursor Legacy`
+2. Open the text file in a text editor of your choice
+3. Enter the following:
+    ```
+    #!/bin/sh
+    /path/to/gameexecutable
+    ```
+4. Edit the path to where your game executable is located
+
+For example:
+
+```
+#!/bin/sh
+/home/deck/Applications/OpenGoal/gk
+```
+
+### How to Utilize Script Files with EmulationStation-DE
+
+1. Place your script files in `Emulation/roms/desktop`
+2. In Game Mode, open EmulationStation-DE and play your newly created script files
+
+### How to Utilize Script Files with Steam ROM Manager
+
+1. Place your script files in `Emulation/roms/desktop`
+2. In `/home/deck/.config/steam-rom-manager/userData/`, open `userConfigurations.json` in a text editor of your choice
+3. Scroll to the very bottom of the text file, you will see a `}` and a `]`, add a comma to `}`
+    * <img src="https://github.com/dragoonDorise/EmuDeck/assets/108900299/7b816803-7bd4-4758-bb04-140d447e4aa1" height="300"> 
+4. Paste the below block of text between the `},` and the `]`
+    ```
+    {
+        "parserType": "Glob",
+        "configTitle": "Decompilations",
+        "steamDirectory": "${steamdirglobal}",
+        "steamCategory": "${Decompilations}",
+        "romDirectory": "${romsdirglobal}/desktop",
+        "executableArgs": "",
+        "executableModifier": "\"${exePath}\"",
+        "startInDirectory": "",
+        "titleModifier": "${fuzzyTitle}",
+        "fetchControllerTemplatesButton": null,
+        "removeControllersButton": null,
+        "imageProviders": [
+            "SteamGridDB"
+        ],
+        "onlineImageQueries": "${${fuzzyTitle}}",
+        "imagePool": "${fuzzyTitle}",
+        "userAccounts": {
+            "specifiedAccounts": null
+        },
+        "executable": {
+            "path": "",
+            "shortcutPassthrough": true,
+            "appendArgsToExecutable": true
+        },
+        "parserInputs": {
+            "glob": "**/${title}@(.sh|.SH|.desktop|.DESKTOP)"
+        },
+        "titleFromVariable": {
+            "limitToGroups": "",
+            "caseInsensitiveVariables": false,
+            "skipFileIfVariableWasNotFound": false,
+            "tryToMatchTitle": false
+        },
+        "fuzzyMatch": {
+            "replaceDiacritics": true,
+            "removeCharacters": true,
+            "removeBrackets": true
+        },
+        "controllers": {
+            "ps4": null,
+            "ps5": null,
+            "xbox360": null,
+            "xboxone": null,
+            "switch_joycon_left": null,
+            "switch_joycon_right": null,
+            "switch_pro": null,
+            "neptune": null
+        },
+        "imageProviderAPIs": {
+            "SteamGridDB": {
+                "nsfw": false,
+                "humor": false,
+                "styles": [],
+                "stylesHero": [],
+                "stylesLogo": [],
+                "stylesIcon": [],
+                "imageMotionTypes": [
+                    "static"
+                ]
+            }
+        },
+        "defaultImage": {
+            "tall": null,
+            "long": null,
+            "hero": null,
+            "logo": null,
+            "icon": null
+        },
+        "localImages": {
+            "tall": null,
+            "long": null,
+            "hero": null,
+            "logo": null,
+            "icon": null
+        },
+        "parserId": "168816977280299277",
+        "version": 15
+    }
+    ```
+5. Open Steam ROM Manager, toggle the `Decompilations` parser and generate an app list to add your games to Steam
+
+***
+
+## How to Update Decompilations and Reverse Engineered PC Ports
+
+This section specifically applies to: 
+
+- [Render96ex](#render96ex)
+- [Super Mario 64 Plus](#super-mario-64-plus)
+- [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+- [Super Mario Bros](#super-mario-bros)
+- [Super Mario Bros: The Lost Levels](#super-mario-bros-the-lost-levels)
+- [Super Mario World](#super-mario-world)
+- [Super Metroid](#super-metroid)
+- [Super Metroid Redux](#super-metroid-redux)
+- [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+
+1. In the respective folder, open a terminal and enter:
+    * `git pull origin main`
+    * If this does not work, try:
+        * `git pull origin master`   
+2. Resolve any conflicts
+    * If it states an ini file is in conflict, rename the pre-existing ini file and add a `.bak` at the end of the file name
+        * For example: `smw.ini.bak`  
+3. Rebuild the game
+    * You may reference the various sections to re-build the game. The steps will be identical 
 
 
 ***
@@ -743,4 +963,66 @@ Prerequisites:
 
 Link: https://gist.github.com/WingofaGriffin/3202698447ca2452a9431137cfc18d21
 
+*** 
+
+## Emulation Related Games
+[Back to the Top](#third-party-emulation-table-of-contents)
+
 ***
+
+## AM2R
+
+## What is AM2R?
+
+"It is an unofficial remake of the 1991 Game Boy game Metroid II: Return of Samus in the style of Metroid: Zero Mission (2004)."
+
+Source: https://en.wikipedia.org/wiki/AM2R
+
+## How to Play AM2R
+
+**Note:** You will need a copy of `AM2R_1_1.zip`, this section will not cover how to obtain that file
+
+1. In Desktop Mode, open Discover
+2. Search for AM2R
+3. Download AM2R
+4. Open AM2R and click the big `Download` button on the main screen
+5. Select `Select AM2R_1_1.zip`, select your file, and play the game
+
+***
+
+## PokeMMO
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+**Note:** You will need a legal copy of the following games:
+
+* Pokemon Black or Pokemon White
+* Optional: 
+    * Pokemon Fire Red
+    * Pokemon Platinum
+    * Pokemon Emerald
+    * Pokemon HeartGold or Pokemon SoulSilver
+
+# How to Install PokeMMO
+
+1. In `/home/deck/Games`, create a `PokeMMO` folder
+2. In `/home/deck/Games/PokeMMO`, create a `jdk` folder
+3. Download Java OpenJDK: https://jdk.java.net/19/ to `/home/deck/Games/PokeMMO`
+   1. Download `Linux / x64 	tar.gz (sha256) 	195931906`
+4. Download PokeMMO: https://pokemmo.com/downloads/linux/ to `/home/deck/Games/PokeMMO`
+   1. Under `Other Distributions`, click `Download the Client`
+5. Extract `PokeMMO-Client.zip` in `/home/deck/Games/PokeMMO`
+   1. ![image](https://user-images.githubusercontent.com/108900299/215299506-ef39e81d-989a-4f79-9865-4b0fbe8dba42.png)
+6. Extract `openjdk-19.0.2_linux-x64_bin.tar.gz` to `/home/deck/Games/PokeMMO/jdk`
+   1. If the `.tar.gz` creates a subfolder, move the contents out directly into `/home/deck/Games/PokeMMO/jdk`
+   2. ![image](https://user-images.githubusercontent.com/108900299/215299685-351108f5-4645-4316-8640-2f0e390532f2.png)
+7. To launch the game, open `Konsole` and enter: `/home/deck/Games/PokeMMO/jdk/bin/java -jar PokeMMO.exe -cp com.pokeemu.client.Client`
+
+# How to add PokeMMO to Steam
+
+1. In `/home/deck/Games/PokeMMO`, right click `PokeMMO.exe` and click `Add to Steam`
+2. In Desktop Mode, open Steam, locate `PokeMMO.exe`, click the `Gear` icon, and click `Properties`
+3. On the `Shortcut` tab, remove the text in the `Target` field
+4. In the `Target` field, enter `/home/deck/Games/PokeMMO/jdk/bin/java -jar PokeMMO.exe -cp com.pokeemu.client.Client`
+   1. ![image](https://user-images.githubusercontent.com/108900299/215299864-8e8ecad1-64a1-4e9b-a730-60cc0550dc10.png)
+5. (Optional) Remove `.exe` from the Shortcut field at the top
+   1. ![image](https://user-images.githubusercontent.com/108900299/215299867-a026f1e9-4f46-484f-b571-389c30b09e8b.png)
