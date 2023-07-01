@@ -736,8 +736,8 @@ This section will use a simple script file to launch the various decompilations 
 3. Enter the following:
     ```
     #!/bin/sh
-    cd /path/to/game
-    /path/to/gameexecutable
+    "cd /path/to/game"
+    "/path/to/gameexecutable"
     ```
 4. Edit the path to where your game executable is located
 
@@ -776,7 +776,7 @@ cd "/home/deck/Applications/Distrobox/sm"
 3. Enter the following:
     ```
     #!/bin/sh
-    /path/to/gameexecutable
+    "/path/to/gameexecutable"
     ```
 4. Edit the path to where your game executable is located
 
@@ -784,7 +784,7 @@ For example:
 
 ```
 #!/bin/sh
-/home/deck/Applications/OpenGoal/gk
+"/home/deck/Applications/OpenGoal/gk"
 ```
 
 ### How to Utilize Script Files with EmulationStation-DE
