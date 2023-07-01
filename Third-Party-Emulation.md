@@ -29,6 +29,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 
 3. [Emulation Related Games](#emulation-related-games)
     - [AM2R](#am2r) 
+    - [PokeMMO](#pokemmo) 
 
 
 ***
