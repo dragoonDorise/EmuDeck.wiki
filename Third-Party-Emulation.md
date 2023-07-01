@@ -791,6 +791,7 @@ This section will use a simple script file to launch the various decompilations 
 - [Super Mario World](#super-mario-world)
 - [Super Metroid](#super-metroid)
 - [Super Metroid Redux](#super-metroid-redux)
+- [Cannonball OutRun Engine](#user-content-cannonball---outrun-engine)
 
 1. In a folder of your choice, create a text file and give it a descriptive name (matching the game name typically) with a `.sh` file extension
     * For example: `Super Metroid.sh` or `The Legend of Zelda: A Link to the Past.sh`
