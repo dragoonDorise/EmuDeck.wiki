@@ -110,6 +110,8 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 Source: https://github.com/Render96/Render96ex/wiki
 
+When you include the HD textures as part of this guide the whole Render96ex install will need 1.1GB of storage. This compares to less than 0.1 GB for the SM64Plus version of the game.
+
 ### Installing Prerequisites
 
 1. [Set up a Distrobox](#how-to-set-up-distrobox)
@@ -131,7 +133,7 @@ Source: https://github.com/Render96/Render96ex/wiki
 1. In `/home/deck/Applications/Distrobox/Render96ex/`, right click `Open Terminal Here`, enter:
    * `distrobox enter ubuntu`
 2. Enter: 
-   * `make -j4`
+   * `make -j4 TEXTURE_FIX=1`
 3. Wait for it to finish building
 4. To play Render96ex, open `sm64.us.f3dex2e` in `/home/deck/Applications/Distrobox/Render96ex/build/us_pc`
 
