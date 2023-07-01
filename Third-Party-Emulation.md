@@ -690,8 +690,8 @@ Source: https://opengoal.dev/
 
 ### Installing OpenGOAL
 
-1. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here
-2. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"
+1. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
+2. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
    * If you have spaces, you will need to use quotes around the ROM name
    * If you placed your ROM in another directory, you will need to enter the full path
         * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
