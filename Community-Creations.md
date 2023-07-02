@@ -24,7 +24,7 @@
                * [Wiimote Motion Controls With Nunchuck](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-nunchuck)
                * [Wiimote Motion Controls With No Attachment](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#wiimote-motion-controls-with-no-attachment)
                * [Super Mario Galaxy 1 and 2](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#super-mario-galaxy-1-and-2)
-               * [Dolphin Config 4](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
+               * [Gyro Steam Deck on Dolphin](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-4)
                * [Dolphin Config 5](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#dolphin-config-5)
 
 2. [Special Game Configurations](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#special-game-configurations)
@@ -1270,7 +1270,7 @@ Credit: `Jigs`
 ***
 
 
-### Gyro SteamDeck on Dolphin
+### Gyro Steam Deck on Dolphin
 [Back to the Top](https://github.com/dragoonDorise/EmuDeck/wiki/community-creations#community-creations-table-of-contents)
 
 Credit: [_punto16_](https://github.com/punto16)
