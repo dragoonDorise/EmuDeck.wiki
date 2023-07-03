@@ -45,7 +45,11 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
-Cemu is a fairly straight-forward emulator to set up, _if_ you use decrypted ROMs. Place your ROMs in `Emulation/roms/wiiu/roms`. No additional setup is required. Read the [Configuration](#cemu-proton-configuration) section to learn more about Cemu and its folder locations. 
+Cemu is a fairly straight-forward emulator to set up, _if_ you use decrypted ROMs. Place your ROMs in `Emulation/roms/wiiu/roms`. **Do not** install your games. No additional setup is required. 
+
+Read the [Configuration](#cemu-proton-configuration) section to learn more about Cemu and its folder locations. 
+
+For updates and DLC, read [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates).  
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Wii U ROMs:
 
@@ -110,7 +114,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 * ROM Location: `Emulation/roms/wiiu/roms` 
    * Note the second `roms` folder in the path. 
    * Do not put DLC / update files in the ROM path. Refer to [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates) for DLC and updates. 
-   * Place your game ROMs here, do not install your game ROMs
+   * Place your game ROMs here, **do not** install your game ROMs
 * `keys.txt` Location: `Emulation/roms/wiiu`
    * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
    * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
