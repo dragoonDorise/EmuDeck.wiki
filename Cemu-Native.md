@@ -118,7 +118,7 @@ _If_ you intend on using encrypted ROMs, proceed to the [Setting up Cemu Questio
 * ROM Location: `Emulation/roms/wiiu/roms` 
     * Note the second `roms` folder in the path. 
     * Do not put DLC / update files in the ROM path. Refer to [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates)
-    * Place your game ROMs here, do not install your game ROMs
+    * Place your game ROMs here, **do not** install your game ROMs
 * `keys.txt` Location: `/home/deck/.local/share/Cemu/`
     * The `keys.txt` is only necessary if the Wii U ROM is encrypted.
     * `keys.txt` needs to contain keys (one key per game) that must be dumped from a Wii U console. Any other method of obtaining keys is piracy and cannot be discussed here or on the EmuDeck discord.
