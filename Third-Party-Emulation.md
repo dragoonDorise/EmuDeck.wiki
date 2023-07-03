@@ -334,7 +334,22 @@ sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
 3. To play Ship of Harkinian, open `soh.AppImage`
 
 
+### How to Install Custom Textures and Mods
 
+**Texture Pack and Mod Sources**
+
+__This list is not exhaustive__
+
+* https://gamebanana.com/games/16121
+
+**How to Install Custom Textures and Mods**
+
+1. In your Ship of Harkinian folder, create a `mods` folder, all lowercase
+    * `/home/deck/Applications/ShipofHarkinian` if you used the folders in the above guide
+    * **Casing matters**
+2. Place your mods or textures directly into this folder. Mods or textures typically have a `.otr` file extension
+    * If you have a `.rar` or `.zip` file, you will need to extract it first 
+3. Depending on the mod or texture pack, you may need to enable it in game as well. Refer to the mod or texture pack for any additional instructions
 
 ***
     
@@ -1115,3 +1130,4 @@ Source: https://en.wikipedia.org/wiki/AM2R
 8. In Desktop Mode, right click `PokeMMO.sh`, click `Add to Steam`
     * Alternatively, use the Steam ROM Manager parser here: [How to Utilize Script Files with Steam ROM Manager](#how-to-utilize-script-files-with-steam-rom-manager) to add it to Steam
 
+***
