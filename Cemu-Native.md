@@ -47,7 +47,11 @@ Proton Cemu: <img src="https://user-images.githubusercontent.com/108900299/22676
 
 **IMPORTANT:** Cemu is shifting away from encrypted ROMs (WUX, WUD). It is strongly recommended you use decrypted ROMs (Loadiine, WUA). Decrypted ROMs do not need any additional configuration and should launch without any issue.
 
-Cemu is a fairly straight-forward emulator to set up, _if_ you use decrypted ROMs. Place your ROMs in `Emulation/roms/wiiu/roms`. No additional setup is required. Read the [Configuration](#cemu-native-configuration) section to learn more about Cemu and its folder locations. 
+Cemu is a fairly straight-forward emulator to set up, _if_ you use decrypted ROMs. Place your ROMs in `Emulation/roms/wiiu/roms`. **Do not** install your games. No additional setup is required. 
+
+Read the [Configuration](#cemu-proton-configuration) section to learn more about Cemu and its folder locations. 
+
+For updates and DLC, read [How to Manage DLC and Updates](#how-to-manage-dlc-and-updates).  
 
 To launch your ROMs in game mode, use Steam ROM Manager and use one of the following parsers to play your Wii U ROMs:
 
