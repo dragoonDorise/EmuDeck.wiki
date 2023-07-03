@@ -43,7 +43,7 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 ## How to Set up Distrobox
 [Back to the Top](#third-party-emulation-table-of-contents)
 
-Many of the decompilations and reverse engineered PC ports must be compiled. To compile on the Steam Deck can be a bit tricky. Distrobox is one solution to make compiling these easy to do and any changes made within a Distrobox are retained on SteamOS updates.
+Many of the decompilations and reverse engineered PC ports must be compiled. Compiling on the Steam Deck can be a bit tricky. Distrobox is one solution to make compiling these easy to do and any changes made within a Distrobox are retained on SteamOS updates.
 
 This section will go over setting up a Distrobox, which you will utilize throughout this page.
 
