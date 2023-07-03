@@ -7,20 +7,23 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 # Third Party Emulation Table of Contents
 
 1. [Decompilations and Reverse Engineered PC Ports](#decompilations-and-reverse-engineered-pc-ports)
-    - [How to Set up Distrobox](#how-to-set-up-distrobox)
-    - [Render96ex](#render96ex)
-    - [Super Mario 64 Plus](#super-mario-64-plus)
-    - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
-    - [Super Mario Bros](#super-mario-bros)
-    - [Super Mario Bros: The Lost Levels](#super-mario-bros-the-lost-levels)
-    - [Super Mario World](#super-mario-world)
-    - [Super Metroid](#super-metroid)
-    - [Super Metroid Redux](#super-metroid-redux)
-    - [Cannonball OutRun Engine](#user-content-cannonball---outrun-engine)
-    - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
-    - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
-    - [How to Add Decompilations and Reverse Engineered PC Ports to Steam](#how-to-add-decompilations-and-reverse-engineered-pc-ports-to-steam)
-    - [How to Update Decompilations and Reverse Engineered PC Ports](#how-to-update-decompilations-and-reverse-engineered-pc-ports)
+    - [Getting Started with Decompilations and Reverse Engineered PC Ports](#getting-started-with-decompilations-and-reverse-engineered-pc-ports)
+        - [How to Set up Distrobox](#how-to-set-up-distrobox)
+    - [Games](#games)
+        - [Cannonball OutRun Engine](#user-content-cannonball---outrun-engine)
+        - [OpenGOAL: Jak and Dexter: The Precursor Legacy](#opengoal-jak-and-dexter-the-precursor-legacy)
+        - [Render96ex](#render96ex)
+        - [Ship of Harkinian: Ocarina of Time](#ship-of-harkinian-ocarina-of-time)
+        - [Super Mario 64 Plus](#super-mario-64-plus)
+        - [Super Mario Bros](#super-mario-bros)
+        - [Super Mario Bros: The Lost Levels](#super-mario-bros-the-lost-levels)
+        - [Super Mario World](#super-mario-world)
+        - [Super Metroid](#super-metroid)
+        - [Super Metroid Redux](#super-metroid-redux)
+        - [zelda3: A Link to the Past](#zelda3-a-link-to-the-past)
+    - [General Maintenance](#general-maintenance)
+        - [How to Add Decompilations and Reverse Engineered PC Ports to Steam](#how-to-add-decompilations-and-reverse-engineered-pc-ports-to-steam)
+        - [How to Update Decompilations and Reverse Engineered PC Ports](#how-to-update-decompilations-and-reverse-engineered-pc-ports)
 
 2. [Emulators](#emulators)
     - [BlueMaxima's Flashpoint](#bluemaximas-flashpoint)
@@ -36,6 +39,11 @@ The guides on this page are not officially supported by EmuDeck. Many require so
 ***
 
 ## Decompilations and Reverse Engineered PC Ports
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+***
+
+## Getting Started with Decompilations and Reverse Engineered PC Ports
 [Back to the Top](#third-party-emulation-table-of-contents)
 
 ***
@@ -100,6 +108,120 @@ export PATH=$PATH:$HOME/.local/podman/bin
 
 ***
 
+## Games
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+***
+
+## Cannonball - OutRun Engine
+[Back to the Top](#third-party-emulation-table-of-contents)
+   
+### How to Build Cannonball on the Steam Deck
+
+### What is this?
+
+`CannonBall is a souped-up game engine for the OutRun arcade game.`
+
+Source: https://github.com/djyt/cannonball
+
+### Installing Prerequisites
+
+1. [Set up a Distrobox](#how-to-set-up-distrobox)
+2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
+3. Enter the following: 
+   * `sudo apt install -y sdl2-dev libboost-dev cmake make`
+
+### Setting Up Cannonball
+
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
+
+1. In `/home/deck/Applications`, create a `Distrobox` folder
+2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
+   * `git clone --recursive https://github.com/djyt/cannonball.git`
+4. A `cannonball` folder will be created, `
+5. You  will add your ROM files will be added after the build is finished
+
+### Building Cannonball
+
+1. In `/home/deck/Applications/Distrobox/cannonball`, right click `Open Terminal Here`, enter:
+   * `distrobox enter ubuntu`
+2. Enter: 
+   * `mkdir build`
+   * `mkdir roms`
+   * `cd build`
+   * `cmake --fresh -DTARGET=linux.cmake -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE="Release" -S ../cmake/`
+  * `make -j4 VERBOSE=1`
+3. Wait for it to finish building
+
+### Providing ROM Files for Super Cannonball
+
+You must provide particular versions of the OutRun ROM files to run Cannonball. OutRun Revision B Roms need to unpacked into the cannonball/build/roms folder. The [cannonball/roms/roms.txt](https://raw.githubusercontent.com/djyt/cannonball/master/roms/roms.txt) file lists the expected file names to help you check that you have unpacked the correct files. 
+
+The location of suitable files cannot be linked here because they are copyright. When you have a suitable archive unpack it so that the files are directly in cannonball/build/roms and not in any subdirectory.
+
+### How to Configure Cannonball
+
+See the Cannonball manual: 
+`https://github.com/djyt/cannonball/wiki/Cannonball-Manual`
+
+No particular reconfiguration is needed for the Steam Deck. The game will default to 16:9 widescreen, and has no 16:10 mode, so there will be small black bars at the top and bottom of the SteamDeck screen. Options can be changed inside the Cannonball UI.
+
+### How to Run Cannonball
+
+   * `cd ~/Applications/distrobox/cannonball/build`
+   * `./cannonball`
+
+***
+
+## OpenGOAL: Jak and Dexter: The Precursor Legacy
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+### What is OpenGOAL?
+
+`OpenGOAL is an unofficial port of Jak and Daxter: The Precursor Legacy for Windows and Linux.`
+
+Source: https://opengoal.dev/
+
+### Setting up OpenGOAL
+
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
+
+1. In `/home/deck/Applications`, create an `OpenGOAL` folder
+2. Download the latest `tar.gz` from here: https://github.com/open-goal/jak-project/releases/tag/v0.1.32 and place it in the folder you created in Step 1
+   * Example: Download `opengoal-linux-v0.1.32.tar.gz `
+       * The version number may be different depending on when you are reading this
+3. Right click the `tar.gz` file and click `Extract archive here`
+   * This will make it easier to apply updates. When an update is released, you can overwrite the files in this directory
+4. Place your `Jak and Daxter: The Precursor Legacy` in `/home/deck/Applications/OpenGOAL`
+   * If you use EmuDeck, you may also place it in `Emulation/roms/ps2`
+
+
+### Installing OpenGOAL
+
+1. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
+2. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
+   * If you have spaces, you will need to use quotes around the ROM name
+   * If you placed your ROM in another directory, you will need to enter the full path
+        * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
+3. To play `Jak and Daxter: The Precursor Legacy`, open `/home/deck/Applications/OpenGOAL/gk`
+
+### How to Install Custom Textures
+
+**Note:** After placing your custom textures, you will need to run the extractor again, some steps will be identical to the previous section. 
+
+1. Download the custom textures from the pinned comment on this Youtube Video: https://www.youtube.com/watch?v=lX1gBO1INZ4 to your `/home/deck/Downloads` folder
+2. Right click `texture_replacements.zip` and click `Extract archive here, autodetect subfolder`
+3. Move the extracted `texture_replacements` folder to `/home/deck/Applications/OpenGOAL/data`
+4. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
+5. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
+   * If you have spaces, you will need to use quotes around the ROM name
+   * If you placed your ROM in another directory, you will need to enter the full path
+      * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
+6. Wait
+7. Your custom textures will now be installed
+
+***
+
 ## Render96ex
 [Back to the Top](#third-party-emulation-table-of-contents)
 
@@ -121,7 +243,7 @@ When you include the HD textures as part of this guide the whole Render96ex inst
 
 ## Setting Up Render96ex
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -159,6 +281,62 @@ When you include the HD textures as part of this guide the whole Render96ex inst
 
 
 ***
+
+## Ship of Harkinian: Ocarina of Time 
+[Back to the Top](#third-party-emulation-table-of-contents)
+
+### What is Ship of Harkinian?
+
+An unofficial PC port of The Legend of Zelda Ocarina of Time
+
+Source: https://www.shipofharkinian.com/
+
+### Supported Legend of Zelda: Ocarina of Time ROMs
+
+**Note:** You will need one of the following ROMs before you can proceed with the tutorial
+
+#### Ocarina of Time Debug PAL GC (not Master Quest)
+> Currently the recommended option
+```
+Build team: `zelda@srd022j`
+Build date: `03-02-21 00:49:18` (year-month-day)
+sha1: cee6bc3c2a634b41728f2af8da54d9bf8cc14099
+```
+#### Ocarina of Time PAL GameCube
+> May lead to crashes and instability
+```
+sha1: 0227d7c0074f2d0ac935631990da8ec5914597b4
+```
+#### Ocarina of Time Debug PAL GC MQ (Dungeons will be Master Quest)
+```
+Build team: `zelda@srd022j`
+Build date: `03-02-21 00:16:31` (year-month-day)
+sha1: 079b855b943d6ad8bd1eb026c0ed169ecbdac7da (Produced by decomp)
+sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
+```
+
+### Setting up Ship of Harkinian
+
+**Note:** The following folder locations are recommendations. You can choose a different folder location.
+
+1. In `/home/deck/Applications`, create a `ShipofHarkinian` folder
+2. Download the latest version of `Ship of Harkinian`: https://www.shipofharkinian.com/ to the folder you created in Step 1
+   * Download links are only available from their Discord
+   * Download the `Linux / SteamDeck (Perfomance Build)`
+3. Right click the downloaded zip file and click `Extract archive here, detect subfolder`
+4. Move the `soh.AppImage` to `/home/deck/Applications/ShipofHarkinian`
+5. Right click `soh.AppImage`, click `Properties`, click `Permissions`, check `Is Executable`
+
+### Installing Ship of Harkinian
+
+1. Place your `The Legend of Zelda: Ocarina of Time` ROM in `/home/deck/Applications/ShipofHarkinian`
+2. Open `soh.AppImage`, wait
+3. To play Ship of Harkinian, open `soh.AppImage`
+
+
+
+
+***
     
 ## Super Mario 64 Plus 
 [Back to the Top](#third-party-emulation-table-of-contents)
@@ -180,7 +358,7 @@ Source: https://github.com/MorsGames/sm64plus
 
 ### Setting Up Super Mario 64 Plus
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -230,97 +408,6 @@ Source: https://github.com/MorsGames/sm64plus
 
 ***
 
-## zelda3: A Link to the Past 
-[Back to the Top](#third-party-emulation-table-of-contents)
-
-### How to Compile zelda3 on the Steam Deck
-
-### What is zelda3?
-
-`A reverse engineered clone of Zelda 3 - A Link to the Past.`
-
-Source: https://github.com/snesrev/zelda3
-
-### Installing Prerequisites
-
-1. [Set up a Distrobox](#how-to-set-up-distrobox)
-2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-3. Enter the following commands one at a time: 
-   * `sudo apt install libsdl2-dev python3-pip make`
-   * `python3 -m pip install --upgrade pip pillow pyyaml`
-
-### How to Set Up zelda3
-
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
-
-1. In `/home/deck/Applications`, create a `Distrobox` folder
-2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
-   * `git clone https://github.com/snesrev/zelda3`
-4. A `zelda3` folder will be created, place your US Link to the Past ROM in `/home/deck/Applications/zelda3/tables`
-   * SHA256 Hash: `66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb`
-   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
-5. Rename the Link to the Past ROM to `zelda3.sfc`
-
-### How to Build zelda3
-
-1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
-   * `distrobox enter ubuntu`
-2. Enter: 
-   * `make`
-3. Wait for it to finish building
-4. To play zelda3, open `zelda3` in `/home/deck/Applications/Distrobox/zelda3/`
-
-### How to Configure zelda3
-
-1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
-2. Customize settings
-
-**Recommended** 
-
-* Set `ExtendedAspectRatio` to `16:10`
-* Set `Fullscreen` to `1`
-
-### How to Customize Sprites
-
-1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
-   * `git clone --recursive https://github.com/snesrev/sprites-gfx.git`
-2. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
-3. Remove the `#` at the beginning of this line: `# LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr`
-4. Replace `megaman-x.2.zspr` with the sprite of your choice
-
-For a full list of sprites, visit: http://alttp.mymm1.com/sprites/
-
-#### To find the file name to place in zelda3.ini
-
-1. On http://alttp.mymm1.com/sprites/, right click the link above the sprite you would like to use, click `Copy Link`
-2. In a new tab, paste the URL
-   * If you press enter, it will download the sprite
-3. The sprite file name will be at the end of the URL
-4. Example (Crewmate): https://alttpr-assets.s3.us-east-2.amazonaws.com/crewmate.2.zspr
-5. In `zelda3.ini`, replace `megaman-x.2.zspr` at the end: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr` with `crewmate2.zspr`
-6. Example: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/crewmate2.zspr`
-
-
-### How to Enable MSU1 CD Soundtrack Files
-
-Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past
-
-**Example**
-
-
-1.  Download `Alternative New Soundtrack For Randomizers by JUD6MENT (updated: Sep 27, 2021)` from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past to your `/home/deck/Downloads` folder
-2. Right click `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021).zip`, click `Extract archive here, autodetect subfolder`
-3. Rename the newly extracted `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021)` folder to `msu`
-   * `msu` is case sensitive
-4. Move the `msu` folder to `/home/deck/Applications/Distrobox/zelda3/`
-5. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
-6. Edit the line: `EnableMSU = false` so it instead writes: `EnableMSU = true`
-7. MSU1 CD Soundtrack Files are now enabled
-
-
-
-***
-
 ## Super Mario Bros
 [Back to the Top](#third-party-emulation-table-of-contents)
 
@@ -344,7 +431,7 @@ Source: https://github.com/snesrev/smw/tree/smb1
 
 ### How to Set Up Super Mario Bros
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -415,7 +502,7 @@ Source: https://github.com/snesrev/smw
 
 ### How to Set Up Super Mario Bros: The Lost Levels
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -483,7 +570,7 @@ Source: https://github.com/snesrev/smw
 
 ### How to Set Up Super Mario World
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -533,7 +620,7 @@ Source: https://github.com/snesrev/sm
 
 ### Setting Up Super Metroid
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -584,7 +671,7 @@ Source: https://github.com/snesrev/sm
 
 ### Setting Up Super Metroid Redux
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
@@ -608,168 +695,99 @@ Source: https://github.com/snesrev/sm
 
 *** 
 
-## Cannonball - OutRun Engine
+## zelda3: A Link to the Past 
 [Back to the Top](#third-party-emulation-table-of-contents)
-   
-### How to Build Cannonball on the Steam Deck
 
-### What is this?
+### How to Compile zelda3 on the Steam Deck
 
-`CannonBall is a souped-up game engine for the OutRun arcade game.`
+### What is zelda3?
 
-Source: https://github.com/djyt/cannonball
+`A reverse engineered clone of Zelda 3 - A Link to the Past.`
+
+Source: https://github.com/snesrev/zelda3
 
 ### Installing Prerequisites
 
 1. [Set up a Distrobox](#how-to-set-up-distrobox)
 2. Enter the distrobox by opening Konsole and entering: `distrobox enter ubuntu`
-3. Enter the following: 
-   * `sudo apt install -y sdl2-dev libboost-dev cmake make`
+3. Enter the following commands one at a time: 
+   * `sudo apt install libsdl2-dev python3-pip make`
+   * `python3 -m pip install --upgrade pip pillow pyyaml`
 
-### Setting Up Cannonball
+### How to Set Up zelda3
 
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
 
 1. In `/home/deck/Applications`, create a `Distrobox` folder
 2. In the `Distrobox` folder, right click `Open Terminal Here`, enter:
-   * `git clone --recursive https://github.com/djyt/cannonball.git`
-4. A `cannonball` folder will be created, `
-5. You  will add your ROM files will be added after the build is finished
+   * `git clone https://github.com/snesrev/zelda3`
+4. A `zelda3` folder will be created, place your US Link to the Past ROM in `/home/deck/Applications/zelda3/tables`
+   * SHA256 Hash: `66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb`
+   * To locate your SHA256 Hash, right click your ROM, click `Properties`, click `Checksums`, click `Calculate` to the left of `SHA1` and compare it to the above hash. If it is a match, you have a valid ROM
+5. Rename the Link to the Past ROM to `zelda3.sfc`
 
-### Building Cannonball
+### How to Build zelda3
 
-1. In `/home/deck/Applications/Distrobox/cannonball`, right click `Open Terminal Here`, enter:
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
    * `distrobox enter ubuntu`
 2. Enter: 
-   * `mkdir build`
-   * `mkdir roms`
-   * `cd build`
-   * `cmake --fresh -DTARGET=linux.cmake -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE="Release" -S ../cmake/`
-  * `make -j4 VERBOSE=1`
+   * `make`
 3. Wait for it to finish building
+4. To play zelda3, open `zelda3` in `/home/deck/Applications/Distrobox/zelda3/`
 
-### Providing ROM Files for Super Cannonball
+### How to Configure zelda3
 
-You must provide particular versions of the OutRun ROM files to run Cannonball. OutRun Revision B Roms need to unpacked into the cannonball/build/roms folder. The [cannonball/roms/roms.txt](https://raw.githubusercontent.com/djyt/cannonball/master/roms/roms.txt) file lists the expected file names to help you check that you have unpacked the correct files. 
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+2. Customize settings
 
-The location of suitable files cannot be linked here because they are copyright. When you have a suitable archive unpack it so that the files are directly in cannonball/build/roms and not in any subdirectory.
+**Recommended** 
 
-### How to Configure Cannonball
+* Set `ExtendedAspectRatio` to `16:10`
+* Set `Fullscreen` to `1`
 
-See the Cannonball manual: 
-`https://github.com/djyt/cannonball/wiki/Cannonball-Manual`
+### How to Customize Sprites
 
-No particular reconfiguration is needed for the Steam Deck. The game will default to 16:9 widescreen, and has no 16:10 mode, so there will be small black bars at the top and bottom of the SteamDeck screen. Options can be changed inside the Cannonball UI.
+1. In `/home/deck/Applications/Distrobox/zelda3/`, right click `Open Terminal Here`, enter:
+   * `git clone --recursive https://github.com/snesrev/sprites-gfx.git`
+2. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+3. Remove the `#` at the beginning of this line: `# LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr`
+4. Replace `megaman-x.2.zspr` with the sprite of your choice
 
-### How to Run Cannonball
+For a full list of sprites, visit: http://alttp.mymm1.com/sprites/
 
-   * `cd ~/Applications/distrobox/cannonball/build`
-   * `./cannonball`
+#### To find the file name to place in zelda3.ini
 
-***
+1. On http://alttp.mymm1.com/sprites/, right click the link above the sprite you would like to use, click `Copy Link`
+2. In a new tab, paste the URL
+   * If you press enter, it will download the sprite
+3. The sprite file name will be at the end of the URL
+4. Example (Crewmate): https://alttpr-assets.s3.us-east-2.amazonaws.com/crewmate.2.zspr
+5. In `zelda3.ini`, replace `megaman-x.2.zspr` at the end: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/megaman-x.2.zspr` with `crewmate2.zspr`
+6. Example: `LinkGraphics = sprites-gfx/snes/zelda3/link/sheets/crewmate2.zspr`
 
-## Ship of Harkinian: Ocarina of Time 
-[Back to the Top](#third-party-emulation-table-of-contents)
 
-### What is Ship of Harkinian?
+### How to Enable MSU1 CD Soundtrack Files
 
-An unofficial PC port of The Legend of Zelda Ocarina of Time
+Choose a soundtrack from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past
 
-Source: https://www.shipofharkinian.com/
+**Example**
 
-### Supported Legend of Zelda: Ocarina of Time ROMs
 
-**Note:** You will need one of the following ROMs before you can proceed with the tutorial
-
-#### Ocarina of Time Debug PAL GC (not Master Quest)
-> Currently the recommended option
-```
-Build team: `zelda@srd022j`
-Build date: `03-02-21 00:49:18` (year-month-day)
-sha1: cee6bc3c2a634b41728f2af8da54d9bf8cc14099
-```
-#### Ocarina of Time PAL GameCube
-> May lead to crashes and instability
-```
-sha1: 0227d7c0074f2d0ac935631990da8ec5914597b4
-```
-#### Ocarina of Time Debug PAL GC MQ (Dungeons will be Master Quest)
-```
-Build team: `zelda@srd022j`
-Build date: `03-02-21 00:16:31` (year-month-day)
-sha1: 079b855b943d6ad8bd1eb026c0ed169ecbdac7da (Produced by decomp)
-sha1: 50bebedad9e0f10746a52b07239e47fa6c284d03 (Alternate)
-```
-
-### Setting up Ship of Harkinian
-
-**Note:** The following folder locations are recommendations. You can choose a different folder location.
-
-1. In `/home/deck/Applications`, create a `ShipofHarkinian` folder
-2. Download the latest version of `Ship of Harkinian`: https://www.shipofharkinian.com/ to the folder you created in Step 1
-   * Download links are only available from their Discord
-   * Download the `Linux / SteamDeck (Perfomance Build)`
-3. Right click the downloaded zip file and click `Extract archive here, detect subfolder`
-4. Move the `soh.AppImage` to `/home/deck/Applications/ShipofHarkinian`
-5. Right click `soh.AppImage`, click `Properties`, click `Permissions`, check `Is Executable`
-
-### Installing Ship of Harkinian
-
-1. Place your `The Legend of Zelda: Ocarina of Time` ROM in `/home/deck/Applications/ShipofHarkinian`
-2. Open `soh.AppImage`, wait
-3. To play Ship of Harkinian, open `soh.AppImage`
-
+1.  Download `Alternative New Soundtrack For Randomizers by JUD6MENT (updated: Sep 27, 2021)` from: https://www.zeldix.net/t791-the-legend-of-zelda-a-link-to-the-past to your `/home/deck/Downloads` folder
+2. Right click `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021).zip`, click `Extract archive here, autodetect subfolder`
+3. Rename the newly extracted `Zelda Alternative Soundtrack by JUD6MENT (update Sep-21-2021)` folder to `msu`
+   * `msu` is case sensitive
+4. Move the `msu` folder to `/home/deck/Applications/Distrobox/zelda3/`
+5. In `/home/deck/Applications/Distrobox/zelda3/`, right click `zelda3.ini`, click `Open with Kate` or a text editor of your choice
+6. Edit the line: `EnableMSU = false` so it instead writes: `EnableMSU = true`
+7. MSU1 CD Soundtrack Files are now enabled
 
 
 
 ***
 
-## OpenGOAL: Jak and Dexter: The Precursor Legacy
+## General Maintenance
 [Back to the Top](#third-party-emulation-table-of-contents)
-
-### What is OpenGOAL?
-
-`OpenGOAL is an unofficial port of Jak and Daxter: The Precursor Legacy for Windows and Linux.`
-
-Source: https://opengoal.dev/
-
-### Setting up OpenGOAL
-
-**Note:** The following folder locations are recommendations. You can choose a different folder location. 
-
-1. In `/home/deck/Applications`, create an `OpenGOAL` folder
-2. Download the latest `tar.gz` from here: https://github.com/open-goal/jak-project/releases/tag/v0.1.32 and place it in the folder you created in Step 1
-   * Example: Download `opengoal-linux-v0.1.32.tar.gz `
-       * The version number may be different depending on when you are reading this
-3. Right click the `tar.gz` file and click `Extract archive here`
-   * This will make it easier to apply updates. When an update is released, you can overwrite the files in this directory
-4. Place your `Jak and Daxter: The Precursor Legacy` in `/home/deck/Applications/OpenGOAL`
-   * If you use EmuDeck, you may also place it in `Emulation/roms/ps2`
-
-
-### Installing OpenGOAL
-
-1. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
-2. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
-   * If you have spaces, you will need to use quotes around the ROM name
-   * If you placed your ROM in another directory, you will need to enter the full path
-        * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
-3. To play `Jak and Daxter: The Precursor Legacy`, open `/home/deck/Applications/OpenGOAL/gk`
-
-### How to Install Custom Textures
-
-**Note:** After placing your custom textures, you will need to run the extractor again, some steps will be identical to the previous section. 
-
-1. Download the custom textures from the pinned comment on this Youtube Video: https://www.youtube.com/watch?v=lX1gBO1INZ4 to your `/home/deck/Downloads` folder
-2. Right click `texture_replacements.zip` and click `Extract archive here, autodetect subfolder`
-3. Move the extracted `texture_replacements` folder to `/home/deck/Applications/OpenGOAL/data`
-4. In `/home/deck/Applications/OpenGOAL`, right click, click `Open Terminal Here`
-5. Enter: `./extractor "NAMEOFJAKANDDEXTERROM"`
-   * If you have spaces, you will need to use quotes around the ROM name
-   * If you placed your ROM in another directory, you will need to enter the full path
-      * Example: If you placed it in your `Emulation/roms/ps2` folder on your SD card, the command will look like the following: `./extractor "/run/media/mmcblk0p1/Emulation/roms/ps2/NAMEOFJAKANDDEXTERROM"`
-6. Wait
-7. Your custom textures will now be installed
 
 ***
 
@@ -826,6 +844,8 @@ cd "/home/deck/Applications/Distrobox/sm"
 5. Click `Permissions`
 6. Check `Is Executable`
 7. Use `SuperMario64Plus.sh` to open SM64Plus
+8. In Desktop Mode, right click `SuperMario64Plus.sh`, click `Add to Steam`
+
 
 **For the following games:**
 
@@ -1065,25 +1085,35 @@ Source: https://en.wikipedia.org/wiki/AM2R
 
 ### How to Install PokeMMO
 
+**Note:** The following folder locations are recommendations. You may choose a different folder location. 
+
 1. In `/home/deck/Games`, create a `PokeMMO` folder
 2. In `/home/deck/Games/PokeMMO`, create a `jdk` folder
 3. Download Java OpenJDK: https://jdk.java.net/19/ to `/home/deck/Games/PokeMMO`
-   1. Download `Linux / x64 	tar.gz (sha256) 	195931906`
+    * Download `Linux / x64 	tar.gz (sha256) 	195931906`
 4. Download PokeMMO: https://pokemmo.com/downloads/linux/ to `/home/deck/Games/PokeMMO`
-   1. Under `Other Distributions`, click `Download the Client`
+    * Under `Other Distributions`, click `Download the Client`
 5. Extract `PokeMMO-Client.zip` in `/home/deck/Games/PokeMMO`
-   1. ![image](https://user-images.githubusercontent.com/108900299/215299506-ef39e81d-989a-4f79-9865-4b0fbe8dba42.png)
+    * <img src="https://user-images.githubusercontent.com/108900299/215299506-ef39e81d-989a-4f79-9865-4b0fbe8dba42.png" height="300">
 6. Extract `openjdk-19.0.2_linux-x64_bin.tar.gz` to `/home/deck/Games/PokeMMO/jdk`
-   1. If the `.tar.gz` creates a subfolder, move the contents out directly into `/home/deck/Games/PokeMMO/jdk`
-   2. ![image](https://user-images.githubusercontent.com/108900299/215299685-351108f5-4645-4316-8640-2f0e390532f2.png)
+    * If the `.tar.gz` creates a subfolder, move the contents out directly into `/home/deck/Games/PokeMMO/jdk`
+    * <img src="https://user-images.githubusercontent.com/108900299/215299685-351108f5-4645-4316-8640-2f0e390532f2.png" height="300">
 7. To launch the game, open `Konsole` and enter: `/home/deck/Games/PokeMMO/jdk/bin/java -jar PokeMMO.exe -cp com.pokeemu.client.Client`
 
 # How to add PokeMMO to Steam
 
-1. In `/home/deck/Games/PokeMMO`, right click `PokeMMO.exe` and click `Add to Steam`
-2. In Desktop Mode, open Steam, locate `PokeMMO.exe`, click the `Gear` icon, and click `Properties`
-3. On the `Shortcut` tab, remove the text in the `Target` field
-4. In the `Target` field, enter `/home/deck/Games/PokeMMO/jdk/bin/java -jar PokeMMO.exe -cp com.pokeemu.client.Client`
-   1. ![image](https://user-images.githubusercontent.com/108900299/215299864-8e8ecad1-64a1-4e9b-a730-60cc0550dc10.png)
-5. (Optional) Remove `.exe` from the Shortcut field at the top
-   1. ![image](https://user-images.githubusercontent.com/108900299/215299867-a026f1e9-4f46-484f-b571-389c30b09e8b.png)
+https://gist.githubusercontent.com/rawdatafeel/c499a7c8313067c2af4dc9afc785eed0/raw/c81ef659754832fb20295003d166e44d323aeae4/PokeMMO.sh
+
+1. Download attached `.sh` file
+   * Link: https://gist.githubusercontent.com/rawdatafeel/b3933e82b913175f2b7cad60f9c6f2b5/raw/0f7e619465a4349da98b5c7899a8e998037a9876/SuperMario64Plus.sh
+   * Right click anywhere on the page, click `Save Page As`
+   * **Note:** If you are using different folder locations, make sure to edit the above file and edit the paths
+2. Place in `/home/deck/Applications`
+3. Right click `PokeMMO.sh`
+4. Click `Properties`
+5. Click `Permissions`
+6. Check `Is Executable`
+7. Use `PokeMMO.sh` to open SM64Plus
+8. In Desktop Mode, right click `PokeMMO.sh`, click `Add to Steam`
+    * Alternatively, use the Steam ROM Manager parser here: [How to Utilize Script Files with Steam ROM Manager](#how-to-utilize-script-files-with-steam-rom-manager) to add it to Steam
+
