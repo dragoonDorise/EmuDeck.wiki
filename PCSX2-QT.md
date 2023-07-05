@@ -177,7 +177,7 @@ How to validate your ROMs: https://github.com/dragoonDorise/EmuDeck/wiki/frequen
 
 This usually means you haven't placed your bios in the right place.
 
-Where to place your BIOS: #configuration
+Where to place your BIOS: [Configuration](#configuration)
 
 ***
 
