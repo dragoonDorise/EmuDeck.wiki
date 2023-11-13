@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 ## Table of Contents
 * ### Getting Started with EmuDeck
     * [Home](https://github.com/dragoonDorise/EmuDeck/wiki)
