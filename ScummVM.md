@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # ScummVM is an application that allows you to play classic point-and-click adventure games and RPGs.
 
 Website: https://www.scummvm.org/
