@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # mGBA is a Nintendo Gameboy, Gameboy Color and Gameboy Advance emulator.
 
 Website: https://mgba.io/
