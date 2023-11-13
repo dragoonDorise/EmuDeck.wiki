@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # MAME is a multi-purpose emulation framework. Play arcade games and more. 
 
 Website: https://www.mamedev.org/
