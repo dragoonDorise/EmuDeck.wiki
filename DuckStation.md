@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # DuckStation is a Sony Playstation 1 emulator. 
 
 Website: https://www.duckstation.org/
