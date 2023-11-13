@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # File Management, learn how to manage your files like a wizard.
 
 ***
