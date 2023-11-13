@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # Cloud Services: Your Favorite Cloud Services on Steam Deck
 
 The Cloud Services Manager (CSM) handles two types of services:
