@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # EmuDeck Application 101: One Stop Shop for Emulation
 
 A breakdown of the EmuDeck application and how to use its full suite of features.
