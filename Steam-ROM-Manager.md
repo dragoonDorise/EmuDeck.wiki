@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # Steam ROM Manager is a tool to add ROMs as Non-Steam Game Shortcuts. 
 
 ## Introduction
