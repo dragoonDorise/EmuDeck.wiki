@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # Rosalie's Mupen GUI (RMG) is a Nintendo 64 Emulator.
 
 Github: https://github.com/Rosalie241/RMG
