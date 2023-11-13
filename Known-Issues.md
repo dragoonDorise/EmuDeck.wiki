@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # Known Issues: What's wrong with my emulator?!
 
 **Note:** Each section of this page includes the date it was added to this page in its header. 
