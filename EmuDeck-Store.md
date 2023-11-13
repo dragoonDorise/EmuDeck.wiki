@@ -1,3 +1,7 @@
+**THIS WIKI IS NO LONGER MAINTAINED. VISIT [https://emudeck.github.io/](https://emudeck.github.io/) FOR THE NEW EMUDECK WIKI.**
+
+***
+
 # EmuDeck Store: Install and discover homebrew games, retro games with a twist. 
 
 The EmuDeck store is a collection of free non-commercial games. 
