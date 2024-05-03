@@ -318,18 +318,6 @@ For a tutorial, watch one of the videos below:
 
 ***
 
-#### Themes: Classic and Deck
-
-https://user-images.githubusercontent.com/108900299/233528640-ad23cade-8311-41b0-9a5e-cbd719dca988.mp4
-
-***
-
-#### Themes: EmuDeck
-
-https://user-images.githubusercontent.com/108900299/233528935-21e97c15-d740-44d7-aa17-7683390da966.mp4
-
-***
-
 ## How to Fix a Mismatched Entry
 [Back to the Top](#steam-rom-manager-table-of-contents)
 
@@ -370,10 +358,6 @@ If your ROM is still not matching correctly, proceed to `Step Two: Create An Exc
 6. The new entry will be automatically applied and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
    * You can use the exceptions manager to delete or edit any of the changes you made
 
-Video Tutorial:
-
-https://user-images.githubusercontent.com/108900299/233472691-3d05fc7b-6b3b-4a88-94f0-c10d2df88d7d.mp4
-
 ***
 
 ### Method 2: Use the Exceptions Manager
@@ -395,11 +379,6 @@ To find your gameid:
 * Search your game on SteamGridDB (https://www.steamgriddb.com/), copy the numbers at the end of the URL. For example, `The Legend of Zelda: Breath of the Wild `'s SteamGridDB page is: https://www.steamgriddb.com/game/35744. The `gameid` would be: `35744`.
 
 **New Commandline Args:** Leave this entry blank
-
-
-For a visual, watch the following GIF:
-
-https://user-images.githubusercontent.com/108900299/226779286-d0c224fd-ee14-423c-9e59-4edc176083b2.mp4
 
 ***
 
@@ -442,10 +421,6 @@ Select one of the following methods to hide an entry in Steam ROM Manager
 6. Any selected entries will be be removed from the app list and Steam ROM Manager will add a new entry for this ROM to the `Exceptions` manager, which can be found on the left side of the screen
    * You can use the exceptions manager to "un-hide" any entries by removing the matching created exception
 
-Video Tutorial: 
-
-https://user-images.githubusercontent.com/108900299/233472632-3999aa3f-cc70-4891-afd5-194efc7fff55.mp4
-
 ***
 
 ### Method 2: Use the Exceptions Manager
@@ -465,10 +440,6 @@ To find your extracted title:
 **New Commandline Args:** Leave this entry blank
 
 **Exclude Title:** Make sure this is toggled on, indicated with a green color. 
-
-For a visual, watch the following GIF:
-
-https://user-images.githubusercontent.com/108900299/233476918-bf316a88-db0d-4ded-b5e1-ebd4da903925.mp4
 
 
 ***
